@@ -1,0 +1,46 @@
+{
+  "name": "Quebec resident with federal abatement",
+  "description": "QC resident, age 35, single, $60,000 T4. Tests refundable Quebec abatement (line 44000) — federal tax reduced by 16.5% of net federal tax for QC residents. (Quebec residents file separately with Revenu Quebec for provincial tax; the federal return reflects the abatement.)",
+  "year": 2025,
+  "province": "QC",
+  "filing": {
+    "marital_status": "single",
+    "age": 35
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 60000,
+        "16": 3570,
+        "17": 0,
+        "18": 0,
+        "22": 9000,
+        "24": 0,
+        "26": 60000,
+        "55": 0,
+        "56": 60000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 60000,
+      "26000": 59400,
+      "30800": 2970,
+      "40400": 8734.50,
+      "41700": 5751.85,
+      "44000": 949.06,
+      "43700": 9000
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Federal tax 2025 on $59,400 TI: 57375 × 14.5% + 2025 × 20.5% = 8319.375 + 415.125 = 8734.50.",
+    "Credits @ 14.5%: BPA 16129 + base CPP/QPP 2970 + Canada employment 1471 = 20570 × 14.5% = 2982.65.",
+    "Net federal tax (line 41700) = 8734.50 - 2982.65 = 5751.85.",
+    "QC abatement (line 44000) = 5751.85 × 16.5% = 949.06 per ITA s.120(2).",
+    "All values independently calculated from CRA 2025 rate tables — NOT engine output."
+  ]
+}

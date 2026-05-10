@@ -1,0 +1,21 @@
+{
+  "name": "Single-source: T4E only — line 11900 = box 14, line 15000 same",
+  "description": "Pure T4E EI of $25,000 (box 14). Total income MUST equal $25,000 — line 11905 must NOT add another $25K.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {"marital_status": "single", "age": 35},
+  "slips": [{"type": "T4E", "boxes": {"14": 25000, "22": 2500}}],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "11900": 25000,
+      "11905": 0,
+      "15000": 25000,
+      "43700": 2500
+    }
+  },
+  "tolerance_cents": 100,
+  "notes": [
+    "Line 11905 (EI maternity disclosure) MUST be 0 (manual_entry, info_only section)."
+  ]
+}

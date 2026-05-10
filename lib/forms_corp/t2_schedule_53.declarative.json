@@ -1,0 +1,73 @@
+{
+  "form_code": "T2_SCHEDULE_53",
+  "title": "Schedule 53 — General Rate Income Pool (GRIP)",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "grip_open": {
+      "title": "Opening GRIP balance",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_grip')"
+      }
+    },
+    "grip_addition_this_year": {
+      "title": "GRIP addition this year",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('T2_SCHEDULE_7', 'active_business_income_canada') - min(line('T2', 400), line('T2', 415))) * 0.72"
+      }
+    },
+    "eligible_dividends_paid": {
+      "title": "Eligible dividends designated this year",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "grip_close": {
+      "title": "Closing GRIP",
+      "type": "money",
+      "section": "output",
+      "state_out_key": "corp_grip",
+      "source": {
+        "kind": "computed",
+        "formula": "line('grip_open') + line('grip_addition_this_year') - line('eligible_dividends_paid')"
+      }
+    },
+    "max_eligible_dividend_payable": {
+      "title": "Max eligible dividend payable without Part III.1 tax",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('grip_open') + line('grip_addition_this_year')"
+      }
+    },
+    "excess_eligible_designation": {
+      "title": "Excess eligible div designation",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('eligible_dividends_paid') - line('max_eligible_dividend_payable'))"
+      }
+    }
+  }
+}

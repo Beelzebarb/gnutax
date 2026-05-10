@@ -1,0 +1,110 @@
+{
+  "form_code": "T2_SCHEDULE_1",
+  "title": "Schedule 1 — Net income (loss) for income tax purposes",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "feeds_lines": [
+    "199",
+    "299"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "addback_amortization_depreciation": {
+      "title": "Amortization / depreciation per books",
+      "type": "money",
+      "section": "additions",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "addback_50pct_meals_entertainment": {
+      "title": "Non-deductible 50% of meals/entertainment",
+      "type": "money",
+      "section": "additions",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('meals_entertainment_total') * 0.5"
+      }
+    },
+    "addback_capital_items_expensed": {
+      "title": "Capital items expensed (added back)",
+      "type": "money",
+      "section": "additions",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "addback_provision_for_taxes": {
+      "title": "Provision for income taxes (per books)",
+      "type": "money",
+      "section": "additions",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "addback_charitable_donations": {
+      "title": "Charitable donations expensed (added back; deducted via Sch 2)",
+      "type": "money",
+      "section": "additions",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('charitable_donations_per_books')"
+      }
+    },
+    "addback_other": {
+      "title": "Other tax additions",
+      "type": "money",
+      "section": "additions",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_additions": {
+      "title": "Total additions (T2 line 199)",
+      "type": "money",
+      "section": "additions_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('addback_amortization_depreciation') + line('addback_50pct_meals_entertainment') + line('addback_capital_items_expensed') + line('addback_provision_for_taxes') + line('addback_charitable_donations') + line('addback_other')",
+        "feeds_t2_line": "199"
+      }
+    },
+    "deduct_cca": {
+      "title": "CCA from Sch 8",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2_SCHEDULE_8', 'total_cca_claimed')"
+      }
+    },
+    "deduct_other": {
+      "title": "Other tax deductions",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_deductions": {
+      "title": "Total deductions (T2 line 299)",
+      "type": "money",
+      "section": "deductions_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('deduct_cca') + line('deduct_other')",
+        "feeds_t2_line": "299"
+      }
+    }
+  }
+}

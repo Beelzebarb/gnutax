@@ -1,0 +1,117 @@
+{
+  "form_code": "T1223",
+  "title": "Clergy Residence Deduction (T1223)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 58700.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 55200.0,
+      "rate_employee_employer": 0.0525,
+      "max_contribution_employee": 2898.0
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 54200.0,
+        "rate": 0.0158,
+        "max_premium_employee": 856.36,
+        "max_premium_employer": 1198.9
+      },
+      "quebec": {
+        "max_insurable": 54200.0,
+        "rate": 0.012,
+        "max_premium_employee": 650.4,
+        "max_premium_employer": 910.56
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "rent_utilities": {
+      "title": "Rent + utilities paid",
+      "type": "money",
+      "section": "t1223",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "fair_rental_value": {
+      "title": "Fair rental value of residence",
+      "type": "money",
+      "section": "t1223",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "one_third_remuneration": {
+      "title": "1/3 of clergy remuneration",
+      "type": "money",
+      "section": "t1223",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1', 10100) / 3",
+        "formula_resolved": "line('T1', 10100) / 3"
+      }
+    },
+    "23100": {
+      "title": "Clergy residence deduction (T1 line 23100)",
+      "type": "money",
+      "section": "t1223_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(min(line('rent_utilities') + line('fair_rental_value'), line('one_third_remuneration')))",
+        "feeds_t1_line": "23100",
+        "comment": "Lesser of (rent+utilities OR fair rental value) or 1/3 remuneration. Floored at 0.",
+        "formula_resolved": "non_neg(min(line('rent_utilities') + line('fair_rental_value'), line('one_third_remuneration')))"
+      },
+      "description": {
+        "summary": "Tax year: 2025 Return type: Personal income tax and benefit return If you are a member of the clergy, use this line to claim a deduction for your residence. Your employer has to certify that you qualify for this deduction. Complete Form T1223 , Clergy Residence Deduction , to find out what you can deduct. On this page Eligibility requirements How to claim Completing your return Eligibility requirements You are eligible to claim the clergy residence deduction on line 23100 of your return if you were a member of the clergy, a member of a religious order, or a regular minister of a religious deno...",
+        "full_description_path": "docs/extracted/lines/23100.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.8(1)(c)",
+        "additional": [],
+        "concept": "Clergy residence deduction",
+        "ita_heading": "Deductions allowed",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Income or Loss from an Office or Employment",
+          "Deductions"
+        ],
+        "ita_text_excerpt": "Deductions allowed 8 (1) In computing a taxpayer’s income for a taxation year from an office or employment, there may be deducted such of the following amounts as are wholly applicable to that source or such part of the following amounts as may reasonably be regarded as applicable thereto (a) [Repealed, 2001, c. 17, s. 3(1)] Legal expenses of employee (b) amounts paid by the taxpayer in the year a"
+      }
+    }
+  }
+}

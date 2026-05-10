@@ -1,0 +1,42 @@
+{
+  "name": "Married couple, one income earner, eligible dependant child",
+  "description": "ON resident, age 38, married, spouse net income $0, has eligible dependant (one child under 18). $90,000 T4 income.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "married",
+    "age": 38,
+    "has_eligible_dependant": false,
+    "spouse_net_income": 0
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 90000,
+        "16": 4034,
+        "18": 1077,
+        "22": 14000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 90000,
+      "15000": 90000,
+      "23600": 89322,
+      "26000": 89322,
+      "30000": 16129,
+      "30300": 16129,
+      "43700": 14000
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Married, spouse net income $0 -> spouse amount = full BPA = $16,129 in 2025.",
+    "Eligible dependant amount only applies if single supporting a child (not when married); flagged false here.",
+    "Schedule_5 line 30300 now auto-computes from filing('spouse_net_income') = 0 → indexed('spouse_amount') = 16129.",
+    "T1.30300 ← Schedule_5.30300 via from_form."
+  ]
+}

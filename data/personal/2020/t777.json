@@ -1,0 +1,141 @@
+{
+  "form_code": "T777",
+  "title": "Statement of Employment Expenses (T777)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 58700.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 55200.0,
+      "rate_employee_employer": 0.0525,
+      "max_contribution_employee": 2898.0
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 54200.0,
+        "rate": 0.0158,
+        "max_premium_employee": 856.36,
+        "max_premium_employer": 1198.9
+      },
+      "quebec": {
+        "max_insurable": 54200.0,
+        "rate": 0.012,
+        "max_premium_employee": 650.4,
+        "max_premium_employer": 910.56
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "vehicle_expenses": {
+      "title": "Vehicle expenses (% business use × actual costs)",
+      "type": "money",
+      "section": "t777",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "home_office": {
+      "title": "Work-space-in-home expenses",
+      "type": "money",
+      "section": "t777",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Detailed method only; flat-rate $2/day method ended 2022."
+      }
+    },
+    "supplies": {
+      "title": "Supplies and tools",
+      "type": "money",
+      "section": "t777",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "travel": {
+      "title": "Travel + lodging",
+      "type": "money",
+      "section": "t777",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "food_entertainment_50pct": {
+      "title": "Food / entertainment (50% deductible)",
+      "type": "money",
+      "section": "t777",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('t777_food_entertainment_total') * 0.5",
+        "formula_resolved": "filing('t777_food_entertainment_total') * 0.5"
+      }
+    },
+    "other": {
+      "title": "Other employment expenses",
+      "type": "money",
+      "section": "t777",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "22900": {
+      "title": "Total employment expenses (T1 line 22900)",
+      "type": "money",
+      "section": "t777_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('vehicle_expenses') + line('home_office') + line('supplies') + line('travel') + line('food_entertainment_50pct') + line('other')",
+        "feeds_t1_line": "22900",
+        "formula_resolved": "line('vehicle_expenses') + line('home_office') + line('supplies') + line('travel') + line('food_entertainment_50pct') + line('other')"
+      },
+      "description": {
+        "summary": "Personal income tax Other employment expenses – Personal income tax Federal: Line 22900 Tax year: 2025 | Prior tax years: 2024 and earlier If you are an employee and your employer requires you to pay expenses to earn your employment income, you may be able to deduct certain expenses (including any GST/HST). You can do this only if your employment contract required you to pay the expenses and you did not receive an allowance for them, or the allowance you received is included in your income. If you are self-employed , and you would like more information, see Guide T4002, Self-employed Business,...",
+        "full_description_path": "docs/extracted/lines/22900.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.8",
+        "additional": [],
+        "concept": "Other employment expenses",
+        "ita_heading": "Deductions allowed",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Income or Loss from an Office or Employment",
+          "Deductions"
+        ],
+        "ita_text_excerpt": "Deductions allowed 8 (1) In computing a taxpayer’s income for a taxation year from an office or employment, there may be deducted such of the following amounts as are wholly applicable to that source or such part of the following amounts as may reasonably be regarded as applicable thereto (a) [Repealed, 2001, c. 17, s. 3(1)] Legal expenses of employee (b) amounts paid by the taxpayer in the year a"
+      }
+    }
+  }
+}

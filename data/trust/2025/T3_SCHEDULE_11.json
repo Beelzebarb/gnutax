@@ -1,0 +1,77 @@
+{
+  "form_code": "T3_SCHEDULE_11",
+  "title": "T3 Schedule 11 — Federal Tax Calculation",
+  "form_type": "trust_schedule",
+  "tax_year": 2025,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 57375.0,
+        "rate": 0.145
+      },
+      {
+        "lower": 57375.0,
+        "upper": 114750.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 114750.0,
+        "upper": 177882.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 177882.0,
+        "upper": 253414.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 253414.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.145,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "uses_graduated_rates": {
+      "title": "Trust uses graduated rates (GRE or QDT)?",
+      "type": "boolean",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 'uses_graduated_rates_proxy')"
+      }
+    },
+    "tax_at_graduated_rates": {
+      "title": "Tax computed at graduated personal rates (if applicable)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line('T3', 30), rates.federal.tax_brackets)"
+      }
+    },
+    "tax_at_flat_rate": {
+      "title": "Tax computed at flat 33%",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 30) * 0.33",
+        "comment": "ITA s.122(1). Flat 33% for non-GRE non-QDT trusts."
+      }
+    },
+    "federal_tax": {
+      "title": "Federal tax payable (T3 line 47)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('uses_graduated_rates'), line('tax_at_graduated_rates'), line('tax_at_flat_rate'))"
+      }
+    }
+  }
+}

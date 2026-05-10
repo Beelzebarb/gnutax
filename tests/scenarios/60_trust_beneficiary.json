@@ -1,0 +1,60 @@
+{
+  "name": "T3 trust beneficiary income",
+  "description": "ON, age 30, single, $40,000 T4 + receives T3 from family trust: $5,000 other income (box 26), $2,000 capital gains (box 21), $3,000 eligible dividend (box 49 grossed-up to box 51 = $4,140).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 30
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 40000,
+        "16": 1900,
+        "18": 664,
+        "22": 5000
+      }
+    },
+    {
+      "type": "T3",
+      "boxes": {
+        "21": 2000,
+        "26": 5000,
+        "32": 4140,
+        "39": 622,
+        "49": 3000,
+        "50": 622,
+        "51": 4140
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "12100": 5000
+    },
+    "Schedule_3": {
+      "19700": 2000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 40000,
+      "12000": 8280,
+      "12100": 5000,
+      "12700": 1000,
+      "15000": 54280
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "T3 distributions flow to multiple T1 lines:",
+    "  - Box 26 → line 12100 (interest/other investment income, manual override since T3 box 26 isn't auto-routed)",
+    "  - Box 32 → line 12000 (taxable amount of dividends — non-eligible portion)",
+    "  - Box 51 → line 12000 (taxable amount of eligible dividends, grossed-up by 1.38)",
+    "  - Box 21 → Schedule 3 → line 12700 (capital gains, 50% inclusion = $1,000)",
+    "Line 12000 = $4,140 (eligible) + $4,140 (non-eligible) = $8,280.",
+    "Total income = $40,000 T4 + $8,280 dividends + $5,000 interest + $1,000 cap gains = $54,280."
+  ]
+}

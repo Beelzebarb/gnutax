@@ -1,0 +1,47 @@
+{
+  "form_code": "T2_INVESTMENT_CORP",
+  "title": "Investment Corporation Election (s.130)",
+  "form_type": "corp_special",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "is_investment_corp": {
+      "title": "Qualifies as investment corporation?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('is_investment_corp_s130')"
+      }
+    },
+    "taxable_income_for_inv_tax": {
+      "title": "Taxable income subject to s.130 tax",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_investment_corp'), line('T2', 360), 0)"
+      }
+    },
+    "investment_corp_tax": {
+      "title": "Investment corporation tax (16⅔%)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('taxable_income_for_inv_tax') * 0.16667",
+        "comment": "ITA s.130(2). Reduces general tax for investment corps."
+      }
+    }
+  }
+}

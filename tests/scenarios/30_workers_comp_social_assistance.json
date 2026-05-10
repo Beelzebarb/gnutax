@@ -1,0 +1,50 @@
+{
+  "name": "Workers compensation + social assistance (T5007)",
+  "description": "ON, age 45, single, $30,000 T4 + $10,000 workers comp (T5007 box 10) + $5,000 social assistance (T5007 box 11). These are taxable but offsetting deduction at line 25000.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 45
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 30000,
+        "16": 1500,
+        "18": 498,
+        "22": 3000
+      }
+    },
+    {
+      "type": "T5007",
+      "boxes": {
+        "10": 10000,
+        "11": 5000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 30000,
+      "14400": 10000,
+      "14500": 5000,
+      "15000": 45000,
+      "23600": 44748,
+      "25000": 15000,
+      "25700": 15000,
+      "26000": 29748,
+      "43700": 3000
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "T5007 box 10 → line 14400 (Workers' comp benefits, taxable as income).",
+    "T5007 box 11 → line 14500 (Social assistance, taxable as income).",
+    "Line 25000 (Other payments deduction, ITA s.110(1)(f)): WCB + social assistance + GIS. = 10000 + 5000 = $15,000.",
+    "These get included AS income on lines 14400/14500, then DEDUCTED at line 25000 — net effect on taxable income is zero (offsetting).",
+    "Net income $45,000 (includes them); taxable income $30,000 (after the deduction)."
+  ]
+}

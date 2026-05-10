@@ -1,0 +1,45 @@
+{
+  "name": "NR4 non-resident with Canadian income (Section 217 election filer)",
+  "description": "Non-resident receiving CPP and pension from Canada. Files under section 217 to access regular tax rules. NR4 slip shows withholding tax. Tests slip aggregation for NR4.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 70,
+    "is_non_resident": true
+  },
+  "slips": [
+    {
+      "type": "NR4",
+      "boxes": {
+        "14": 12000,
+        "16": 9000,
+        "17": 1800
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "11400": 9000,
+      "11500": 12000,
+      "43700": 1800
+    }
+  },
+  "expected": {
+    "T1": {
+      "11400": 9000,
+      "11500": 12000,
+      "15000": 21000,
+      "23600": 21000,
+      "26000": 21000,
+      "43700": 1800
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Non-resident filing under s.217 — taxed at regular rates on Canadian-source pension income.",
+    "NR4 box 16 = gross pension, box 17 = withholding tax.",
+    "Manual override sets corresponding T1 lines (NR4 box→line auto-mapping not yet wired).",
+    "Tests that engine handles non-resident filing context."
+  ]
+}

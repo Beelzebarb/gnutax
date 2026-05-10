@@ -1,0 +1,265 @@
+{
+  "form_code": "T2_SCHEDULE_130",
+  "title": "Schedule 130 — Excessive Interest and Financing Expenses Limitation (EIFEL)",
+  "form_type": "corp_schedule",
+  "tax_year": 2025,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.19,
+        "sbd_net_after_general": 0.09,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 57375.0,
+        "rate": 0.145
+      },
+      {
+        "lower": 57375.0,
+        "upper": 114750.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 114750.0,
+        "upper": 177882.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 177882.0,
+        "upper": 253414.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 253414.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "interest_financing_expense": {
+      "title": "Total interest and financing expense (IFE)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "interest_financing_revenue": {
+      "title": "Interest and financing revenue (IFR)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "tax_ebitda": {
+      "title": "Tax EBITDA (taxable income + IFE - IFR + CCA + amort)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2', 360) + line('interest_financing_expense') - line('interest_financing_revenue') + line('T2_SCHEDULE_8', 'total_cca_claimed')"
+      }
+    },
+    "ratio": {
+      "title": "Allowed ratio (30% steady state, 40% transition 2023)",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "0.30",
+        "comment": "30% post-2024. Was 40% in 2023 transition."
+      }
+    },
+    "permitted_ife": {
+      "title": "Permitted IFE (30% × tax EBITDA + IFR)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('tax_ebitda')) * line('ratio') + line('interest_financing_revenue')"
+      }
+    },
+    "denied_ife": {
+      "title": "Denied IFE (excess)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('interest_financing_expense') - line('permitted_ife'))",
+        "comment": "ITA s.18.21. Added back to T2.300 via Sch 1."
+      }
+    },
+    "eifel_cf_open": {
+      "title": "EIFEL CF opening (denied IFE from prior years)",
+      "type": "money",
+      "section": "carryover",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_eifel_cf')"
+      }
+    },
+    "eifel_cf_close": {
+      "title": "EIFEL CF closing",
+      "type": "money",
+      "section": "carryover",
+      "state_out_key": "corp_eifel_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "line('eifel_cf_open') + line('denied_ife')",
+        "comment": "Indefinite carryforward; deductible when sufficient capacity."
+      }
+    }
+  }
+}

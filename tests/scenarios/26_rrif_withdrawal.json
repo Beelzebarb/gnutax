@@ -1,0 +1,28 @@
+{
+  "name": "RRIF withdrawal income (T4RIF)",
+  "description": "ON, age 75, single, RRIF withdrawal $40,000 (T4RIF box 16) + OAS $8,400. Tests T4RIF → T1 line 11500.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {"marital_status": "single", "age": 75},
+  "slips": [
+    {"type": "T4A(OAS)", "boxes": {"18": 8400, "22": 0}},
+    {"type": "T4RIF",    "boxes": {"16": 40000, "28": 0}}
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "11300": 8400,
+      "11500": 40000,
+      "15000": 48400,
+      "23600": 48400,
+      "26000": 48400,
+      "30100": 8596.30
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "T4RIF box 16 (RRIF income) → T1 line 11500 (Other pensions and superannuation).",
+    "Age 75 → age amount eligibility passes ($9,028 in 2025). Net income $48,400 > $45,522 threshold → starts phase-out (15% reduction).",
+    "Phase-out: 9028 - (48400 - 45522) * 0.15 = 9028 - 431.70 = 8596.30. Engine should produce that."
+  ]
+}

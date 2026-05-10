@@ -1,0 +1,114 @@
+{
+  "form_code": "SCHEDULE_53_T2",
+  "title": "General Rate Income Pool (GRIP) Calculation",
+  "form_type": "schedule",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 58700.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 55200.0,
+      "rate_employee_employer": 0.0525,
+      "max_contribution_employee": 2898.0
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 54200.0,
+        "rate": 0.0158,
+        "max_premium_employee": 856.36,
+        "max_premium_employer": 1198.9
+      },
+      "quebec": {
+        "max_insurable": 54200.0,
+        "rate": 0.012,
+        "max_premium_employee": 650.4,
+        "max_premium_employer": 910.56
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "grip_opening": {
+      "title": "GRIP balance — opening",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "general_rate_abi": {
+      "title": "Active business income taxed at general rate (not SBD)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('Schedule_7_T2', 400) - line('Schedule_7_T2', 405))",
+        "comment": "ABI minus SBD-eligible portion = general-rate ABI.",
+        "formula_resolved": "non_neg(line('Schedule_7_T2', 400) - line('Schedule_7_T2', 405))"
+      }
+    },
+    "grip_addition": {
+      "title": "GRIP addition this year",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('general_rate_abi') * 0.72",
+        "comment": "ITA s.89(1): general-rate ABI × (1 - effective tax rate ≈ 28%) = 72%. Approximate.",
+        "formula_resolved": "line('general_rate_abi') * 0.72"
+      }
+    },
+    "eligible_dividends_paid": {
+      "title": "Eligible dividends paid this year (designated under s.89(14))",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "grip_closing": {
+      "title": "GRIP closing balance (carryforward to next year)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('grip_opening') + line('grip_addition') - line('eligible_dividends_paid'))",
+        "formula_resolved": "non_neg(line('grip_opening') + line('grip_addition') - line('eligible_dividends_paid'))"
+      }
+    },
+    "max_eligible_dividend_payable": {
+      "title": "Max eligible dividends a CCPC can designate this year",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('grip_opening') + line('grip_addition')",
+        "comment": "Cap on eligible-dividend designation; excess = excess eligible dividend → 20% Part III.1 penalty (s.185.2).",
+        "formula_resolved": "line('grip_opening') + line('grip_addition')"
+      }
+    }
+  }
+}

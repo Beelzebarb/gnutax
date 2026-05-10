@@ -1,0 +1,47 @@
+{
+  "name": "Ontario Trillium Benefit (OTB) — combined OEPTC + NOEC + OSTC",
+  "description": "ON, age 35, single low-income filer, $25,000 T4 income, paid $9,600 rent in Toronto. Eligible for OEPTC ($1,248 max), OSTC ($371 single). NOEC is northern-only so $0. Combined as Ontario Trillium Benefit, paid monthly.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 35
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 25000,
+        "16": 1238,
+        "18": 415,
+        "22": 1500
+      }
+    }
+  ],
+  "manual": {
+    "FORM_428_ON": {
+      "on_ben_oeptc": 945,
+      "on_ben_noec": 0,
+      "on_ben_ostc": 371
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 25000,
+      "26000": 24792,
+      "43700": 1500
+    },
+    "FORM_428_ON": {
+      "on_ben_oeptc": 945,
+      "on_ben_noec": 0,
+      "on_ben_ostc": 371
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Ontario Trillium Benefit (OTB) = OEPTC + NOEC + OSTC, paid monthly Jul-Jun.",
+    "Filer files Form ON-BEN with T1 to claim. Refundable.",
+    "OEPTC $945 (income-tested from $1,248 max). OSTC $371 single.",
+    "Combined OTB ~$1,316 → $110/month roughly."
+  ]
+}

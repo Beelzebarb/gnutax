@@ -1,0 +1,41 @@
+{
+  "form_code": "T2_SCHEDULE_33",
+  "title": "Schedule 33 — Taxable Capital Employed in Canada",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "feeds_lines": [
+    "417"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "taxable_capital": {
+      "title": "Taxable capital employed in Canada",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('taxable_capital_employed')"
+      }
+    },
+    "large_ccpc_reduction": {
+      "title": "SBD reduction for taxable capital >$10M (T2 line 417)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "min(rates.t2_corporate.federal.sbd_limit, max(0, (line('taxable_capital') - 10000000) / 40000000) * rates.t2_corporate.federal.sbd_limit)",
+        "feeds_t2_line": "417"
+      }
+    }
+  }
+}

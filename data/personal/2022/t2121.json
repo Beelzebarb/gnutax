@@ -1,0 +1,88 @@
+{
+  "form_code": "T2121",
+  "title": "Statement of Fishing Activities (T2121)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2022,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 50197.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 50197.0,
+        "upper": 100392.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 100392.0,
+        "upper": 155625.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 155625.0,
+        "upper": 221708.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 221708.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 64900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 61400.0,
+      "rate_employee_employer": 0.057,
+      "max_contribution_employee": 3499.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 60300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 952.74,
+        "max_premium_employer": 1333.84
+      },
+      "quebec": {
+        "max_insurable": 60300.0,
+        "rate": 0.012,
+        "max_premium_employee": 723.6,
+        "max_premium_employer": 1013.04
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "gross_revenue": {
+      "title": "Gross fishing revenue",
+      "type": "money",
+      "section": "t2121",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "expenses": {
+      "title": "Total fishing expenses",
+      "type": "money",
+      "section": "t2121",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "9946": {
+      "title": "Net fishing income (T1 line 14300)",
+      "type": "money",
+      "section": "t2121_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('gross_revenue') - line('expenses')",
+        "feeds_t1_line": "14300",
+        "formula_resolved": "line('gross_revenue') - line('expenses')"
+      }
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "form_code": "SCHEDULE_6",
+  "title": "Canada Workers Benefit (Schedule 6)",
+  "form_type": "schedule",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 57400.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 53900.0,
+      "rate_employee_employer": 0.051,
+      "max_contribution_employee": 2748.9
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 53100.0,
+        "rate": 0.016200000000000003,
+        "max_premium_employee": 860.22,
+        "max_premium_employer": 1204.31
+      },
+      "quebec": {
+        "max_insurable": 53100.0,
+        "rate": 0.0125,
+        "max_premium_employee": 663.75,
+        "max_premium_employer": 929.25
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "working_income": {
+      "title": "Working income (employment + self-employment)",
+      "type": "money",
+      "section": "cwb_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1', 10100) + line('T1', 13500) + line('T1', 14100) + line('T1', 14300)",
+        "comment": "Employment + business + farming + fishing income.",
+        "formula_resolved": "line('T1', 10100) + line('T1', 13500) + line('T1', 14100) + line('T1', 14300)"
+      }
+    },
+    "adjusted_family_net_income": {
+      "title": "Adjusted family net income",
+      "type": "money",
+      "section": "cwb_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1', 23600) + filing('spouse_net_income')",
+        "comment": "Filer's net income + spouse's net income (if any).",
+        "formula_resolved": "line('T1', 23600) + filing('spouse_net_income')"
+      }
+    },
+    "is_family": {
+      "title": "Is family unit (couple or single with eligible dependant)?",
+      "type": "boolean",
+      "section": "cwb_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law' or filing('has_eligible_dependant'), 1, 0)",
+        "formula_resolved": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law' or filing('has_eligible_dependant'), 1, 0)"
+      }
+    },
+    "max_cwb_basic": {
+      "title": "Maximum basic CWB (single $1,633 / family $2,813 in 2025)",
+      "type": "money",
+      "section": "cwb_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_family'), 2813, 1633)",
+        "comment": "2025 max. Single $1,633, family $2,813. Quebec/Alberta/Nunavut differ.",
+        "formula_resolved": "if_else(line('is_family'), 2813, 1633)"
+      }
+    },
+    "phaseout_threshold": {
+      "title": "Phase-out start threshold ($26,149 single / $29,833 family)",
+      "type": "money",
+      "section": "cwb_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_family'), 29833, 26149)",
+        "formula_resolved": "if_else(line('is_family'), 29833, 26149)"
+      }
+    },
+    "income_floor": {
+      "title": "Working income floor ($3,000)",
+      "type": "money",
+      "section": "cwb_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "3000",
+        "comment": "CWB requires working income > $3,000.",
+        "formula_resolved": "3000"
+      }
+    },
+    "cwb_basic_phasein": {
+      "title": "Basic CWB phase-in (27% of working income above $3K)",
+      "type": "money",
+      "section": "cwb_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('max_cwb_basic'), non_neg(line('working_income') - line('income_floor')) * 0.27)",
+        "comment": "27% of working income above $3K, capped at the maximum.",
+        "formula_resolved": "min(line('max_cwb_basic'), non_neg(line('working_income') - line('income_floor')) * 0.27)"
+      }
+    },
+    "cwb_phaseout_reduction": {
+      "title": "CWB phase-out reduction (15% above threshold)",
+      "type": "money",
+      "section": "cwb_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('adjusted_family_net_income') - line('phaseout_threshold')) * 0.15",
+        "formula_resolved": "non_neg(line('adjusted_family_net_income') - line('phaseout_threshold')) * 0.15"
+      }
+    },
+    "cwb_basic": {
+      "title": "Basic CWB after phase-out",
+      "type": "money",
+      "section": "cwb_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('cwb_basic_phasein') - line('cwb_phaseout_reduction'))",
+        "formula_resolved": "non_neg(line('cwb_basic_phasein') - line('cwb_phaseout_reduction'))"
+      }
+    },
+    "disability_supplement_max": {
+      "title": "Disability supplement max ($843 for 2025)",
+      "type": "money",
+      "section": "cwb_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('has_dtc_certificate'), 843, 0)",
+        "formula_resolved": "if_else(filing('has_dtc_certificate'), 843, 0)"
+      }
+    },
+    "disability_supplement": {
+      "title": "Disability supplement after phase-out",
+      "type": "money",
+      "section": "cwb_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(min(line('disability_supplement_max'), non_neg(line('working_income') - line('income_floor')) * 0.27) - non_neg(line('adjusted_family_net_income') - line('phaseout_threshold')) * 0.15)",
+        "comment": "Same phase-in/phase-out structure as basic CWB.",
+        "formula_resolved": "non_neg(min(line('disability_supplement_max'), non_neg(line('working_income') - line('income_floor')) * 0.27) - non_neg(line('adjusted_family_net_income') - line('phaseout_threshold')) * 0.15)"
+      }
+    },
+    "advance_received": {
+      "title": "Advance CWB received during year (RC210)",
+      "type": "money",
+      "section": "cwb_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('cwb_advance_received')",
+        "comment": "Advance payments received during the year reduce the year-end credit.",
+        "formula_resolved": "filing('cwb_advance_received')"
+      }
+    },
+    "total_cwb": {
+      "title": "Total CWB (T1 line 45300)",
+      "type": "money",
+      "section": "cwb_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('cwb_basic') + line('disability_supplement') - line('advance_received'))",
+        "feeds_t1_line": "45300",
+        "comment": "Refundable. Floored at 0 (advance > entitlement just zeroes out).",
+        "formula_resolved": "non_neg(line('cwb_basic') + line('disability_supplement') - line('advance_received'))"
+      }
+    }
+  }
+}

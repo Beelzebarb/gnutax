@@ -1,0 +1,16 @@
+{
+  "name": "Single-source: T4RIF only — line 11500 = box 16",
+  "description": "Pure T4RIF withdrawal of $12,000 (box 16).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {"marital_status": "single", "age": 72},
+  "slips": [{"type": "T4RIF", "boxes": {"16": 12000}}],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "11500": 12000,
+      "15000": 12000
+    }
+  },
+  "tolerance_cents": 100
+}

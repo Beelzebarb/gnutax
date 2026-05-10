@@ -1,0 +1,44 @@
+{
+  "name": "Polish enforcement — CPP/EI ceilings, 75% donation cap, 30300/30400 mutex, FTC",
+  "description": "ON, single-with-eligible-dependant claiming 30400, $80K T4 with multi-employer over-CPP/EI, $100K donations claimed (would be capped at 75% of $80K NI = $60K), $5K foreign income with $1K foreign tax. Verifies all 4 polish enforcement paths.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 35,
+    "has_eligible_dependant": true,
+    "donations_total_current_year": 100000,
+    "foreign_income_country_1": 5000,
+    "foreign_tax_country_1": 1000,
+    "foreign_business_country_1": false
+  },
+  "slips": [
+    {"type": "T4", "boxes": {"14": 80000, "16": 6000, "17": 0, "18": 1500, "22": 12000}}
+  ],
+  "manual": {
+    "Schedule_5": {
+      "30400": 16129
+    },
+    "Schedule_9": {
+      "donations_total_current_year": 100000
+    }
+  },
+  "expected": {
+    "T1": {
+      "44800": 1965.9,
+      "45000": 422.52
+    },
+    "T2209": {
+      "country_1_foreign_income": 5000,
+      "country_1_foreign_tax": 1000
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "CPP overpayment (T1.44800): $6,000 contributed - $4,034.10 max = $1,965.90 refund (ITA s.118.7).",
+    "EI overpayment (T1.45000): $1,500 contributed - $1,077.48 federal max = $422.52 refund.",
+    "30300 mutex: married=false, so spouse credit not available; 30400 (eligible dependant) computes normally.",
+    "Donation cap: filer entered $100K but ITA s.118.1(1) caps at 75% × NI ($80K × 0.75 = $60K). Schedule 9 line 34000 enforces.",
+    "FTC: T2209 country 1 reports $5K foreign income and $1K foreign tax. Engine computes lesser of $1K or proportional cap (5000/80000 × line 40400)."
+  ]
+}

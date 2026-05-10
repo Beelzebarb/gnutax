@@ -1,0 +1,228 @@
+{
+  "form_code": "SCHEDULE_3",
+  "title": "Capital Gains (or Losses)",
+  "form_type": "schedule",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 55900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 52400.0,
+      "rate_employee_employer": 0.0495,
+      "max_contribution_employee": 2593.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 51700.0,
+        "rate": 0.0166,
+        "max_premium_employee": 858.22,
+        "max_premium_employer": 1201.51
+      },
+      "quebec": {
+        "max_insurable": 51700.0,
+        "rate": 0.013000000000000001,
+        "max_premium_employee": 672.1,
+        "max_premium_employer": 940.94
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": {
+    "sections": [
+      {
+        "id": 1,
+        "title": "Real estate, depreciable property, and other properties"
+      },
+      {
+        "id": 2,
+        "title": "Mutual fund units, deferral of eligible small business corporation shares, and other shares including publicly traded shares"
+      },
+      {
+        "id": 3,
+        "title": "Bonds, debentures, promissory notes, crypto-assets, and other similar properties"
+      },
+      {
+        "id": 4,
+        "title": "Real estate, depreciable property, and other properties — flipped property"
+      },
+      {
+        "id": 5,
+        "title": "Personal-use property"
+      },
+      {
+        "id": 6,
+        "title": "Listed personal property (LPP)"
+      },
+      {
+        "id": 7,
+        "title": "Information slips - Capital gains (or losses)"
+      }
+    ]
+  },
+  "lines": {
+    "13800": {
+      "title": "Real estate proceeds of disposition",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "section": 1
+    },
+    "13801": {
+      "title": "Real estate adjusted cost base",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "section": 1
+    },
+    "13802": {
+      "title": "Real estate outlays and expenses",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "section": 1
+    },
+    "13803": {
+      "title": "Real estate gain or loss",
+      "type": "money",
+      "section": 1,
+      "source": {
+        "kind": "computed",
+        "formula": "line(13800) - line(13801) - line(13802)",
+        "formula_resolved": "line(13800) - line(13801) - line(13802)"
+      }
+    },
+    "15300": {
+      "title": "Total capital gains (or losses) from real estate",
+      "type": "money",
+      "section": 1,
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "15400": {
+      "title": "Total capital gains from publicly traded shares & mutual fund units",
+      "type": "money",
+      "section": 2,
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "15500": {
+      "title": "Total capital gains from bonds, crypto, etc.",
+      "type": "money",
+      "section": 3,
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "17400": {
+      "title": "T5008 capital gains slip total",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T5008",
+        "box": "21",
+        "box_info": {
+          "slip_code": "T5008",
+          "box": "21",
+          "title": "If the amount being reported is negative and there are no other slips, lorsque requis, au montant indiqué dans la case 20.",
+          "description_excerpt": "enter 1 on line 13199 and the negative amount on line 13200. Case 21 – Si le montant déclaré est négatif et qu'il n'y a pas d'autres feuillets, You may have to pay taxes by instalments. For more information, go inscrivez 1 à la ligne 13199 et le montant négatif à la ligne 13200. to canada.ca/taxes-i..."
+        }
+      }
+    },
+    "17600": {
+      "title": "Capital gains from T-slips (T3, T5, T5013, T4PS)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "components": [
+          {
+            "kind": "slip_sum",
+            "slip": "T3",
+            "box": "21",
+            "box_info": {
+              "slip_code": "T3",
+              "box": "21",
+              "title": "Capital gains",
+              "description_excerpt": "Enter the result of the beneficiary's share of the amount from line 921 of Schedule 9, multiplied by 2. Note If box 21 includes capital gains from foreign property, enter an asterisk (*) beside the amount in box 21. In the footnote area, identify each country, enter \"non-business income for foreign ..."
+            }
+          },
+          {
+            "kind": "slip_sum",
+            "slip": "T5",
+            "box": "18",
+            "box_info": {
+              "slip_code": "T5",
+              "box": "18",
+              "title": "Capital gains dividends",
+              "description_excerpt": "Enter the amount of capital gains dividends that were paid by: an investment corporation a mortgage investment corporation a mutual fund corporation"
+            }
+          },
+          {
+            "kind": "slip_sum",
+            "slip": "T5013",
+            "box": "151",
+            "box_info": {
+              "slip_code": "T5013",
+              "box": "151",
+              "title": "Capital gains (losses)",
+              "description_excerpt": "All partners – Allocate the partner's share of capital gains and losses, and capital gains dividends from the amount you calculated and entered on line 991 or line 992 (as applicable) of the T5013 SCH 6 . Do not include a business investment loss (these amounts are included in box 137 ). Do not dedu..."
+            }
+          }
+        ]
+      }
+    },
+    "19700": {
+      "title": "Total capital gains (or losses) for the year",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(15300) + line(15400) + line(15500) + line(17400) + line(17600)",
+        "comment": "Sum of section totals + slip-aggregated capital gains. Manual override on Schedule_3.19700 takes precedence for users with custom dispositions.",
+        "formula_resolved": "line(15300) + line(15400) + line(15500) + line(17400) + line(17600)"
+      }
+    },
+    "19900": {
+      "title": "Taxable capital gains",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(19700) * 0.5)",
+        "feeds_t1_line": "12700",
+        "comment": "ITA s.38: 50% inclusion rate. Floored at 0 — per s.111(1)(b) excess allowable capital losses become net capital loss carryovers (T1A), deductible only against capital gains in other years, not current-year other-source income.",
+        "formula_resolved": "non_neg(line(19700) * 0.5)"
+      }
+    }
+  }
+}

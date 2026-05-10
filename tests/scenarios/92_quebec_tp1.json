@@ -1,0 +1,53 @@
+{
+  "name": "Quebec TP-1 — basic single filer",
+  "description": "QC resident, single, age 35, $60K employment income from RL-1, $7,500 QC tax withheld. Verify TP-1 computes BPA, QPP base credit, drug insurance premium, refund. Federal T1 also runs in parallel with QC abatement.",
+  "year": 2025,
+  "province": "QC",
+  "filing": {
+    "marital_status": "single",
+    "age": 35,
+    "spouse_net_income": 0,
+    "medical_expenses_total": 0,
+    "drug_insurance_exempt": false,
+    "housing_status": "tenant",
+    "lives_northern_village": false
+  },
+  "slips": [
+    {
+      "type": "RL-1",
+      "boxes": {"A": 60000, "B": 4055, "C": 296, "E": 7500}
+    },
+    {
+      "type": "T4",
+      "boxes": {"14": 60000, "17": 4055, "18": 786, "22": 4500}
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "TP1": {
+      "101": 60000,
+      "139": 60000,
+      "276": 59366.41,
+      "299": 59366.41,
+      "350": 18571,
+      "397": 3421.41,
+      "398": 21992.41,
+      "399": 3078.94,
+      "401": 8616.87,
+      "447": 744,
+      "450": 6281.93,
+      "459": 7500,
+      "477": 1225.68
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "QC apply_brackets at $59,366: 53,255 × 14% + (59,366 - 53,255) × 19% = 7,455.70 + 1,161.17 = 8,616.87.",
+    "Enhanced QPP deduction (line 207): 4,055 × (1.0 / (5.4 + 1.0)) = $633.59.",
+    "Base QPP credit (line 397): 4,055 × (5.4 / 6.4) = $3,421.41.",
+    "BPA $18,571 + base QPP $3,421 = $21,992 × 14% credit rate = $3,079.",
+    "Tax payable (450): 8,617 - 3,079 + drug premium $744 = $6,282.",
+    "Refund (477): $7,500 withheld - $6,282 = $1,225.68.",
+    "Drug insurance premium $744 from Schedule K (max premium for non-exempt resident at this income)."
+  ]
+}

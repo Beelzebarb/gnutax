@@ -1,0 +1,58 @@
+{
+  "form_code": "T3_SCHEDULE_7",
+  "title": "T3 Schedule 7 — Pension Benefits to Beneficiaries",
+  "form_type": "trust_schedule",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "pension_benefits_paid": {
+      "title": "Pension benefits paid to beneficiaries",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "pension_eligible_for_credit": {
+      "title": "Eligible for pension income amount",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('pension_benefits_paid')",
+        "comment": "Beneficiary may claim pension income amount on personal return."
+      }
+    }
+  }
+}

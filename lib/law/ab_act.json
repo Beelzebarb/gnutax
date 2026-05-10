@@ -1,0 +1,2283 @@
+{
+  "province": "AB",
+  "name": "Alberta",
+  "act_title": "Alberta Personal Income Tax Act + Regulations",
+  "source_url": "Alberta King's Printer (kings-printer.alberta.ca)",
+  "acts": [
+    {
+      "title": "Alberta Personal Income Tax Act",
+      "kind": "act",
+      "key_prefix": "AB",
+      "source_file": "Alberta_Personal_Income_Tax_Act.pdf",
+      "version": "2000 (R.S.A. ch. A-30)",
+      "sections": [
+        {
+          "kind": "Section",
+          "section_number": "1",
+          "heading": null,
+          "marginal_note": "Definitions 2 Application Part",
+          "subsections": [],
+          "text_excerpt": "1 Definitions 2 Application Part",
+          "part_path": [],
+          "key": "AB s.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "3",
+          "heading": null,
+          "marginal_note": "Liability for tax 3.1 Liability for income tax re qualifying environmental trust Division",
+          "subsections": [],
+          "text_excerpt": "3 Liability for tax 3.1 Liability for income tax re qualifying environmental trust Division",
+          "part_path": [],
+          "key": "AB s.3"
+        },
+        {
+          "kind": "Section",
+          "section_number": "2",
+          "heading": null,
+          "marginal_note": "Computation of Tax 4 Specified percentage",
+          "subsections": [],
+          "text_excerpt": "2 Computation of Tax 4 Specified percentage",
+          "part_path": [],
+          "key": "AB s.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "5",
+          "heading": null,
+          "marginal_note": "Taxable income 6.1 Amount of tax payable for 2015 and subsequent taxation years",
+          "subsections": [],
+          "text_excerpt": "5 Taxable income 6.1 Amount of tax payable for 2015 and subsequent taxation years",
+          "part_path": [],
+          "key": "AB s.5"
+        },
+        {
+          "kind": "Section",
+          "section_number": "6.2",
+          "heading": null,
+          "marginal_note": "Tax payable by qualifying environmental trust Division 3 Tax Credits, Rebates and Other Deductions",
+          "subsections": [],
+          "text_excerpt": "6.2 Tax payable by qualifying environmental trust Division 3 Tax Credits, Rebates and Other Deductions",
+          "part_path": [],
+          "key": "AB s.6.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "7",
+          "heading": null,
+          "marginal_note": "Deductions 8 Personal credits",
+          "subsections": [],
+          "text_excerpt": "7 Deductions 8 Personal credits",
+          "part_path": [],
+          "key": "AB s.7"
+        },
+        {
+          "kind": "Section",
+          "section_number": "9",
+          "heading": null,
+          "marginal_note": "Age credit 1",
+          "subsections": [],
+          "text_excerpt": "9 Age credit 1",
+          "part_path": [],
+          "key": "AB s.9"
+        },
+        {
+          "kind": "Section",
+          "section_number": "4",
+          "heading": null,
+          "marginal_note": "Nature of impairment 1",
+          "subsections": [],
+          "text_excerpt": "4 Nature of impairment 1",
+          "part_path": [],
+          "key": "AB s.4"
+        },
+        {
+          "kind": "Section",
+          "section_number": "8",
+          "heading": null,
+          "marginal_note": "Interest on student loan credit 1",
+          "subsections": [],
+          "text_excerpt": "8 Interest on student loan credit 1",
+          "part_path": [],
+          "key": "AB s.8"
+        },
+        {
+          "kind": "Section",
+          "section_number": "20.2",
+          "heading": null,
+          "marginal_note": "Supplemental tax credit 2",
+          "subsections": [],
+          "text_excerpt": "20.2 Supplemental tax credit 2",
+          "part_path": [],
+          "key": "AB s.20.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "6",
+          "heading": null,
+          "marginal_note": "Refund to mutual fund trust 2",
+          "subsections": [],
+          "text_excerpt": "6 Refund to mutual fund trust 2",
+          "part_path": [],
+          "key": "AB s.6"
+        },
+        {
+          "kind": "Section",
+          "section_number": "30.3",
+          "heading": null,
+          "marginal_note": "Repayment resulting from death 30.4 Transitional 3",
+          "subsections": [],
+          "text_excerpt": "30.3 Repayment resulting from death 30.4 Transitional 3",
+          "part_path": [],
+          "key": "AB s.30.3"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.01",
+          "heading": null,
+          "marginal_note": "Investor tax credits Division 4.02 Alberta Affordability Program",
+          "subsections": [],
+          "text_excerpt": "35.01 Investor tax credits Division 4.02 Alberta Affordability Program",
+          "part_path": [],
+          "key": "AB s.35.01"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.02",
+          "heading": null,
+          "marginal_note": "Interpretation 35.03 Alberta affordability program",
+          "subsections": [],
+          "text_excerpt": "35.02 Interpretation 35.03 Alberta affordability program",
+          "part_path": [],
+          "key": "AB s.35.02"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.04",
+          "heading": null,
+          "marginal_note": "Repayment resulting from death 35.05 Refund of overpayment",
+          "subsections": [],
+          "text_excerpt": "35.04 Repayment resulting from death 35.05 Refund of overpayment",
+          "part_path": [],
+          "key": "AB s.35.04"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.06",
+          "heading": null,
+          "marginal_note": "Administration 35.07 Reconsideration",
+          "subsections": [],
+          "text_excerpt": "35.06 Administration 35.07 Reconsideration",
+          "part_path": [],
+          "key": "AB s.35.06"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.08",
+          "heading": null,
+          "marginal_note": "Protection for refund 35.09 Regulations RSA 2000 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 3 Division",
+          "subsections": [],
+          "text_excerpt": "35.08 Protection for refund 35.09 Regulations RSA 2000 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 3 Division",
+          "part_path": [],
+          "key": "AB s.35.08"
+        },
+        {
+          "kind": "Section",
+          "section_number": "4.03",
+          "heading": null,
+          "marginal_note": "Attraction Bonus 35.091 Interpretation",
+          "subsections": [],
+          "text_excerpt": "4.03 Attraction Bonus 35.091 Interpretation",
+          "part_path": [],
+          "key": "AB s.4.03"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.092",
+          "heading": null,
+          "marginal_note": "Attraction bonus 35.093 Refund of overpayment",
+          "subsections": [],
+          "text_excerpt": "35.092 Attraction bonus 35.093 Refund of overpayment",
+          "part_path": [],
+          "key": "AB s.35.092"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.094",
+          "heading": null,
+          "marginal_note": "Administration 35.095 Reconsideration",
+          "subsections": [],
+          "text_excerpt": "35.094 Administration 35.095 Reconsideration",
+          "part_path": [],
+          "key": "AB s.35.094"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.096",
+          "heading": null,
+          "marginal_note": "Regulations Division 4.2 Alberta Climate Leadership Adjustment Rebate",
+          "subsections": [],
+          "text_excerpt": "35.096 Regulations Division 4.2 Alberta Climate Leadership Adjustment Rebate",
+          "part_path": [],
+          "key": "AB s.35.096"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.4",
+          "heading": null,
+          "marginal_note": "Transitional Division 5 Restrictions on Credits 3 6 Trusts",
+          "subsections": [],
+          "text_excerpt": "35.4 Transitional Division 5 Restrictions on Credits 3 6 Trusts",
+          "part_path": [],
+          "key": "AB s.35.4"
+        },
+        {
+          "kind": "Section",
+          "section_number": "36.1",
+          "heading": null,
+          "marginal_note": "Restriction on credit amounts for part-year residents 3",
+          "subsections": [],
+          "text_excerpt": "36.1 Restriction on credit amounts for part-year residents 3",
+          "part_path": [],
+          "key": "AB s.36.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "85.01",
+          "heading": null,
+          "marginal_note": "Application of Part 85.1 General anti-avoidance rule Part",
+          "subsections": [],
+          "text_excerpt": "85.01 Application of Part 85.1 General anti-avoidance rule Part",
+          "part_path": [],
+          "key": "AB s.85.01"
+        },
+        {
+          "kind": "Section",
+          "section_number": "3.1",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 10 (c) who, not being resident in Canada on the last day of a calendar year, had income for the year must pay tax as required by this Act",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subject to section 3.1, no tax is payable under this Act by an individual for a p"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "In the case of an individual who died or became bankrupt during the calendar year"
+            }
+          ],
+          "text_excerpt": "3.1 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 10 (c) who, not being resident in Canada on the last day of a calendar year, had income for the year must pay tax as required by this Act. (2) Subject to section 3.1, no tax is payable under this Act by an individual for a period when that individual was exempt from tax because of subsection 149(1) of the federal Act. (3) In the case of an individual who died or became bankrupt during the calendar year, the words “calendar year” in subsection (1) shall be read as “taxation year”. RSA 2000 cA-30 s3;2006 c11 s2; 2015 c21 Sched. 2 s2 Liability for",
+          "part_path": [],
+          "key": "AB s.3.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "6.1",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 11 (a) if the individual is an individual other than a trust subj ect to s",
+          "subsections": [],
+          "text_excerpt": "6.1 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 11 (a) if the individual is an individual other than a trust subj ect to section 122 of the federal Act, (i) if the individual’s taxable income is less than or equal to $60 000, 8.0% of the individual’s taxable income, (i.1) if the individual’s taxab le income is greater than $60 000 but less than or equal to $151 234, the total of the highest amount that might be determined for an individual under subclause (i) and 10.0% of the amount by which the individual’s taxable income exceeds $60 000, (ii) if the individual’s tax able income is greater t",
+          "part_path": [],
+          "key": "AB s.6.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "10",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "subsections": [],
+          "text_excerpt": "10 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "part_path": [],
+          "key": "AB s.10"
+        },
+        {
+          "kind": "Section",
+          "section_number": "22",
+          "heading": null,
+          "marginal_note": "Pension credit 10",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 118"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+            }
+          ],
+          "text_excerpt": "22 Pension credit 10(1) For the purpose of computing the tax payable under this Act for a taxation year by an individual, there may be deducted the amount determined by the formula A x B where A is the specified p ercentage for the year; B is the lesser of (a) $1719, and (b) the total of (i) the eligible pension income of the individual for the taxation year, (ii) the total of all amounts received by the individual in the year on account of a retirement income security benefit under Part 2 of the Veterans Well-being Act (Canada), and (iii) the total of all amounts received by the individual in",
+          "part_path": [],
+          "key": "AB s.22"
+        },
+        {
+          "kind": "Section",
+          "section_number": "12",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 23 C is the amount of the individual’s total gifts for the year u sed to claim a deduction by the individual for the year for the purposes of section 118.1",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Section 118.1 of the federal Act applies for the purposes of this Act, except"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+            }
+          ],
+          "text_excerpt": "12 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 23 C is the amount of the individual’s total gifts for the year u sed to claim a deduction by the individual for the year for the purposes of section 118.1 of the federal Act; D is the part, if any, of amount C that was made before January 1, 2007; E is the lesser of B and D. (2) Section 118.1 of the federal Act applies for the purposes of this Act, except (a) the definition of “first-time donor” included in subsectio n 118.1(1) for the period March 21, 2013 to December 31, 2017 does not apply, (b) subsections 118.1(3.1) and (3.2) included for th",
+          "part_path": [],
+          "key": "AB s.12"
+        },
+        {
+          "kind": "Section",
+          "section_number": "13",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 24 E - F where E is the amount determined in the description of E in subsection 118.2",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Section 118.2 of the federal Act applies for the purposes of this Act except that"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "This section applies where"
+            }
+          ],
+          "text_excerpt": "13 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 24 E - F where E is the amount determined in the description of E in subsection 118.2(1) of the federal Act; F is the lesser of $2884 and 3% of the dependant’s income for the taxation year. (2) Section 118.2 of the federal Act applies for the purposes of this Act except that subsection (1) of this section applies instead of subsection 118.2(1) of the federal Act. RSA 2000 cA-30 s12;2001 c13 s3;2002 cA-4.5 s17; 2006 c11 s5; 2007 c26 s3;2013 c11 s3;2019 c20 s9(8);2024 c15 s2 Credit for mental or physical impairment 13(1) This section applies where",
+          "part_path": [],
+          "key": "AB s.13"
+        },
+        {
+          "kind": "Section",
+          "section_number": "13.1",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "subsections": [],
+          "text_excerpt": "13.1 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "part_path": [],
+          "key": "AB s.13.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "27",
+          "heading": null,
+          "marginal_note": "Child adoption credit 13.1",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section,"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of computing the tax payable under this Act by an individual for"
+            }
+          ],
+          "text_excerpt": "27 Child adoption credit 13.1(1) In this section, (a) “adoption period”, in respect of an eligible child of an individual, means the period that (i) begins at the earlier of the time that an application is made for registration with a provincial ministry responsible for adoption (or with an adoption agency licensed by a provincial government) and the time, if any, that an application related to the adoption is made to a Canadian court, and (ii) ends at the later of the time an adoption order is issued by, or recognized by, a government in Canada in respect of that child, and the time that the",
+          "part_path": [],
+          "key": "AB s.27"
+        },
+        {
+          "kind": "Section",
+          "section_number": "14",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 28 adoption period in respect of an eligible child of the individual, there may be deducted the amount determined by the formula A x B where A is the speci",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where more than one individual is entitled to a deduction under this section for"
+            }
+          ],
+          "text_excerpt": "14 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 28 adoption period in respect of an eligible child of the individual, there may be deducted the amount determined by the formula A x B where A is the specified per centage for the year, and B is the lesser of (a) $19 354, and (b) the amount determined by the formula C - D where C is the total of all eligible adoption expenses in respect of the eligible child, and D is the total of all amounts each of which is the amount of a reimbursement or any other form of assistance (other than an amount that is included in computing the individual’s income a",
+          "part_path": [],
+          "key": "AB s.14"
+        },
+        {
+          "kind": "Section",
+          "section_number": "17",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 29 16 Repealed 2019 c20 s9",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section, an individual’s unused tuition and education credits at the end"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Notwithstanding subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of this section, an individual’s unused tuition and education cr"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(13)",
+              "marginal_note": null,
+              "text_excerpt": "RSA 2000 Section"
+            }
+          ],
+          "text_excerpt": "17 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 29 16 Repealed 2019 c20 s9(12). Unused tuition and education credits 17(1) In this section, an individual’s unused tuition and education credits at the end of a taxation year are the amount determined by the formula A - B where A is the amount det ermined under this subsection in respect of the individual at the end of the preceding taxation year; B is the amount that the individual may deduct under subsection (1.1) for the year. (1.1) For the purpose of computing an individual’s tax payable under this Act for a taxation year, there may be deduct",
+          "part_path": [],
+          "key": "AB s.17"
+        },
+        {
+          "kind": "Section",
+          "section_number": "18",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "subsections": [],
+          "text_excerpt": "18 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "part_path": [],
+          "key": "AB s.18"
+        },
+        {
+          "kind": "Section",
+          "section_number": "30",
+          "heading": null,
+          "marginal_note": "Interest on student loan credit 18 Section 118.62 of the federal Act applies for the purposes of this Act, except that references to “the appropriate percentage for the year” are to be read as “the sp",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Section 118.8 of the federal Act applies for the purposes of this Act, except tha"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "In applying subsection"
+            }
+          ],
+          "text_excerpt": "30 Interest on student loan credit 18 Section 118.62 of the federal Act applies for the purposes of this Act, except that references to “the appropriate percentage for the year” are to be read as “the specified percentage for the year”. 2000 cA-35.03 s18 EI and CPP contributions credit 19 Section 118.7 of the federal Act applies for the purposes of this Act, except that the reference to “the appropriate percentage for the year” is to be read as “the specified percentage for the year”. 2000 cA-35.03 s19 20 Repealed 2019 c20 s9(14). Transfer of tax credits 20.1(1) Section 118.8 of the federal Ac",
+          "part_path": [],
+          "key": "AB s.30"
+        },
+        {
+          "kind": "Section",
+          "section_number": "23",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 32 section 127.54 of that Act in respect of any non-business-income tax paid to the government of that country, a n d (b) that proportion of the tax otherw",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "In the case of an individual referred to in section 6.1"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of this section, RSA 2000 Section"
+            }
+          ],
+          "text_excerpt": "23 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 32 section 127.54 of that Act in respect of any non-business-income tax paid to the government of that country, a n d (b) that proportion of the tax otherwise payable under this Ac t for that taxation year that (i) the individual’s amount, if any, calculated under subparagraph 126(1)(b)(i) of the federal Act from sources in that country for the year, i s o f (ii) the amount, if any, by which (A) if the individual was r esident in Canada throughout the year, the individual’s income earned in the year in Alberta computed without reference to paragr",
+          "part_path": [],
+          "key": "AB s.23"
+        },
+        {
+          "kind": "Section",
+          "section_number": "24",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 33 (a) the government of a country other than Canada includes the government of a state, province or other political subdivision of that country, (b) where",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Political contributions 24"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section,"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed 2015 c21 Sched. 2 s2."
+            }
+          ],
+          "text_excerpt": "24 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 33 (a) the government of a country other than Canada includes the government of a state, province or other political subdivision of that country, (b) where an individual’s income for a taxation year is in who le or in part from sources in more than one country other than Canada, subsection (1) shall be read as providing for separate deductions in respect of each of the countries other than Canada, and (c) if any income from a source in a particular country would be tax-exempt income as defined in subsection 126(7) of the federal Act but for the f",
+          "part_path": [],
+          "key": "AB s.24"
+        },
+        {
+          "kind": "Section",
+          "section_number": "26",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 34 a taxation year to a registered party, registered constituency association, registered prospective candidate association, registered candidate or regist",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Payment of each amount that is included in the aggregate amount of contributions"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "An individual is entitled to a deduction under subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed 2015 c21 Sched. 2 s2. RSA 2000 cA-30 s24;2002 c6 s2;2004 c23 s99;2015 c2"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section,"
+            }
+          ],
+          "text_excerpt": "26 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 34 a taxation year to a registered party, registered constituency association, registered prospective candidate association, registered candidate or registered leadership contestant, that individual may deduct the lesser of the amount of tax payable and an amount equal to (a) 75% of the amount contributed if the aggregate amount of contributions by the individual does not exceed $200, (b) $150 plus 50% of the amount contributed in excess of $200 if the aggregate amount of contributions by the individual exceeds $200 but does not exceed $1100, or",
+          "part_path": [],
+          "key": "AB s.26"
+        },
+        {
+          "kind": "Section",
+          "section_number": "37",
+          "heading": null,
+          "marginal_note": "Minimum tax carry over 27",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Subject to subsections"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The amount calculated for the purposes of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "The amount calculated for the purposes of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "The amount calculated for the purposes of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "The amount calculated for the purposes of subsection"
+            }
+          ],
+          "text_excerpt": "37 Minimum tax carry over 27(1) Subject to subsections (2), (3), (4), (5) and (6), for the purpose of computing the tax payable under this Act for a taxation year by an individual, there may be deducted an amount equal to 35% of the amount that the individual may deduct under section 120.2 of the federal Act for that taxation year. (2) The amount calculated for the purposes of subsection (1) in respect of an individual referred to in section 6.1(3) is the amount determined by multiplying the amount calculated under subsection (1) by the formula C – D C where C and D are the individual’s amount",
+          "part_path": [],
+          "key": "AB s.37"
+        },
+        {
+          "kind": "Section",
+          "section_number": "28",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 38",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "The amount calculated for the purposes of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(19)",
+              "marginal_note": null,
+              "text_excerpt": "Division"
+            }
+          ],
+          "text_excerpt": "28 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 38 (6) The amount calculated for the purposes of subsection (1) in respect of an individual referred to in section 6.1(7) is the amount determined by multiplying the amount calculated under subsection (1) by the formula C D where C and D are the individual’s amounts for the year as described in section 6.1(7). RSA 2000 cA-30 s27;2001 c13 s3;2002 c6 s10; 2015 c16 s2;2019 c20 s9(19) Division",
+          "part_path": [],
+          "key": "AB s.28"
+        },
+        {
+          "kind": "Section",
+          "section_number": "30.2",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 39 liability under this Act for the base taxation year in relation to that month if (a) the eligible individual has filed a return of income for the base t",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subject to subsection"
+            }
+          ],
+          "text_excerpt": "30.2 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 39 liability under this Act for the base taxation year in relation to that month if (a) the eligible individual has filed a return of income for the base taxation year, and (b) the eligible individual was resident in Alberta at the beginning of the month and on the last day of the immediately preceding month. (2) Subject to subsection (4), the amount that an eligible individual is deemed to have overpaid in a month is determined by the formula A + B where A is the positive amount, if a ny, determined by the formula (C – D) 12 where C is the les",
+          "part_path": [],
+          "key": "AB s.30.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "31",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "subsections": [],
+          "text_excerpt": "31 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "part_path": [],
+          "key": "AB s.31"
+        },
+        {
+          "kind": "Section",
+          "section_number": "42",
+          "heading": null,
+          "marginal_note": "Application of federal Act 31 Subsections 122.61",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Despite section 30.2, if an eligible individual has a cohabiting spouse or common"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The Provincial Minister may waive the requirement for an eligible individual’s co"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(24)",
+              "marginal_note": null,
+              "text_excerpt": "Payment of refund 33"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "The Provincial Minister may, based on considerations of administrative efficiency"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "A refund of an overpayment and costs relating to the refund are payable from the"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(25)",
+              "marginal_note": null,
+              "text_excerpt": "Protection for refund 34"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "A refund of an overpayment"
+            }
+          ],
+          "text_excerpt": "42 Application of federal Act 31 Subsections 122.61(3) and (3.1) and 122.62(1), (2), (4), (5), (6), (7), (8), (9) and (10) of the federal Act apply in respect of an overpayment. RSA 2000 cA-30 s31;2024 c15 s2 Cohabiting spouse or common-law partner 32(1) Despite section 30.2, if an eligible individual has a cohabiting spouse or common-law partner at the end of a base taxation year, the eligible individual is not deemed to have made an overpayment in respect of the base taxation year unless the cohabiting spouse or common-law partner has filed a return of income for the base taxation year. (2)",
+          "part_path": [],
+          "key": "AB s.42"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 43 (ii) distress proceeding s authorized under the Civil Enforcement Act or any other law that is in force in Alberta, a n d (d) may not be retained by way",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Anything done in contravention of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(26)",
+              "marginal_note": null,
+              "text_excerpt": "Regulations"
+            }
+          ],
+          "text_excerpt": "35 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 43 (ii) distress proceeding s authorized under the Civil Enforcement Act or any other law that is in force in Alberta, a n d (d) may not be retained by way of deduction or set-off except in respect of amounts that have been paid under section 30.2 or 30.4. (2) Anything done in contravention of subsection (1) is void. 2000 cA-35.03 s34;2015 c21 Sched. 2 s2;2019 c20 s9(26) Regulations",
+          "part_path": [],
+          "key": "AB s.35"
+        },
+        {
+          "kind": "Section",
+          "section_number": "4.01",
+          "heading": null,
+          "marginal_note": "Investor Tax Credits Investor tax credits 35.01",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section,"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subject to this section, if, in respect of a taxation year, an individual has fil"
+            }
+          ],
+          "text_excerpt": "4.01 Investor Tax Credits Investor tax credits 35.01(1) In this section, (a) “individual” means an individual described in section 3(1) , but does not include an estate or a trust; (b) “investor tax credit” mea ns the total of all tax credit amounts shown on all investor tax credit certificates issued to an individual for share purchases (i) made during the calendar year, or (ii) subject to an election made under subsection (11); (c) “investor tax credit certif icate” means a tax credit certificate issued under section 21 or 39 of the Investing in a Diversified Alberta Economy Act that is not",
+          "part_path": [],
+          "key": "AB s.4.01"
+        },
+        {
+          "kind": "Section",
+          "section_number": "4.02",
+          "heading": null,
+          "marginal_note": "Alberta Affordability Program Interpretation 35.02 In this Division, RSA 2000 Section",
+          "subsections": [],
+          "text_excerpt": "4.02 Alberta Affordability Program Interpretation 35.02 In this Division, RSA 2000 Section",
+          "part_path": [],
+          "key": "AB s.4.02"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.03",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 46 (a) “Benefit Minister” means, in respect of an overpayment deemed to have been made under section 35.03",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "An eligible individual is deemed to have made an overpayment in a month during th"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The amount that an eligible individual is deemed to have overpaid in each month i"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Notwithstanding subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "An individual is deemed to have made an overpayment in a month during the program"
+            }
+          ],
+          "text_excerpt": "35.03 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 46 (a) “Benefit Minister” means, in respect of an overpayment deemed to have been made under section 35.03(1), the Minister of Children’s Services and, in respect of an overpayment deemed to have been made under section 35.03(4) or (5), the Minister of Seniors, Community and Social Services; (b) “eligible individual”, “qua lified dependant”, “return of income” and “shared-custody parent” have the same meanings as in section 122.6 of the federal Act; (c) “overpayment” means an overpayment that an individual is deemed to have made under section",
+          "part_path": [],
+          "key": "AB s.35.03"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.05",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 48 individual deemed to have made an overpayment under section 35.03",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "An overpayment under this Division shall be refunded by the applicable Benefit Mi"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Before a taxpayer’s return of income for the 2023 taxation year is filed and a no"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "A Benefit Minister, before refunding an overpayment, may require some or all indi"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Where a Benefit Minister requires an individual to file an application under subs"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "If the applicable Benefit Minister determines that a payment in respect of an ove"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Where an application referred to in section 35.05"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The Benefit Minister shall, with all due dispatch, notify the individual in writi"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Every individual who RSA 2000 Section"
+            }
+          ],
+          "text_excerpt": "35.05 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 48 individual deemed to have made an overpayment under section 35.03(4) or (5), for the purposes of that overpayment. (2) Subsection (1) does not apply with respect to a refund of an overpayment or any portion thereof if the refund or portion of the refund arose as a result of the provision of false or misleading information. 2022 c19 s1 Refund of overpayment 35.05(1) An overpayment under this Division shall be refunded by the applicable Benefit Minister. (2) Before a taxpayer’s return of income for the 2023 taxation year is filed and a notice",
+          "part_path": [],
+          "key": "AB s.35.05"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.07",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 49 (a) files an application for a refund in accordance with section 35.05",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 122.62"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "Information collected under this Division is subject to section 79 as if it were"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "An individual, within 90 days of the sending of a notice under section 35.06"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "On receipt of a request under subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "There is no appeal from a determination of a Benefit Minister made under subsecti"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "For greater certainty, section 165 of the federal Act does not apply in respect o"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "A refund of an overpayment"
+            }
+          ],
+          "text_excerpt": "35.07 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 49 (a) files an application for a refund in accordance with section 35.05(3), or (b) is otherwise refunded an overpayment shall provide, at the applicable Benefit Minister’s request and within the period specified by the applicable Benefit Minister, any information requested by the applicable Benefit Minister to determine the individual’s entitlement to a refund. (4) Subsections 122.62(4), (5), (6) and (7) of the federal Act apply in respect of an overpayment, with any modifications necessary. (5) Information collected under this Division is s",
+          "part_path": [],
+          "key": "AB s.35.07"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.09",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 50 (ii) distress proceeding s authorized under the Civil Enforcement Act or any other law that is in force in Alberta, a n d (d) may not be retained by way",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Anything done in contravention of subsection"
+            }
+          ],
+          "text_excerpt": "35.09 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 50 (ii) distress proceeding s authorized under the Civil Enforcement Act or any other law that is in force in Alberta, a n d (d) may not be retained by way of deduction or set off except in respect of amounts that have been paid under this Division. (2) Anything done in contravention of subsection (1) is void. 2022 c19 s1 Regulations",
+          "part_path": [],
+          "key": "AB s.35.09"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.093",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 52 time the Benefit Minister approves the application in accordance with section 35.094",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The amount that an individual is deemed by subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Subject to subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where the individual deemed to have made the overpayment is, or is about to becom"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where at any time the Benefit Minister determines that an amount has been refunde"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "The Benefit Minister shall notify, with all due dispatch and in writing, the indi"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "Notwithstanding section 54"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "An application referred to in section 35.092"
+            }
+          ],
+          "text_excerpt": "35.093 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 52 time the Benefit Minister approves the application in accordance with section 35.094(2). (2) The amount that an individual is deemed by subsection (1) to have overpaid is $5000. 2024 c4 s2 Refund of overpayment 35.093(1) Subject to subsection (2), the Benefit Minister shall refund an overpayment under this Division. (2) Where the individual deemed to have made the overpayment is, or is about to become, liable to make any payment to the Crown in right of Alberta, the Benefit Minister (a) may apply the overpayment or any portion thereof to t",
+          "part_path": [],
+          "key": "AB s.35.093"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35.095",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "subsections": [],
+          "text_excerpt": "35.095 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "part_path": [],
+          "key": "AB s.35.095"
+        },
+        {
+          "kind": "Section",
+          "section_number": "55",
+          "heading": null,
+          "marginal_note": "Reconsideration 35.095",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Within 30 days of the sending of a notice under section 35.093"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "On receipt of a request under subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "The Benefit Minister shall notify, with all due dispatch and in writing, the indi"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "There is no appeal from a reconsideration decision made under subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "For greater certainty, section 57 of this Act and section 165 of the federal Act"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "The Lieutenant Governor in Council may make regulations"
+            }
+          ],
+          "text_excerpt": "55 Reconsideration 35.095(1) Within 30 days of the sending of a notice under section 35.093(4) or 35.094(6), as applicable, an individual may request, in the form and manner specified by the Benefit Minister, that the Benefit Minister reconsider, as applicable, the Benefit Minister’s (a) determination made under section 35.093(3) in respect of the excess amount refunded to the individual or applied to the liability of the individual, or (b) denial made under section 35.094(2)(b) in respect of the individual’s application. (2) On receipt of a request under subsection (1), the Benefit Minister,",
+          "part_path": [],
+          "key": "AB s.55"
+        },
+        {
+          "kind": "Section",
+          "section_number": "4.2",
+          "heading": null,
+          "marginal_note": "Alberta Climate Leadership Adjustment Rebate 35.2 and 35.3 Repealed 2019 c20 s9",
+          "subsections": [],
+          "text_excerpt": "4.2 Alberta Climate Leadership Adjustment Rebate 35.2 and 35.3 Repealed 2019 c20 s9(28). Transitional",
+          "part_path": [],
+          "key": "AB s.4.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "57",
+          "heading": null,
+          "marginal_note": "Restriction on credit amounts for part-year residents 36.1",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Where an individual is resident in Canada throughout part of a calendar year and"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where an individual is resident in Canada throughout part of a calendar year and"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "The amount deductible for the year by the individual under each provision referre"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "Credits in year of bankruptcy"
+            }
+          ],
+          "text_excerpt": "57 Restriction on credit amounts for part-year residents 36.1(1) Where an individual is resident in Canada throughout part of a calendar year and throughout another part of the calendar year is non-resident, this section applies in computing the amounts that may be deducted under sections 8 to 20.1 for the purposes of this Act. (2) Where an individual is resident in Canada throughout part of a calendar year and throughout another part of the calendar year is non-resident, for the purpose of computing the individual’s tax payable under this Act for the year, (a) the amounts deductible for the y",
+          "part_path": [],
+          "key": "AB s.57"
+        },
+        {
+          "kind": "Section",
+          "section_number": "38",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 58 except that the total of the amounts so deductible for all taxation years of the individual in the calendar year under any of those provisions cannot ex",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(7)",
+              "marginal_note": null,
+              "text_excerpt": "Business income outside Alberta"
+            }
+          ],
+          "text_excerpt": "38 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 58 except that the total of the amounts so deductible for all taxation years of the individual in the calendar year under any of those provisions cannot exceed the amount that would have been deductible under that provision in respect of the calendar year if the individual had not become bankrupt. RSA 2000 cA-30 s37;2007 c26 s9;2019 c20 s9(31); 2022 c4 s3(7) Business income outside Alberta",
+          "part_path": [],
+          "key": "AB s.38"
+        },
+        {
+          "kind": "Section",
+          "section_number": "39",
+          "heading": null,
+          "marginal_note": "Despite sections 8 to 13.1, 17 to 20.1 and 21 to 23, for the purposes of computing tax payable under this Act for a taxation year by an individual referred to in section 6.1",
+          "subsections": [],
+          "text_excerpt": "39 Despite sections 8 to 13.1, 17 to 20.1 and 21 to 23, for the purposes of computing tax payable under this Act for a taxation year by an individual referred to in section 6.1(4), the amount that may be deducted under those sections must not exceed the portion of such amount determined by the formula A x C D where A is the total of those credits under sections 8, 9, 11, 12, 13, 17, 18, 19 and 20.1 that the individual is entitled to claim; C and D are the individual’s am ounts for the year as described in section 6.1(4). RSA 2000 cA-30 s39;2001 c13 s3;2003 c13 s8;2007 c26 s10; 2015 c16 s2;2019",
+          "part_path": [],
+          "key": "AB s.39"
+        },
+        {
+          "kind": "Section",
+          "section_number": "40",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "subsections": [],
+          "text_excerpt": "40 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "part_path": [],
+          "key": "AB s.40"
+        },
+        {
+          "kind": "Section",
+          "section_number": "59",
+          "heading": null,
+          "marginal_note": "Proration of credits for emigrants from Canada 40",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Despite sections 8, 9, 11, 12, 13, 17, 18, 19 and 20.1, for the purposes of compu"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Despite sections 8 to 13.1, 17 to 20.1 and 21 to 23, for the purposes of computin"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Sections 8, 9, 10 and 12 of this Act, section 13 of this Act with respect to the"
+            }
+          ],
+          "text_excerpt": "59 Proration of credits for emigrants from Canada 40(1) Despite sections 8, 9, 11, 12, 13, 17, 18, 19 and 20.1, for the purposes of computing tax payable under this Act for a taxation year by an individual referred to in section 6.1(5), the amount that may be deducted under those provisions must not exceed the portion of such amount determined by the formula A x (C – D) C where A is the total of those credits under sections 8, 9, 11, 12, 13, 17, 18, 19 and 20.1 that the individual is entitled to claim, and C and D are the individual’s am ounts for the year as described in section 6.1(5). (2) D",
+          "part_path": [],
+          "key": "AB s.59"
+        },
+        {
+          "kind": "Section",
+          "section_number": "43",
+          "heading": null,
+          "marginal_note": "Where a separate return of income with respect to an individual is filed under subsection 70",
+          "subsections": [],
+          "text_excerpt": "43 Where a separate return of income with respect to an individual is filed under subsection 70(2), 104(23) or 150(4) of the federal Act for a particular period and another return of income under this Act with respect to the individual is filed for a period ending in the calendar year in which the particular period ends, for the purpose of computing the tax payable under this Act by the individual in those returns, the total of all deductions claimed in all those returns under any of sections 10 to 19 of this Act and section 118.9 of the federal Act cannot exceed the total that could be deduct",
+          "part_path": [],
+          "key": "AB s.43"
+        },
+        {
+          "kind": "Section",
+          "section_number": "44.1",
+          "heading": null,
+          "marginal_note": "For the purpose of calculating any amount that an eligible individual is deemed to have overpaid in a month under secti",
+          "subsections": [],
+          "text_excerpt": "44.1 For the purpose of calculating any amount that an eligible individual is deemed to have overpaid in a month under section RSA 2000 Section",
+          "part_path": [],
+          "key": "AB s.44.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "44.2",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 61 30.4, section 44, as it read immediately before the end of the day on June 30, 2020, continues to apply notwithstanding its repeal",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(38)",
+              "marginal_note": null,
+              "text_excerpt": "Indexing 44.2"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For taxation years ending after 2025, each of the amounts expressed in dollars in"
+            }
+          ],
+          "text_excerpt": "44.2 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 61 30.4, section 44, as it read immediately before the end of the day on June 30, 2020, continues to apply notwithstanding its repeal. 2019 c20 s9(38) Indexing 44.2(0.1) In this section, the “Alberta escalator” means, for a calendar year after 2025, (a) if a percentage is prescribed for the year on or before th e first day of the year, the prescribed percentage, and (b) if no percentage is prescribed for the year on or before t he first day of the year, the lesser of (i) 2%, and (ii) the amount, adjusted in such manner as may be prescribed and",
+          "part_path": [],
+          "key": "AB s.44.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "45",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 63 equidistant from 2 such consecutive multiples, to the higher multiple",
+          "subsections": [],
+          "text_excerpt": "45 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 63 equidistant from 2 such consecutive multiples, to the higher multiple. 2022 c19 s1;2023 c3 s3;2024 c15 s2;2025 c9 s2 Bankrupt individuals",
+          "part_path": [],
+          "key": "AB s.45"
+        },
+        {
+          "kind": "Section",
+          "section_number": "47",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 64 C – D C where C and D are the individual’s amounts for the year as described in section 6.1",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "The amount calculated for the purposes of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "The amount calculated for the purposes of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(39)",
+              "marginal_note": null,
+              "text_excerpt": "Division"
+            }
+          ],
+          "text_excerpt": "47 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 64 C – D C where C and D are the individual’s amounts for the year as described in section 6.1(5). (5) The amount calculated for the purposes of subsection (1) in respect of an individual referred to in section 6.1(6) is the amount determined by multiplying the amount calculated under subsection (1) by the formula C D where C and D are the individual’s amounts for the year as described in section 6.1(6). (6) The amount calculated for the purposes of subsection (1) in respect of an individual referred to in section 6.1(7) is the amount determined",
+          "part_path": [],
+          "key": "AB s.47"
+        },
+        {
+          "kind": "Section",
+          "section_number": "48",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 65 A is the individual’s split income for the year; B is the highest percentage specified for the purposes of section 6.1",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Section 120.4 of the federal Act applies for the purposes of this Act except that"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Subject to subsections"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The amount calculated for the purposes of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "The amount calculated for the purposes of subsection"
+            }
+          ],
+          "text_excerpt": "48 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 65 A is the individual’s split income for the year; B is the highest percentage specified for the purposes of section 6.1(1)(a) for the year; C is the specified i ndividual’s income earned in the taxation year in Alberta; D is the specified i ndividual’s income for the year as defined in subsection 120(3) of the federal Act. (3) Section 120.4 of the federal Act applies for the purposes of this Act except that subsection (2) of this section applies instead of subsection 120.4(2) of the federal Act. RSA 2000 cA-30 s47;2001 c13 s3;2015 c16 s2; 2019",
+          "part_path": [],
+          "key": "AB s.48"
+        },
+        {
+          "kind": "Section",
+          "section_number": "49",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 66",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "The amount calculated for the purposes of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "The amount calculated for the purposes of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "The amount calculated for the purposes of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(41)",
+              "marginal_note": null,
+              "text_excerpt": "Part 1.1 Repealed 2013 c11 s3. Part"
+            }
+          ],
+          "text_excerpt": "49 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 66 (4) The amount calculated for the purposes of subsection (1) in respect of an individual referred to in section 6.1(5) is the amount determined by multiplying the amount calculated under subsection (1) by the formula C – D C where C and D are the individual’s amounts for the year as described in section 6.1(5). (5) The amount calculated for the purposes of subsection (1) in respect of an individual referred to in section 6.1(6) is the amount determined by multiplying the amount calculated under subsection (1) by the formula C D where C and D a",
+          "part_path": [],
+          "key": "AB s.49"
+        },
+        {
+          "kind": "Section",
+          "section_number": "50",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 67 Returns 50 Section 150 of the federal Act applies for the purposes of this Act",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Sections 150.1, 151, 152, 153 of the federal Act, except subsections 153"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Even if the normal reassessment period as defined in subsection 152"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "If the Provincial Minister is entitled under this Act to reassess or make an addi"
+            }
+          ],
+          "text_excerpt": "50 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 67 Returns 50 Section 150 of the federal Act applies for the purposes of this Act. 2000 cA-35.03 s50 Estimates, assessment and payment of tax 51(1) Sections 150.1, 151, 152, 153 of the federal Act, except subsections 153(1.02), (1.03) and (1.04) and sections 231.6, 231.7 and 231.8 of that Act, apply for the purposes of this Act. (1.1) If at any time the Provincial Minister ascertains the tax consequences to an individual because of section 85.1(2) with respect to a transaction, the Provincial Minister (a) shall, in the case of a determination und",
+          "part_path": [],
+          "key": "AB s.50"
+        },
+        {
+          "kind": "Section",
+          "section_number": "52",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "subsections": [],
+          "text_excerpt": "52 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "part_path": [],
+          "key": "AB s.52"
+        },
+        {
+          "kind": "Section",
+          "section_number": "68",
+          "heading": null,
+          "marginal_note": "Computation of amount payable 52",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 70"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "In the application of section 155 of the federal Act, the amount estimated under"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "In the application of section 156 of the federal Act, the amount estimated under"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "If because of section 156.1 of the federal Act an individual is not required to p"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "In applying subsection 160.1"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(13)",
+              "marginal_note": null,
+              "text_excerpt": "Penalties 53 Sections 162, 163 and 163.1 of the federal Act apply for the purpose"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Section 164 of the federal Act applies for the purposes of this Act."
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "If a tax collection agreement is in effect and because of a decision referred to"
+            }
+          ],
+          "text_excerpt": "68 Computation of amount payable 52(1) Subsections 70(2) and 104(2) and sections 155, 156, 156.1, 158, 159, 160, 160.1, 160.2, 160.3 and 161, except subsection (4), of the federal Act apply for the purposes of this Act. (2) In the application of section 155 of the federal Act, the amount estimated under paragraph 155(1)(a) of the federal Act by the individual is determined as if the tax payable under the federal Act were computed under the definition of “tax otherwise payable under this Part” in subsection 120(4) of the federal Act. (3) In the application of section 156 of the federal Act, the",
+          "part_path": [],
+          "key": "AB s.68"
+        },
+        {
+          "kind": "Section",
+          "section_number": "58",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 70 (f) the amount of tax payable by an individual for a taxation year prior to 2001 based on the tax payable under the federal Act for that year, or (g) th",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "An appeal lies in respect of the determination of an overpayment for the purposes"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "An appeal to the Court is commenced by serving on the Provincial Minister a notic"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "A notice of appeal must be served on the Provincial Minister by sending it by reg"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(7)",
+              "marginal_note": null,
+              "text_excerpt": "The individual appealing must set out in the notice of appeal a statement of the"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(8)",
+              "marginal_note": null,
+              "text_excerpt": "The individual appealing must pay to the clerk of the Court a fee of $15 on the f"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(42)",
+              "marginal_note": null,
+              "text_excerpt": "Reply to notice of appeal 58"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "The Provincial Minister must, within 60 days from the day the notice of appeal is"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The Court may, in its discretion, strike out a notice of appeal or any part of th"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "The Court may, in its discretion,"
+            }
+          ],
+          "text_excerpt": "58 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 70 (f) the amount of tax payable by an individual for a taxation year prior to 2001 based on the tax payable under the federal Act for that year, or (g) the amount of a tax credit, rebate or deduction under Part 1, Division 3, in respect of the 2001 taxation year or a subsequent taxation year to which an individual is entitled. (4) An appeal lies in respect of the determination of an overpayment for the purposes of section 30. (5) An appeal to the Court is commenced by serving on the Provincial Minister a notice of appeal in duplicate in prescrib",
+          "part_path": [],
+          "key": "AB s.58"
+        },
+        {
+          "kind": "Section",
+          "section_number": "62",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 72 Part",
+          "subsections": [],
+          "text_excerpt": "62 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 72 Part",
+          "part_path": [],
+          "key": "AB s.62"
+        },
+        {
+          "kind": "Section",
+          "section_number": "64",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 73 may be applied by the Minister towards the tax payable by the individual under any such Act or statute in a manner that may be specified in the agreemen",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "A payment or part of a payment applied by the Minister in accordance with a tax c"
+            }
+          ],
+          "text_excerpt": "64 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 73 may be applied by the Minister towards the tax payable by the individual under any such Act or statute in a manner that may be specified in the agreement, even though the individual directed that the payment be applied in any other manner or made no direction as to its application. (2) A payment or part of a payment applied by the Minister in accordance with a tax collection agreement towards the tax payable by an individual for a taxation year under this Act or the old Act (a) relieves the individual of liability to pay that tax to th e exten",
+          "part_path": [],
+          "key": "AB s.64"
+        },
+        {
+          "kind": "Section",
+          "section_number": "66",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "subsections": [],
+          "text_excerpt": "66 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "part_path": [],
+          "key": "AB s.66"
+        },
+        {
+          "kind": "Section",
+          "section_number": "74",
+          "heading": null,
+          "marginal_note": "Non-agreeing provinces or territories 66",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section,"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "If, in respect of a taxation year, a non-agreeing province or territory is author"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "If a tax collection agreement is entered into, the adjusting payment that may be"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Where an adjusting payment is to be made and there has been an amount deducted or"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "If an adjusting payment to a non-agreeing province or territory is to be made und"
+            }
+          ],
+          "text_excerpt": "74 Non-agreeing provinces or territories 66(1) In this section, (a) “adjusting payment” means a payment, calculated in accordance with this section, made by or on the direction of the Government of Alberta to a non-agreeing province or territory; (b) “amount deducted or withheld” does not include any refund made in respect of that amount; (c) “non-agreeing pro vince or territory” means a province or territory that is not an agreeing province or territory. (2) If, in respect of a taxation year, a non-agreeing province or territory is authorized to make a payment to the Government of Alberta tha",
+          "part_path": [],
+          "key": "AB s.74"
+        },
+        {
+          "kind": "Section",
+          "section_number": "67",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 75 tax for that year under the law of that non-agreeing province or territory",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "If an adjusting payment to a non-agreeing province or territory is to be made und"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(7)",
+              "marginal_note": null,
+              "text_excerpt": "If a tax collection agreement is entered into and the Government of Canada has ag"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "A judgment of a superior court of an agreeing province or territory under that pr"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of subsection"
+            }
+          ],
+          "text_excerpt": "67 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 75 tax for that year under the law of that non-agreeing province or territory. (6) If an adjusting payment to a non-agreeing province or territory is to be made under this section for a taxation year and the total amount deducted or withheld on account of tax payable under this Act and on account of the income tax payable under the law of the non-agreeing province or territory by an individual resident in Alberta on the last day of the taxation year to whom subsection (5) applies exceeds the tax payable by the individual under this Act for that y",
+          "part_path": [],
+          "key": "AB s.67"
+        },
+        {
+          "kind": "Section",
+          "section_number": "69",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 76",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "In this Part, “this Act” includes the old Act. 2000 cA-35.03 s68 Administration a"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Despite section 26"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Section 26"
+            }
+          ],
+          "text_excerpt": "69 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 76 (2) In this Part, “this Act” includes the old Act. 2000 cA-35.03 s68 Administration and Enforcement Administration and collection 69 Sections 220, 221.1, 223, 224, 225, 225.1 and 225.2 of the federal Act apply for the purposes of this Act. 2000 cA-35.03 s69 Remission of tax 70(1) Despite section 26(1), (1.1) and (1.2) of the Financial Administration Act, if the Provincial Minister considers it in the public interest to do so, or considers it advisable to do so in a case where injustice or great hardship to an individual has resulted or is like",
+          "part_path": [],
+          "key": "AB s.69"
+        },
+        {
+          "kind": "Section",
+          "section_number": "71",
+          "heading": null,
+          "marginal_note": "All taxes, interest, penalties, costs and other amounts payable under this Act are debts to the Crown in right of Alberta and recoverable as debts in any court of competent jurisdiction or in any othe",
+          "subsections": [],
+          "text_excerpt": "71 All taxes, interest, penalties, costs and other amounts payable under this Act are debts to the Crown in right of Alberta and recoverable as debts in any court of competent jurisdiction or in any other manner provided by this Act. 2000 cA-35.03 s71 Limitations Act",
+          "part_path": [],
+          "key": "AB s.71"
+        },
+        {
+          "kind": "Section",
+          "section_number": "71.1",
+          "heading": null,
+          "marginal_note": "The Limitations Act does not apply to the Crown with respect to any matter arising under this Act",
+          "subsections": [],
+          "text_excerpt": "71.1 The Limitations Act does not apply to the Crown with respect to any matter arising under this Act. 2001 c13 s3 Issue of warrant",
+          "part_path": [],
+          "key": "AB s.71.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "72",
+          "heading": null,
+          "marginal_note": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, penalty and other amounts, or any of them, owing by the individual, together wit",
+          "subsections": [],
+          "text_excerpt": "72 The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, penalty and other amounts, or any of them, owing by the individual, together with interest on them from the date of the issue of the warrant and the costs and expenses of the civil enforcement agency, and the warrant has the same force and effect as a writ of enforcement issued under the Civil Enforcement Act. RSA 2000 cA-30 s72;2002 c6 s2 RSA 2000 Section",
+          "part_path": [],
+          "key": "AB s.72"
+        },
+        {
+          "kind": "Section",
+          "section_number": "73",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "subsections": [],
+          "text_excerpt": "73 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "part_path": [],
+          "key": "AB s.73"
+        },
+        {
+          "kind": "Section",
+          "section_number": "77",
+          "heading": null,
+          "marginal_note": "Collecting debts 73",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of collecting debts owed by an individual to the Crown in right o"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The Provincial Minister may dispose of any interest so acquired under subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section, “tax debtor” means an individual liable to make a payment under"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "If the Provincial Minister knows or suspects that a person is holding money that"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "The receipt of the Provincial Minister for money turned over as required by this"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "When the Provincial Minister suspects that an individual is about to leave Albert"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Section 226 of the federal Act applies for the purposes of this Act except that s"
+            }
+          ],
+          "text_excerpt": "77 Collecting debts 73(1) For the purpose of collecting debts owed by an individual to the Crown in right of Alberta under this Act, the Provincial Minister may purchase or otherwise acquire an interest in that individual’s property that the Provincial Minister is given a right to acquire in legal proceedings or under a court order or that is offered for sale or redemption. (2) The Provincial Minister may dispose of any interest so acquired under subsection (1) in any manner that the Provincial Minister considers reasonable. RSA 2000 cA-30 s73;2002 c6 s2 Payment over of money owed tax debtor 7",
+          "part_path": [],
+          "key": "AB s.77"
+        },
+        {
+          "kind": "Section",
+          "section_number": "76",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "subsections": [],
+          "text_excerpt": "76 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "part_path": [],
+          "key": "AB s.76"
+        },
+        {
+          "kind": "Section",
+          "section_number": "78",
+          "heading": null,
+          "marginal_note": "Withholding taxes 76",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Section 227 of the federal Act applies for the purposes of this Act."
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The Provincial Minister may assess a person for an amount"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "The Provincial Minister may assess a person for an amount that is payable by that"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section,"
+            }
+          ],
+          "text_excerpt": "78 Withholding taxes 76(1) Section 227 of the federal Act applies for the purposes of this Act. (2) The Provincial Minister may assess a person for an amount (a) that has been deducted or withheld by that person under th is Act, and (b) that is payable by that person under section 74(2) of this Act or subsection 224(4) or (4.1) or 227(8), (8.2), (8.3), (8.4), (9), (9.2), (9.4) or (9.5) or section 227.1 of the federal Act as it applies for the purposes of this Act, and, if the Provincial Minister sends a notice of assessment to that person, Divisions I and J of Part I of the federal Act apply f",
+          "part_path": [],
+          "key": "AB s.78"
+        },
+        {
+          "kind": "Section",
+          "section_number": "79",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 79 form, obtained by or on behalf of the Provincial Minister under or for the purposes of this Act",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Except as authorized by this section, no person may"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "Tax information may be communicated as follows:"
+            }
+          ],
+          "text_excerpt": "79 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 79 form, obtained by or on behalf of the Provincial Minister under or for the purposes of this Act. (2) Except as authorized by this section, no person may (a) knowingly communicate, or knowingly allow to be communicated, any tax information to any person, (b) knowingly allow any pers on to have access to any tax information, or (c) knowingly use any tax information otherwise than for the purpose for which it was provided under this section. (3) Subsection (2) applies whether the tax information is communicated (a) directly or indirectly by the i",
+          "part_path": [],
+          "key": "AB s.79"
+        },
+        {
+          "kind": "Section",
+          "section_number": "80",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 82",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(9)",
+              "marginal_note": null,
+              "text_excerpt": "A person to whom tax information has been provided for a particular purpose under"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "A justice of the peace or judge of the Court of Justice who is satisfied by affid"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "An application for an order under subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Despite section 79"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(15)",
+              "marginal_note": null,
+              "text_excerpt": "Regulations 82"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "The Lieutenant Governor in Council may make regulations"
+            }
+          ],
+          "text_excerpt": "80 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 82 (9) A person to whom tax information has been provided for a particular purpose under subsection (5)(a) to (f) and who for any other purpose knowingly uses, communicates to any person, allows the communication to any person of, or allows any person access to, that information is guilty of an offence and liable to a fine of not more than $200. RSA 2000 cA-30 s79;2002 c6 s2;2008 c32 s7;2008 c39 s17; 2016 cI-10.5 s82;2022 c4 s3(14);AR 75/2023 Communication of information ordered by judge 80(1) A justice of the peace or judge of the Court of Justi",
+          "part_path": [],
+          "key": "AB s.80"
+        },
+        {
+          "kind": "Section",
+          "section_number": "83",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 83",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Except to the extent that a provision of the federal regulation is inconsistent w"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "A regulation made under this Act is a regulation to which the Regulations Act app"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "If a provision of the federal regulation applies for the purposes of this Act, it"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "A provision of an Alberta regulation or of the federal regulation that applies fo"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(43)",
+              "marginal_note": null,
+              "text_excerpt": "Offences 83"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Sections 238, 239 and 242 of the federal Act apply for the purposes of this Act."
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Every person who fails to comply with a regulation made under section 82"
+            }
+          ],
+          "text_excerpt": "83 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 83 (2) Except to the extent that a provision of the federal regulation is inconsistent with a regulation made under subsection (1) or is expressed by a regulation made under subsection (1) to be inapplicable, the provision of the federal regulation applies, with all necessary modifications, for the purposes of this Act. (3) A regulation made under this Act is a regulation to which the Regulations Act applies but, subject to subsection (5), has no effect unless it has been published as required by that Act. (4) If a provision of the federal regula",
+          "part_path": [],
+          "key": "AB s.83"
+        },
+        {
+          "kind": "Section",
+          "section_number": "84",
+          "heading": null,
+          "marginal_note": "If a tax collection agreement is in effect and proceedings under section 238, 239 or 242 of the federal Act are taken against any person, the Minister may take or refrain from any action against that ",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Section 244 of the federal Act applies for the purposes of this Act."
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "A document purporting to be a tax collection agreement entered into under this Ac"
+            }
+          ],
+          "text_excerpt": "84 If a tax collection agreement is in effect and proceedings under section 238, 239 or 242 of the federal Act are taken against any person, the Minister may take or refrain from any action against that person contemplated by section 238, 239 or 242 of the federal Act as it applies for the purposes of this Act. 2000 cA-35.03 s84 Information or complaint 85(1) Section 244 of the federal Act applies for the purposes of this Act. (2) A document purporting to be a tax collection agreement entered into under this Act or an agreement with Canada for the collection of tax imposed under the income tax",
+          "part_path": [],
+          "key": "AB s.84"
+        },
+        {
+          "kind": "Section",
+          "section_number": "4.1",
+          "heading": null,
+          "marginal_note": "Tax Avoidance Application of Part 85.01",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In addition to applying to the 2001 taxation year and subsequent taxation years,"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "In this Part, “this Act” includes the old Act. 2007 c26 s16 General anti-avoidanc"
+            }
+          ],
+          "text_excerpt": "4.1 Tax Avoidance Application of Part 85.01(1) In addition to applying to the 2001 taxation year and subsequent taxation years, this Part applies to matters under the old Act. (2) In this Part, “this Act” includes the old Act. 2007 c26 s16 General anti-avoidance rule 85.1(0.1) This section contains the general anti-avoidance rule, which (a) applies to deny the tax bene fit of avoidance transactions that result directly or indirectly either in a misuse of provisions of the Act or any of the Acts or regulations listed in subsection (3.1)(a)(i) to (v) or an abuse having regard to those provisions",
+          "part_path": [],
+          "key": "AB s.4.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "85.1",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 85",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section and section 51"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where a transaction is an avoidance transaction, the tax consequences to an indiv"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Unless it may reasonably be considered that it is not one of the main purposes fo"
+            }
+          ],
+          "text_excerpt": "85.1 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 85 (1) In this section and section 51(1.1), (a) “tax benefit” means (i) a reduction, avoidance or deferral of tax or other amount payable under this Act or an Alberta regulation or an increase in a refund of tax or other amount under this Act or an Alberta regulation, and includes a reduction, avoidance or deferral of tax or other amount that would be payable under this Act or an Alberta regulation but for a tax treaty, (ii) an increase in a refund of tax or other amount under this Act or an Alberta regulation as a result of a tax treaty, or (i",
+          "part_path": [],
+          "key": "AB s.85.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "87",
+          "heading": null,
+          "marginal_note": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "subsections": [],
+          "text_excerpt": "87 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT",
+          "part_path": [],
+          "key": "AB s.87"
+        },
+        {
+          "kind": "Section",
+          "section_number": "89",
+          "heading": null,
+          "marginal_note": "Proceedings 87 Proceedings in respect of a return, assessment, objection or appeal commenced under the old Act are continued as proceedings as if they had been commenced under this Act",
+          "subsections": [],
+          "text_excerpt": "89 Proceedings 87 Proceedings in respect of a return, assessment, objection or appeal commenced under the old Act are continued as proceedings as if they had been commenced under this Act. 2000 cA-35.03 s87 Consequential Amendments 88 to 92 (These sections make consequential amendments to other Acts. The amendments have been incorporated into those Acts.) Coming into Force Coming into force",
+          "part_path": [],
+          "key": "AB s.89"
+        },
+        {
+          "kind": "Section",
+          "section_number": "93",
+          "heading": null,
+          "marginal_note": "This Act comes into force on January 1, 2001",
+          "subsections": [],
+          "text_excerpt": "93 This Act comes into force on January 1, 2001. 2000 cA-35.03 s94 Printed on Recycled Paper *9780779859795*",
+          "part_path": [],
+          "key": "AB s.93"
+        }
+      ]
+    },
+    {
+      "title": "Personal Income Tax Withholding Regulation",
+      "kind": "regulation",
+      "key_prefix": "AB Reg 34/2001",
+      "source_file": "Alberta_Personal_Income_Tax_Withholding_Regulation.pdf",
+      "version": "Alberta Regulation 34/2001",
+      "sections": [
+        {
+          "kind": "Section",
+          "section_number": "1",
+          "heading": null,
+          "marginal_note": "Definitions 2 Deductions and withholdings",
+          "subsections": [],
+          "text_excerpt": "1 Definitions 2 Deductions and withholdings",
+          "part_path": [],
+          "key": "AB Reg 34/2001 s.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "3",
+          "heading": null,
+          "marginal_note": "Periodic payments 4 Non-periodic payments",
+          "subsections": [],
+          "text_excerpt": "3 Periodic payments 4 Non-periodic payments",
+          "part_path": [],
+          "key": "AB Reg 34/2001 s.3"
+        },
+        {
+          "kind": "Section",
+          "section_number": "5",
+          "heading": null,
+          "marginal_note": "Application of federal regulations 6 Coming into force Schedule Definitions 1",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Subject to subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection 100"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Section 1 of the Alberta Personal Income Tax Act applies to this Regulation."
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "A reference to the “appropriate percentage” in a provision of the federal regulat"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of this Regulation and any provisions of the federal regulation"
+            }
+          ],
+          "text_excerpt": "5 Application of federal regulations 6 Coming into force Schedule Definitions 1(1) Subject to subsection (4), those expressions defined in subsection 100(1) of the federal regulation have the same meaning for the purposes of this Regulation as are given to them by subsection 100(1) of the federal regulation. (2) Subsection 100(2) of the federal regulation applies for the purposes of this Regulation. (3) Section 1 of the Alberta Personal Income Tax Act applies to this Regulation. (4) A reference to the “appropriate percentage” in a provision of the federal regulation that applies for the purpos",
+          "part_path": [],
+          "key": "AB Reg 34/2001 s.5"
+        },
+        {
+          "kind": "Section",
+          "section_number": "2",
+          "heading": null,
+          "marginal_note": "The amount to be deducted or withheld under subsection 153",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Except as otherwise provided in this Regulation, the amount to be deducted or wit"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where an employee has elected under subsection 107"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 103"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Section 103.1 of the federal regulation applies except that the percentage amount"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "No amount shall be deducted or withheld from a payment in accordance with section"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection 102"
+            }
+          ],
+          "text_excerpt": "2 The amount to be deducted or withheld under subsection 153(1) of the federal Act as it applies to section 51 of the Alberta Personal Income Tax Act is the amount determined in accordance with this Regulation. Periodic payments 3(1) Except as otherwise provided in this Regulation, the amount to be deducted or withheld by an employer from any payment of remuneration made to an employee in the employee’s taxation year is, for each pay period, the amount determined in accordance with the following formula: A X (B-C) D where A is the specified percentage; B is the amount that is the notional remu",
+          "part_path": [],
+          "key": "AB Reg 34/2001 s.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "6",
+          "heading": null,
+          "marginal_note": "This Regulation applies to the 2001 and subsequent taxation years",
+          "subsections": [],
+          "text_excerpt": "6 This Regulation applies to the 2001 and subsequent taxation years. Schedule",
+          "part_path": [],
+          "key": "AB Reg 34/2001 s.6"
+        }
+      ]
+    },
+    {
+      "title": "Alberta Affordability Program Regulation",
+      "kind": "regulation",
+      "key_prefix": "AB Reg 268/2022",
+      "source_file": "Alberta_Affordability_Program_Regulation.pdf",
+      "version": "Alberta Regulation 268/2022",
+      "sections": [
+        {
+          "kind": "Section",
+          "section_number": "1",
+          "heading": null,
+          "marginal_note": "In this Regulation, (a) “Act” means the Alberta Personal Income Tax Act; (b) “cohabiting spouse or common-law partner” has the meaning given to it in section 122.6 of the federal Act",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of section 35.03"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(a)",
+              "marginal_note": null,
+              "text_excerpt": "November 30, 2022, and"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "For greater certainty, for the purposes of section 35.03"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of section 35.03"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of section 35.03"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of section 35.03"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of section 35.03"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of section 35.03"
+            }
+          ],
+          "text_excerpt": "1 In this Regulation, (a) “Act” means the Alberta Personal Income Tax Act; (b) “cohabiting spouse or common-law partner” has the meaning given to it in section 122.6 of the federal Act. Prescribed dates and periods 2(1) For the purposes of section 35.03(1)(a), (4)(a) and (5)(a) of the Act, the prescribed dates in respect of each month are (a) November 30, 2022, and (b) the first day of the month. (2) For greater certainty, for the purposes of section 35.03(1)(a), (4)(a) and (5)(a) of the Act, an individual must have been resident in Alberta on both dates referred to in subsection (1). (3) For",
+          "part_path": [],
+          "key": "AB Reg 268/2022 s.1"
+        }
+      ]
+    },
+    {
+      "title": "Attraction Bonus Program Regulation",
+      "kind": "regulation",
+      "key_prefix": "AB Reg 95/2024",
+      "source_file": "Alberta_Bonus_Program_Regulation.pdf",
+      "version": "Alberta Regulation 95/2024",
+      "sections": [
+        {
+          "kind": "Section",
+          "section_number": "1",
+          "heading": null,
+          "marginal_note": "In this Regulation, “Act” means the Alberta Personal Income Tax Act",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of section 35.091"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of section 35.091"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of section 35.091"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of section 35.091"
+            }
+          ],
+          "text_excerpt": "1 In this Regulation, “Act” means the Alberta Personal Income Tax Act. Eligibility criteria for the Attraction Bonus Program 2(1) For the purposes of section 35.091(2)(e) of the Act, the prescribed date is May 1, 2024. (2) For the purposes of section 35.091(2)(g) of the Act, the prescribed occupations are the occupations listed in the Schedule. (3) For the purposes of section 35.091(2)(g)(i) of the Act, the prescribed employment criteria for an employee are that the employee (a) is employed full-time in Alb erta performing the work of one or more prescribed occupations, and (b) is not employed",
+          "part_path": [],
+          "key": "AB Reg 95/2024 s.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "3",
+          "heading": null,
+          "marginal_note": "ATTRACTION BONUS PROGRAM REGULATION AR 95/2024 2",
+          "subsections": [],
+          "text_excerpt": "3 ATTRACTION BONUS PROGRAM REGULATION AR 95/2024 2",
+          "part_path": [],
+          "key": "AB Reg 95/2024 s.3"
+        },
+        {
+          "kind": "Section",
+          "section_number": "2",
+          "heading": null,
+          "marginal_note": "The prescribed occupations are the following occupations as described in the National Occupational Classification: (a)",
+          "subsections": [],
+          "text_excerpt": "2 The prescribed occupations are the following occupations as described in the National Occupational Classification: (a) aircraft mechanics an d aircraft inspectors; (b) appliance servicers and repairers; (c) automotive service technici ans, truck and bus mechanics and mechanical repairers; (d) boilermakers; (e) bricklayers; (f) cabinetmakers; (g) carpenters; (h) concrete finishers; (i) construction millwrights and industrial mechanics; (j) construction trades helpers and labourers; (k) contractors and supervisors, carpentry trades; Schedule ATTRACTION BONUS PROGRAM REGULATION AR 95/2024 3 (l)",
+          "part_path": [],
+          "key": "AB Reg 95/2024 s.2"
+        }
+      ]
+    }
+  ],
+  "section_count_by_act": {
+    "Alberta Personal Income Tax Act": 93,
+    "Personal Income Tax Withholding Regulation": 5,
+    "Alberta Affordability Program Regulation": 1,
+    "Attraction Bonus Program Regulation": 3
+  }
+}

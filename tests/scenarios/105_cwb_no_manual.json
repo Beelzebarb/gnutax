@@ -1,0 +1,28 @@
+{
+  "name": "Schedule 6 CWB auto-computed (no manual override)",
+  "description": "ON, single, $20,000 T4 — Schedule 6 must compute CWB without any manual override on T1.45300. Tests that the orphan fix actually works.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {"marital_status": "single", "age": 28},
+  "slips": [
+    {"type": "T4", "boxes": {"14": 20000, "16": 980, "18": 332, "22": 1500}}
+  ],
+  "manual": {},
+  "expected": {
+    "Schedule_6": {
+      "working_income": 20000,
+      "max_cwb_basic": 1633,
+      "cwb_basic_phasein": 1633,
+      "total_cwb": 1633
+    },
+    "T1": {
+      "45300": 1633
+    }
+  },
+  "tolerance_cents": 100,
+  "notes": [
+    "27% × ($20K - $3K) = $4,590; capped at single max $1,633 (2025).",
+    "Net income $19,800 < $26,149 threshold → no phase-out reduction.",
+    "Final CWB = $1,633."
+  ]
+}

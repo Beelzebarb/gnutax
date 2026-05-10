@@ -1,0 +1,54 @@
+{
+  "name": "Mid-year province move (filer's tax province = where they lived Dec 31)",
+  "description": "Worked in BC Jan-Aug ($45,000 T4 #1), moved to ON in Sept (T4 #2 $20,000). Filer is ON resident on Dec 31 → files ON tax. (Provincial tax rules: residency on Dec 31 determines filing province.)",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 35,
+    "moved_from_bc_to_on": true
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 45000,
+        "16": 2148,
+        "18": 747,
+        "22": 6500
+      }
+    },
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 20000,
+        "16": 980,
+        "18": 332,
+        "22": 3500
+      }
+    }
+  ],
+  "manual": {
+    "T1": {},
+    "T1-M": {
+      "transportation_storage": 5000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 65000,
+      "21900": 5000,
+      "23400": 59474,
+      "23600": 59474,
+      "26000": 59474,
+      "43700": 10000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Filer files in their Dec 31 province (ON in this case).",
+    "Both T4s combined for federal income; provincial tax computed once based on Dec 31 province.",
+    "Moving expenses (line 21900): eligible if moved 40+ km closer to new work. Form T1-M.",
+    "If moving costs $5,000, deductible against new-province income."
+  ]
+}

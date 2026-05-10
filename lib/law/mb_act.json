@@ -1,0 +1,3217 @@
+{
+  "province": "MB",
+  "name": "Manitoba",
+  "act_title": "Income Tax Act",
+  "source_url": "https://web2.gov.mb.ca/laws/statutes/ccsm/_pdf.php?cap=i10",
+  "sections": [
+    {
+      "kind": "Section",
+      "section_number": "7",
+      "heading": null,
+      "marginal_note": "7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "5",
+      "heading": null,
+      "marginal_note": "5 May 2026 Date de consultation : le 7 mai 2026 à 08 h 04 À jour du 1er janv",
+      "subsections": [],
+      "text_excerpt": "5 May 2026 Date de consultation : le 7 mai 2026 à 08 h 04 À jour du 1er janv. 2026 au 5 mai 2026 Ministers responsible: Minister of Business, Mining, Trade and Job Creation: [sections 7.13 to 7.16, 11.8 to 11.12 and 11.18 to 11.21] Minister of Education and Early Childhood Learning: [section 7.20] Minister of Finance: [except sections 7.13 to 7.16, 10.4, 10.5 and 11.8 to 11.21] Minister of Housing, Addictions and Homelessness: [section 10.7] Minister of Innovation and New Technology: [section 10.5 and 11.13 to 11.17] Minister of Sport, Culture, Heritage and Tourism: [sections 7.5 to 7.9, 10.4",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "20",
+      "heading": null,
+      "marginal_note": "20 Jan 1990) SM 1990-91, c",
+      "subsections": [],
+      "text_excerpt": "20 Jan 1990) SM 1990-91, c. 13, Part 2 SM 1991-92, c. 31, Part 4 SM 1991-92, c. 48, s. 24 in force on 21 Mar 1992 (Man. Gaz.:",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "21",
+      "heading": null,
+      "marginal_note": "21 Mar 1992) SM 1992, c",
+      "subsections": [],
+      "text_excerpt": "21 Mar 1992) SM 1992, c. 52, Part 4 SM 1993, c. 46, Part 5 SM 1994, c. 23, Part 3 SM 1994, c. 27, Part 2 SM 1995, c. 30, Part 3 SM 1996, c. 66, Part 3 SM 1997, c. 42, s. 22 not proclaimed, but repealed by SM 2005, c. 8, s. 23 SM 1997, c. 49, Part 4 SM 1998, c. 5, s. 83 SM 1998, c. 30, Part 4 SM 1999, c. 3, Part 2 SM 1999, c. 11, s. 13 SM 1999, c. 17, s. 2 SM 2000, c. 5, s. 4 in force on 8 Nov 2000 (Man. Gaz.:",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "25",
+      "heading": null,
+      "marginal_note": "25 Nov 2000) SM 2000, c",
+      "subsections": [],
+      "text_excerpt": "25 Nov 2000) SM 2000, c. 39, Part 4 SM 2001, c. 24, Part 1 SM 2001, c. 41, Part 4 SM 2002, c. 19, Part 4 SM 2003, c. 4, Part 4 SM 2004, c. 43, Part 4 SM 2005, c. 40, Part 4 (am. by SM 2006, c. 24, s. 46) SM 2005, c. 43, s. 11 SM 2006, c. 23, Part 1 in force on 21 Jul 2006 (Man. Gaz.:",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "3",
+      "heading": null,
+      "marginal_note": "3 Apr 2010) SM 2010, c",
+      "subsections": [],
+      "text_excerpt": "3 Apr 2010) SM 2010, c. 29, Part 5 SM 2010, c. 33, s. 26 and 80 SM 2011, c. 41, Part 4 SM 2012, c. 1, Part 3 SM 2012, c. 35, Sch. A, s. 119 in force on 21 Feb 2013 (Man. Gaz.:",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "9",
+      "heading": null,
+      "marginal_note": "9 Mar 2013) Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "9 Mar 2013) Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "1",
+      "heading": null,
+      "marginal_note": "1 Apr 2022 (proclamation published: 25 Mar 2022) SM 2021, c",
+      "subsections": [],
+      "text_excerpt": "1 Apr 2022 (proclamation published: 25 Mar 2022) SM 2021, c. 24, s. 118 in force on",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.3",
+      "heading": null,
+      "marginal_note": "4.3 Tax on lump sums 4.",
+      "subsections": [],
+      "text_excerpt": "4.3 Tax on lump sums 4.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4",
+      "heading": null,
+      "marginal_note": "4 Tax on split income 4.",
+      "subsections": [],
+      "text_excerpt": "4 Tax on split income 4.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "6",
+      "heading": null,
+      "marginal_note": "6 Non-refundable tax credits 4.",
+      "subsections": [],
+      "text_excerpt": "6 Non-refundable tax credits 4.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "8",
+      "heading": null,
+      "marginal_note": "8 Overseas employment tax credit 4.",
+      "subsections": [],
+      "text_excerpt": "8 Overseas employment tax credit 4.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "9.1",
+      "heading": null,
+      "marginal_note": "9.1 Graduate's tuition fee income tax rebate 4.10 Repealed",
+      "subsections": [],
+      "text_excerpt": "9.1 Graduate's tuition fee income tax rebate 4.10 Repealed",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.11",
+      "heading": null,
+      "marginal_note": "4.11 Political contribution credit 4.",
+      "subsections": [],
+      "text_excerpt": "4.11 Political contribution credit 4.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "12",
+      "heading": null,
+      "marginal_note": "12 Foreign tax credit 4.",
+      "subsections": [],
+      "text_excerpt": "12 Foreign tax credit 4.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "13",
+      "heading": null,
+      "marginal_note": "13 Refunds to mutual fund trusts 4.",
+      "subsections": [],
+      "text_excerpt": "13 Refunds to mutual fund trusts 4.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "14",
+      "heading": null,
+      "marginal_note": "14 Repealed TABLE DES MATIÈRES Article 1 Définitions et interprétation 1.1 Règle fédérale d'application",
+      "subsections": [],
+      "text_excerpt": "14 Repealed TABLE DES MATIÈRES Article 1 Définitions et interprétation 1.1 Règle fédérale d'application",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "2",
+      "heading": null,
+      "marginal_note": "2 Intérêts composés PARTIE I IMPÔT SUR LE REVENU SECTION I ASSUJETTISSEMENT À L'IMPÔT 3 Impôt payable, attribution des r",
+      "subsections": [],
+      "text_excerpt": "2 Intérêts composés PARTIE I IMPÔT SUR LE REVENU SECTION I ASSUJETTISSEMENT À L'IMPÔT 3 Impôt payable, attribution des recettes fiscales SECTION II CALCUL DE L'IMPÔT IMPÔT SUR LE REVENU DES PARTICULIERS 4 Règles s'appliquant au calcul de l'impôt des particuliers 4.1 Impôt de base 4.2 Abrogé",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.16",
+      "heading": null,
+      "marginal_note": "4.16 Application of overpayment 5 Refundable tax credits 5.",
+      "subsections": [],
+      "text_excerpt": "4.16 Application of overpayment 5 Refundable tax credits 5.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "5.1",
+      "heading": null,
+      "marginal_note": "5.1 Seniors school tax rebate 5.",
+      "subsections": [],
+      "text_excerpt": "5.1 Seniors school tax rebate 5.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "6.1",
+      "heading": null,
+      "marginal_note": "6.1 Renters affordability tax credit 5.",
+      "subsections": [],
+      "text_excerpt": "6.1 Renters affordability tax credit 5.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "5.11",
+      "heading": null,
+      "marginal_note": "5.11 Primary caregiver tax credit 5.",
+      "subsections": [],
+      "text_excerpt": "5.11 Primary caregiver tax credit 5.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "5.15",
+      "heading": null,
+      "marginal_note": "5.15 Teaching expense tax credit 6 Repealed 6.1 2022 affordability tax credits",
+      "subsections": [],
+      "text_excerpt": "5.15 Teaching expense tax credit 6 Repealed 6.1 2022 affordability tax credits",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "6.2",
+      "heading": null,
+      "marginal_note": "6.2 Affordability tax credit for families 6.",
+      "subsections": [],
+      "text_excerpt": "6.2 Affordability tax credit for families 6.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "6.4",
+      "heading": null,
+      "marginal_note": "6.4 Administration of relief tax credits 6.",
+      "subsections": [],
+      "text_excerpt": "6.4 Administration of relief tax credits 6.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "7.2",
+      "heading": null,
+      "marginal_note": "7.2 Manufacturing investment tax credit 7.",
+      "subsections": [],
+      "text_excerpt": "7.2 Manufacturing investment tax credit 7.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "3.1",
+      "heading": null,
+      "marginal_note": "3.1 Crédit d'impôt pour l'allégement de la taxe sur le carbone pour 2023 6.",
+      "subsections": [],
+      "text_excerpt": "3.1 Crédit d'impôt pour l'allégement de la taxe sur le carbone pour 2023 6.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "7.5",
+      "heading": null,
+      "marginal_note": "7.5 Limitations re eligible salaries 7.",
+      "subsections": [],
+      "text_excerpt": "7.5 Limitations re eligible salaries 7.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "7.16",
+      "heading": null,
+      "marginal_note": "7.16 Regulations \"NEIGHBOURHOODS ALIVE!\" TAX CREDIT 7.17 Definitions",
+      "subsections": [],
+      "text_excerpt": "7.16 Regulations \"NEIGHBOURHOODS ALIVE!\" TAX CREDIT 7.17 Definitions",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "7.18",
+      "heading": null,
+      "marginal_note": "7.18 Deduction from tax payable 7.",
+      "subsections": [],
+      "text_excerpt": "7.18 Deduction from tax payable 7.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "19",
+      "heading": null,
+      "marginal_note": "19 Repealed CHILD CARE CENTRE DEVELOPMENT TAX CREDIT 7.",
+      "subsections": [],
+      "text_excerpt": "19 Repealed CHILD CARE CENTRE DEVELOPMENT TAX CREDIT 7.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "2.1",
+      "heading": null,
+      "marginal_note": "2.1 Nutrient management tax credit 10.",
+      "subsections": [],
+      "text_excerpt": "2.1 Nutrient management tax credit 10.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.1",
+      "heading": null,
+      "marginal_note": "4.1 Printing tax credit 10.",
+      "subsections": [],
+      "text_excerpt": "4.1 Printing tax credit 10.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "15",
+      "heading": null,
+      "marginal_note": "15 Conservation de documents 7.16 Règlements CRÉDIT D'IMPÔT DU PROGRAMME QUARTIERS VIVANTS 7.17 Définitions 7.18 Déducti",
+      "subsections": [],
+      "text_excerpt": "15 Conservation de documents 7.16 Règlements CRÉDIT D'IMPÔT DU PROGRAMME QUARTIERS VIVANTS 7.17 Définitions 7.18 Déduction",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "7.19",
+      "heading": null,
+      "marginal_note": "7.19 Abrogé CRÉDIT D'IMPÔT POUR LE DÉVELOPPEMENT DES GARDERIES 7.",
+      "subsections": [],
+      "text_excerpt": "7.19 Abrogé CRÉDIT D'IMPÔT POUR LE DÉVELOPPEMENT DES GARDERIES 7.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11.1",
+      "heading": null,
+      "marginal_note": "11.1 Labour-sponsored funds tax credit 11.2-11.4 Repealed",
+      "subsections": [],
+      "text_excerpt": "11.1 Labour-sponsored funds tax credit 11.2-11.4 Repealed",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11.5",
+      "heading": null,
+      "marginal_note": "11.5 Recovery of credit: redemption of share 11.",
+      "subsections": [],
+      "text_excerpt": "11.5 Recovery of credit: redemption of share 11.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11.7",
+      "heading": null,
+      "marginal_note": "11.7 Mineral exploration tax credit 11.",
+      "subsections": [],
+      "text_excerpt": "11.7 Mineral exploration tax credit 11.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "10",
+      "heading": null,
+      "marginal_note": "10 Restriction on transfers 11.",
+      "subsections": [],
+      "text_excerpt": "10 Restriction on transfers 11.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11",
+      "heading": null,
+      "marginal_note": "11 Recovery of credit on early redemption 11.12 Regulations",
+      "subsections": [],
+      "text_excerpt": "11 Recovery of credit on early redemption 11.12 Regulations",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11.13",
+      "heading": null,
+      "marginal_note": "11.13 Small business venture capital tax credit 11.",
+      "subsections": [],
+      "text_excerpt": "11.13 Small business venture capital tax credit 11.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "16",
+      "heading": null,
+      "marginal_note": "16 Recovery of credit on early redemption or return of capital 11.17 Regulations",
+      "subsections": [],
+      "text_excerpt": "16 Recovery of credit on early redemption or return of capital 11.17 Regulations",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11.18",
+      "heading": null,
+      "marginal_note": "11.18 Purpose of employee share purchase tax credit 11.",
+      "subsections": [],
+      "text_excerpt": "11.18 Purpose of employee share purchase tax credit 11.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "22",
+      "heading": null,
+      "marginal_note": "22 Annual report by issuer 11.",
+      "subsections": [],
+      "text_excerpt": "22 Annual report by issuer 11.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "23",
+      "heading": null,
+      "marginal_note": "23 Regulations 12-13 Repealed DIVISION IV RETURNS, ASSESSMENTS AND OBJECTIONS, PAYMENTS AND REFUNDS RETURNS 14 Applicati",
+      "subsections": [],
+      "text_excerpt": "23 Regulations 12-13 Repealed DIVISION IV RETURNS, ASSESSMENTS AND OBJECTIONS, PAYMENTS AND REFUNDS RETURNS 14 Application of federal provisions 15 Reassessment 16-17 Repealed 10.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11.20",
+      "heading": null,
+      "marginal_note": "11.20 Crédit d'impôt — RADE 11.",
+      "subsections": [],
+      "text_excerpt": "11.20 Crédit d'impôt — RADE 11.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "18",
+      "heading": null,
+      "marginal_note": "18 Instalment payable by farmer or fisher 19 Instalments payable by others 20 Where instalments not required 21 Applicat",
+      "subsections": [],
+      "text_excerpt": "18 Instalment payable by farmer or fisher 19 Instalments payable by others 20 Where instalments not required 21 Application of federal provision (payments by corporations) 22 Application of federal provisions (returns, payments and interest) 23 Interest on instalments 24 Repealed PENALTIES 25 Penalty for failure to file return 26 Repeated failures 27 Late or deficient instalments 27.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "36",
+      "heading": null,
+      "marginal_note": "36 Application of federal provisions (administration, garnishment and proceedings to collect) 36.",
+      "subsections": [],
+      "text_excerpt": "36 Application of federal provisions (administration, garnishment and proceedings to collect) 36.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "1.1",
+      "heading": null,
+      "marginal_note": "1.1 Conferral of benefit 53.",
+      "subsections": [],
+      "text_excerpt": "1.1 Conferral of benefit 53.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "58",
+      "heading": null,
+      "marginal_note": "58 Liability of officers or agents of corporation 59 Minimum penalties mandatory PROCEDURE AND EVIDENCE 60 Application o",
+      "subsections": [],
+      "text_excerpt": "58 Liability of officers or agents of corporation 59 Minimum penalties mandatory PROCEDURE AND EVIDENCE 60 Application of federal provisions (information and evidence), evidence PART III COLLECTION OF TAX 61 Collection agreements 62 Payments on account 63 No actions for tax remitted by deduction at source 64 Relief of tax payer 65 Non-agreeing provinces 66 Reciprocal enforcement of judgments 66.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "17",
+      "heading": null,
+      "marginal_note": "17 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "17 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.5",
+      "heading": null,
+      "marginal_note": "4.5 An individual's additional minimum tax payable for a taxation year is 50% of the amount that would be his or her additional tax for the year determined under subsection 120.2(3) of the federal Act",
+      "subsections": [],
+      "text_excerpt": "4.5 An individual's additional minimum tax payable for a taxation year is 50% of the amount that would be his or her additional tax for the year determined under subsection 120.2(3) of the federal Act if that subsection ended after paragraph (b). S.M. 2000, c. 39, s. 29. Supplément d'impôt relatif à l'impôt minimum",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "24",
+      "heading": null,
+      "marginal_note": "24 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "24 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "26",
+      "heading": null,
+      "marginal_note": "26 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "26 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "27",
+      "heading": null,
+      "marginal_note": "27 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "27 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "28",
+      "heading": null,
+      "marginal_note": "28 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "28 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "29",
+      "heading": null,
+      "marginal_note": "29 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "29 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "30",
+      "heading": null,
+      "marginal_note": "30 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "30 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "31",
+      "heading": null,
+      "marginal_note": "31 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "31 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "32",
+      "heading": null,
+      "marginal_note": "32 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "32 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "33",
+      "heading": null,
+      "marginal_note": "33 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "33 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "108",
+      "heading": null,
+      "marginal_note": "108 In this formula, A is the other person's disability amount for the year under subsection (11); B is the amount that would be the other person's tax payable under this Act for the year if the only ",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(13)",
+          "marginal_note": null,
+          "text_excerpt": "An individual who is entitled to deduct an amount under subsection 118"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(13)",
+          "marginal_note": null,
+          "text_excerpt": "Le particulier qui a le droit de déduire un montant en vertu du paragraphe 118"
+        }
+      ],
+      "text_excerpt": "108 In this formula, A is the other person's disability amount for the year under subsection (11); B is the amount that would be the other person's tax payable under this Act for the year if the only amounts claimed by the other person under this section were the amounts claimable under subsections (3) to (10) and (15.3). For this purpose, if the other person was not resident in Manitoba at the end of the taxation year, this formula must be applied as if he or she were. A ! B/0,108 Dans la présente formule : A représente le montant pour personne déficiente de l'autre personne, pour l'année, qu",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "34",
+      "heading": null,
+      "marginal_note": "34 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "34 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "35",
+      "heading": null,
+      "marginal_note": "35 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "35 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "37",
+      "heading": null,
+      "marginal_note": "37 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "37 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "38",
+      "heading": null,
+      "marginal_note": "38 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "38 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "39",
+      "heading": null,
+      "marginal_note": "39 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "39 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "40",
+      "heading": null,
+      "marginal_note": "40 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "40 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "41",
+      "heading": null,
+      "marginal_note": "41 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "41 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "42",
+      "heading": null,
+      "marginal_note": "42 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "42 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "43",
+      "heading": null,
+      "marginal_note": "43 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "43 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "44",
+      "heading": null,
+      "marginal_note": "44 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "44 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "45",
+      "heading": null,
+      "marginal_note": "45 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "45 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "46",
+      "heading": null,
+      "marginal_note": "46 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "46 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.8",
+      "heading": null,
+      "marginal_note": "4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of the year is 50% of the amount deducted under section 122.3 of the federal Act in ",
+      "subsections": [],
+      "text_excerpt": "4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of the year is 50% of the amount deducted under section 122.3 of the federal Act in computing the individual's tax payable for the year under that Act. S.M. 2000, c. 39, s. 29; S.M. 2003, c. 4, s. 38. Crédit d'impôt pour emploi à l'étranger",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "47",
+      "heading": null,
+      "marginal_note": "47 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "47 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.9",
+      "heading": null,
+      "marginal_note": "4.9 An individual's minimum tax carry-over credit for a taxation year is an amount equal to 50% of the amount deducted under section 120.2 of the federal Act in computing the individual's tax payable ",
+      "subsections": [],
+      "text_excerpt": "4.9 An individual's minimum tax carry-over credit for a taxation year is an amount equal to 50% of the amount deducted under section 120.2 of the federal Act in computing the individual's tax payable for the year under that Act. S.M. 2000, c. 39, s. 29. Report de l'impôt minimum",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "48",
+      "heading": null,
+      "marginal_note": "48 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "48 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "49",
+      "heading": null,
+      "marginal_note": "49 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "49 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "50",
+      "heading": null,
+      "marginal_note": "50 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "50 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "51",
+      "heading": null,
+      "marginal_note": "51 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "51 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "52",
+      "heading": null,
+      "marginal_note": "52 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "52 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "53",
+      "heading": null,
+      "marginal_note": "53 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "53 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "54",
+      "heading": null,
+      "marginal_note": "54 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "54 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "55",
+      "heading": null,
+      "marginal_note": "55 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "55 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.15",
+      "heading": null,
+      "marginal_note": "4.15 Subsection 128(2) of the federal Act applies for the purposes of this Act",
+      "subsections": [],
+      "text_excerpt": "4.15 Subsection 128(2) of the federal Act applies for the purposes of this Act. S.M. 2000, c. 39, s. 29. Faillite",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "56",
+      "heading": null,
+      "marginal_note": "56 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "56 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "57",
+      "heading": null,
+      "marginal_note": "57 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "57 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "59",
+      "heading": null,
+      "marginal_note": "59 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "59 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "60",
+      "heading": null,
+      "marginal_note": "60 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "60 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "61",
+      "heading": null,
+      "marginal_note": "61 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "61 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "62",
+      "heading": null,
+      "marginal_note": "62 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "62 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "63",
+      "heading": null,
+      "marginal_note": "63 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "63 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "64",
+      "heading": null,
+      "marginal_note": "64 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "64 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "65",
+      "heading": null,
+      "marginal_note": "65 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "65 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "66",
+      "heading": null,
+      "marginal_note": "66 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "66 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "67",
+      "heading": null,
+      "marginal_note": "67 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "67 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "68",
+      "heading": null,
+      "marginal_note": "68 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "68 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "69",
+      "heading": null,
+      "marginal_note": "69 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "69 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "70",
+      "heading": null,
+      "marginal_note": "70 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "70 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "71",
+      "heading": null,
+      "marginal_note": "71 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "71 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "72",
+      "heading": null,
+      "marginal_note": "72 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "72 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "73",
+      "heading": null,
+      "marginal_note": "73 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "73 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "74",
+      "heading": null,
+      "marginal_note": "74 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "74 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "75",
+      "heading": null,
+      "marginal_note": "75 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "75 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "76",
+      "heading": null,
+      "marginal_note": "76 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "76 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "77",
+      "heading": null,
+      "marginal_note": "77 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "77 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "78",
+      "heading": null,
+      "marginal_note": "78 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "78 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "79",
+      "heading": null,
+      "marginal_note": "79 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "79 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "80",
+      "heading": null,
+      "marginal_note": "80 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "80 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "81",
+      "heading": null,
+      "marginal_note": "81 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "81 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "82",
+      "heading": null,
+      "marginal_note": "82 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "82 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "5.12",
+      "heading": null,
+      "marginal_note": "5.12 For the 2017 taxation year, an individual's advance tuition fee tax credit is (a) nil, if the individual claims an",
+      "subsections": [],
+      "text_excerpt": "5.12 For the 2017 taxation year, an individual's advance tuition fee tax credit is (a) nil, if the individual claims an amount under section 4.9.1 (graduate's tuition fee income tax rebate) for the taxation year; or (b) the least of the following amounts: (i) $500., (ii) 5% of the amount that (A) was paid in relation to a school term that began before May 1, 2017, and (B) is eligible for a tuition credit under subsection 118.5(1) of the federal Act in computing the individual's tax payable for the taxation year, Avance sur le remboursement de l'impôt sur le revenu pour les frais de scolarité",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "83",
+      "heading": null,
+      "marginal_note": "83 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "83 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "5.13",
+      "heading": null,
+      "marginal_note": "5.13 For a taxation year ending after 2023, an individual's fertility treatment tax credit is the least of the following",
+      "subsections": [],
+      "text_excerpt": "5.13 For a taxation year ending after 2023, an individual's fertility treatment tax credit is the least of the following amounts: (a) $16,000; (b) 40% of the total of all amounts each of which is a medical expense of the individual, or of the individual's spouse or common-law partner, as determined under subsection 118.2(2) of the federal Act that was paid in the taxation year (i) for fertility treatment services (other than a procedure to reverse an elective sterilization procedure) provided to the individual or to the individual's spouse or common-law partner in Manitoba by a physician or by",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "84",
+      "heading": null,
+      "marginal_note": "84 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "84 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "85",
+      "heading": null,
+      "marginal_note": "85 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "85 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "86",
+      "heading": null,
+      "marginal_note": "86 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "86 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "87",
+      "heading": null,
+      "marginal_note": "87 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "87 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "88",
+      "heading": null,
+      "marginal_note": "88 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "88 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "89",
+      "heading": null,
+      "marginal_note": "89 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "89 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "90",
+      "heading": null,
+      "marginal_note": "90 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "90 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "91",
+      "heading": null,
+      "marginal_note": "91 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "91 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "92",
+      "heading": null,
+      "marginal_note": "92 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "92 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "6.6",
+      "heading": null,
+      "marginal_note": "6.6 If the Minister of Finance for Manitoba determines that a payment in respect of a relief tax credit was paid to a person who was not eligible for it, the amount of the payment is recoverable from ",
+      "subsections": [],
+      "text_excerpt": "6.6 If the Minister of Finance for Manitoba determines that a payment in respect of a relief tax credit was paid to a person who was not eligible for it, the amount of the payment is recoverable from the person and is a debt due by the person to His Majesty in right of Manitoba. S.M. 2022, c. 45, s. 17; S.M. 2023, c. 2, s. 12. Recouvrement de paiements",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "93",
+      "heading": null,
+      "marginal_note": "93 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "93 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "94",
+      "heading": null,
+      "marginal_note": "94 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "94 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "95",
+      "heading": null,
+      "marginal_note": "95 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "95 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "96",
+      "heading": null,
+      "marginal_note": "96 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "96 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "97",
+      "heading": null,
+      "marginal_note": "97 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "97 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "98",
+      "heading": null,
+      "marginal_note": "98 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "98 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "99",
+      "heading": null,
+      "marginal_note": "99 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "99 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "100",
+      "heading": null,
+      "marginal_note": "100 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "100 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "101",
+      "heading": null,
+      "marginal_note": "101 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "101 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "102",
+      "heading": null,
+      "marginal_note": "102 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "102 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "103",
+      "heading": null,
+      "marginal_note": "103 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "103 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "104",
+      "heading": null,
+      "marginal_note": "104 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "104 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "105",
+      "heading": null,
+      "marginal_note": "105 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "105 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "106",
+      "heading": null,
+      "marginal_note": "106 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "106 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "107",
+      "heading": null,
+      "marginal_note": "107 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "107 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "109",
+      "heading": null,
+      "marginal_note": "109 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "109 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "110",
+      "heading": null,
+      "marginal_note": "110 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "110 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "111",
+      "heading": null,
+      "marginal_note": "111 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "111 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "112",
+      "heading": null,
+      "marginal_note": "112 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "112 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "113",
+      "heading": null,
+      "marginal_note": "113 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "113 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "114",
+      "heading": null,
+      "marginal_note": "114 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "114 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "115",
+      "heading": null,
+      "marginal_note": "115 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "115 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "116",
+      "heading": null,
+      "marginal_note": "116 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "116 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "117",
+      "heading": null,
+      "marginal_note": "117 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "117 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "118",
+      "heading": null,
+      "marginal_note": "118 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "118 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "119",
+      "heading": null,
+      "marginal_note": "119 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "119 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "120",
+      "heading": null,
+      "marginal_note": "120 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "120 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "121",
+      "heading": null,
+      "marginal_note": "121 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "121 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "122",
+      "heading": null,
+      "marginal_note": "122 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "122 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "123",
+      "heading": null,
+      "marginal_note": "123 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "123 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "124",
+      "heading": null,
+      "marginal_note": "124 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "124 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "125",
+      "heading": null,
+      "marginal_note": "125 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "125 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "126",
+      "heading": null,
+      "marginal_note": "126 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "126 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "127",
+      "heading": null,
+      "marginal_note": "127 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "127 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "128",
+      "heading": null,
+      "marginal_note": "128 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "128 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "129",
+      "heading": null,
+      "marginal_note": "129 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "129 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "130",
+      "heading": null,
+      "marginal_note": "130 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "130 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "131",
+      "heading": null,
+      "marginal_note": "131 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "131 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "132",
+      "heading": null,
+      "marginal_note": "132 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "132 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "133",
+      "heading": null,
+      "marginal_note": "133 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "133 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "134",
+      "heading": null,
+      "marginal_note": "134 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "134 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "135",
+      "heading": null,
+      "marginal_note": "135 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "135 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "136",
+      "heading": null,
+      "marginal_note": "136 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "136 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "137",
+      "heading": null,
+      "marginal_note": "137 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "137 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "138",
+      "heading": null,
+      "marginal_note": "138 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "138 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "7.9",
+      "heading": null,
+      "marginal_note": "7.9 The Lieutenant Governor in Council may make regulations for the purpose of sections 7.5 to 7.8, including regulations (a) defining terms that are not defined in section 7.5; (b) prescribing additi",
+      "subsections": [],
+      "text_excerpt": "7.9 The Lieutenant Governor in Council may make regulations for the purpose of sections 7.5 to 7.8, including regulations (a) defining terms that are not defined in section 7.5; (b) prescribing additional expenditures that may be claimed as eligible salaries; (c) prescribing additional expenditures that may be claimed as eligible service contract expenditures; (d) prescribing amounts to be excluded from the definition \"government assistance\"; (e) prescribing additional duties for the purpose of clause 7.5(2)(d); (f) prescribing additional persons or organizations for the purpose of subsection",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "139",
+      "heading": null,
+      "marginal_note": "139 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "139 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "140",
+      "heading": null,
+      "marginal_note": "140 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "140 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "141",
+      "heading": null,
+      "marginal_note": "141 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "141 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "142",
+      "heading": null,
+      "marginal_note": "142 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "142 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "143",
+      "heading": null,
+      "marginal_note": "143 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "143 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "144",
+      "heading": null,
+      "marginal_note": "144 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "144 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "145",
+      "heading": null,
+      "marginal_note": "145 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "145 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "146",
+      "heading": null,
+      "marginal_note": "146 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "146 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "147",
+      "heading": null,
+      "marginal_note": "147 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "147 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "148",
+      "heading": null,
+      "marginal_note": "148 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "148 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "149",
+      "heading": null,
+      "marginal_note": "149 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "149 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "150",
+      "heading": null,
+      "marginal_note": "150 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "150 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "151",
+      "heading": null,
+      "marginal_note": "151 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "151 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "152",
+      "heading": null,
+      "marginal_note": "152 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "152 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "153",
+      "heading": null,
+      "marginal_note": "153 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "153 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "154",
+      "heading": null,
+      "marginal_note": "154 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "154 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "155",
+      "heading": null,
+      "marginal_note": "155 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "155 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "156",
+      "heading": null,
+      "marginal_note": "156 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "156 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "157",
+      "heading": null,
+      "marginal_note": "157 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "157 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "158",
+      "heading": null,
+      "marginal_note": "158 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "158 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "159",
+      "heading": null,
+      "marginal_note": "159 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "159 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "160",
+      "heading": null,
+      "marginal_note": "160 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "160 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "161",
+      "heading": null,
+      "marginal_note": "161 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "161 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "162",
+      "heading": null,
+      "marginal_note": "162 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "162 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "163",
+      "heading": null,
+      "marginal_note": "163 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "163 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "164",
+      "heading": null,
+      "marginal_note": "164 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "164 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "165",
+      "heading": null,
+      "marginal_note": "165 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "165 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "166",
+      "heading": null,
+      "marginal_note": "166 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "166 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "167",
+      "heading": null,
+      "marginal_note": "167 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "167 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "168",
+      "heading": null,
+      "marginal_note": "168 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "168 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "169",
+      "heading": null,
+      "marginal_note": "169 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "169 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "170",
+      "heading": null,
+      "marginal_note": "170 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "170 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "171",
+      "heading": null,
+      "marginal_note": "171 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "171 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "172",
+      "heading": null,
+      "marginal_note": "172 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "172 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "173",
+      "heading": null,
+      "marginal_note": "173 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "173 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "174",
+      "heading": null,
+      "marginal_note": "174 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "174 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "175",
+      "heading": null,
+      "marginal_note": "175 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "175 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "176",
+      "heading": null,
+      "marginal_note": "176 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "176 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "177",
+      "heading": null,
+      "marginal_note": "177 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "177 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "178",
+      "heading": null,
+      "marginal_note": "178 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "178 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "179",
+      "heading": null,
+      "marginal_note": "179 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "179 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "180",
+      "heading": null,
+      "marginal_note": "180 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "180 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "181",
+      "heading": null,
+      "marginal_note": "181 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "181 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "182",
+      "heading": null,
+      "marginal_note": "182 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "182 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "183",
+      "heading": null,
+      "marginal_note": "183 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "183 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "184",
+      "heading": null,
+      "marginal_note": "184 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "184 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "185",
+      "heading": null,
+      "marginal_note": "185 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "185 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "186",
+      "heading": null,
+      "marginal_note": "186 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "186 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "187",
+      "heading": null,
+      "marginal_note": "187 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "187 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "188",
+      "heading": null,
+      "marginal_note": "188 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "188 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "189",
+      "heading": null,
+      "marginal_note": "189 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "189 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "190",
+      "heading": null,
+      "marginal_note": "190 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "190 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "191",
+      "heading": null,
+      "marginal_note": "191 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "191 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "192",
+      "heading": null,
+      "marginal_note": "192 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "192 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "193",
+      "heading": null,
+      "marginal_note": "193 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "193 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "194",
+      "heading": null,
+      "marginal_note": "194 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "194 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "195",
+      "heading": null,
+      "marginal_note": "195 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "195 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "196",
+      "heading": null,
+      "marginal_note": "196 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "196 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "197",
+      "heading": null,
+      "marginal_note": "197 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "197 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "198",
+      "heading": null,
+      "marginal_note": "198 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "198 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "199",
+      "heading": null,
+      "marginal_note": "199 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "199 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "200",
+      "heading": null,
+      "marginal_note": "200 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "200 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "201",
+      "heading": null,
+      "marginal_note": "201 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "201 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "202",
+      "heading": null,
+      "marginal_note": "202 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "202 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "203",
+      "heading": null,
+      "marginal_note": "203 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "203 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "204",
+      "heading": null,
+      "marginal_note": "204 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "204 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "205",
+      "heading": null,
+      "marginal_note": "205 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "205 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "206",
+      "heading": null,
+      "marginal_note": "206 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "206 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "207",
+      "heading": null,
+      "marginal_note": "207 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "207 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "208",
+      "heading": null,
+      "marginal_note": "208 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "208 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "209",
+      "heading": null,
+      "marginal_note": "209 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "209 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "210",
+      "heading": null,
+      "marginal_note": "210 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "210 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "211",
+      "heading": null,
+      "marginal_note": "211 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "211 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "212",
+      "heading": null,
+      "marginal_note": "212 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "212 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "213",
+      "heading": null,
+      "marginal_note": "213 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "213 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "214",
+      "heading": null,
+      "marginal_note": "214 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "214 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "215",
+      "heading": null,
+      "marginal_note": "215 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "215 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "216",
+      "heading": null,
+      "marginal_note": "216 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "216 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "217",
+      "heading": null,
+      "marginal_note": "217 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "217 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "218",
+      "heading": null,
+      "marginal_note": "218 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "218 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "219",
+      "heading": null,
+      "marginal_note": "219 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "219 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "220",
+      "heading": null,
+      "marginal_note": "220 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "220 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "221",
+      "heading": null,
+      "marginal_note": "221 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "221 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "222",
+      "heading": null,
+      "marginal_note": "222 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "222 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "223",
+      "heading": null,
+      "marginal_note": "223 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "223 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "224",
+      "heading": null,
+      "marginal_note": "224 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "224 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "225",
+      "heading": null,
+      "marginal_note": "225 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "225 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "226",
+      "heading": null,
+      "marginal_note": "226 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "226 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "227",
+      "heading": null,
+      "marginal_note": "227 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "227 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "228",
+      "heading": null,
+      "marginal_note": "228 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "228 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "229",
+      "heading": null,
+      "marginal_note": "229 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "229 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "230",
+      "heading": null,
+      "marginal_note": "230 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "230 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "231",
+      "heading": null,
+      "marginal_note": "231 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "231 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "232",
+      "heading": null,
+      "marginal_note": "232 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "232 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "233",
+      "heading": null,
+      "marginal_note": "233 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "233 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "234",
+      "heading": null,
+      "marginal_note": "234 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "234 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "235",
+      "heading": null,
+      "marginal_note": "235 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "235 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "236",
+      "heading": null,
+      "marginal_note": "236 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "236 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "237",
+      "heading": null,
+      "marginal_note": "237 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "237 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "238",
+      "heading": null,
+      "marginal_note": "238 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "238 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "239",
+      "heading": null,
+      "marginal_note": "239 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "239 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "240",
+      "heading": null,
+      "marginal_note": "240 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "240 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "241",
+      "heading": null,
+      "marginal_note": "241 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "241 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "242",
+      "heading": null,
+      "marginal_note": "242 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "242 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "243",
+      "heading": null,
+      "marginal_note": "243 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "243 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "244",
+      "heading": null,
+      "marginal_note": "244 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "244 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "245",
+      "heading": null,
+      "marginal_note": "245 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "245 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "246",
+      "heading": null,
+      "marginal_note": "246 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "246 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "247",
+      "heading": null,
+      "marginal_note": "247 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "247 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "248",
+      "heading": null,
+      "marginal_note": "248 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "248 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "249",
+      "heading": null,
+      "marginal_note": "249 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "249 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "250",
+      "heading": null,
+      "marginal_note": "250 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "250 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "251",
+      "heading": null,
+      "marginal_note": "251 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "251 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "252",
+      "heading": null,
+      "marginal_note": "252 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "252 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "253",
+      "heading": null,
+      "marginal_note": "253 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "253 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11.10",
+      "heading": null,
+      "marginal_note": "11.10 An eligible investment may not be transferred except as permitted by the regulations",
+      "subsections": [],
+      "text_excerpt": "11.10 An eligible investment may not be transferred except as permitted by the regulations. S.M. 2003, c. 4, s. 52. Restrictions applicables aux transferts",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "254",
+      "heading": null,
+      "marginal_note": "254 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "254 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "255",
+      "heading": null,
+      "marginal_note": "255 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "255 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "256",
+      "heading": null,
+      "marginal_note": "256 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "256 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "257",
+      "heading": null,
+      "marginal_note": "257 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "257 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "258",
+      "heading": null,
+      "marginal_note": "258 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "258 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "259",
+      "heading": null,
+      "marginal_note": "259 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "259 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "260",
+      "heading": null,
+      "marginal_note": "260 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "260 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "261",
+      "heading": null,
+      "marginal_note": "261 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "261 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11.15",
+      "heading": null,
+      "marginal_note": "11.15 An eligible investment must not be transferred except as permitted by the regulations",
+      "subsections": [],
+      "text_excerpt": "11.15 An eligible investment must not be transferred except as permitted by the regulations. S.M. 2007, c. 6, s. 44. Restrictions applicables aux transferts",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "262",
+      "heading": null,
+      "marginal_note": "262 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "262 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "263",
+      "heading": null,
+      "marginal_note": "263 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "263 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "264",
+      "heading": null,
+      "marginal_note": "264 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "264 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "265",
+      "heading": null,
+      "marginal_note": "265 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "265 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "266",
+      "heading": null,
+      "marginal_note": "266 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "266 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "267",
+      "heading": null,
+      "marginal_note": "267 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "267 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "268",
+      "heading": null,
+      "marginal_note": "268 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "268 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "269",
+      "heading": null,
+      "marginal_note": "269 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "269 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "270",
+      "heading": null,
+      "marginal_note": "270 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "270 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "271",
+      "heading": null,
+      "marginal_note": "271 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "271 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "272",
+      "heading": null,
+      "marginal_note": "272 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "272 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "273",
+      "heading": null,
+      "marginal_note": "273 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "273 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "274",
+      "heading": null,
+      "marginal_note": "274 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "274 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "275",
+      "heading": null,
+      "marginal_note": "275 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "275 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "276",
+      "heading": null,
+      "marginal_note": "276 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "276 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "277",
+      "heading": null,
+      "marginal_note": "277 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "277 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11.22",
+      "heading": null,
+      "marginal_note": "11.22 For each year in which an issuer has a registered ESOP, the issuer must, within 60 days after the end of the year, (a) prepare a report that sets out (i) the matters described in clause 11.21(3)",
+      "subsections": [],
+      "text_excerpt": "11.22 For each year in which an issuer has a registered ESOP, the issuer must, within 60 days after the end of the year, (a) prepare a report that sets out (i) the matters described in clause 11.21(3)(a), (ii) the number of shares issued in that year, (iii) the amount of equity capital raised in that year, (iv) how the share proceeds have been or are being used, and (v) any other information required by the Minister of Finance for Manitoba; (b) file a copy of the report with the Minister of Finance for Manitoba, who may provide a copy of it to the administrator; and (c) ensure that each partic",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "278",
+      "heading": null,
+      "marginal_note": "278 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "278 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11.23",
+      "heading": null,
+      "marginal_note": "11.23 The Lieutenant Governor in Council may make regulations (a) prescribing activities for the purpose of subsection 1",
+      "subsections": [],
+      "text_excerpt": "11.23 The Lieutenant Governor in Council may make regulations (a) prescribing activities for the purpose of subsection 11.19(2); (b) establishing the extent to which the cost of shares issued to a registered retirement savings plan may be included in computing an individual's tax credit under subsection 11.20(1); (c) respecting the reduction of a tax credit under subsection 11.20(6); (d) for the purpose of subsection 11.21(3), (i) specifying rights, privileges, restrictions or conditions that may be attached to a class of eligible shares or that are not to be attached to a class of eligible sh",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "279",
+      "heading": null,
+      "marginal_note": "279 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "279 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "280",
+      "heading": null,
+      "marginal_note": "280 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "280 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "281",
+      "heading": null,
+      "marginal_note": "281 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "281 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "282",
+      "heading": null,
+      "marginal_note": "282 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "282 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "283",
+      "heading": null,
+      "marginal_note": "283 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "283 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "284",
+      "heading": null,
+      "marginal_note": "284 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "284 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "285",
+      "heading": null,
+      "marginal_note": "285 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "285 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "286",
+      "heading": null,
+      "marginal_note": "286 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "286 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "287",
+      "heading": null,
+      "marginal_note": "287 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "287 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "288",
+      "heading": null,
+      "marginal_note": "288 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "288 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "289",
+      "heading": null,
+      "marginal_note": "289 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "289 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "290",
+      "heading": null,
+      "marginal_note": "290 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "290 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "36.1",
+      "heading": null,
+      "marginal_note": "36.1 Where, under the Financial Administration Act (Canada), remission is granted of any tax, interest or penalty paid under the federal Act by or for an individual, and where any tax, interest or pen",
+      "subsections": [],
+      "text_excerpt": "36.1 Where, under the Financial Administration Act (Canada), remission is granted of any tax, interest or penalty paid under the federal Act by or for an individual, and where any tax, interest or penalty was paid to that individual under this Act in respect of the same circumstances that gave rise to the remission granted under the Financial Administration Act (Canada), the treasurer may, if he or she considers that the circumstances are sufficiently similar and that a remission of any money paid under this Act should be granted either for the relief of extreme hardship or because the individ",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "291",
+      "heading": null,
+      "marginal_note": "291 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "291 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "292",
+      "heading": null,
+      "marginal_note": "292 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "292 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "293",
+      "heading": null,
+      "marginal_note": "293 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "293 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "294",
+      "heading": null,
+      "marginal_note": "294 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "294 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "295",
+      "heading": null,
+      "marginal_note": "295 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "295 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "296",
+      "heading": null,
+      "marginal_note": "296 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "296 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "297",
+      "heading": null,
+      "marginal_note": "297 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "297 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "298",
+      "heading": null,
+      "marginal_note": "298 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "298 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "299",
+      "heading": null,
+      "marginal_note": "299 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "299 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "300",
+      "heading": null,
+      "marginal_note": "300 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "300 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "301",
+      "heading": null,
+      "marginal_note": "301 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "301 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "302",
+      "heading": null,
+      "marginal_note": "302 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "302 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "303",
+      "heading": null,
+      "marginal_note": "303 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "303 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "304",
+      "heading": null,
+      "marginal_note": "304 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "304 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "305",
+      "heading": null,
+      "marginal_note": "305 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "305 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "306",
+      "heading": null,
+      "marginal_note": "306 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "306 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "307",
+      "heading": null,
+      "marginal_note": "307 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "307 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "308",
+      "heading": null,
+      "marginal_note": "308 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "308 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "309",
+      "heading": null,
+      "marginal_note": "309 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "309 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "310",
+      "heading": null,
+      "marginal_note": "310 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "310 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "312",
+      "heading": null,
+      "marginal_note": "312 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "312 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "313",
+      "heading": null,
+      "marginal_note": "313 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "313 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "314",
+      "heading": null,
+      "marginal_note": "314 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "314 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "315",
+      "heading": null,
+      "marginal_note": "315 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "315 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "66.1",
+      "heading": null,
+      "marginal_note": "66.1 The Minister of Finance for Manitoba, on behalf of the Government of Manitoba, may enter into an agreement with the Government of Canada or the Canada Revenue Agency respecting the sharing of inf",
+      "subsections": [],
+      "text_excerpt": "66.1 The Minister of Finance for Manitoba, on behalf of the Government of Manitoba, may enter into an agreement with the Government of Canada or the Canada Revenue Agency respecting the sharing of information obtained under this Act or the federal Act. S.M. 2017, c. 40, s. 48. Accord en matière de communication de renseignements",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "316",
+      "heading": null,
+      "marginal_note": "316 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "316 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "317",
+      "heading": null,
+      "marginal_note": "317 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan",
+      "subsections": [],
+      "text_excerpt": "317 Accessed: 7 May 2026 at 8:04 am CDT Current from 1 Jan. 2026 to",
+      "part_path": []
+    }
+  ],
+  "heading_tree": []
+}

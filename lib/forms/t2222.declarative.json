@@ -1,0 +1,89 @@
+{
+  "form_code": "T2222",
+  "title": "Northern Residents Deductions (T2222)",
+  "form_type": "supplementary_t1",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "25500"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "ITA s.110.7. Residency deduction $11/day Zone A or $5.50/day Zone B (2025). Plus travel deduction (actual cost of up to 2 trips/year). Filer must have lived in zone 6+ consecutive months.",
+  "lines": {
+    "days_in_zone_a": {
+      "title": "Days resident in Zone A (prescribed northern)",
+      "type": "int",
+      "section": "t2222",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('northern_days_zone_a')"
+      }
+    },
+    "days_in_zone_b": {
+      "title": "Days resident in Zone B (prescribed intermediate)",
+      "type": "int",
+      "section": "t2222",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('northern_days_zone_b')"
+      }
+    },
+    "residency_basic": {
+      "title": "Basic residency amount",
+      "type": "money",
+      "section": "t2222",
+      "source": {
+        "kind": "computed",
+        "formula": "line('days_in_zone_a') * 11.0 + line('days_in_zone_b') * 5.50",
+        "comment": "$11/day Zone A, $5.50/day Zone B (2025 rates)."
+      }
+    },
+    "residency_additional": {
+      "title": "Additional residency amount (self-contained establishment)",
+      "type": "money",
+      "section": "t2222",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('northern_self_contained_establishment'), line('days_in_zone_a') * 11.0 + line('days_in_zone_b') * 5.50, 0)",
+        "comment": "Same per-day rate AGAIN if filer maintained a self-contained domestic establishment alone (no one else in household claimed basic)."
+      }
+    },
+    "residency_deduction": {
+      "title": "Total residency deduction",
+      "type": "money",
+      "section": "t2222",
+      "source": {
+        "kind": "computed",
+        "formula": "line('residency_basic') + line('residency_additional')"
+      }
+    },
+    "travel_deduction": {
+      "title": "Travel deduction (up to 2 trips/year)",
+      "type": "money",
+      "section": "t2222",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Actual cost of vacation or medical travel from northern zones, capped per CRA rules."
+      }
+    },
+    "25500": {
+      "title": "Northern residents deduction total (T1 line 25500)",
+      "type": "money",
+      "section": "t2222_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('residency_deduction') + line('travel_deduction')",
+        "feeds_t1_line": "25500"
+      }
+    }
+  }
+}

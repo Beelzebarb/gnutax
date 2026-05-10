@@ -1,0 +1,224 @@
+{
+  "form_code": "SCHEDULE_11",
+  "title": "Federal Tuition, Education, and Textbook Amounts and Canada Training Credit",
+  "form_type": "schedule",
+  "tax_year": 2024,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 55867.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 55867.0,
+        "upper": 111733.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 111733.0,
+        "upper": 173205.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 173205.0,
+        "upper": 246752.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 246752.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 68500.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 65000.0,
+      "rate_employee_employer": 0.059500000000000004,
+      "max_contribution_employee": 3867.5
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 63200.0,
+        "rate": 0.0166,
+        "max_premium_employee": 1049.12,
+        "max_premium_employer": 1468.77
+      },
+      "quebec": {
+        "max_insurable": 63200.0,
+        "rate": 0.0132,
+        "max_premium_employee": 834.24,
+        "max_premium_employer": 1167.94
+      }
+    },
+    "indexed_amounts_keys": [
+      "indexation_increase_per_year__indexation_increase",
+      "tax_bracket_thresholds__taxable_income_above_which_the_20_5_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_26_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_29_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_33_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__maximum_enhanced_amount_of_the_basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_less_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_children_under_age_18_a_dependant_spouse_or_common_law_partner_an_eligible_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__canada_employment_amount_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_other_infirm_dependants_age_18_or_older_maximum_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_canada_caregiver_amount",
+      "amounts_relating_to_non_refundable_tax_credits__disability_amount",
+      "amounts_relating_to_non_refundable_tax_credits__supplement_for_children_with_disabilities_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__threshold_relating_to_allowable_child_care_and_attendant_care_expenses",
+      "amounts_relating_to_non_refundable_tax_credits__adoption_expenses_maximum_per_adoption",
+      "amounts_relating_to_non_refundable_tax_credits__medical_expense_tax_credit_3_of_net_income_ceiling",
+      "old_age_security_repayment__old_age_security_repayment_threshold",
+      "certain_board_and_lodging_allowances_paid_to_players_on_sports_teams_or_members_of_recreation_programs__income_exclusion_maximum_per_month",
+      "tradesperson_s_tools_deduction__threshold_amount_relating_to_cost_of_eligible_tools",
+      "canada_training_credit_ctc__minimum_working_income_threshold",
+      "canada_training_credit_ctc__maximum_net_income",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__adult_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__child_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__phase_in_threshold_for_the_single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__family_net_income_at_which_credit_begins_to_phase_out",
+      "tax_free_savings_account_tfsa__annual_tfsa_dollar_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_before_june_25_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_after_june_24_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_exemption_amount_for_qualified_farm_or_fishing_property",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_deduction_amount_for_qualified_farm_or_fishing_property_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_before_june_25_2024_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_after_june_24_2024_since_of_the_capital_gain_is_taxable",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_under_age_6",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_aged_6_to_17",
+      "canada_child_benefit_ccb__adjusted_family_net_income_at_which_phase_out_begins",
+      "canada_child_benefit_ccb__second_phase_out_threshold",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_one_eligible_child",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_two_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_three_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_four_or_more_eligible_children",
+      "child_disability_benefit_cdb__maximum_benefit",
+      "child_disability_benefit_cdb__family_net_income_threshold_for_phase_out",
+      "federal_canada_workers_benefit_cwb__minimum_working_income_threshold",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_families",
+      "federal_canada_workers_benefit_cwb__adjusted_net_income_at_which_the_benefit_begins_to_phase_out_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__adjusted_family_net_income_at_which_the_benefit_begins_to_phase_out_for_families",
+      "federal_canada_workers_benefit_cwb__secondary_earner_exemption",
+      "cwb_disability_supplement__minimum_working_income_threshold",
+      "cwb_disability_supplement__maximum_supplement",
+      "cwb_disability_supplement__adjusted_net_income_at_which_the_supplement_begins_to_phase_out_for_single_individuals_with_no_children",
+      "cwb_disability_supplement__adjusted_family_net_income_at_which_the_supplement_begins_to_phase_out_for_families",
+      "rrsp_dollar_limit"
+    ]
+  },
+  "structure": null,
+  "lines": {
+    "32000": {
+      "title": "Eligible tuition fees paid for the year",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T2202",
+        "box": "Eligible tuition fees",
+        "box_info": {
+          "slip_code": "T2202",
+          "box": "Eligible tuition fees",
+          "title": "Eligible tuition fees (alias for box A)",
+          "description_excerpt": ""
+        }
+      }
+    },
+    "32001": {
+      "title": "Tuition transferred to designated person",
+      "type": "money"
+    },
+    "32100": {
+      "title": "Education and textbook amounts (pre-2017 carry-forward)",
+      "type": "money"
+    },
+    "32200": {
+      "title": "Total tuition + carry-forward available",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(32000) + line('T1_CARRYOVER', 'open_tuition_cf_federal')",
+        "comment": "Total tuition available = current year (line 32000) + opening federal tuition CF from prior years.",
+        "formula_resolved": "line(32000) + line('T1_CARRYOVER', 'open_tuition_cf_federal')"
+      }
+    },
+    "carry_forward_prior": {
+      "title": "Unused tuition carry-forward from prior years",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "32300": {
+      "title": "Tuition, education, textbook amounts claimed",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "feeds_t1_line": "32300",
+        "comment": "Tuition claimed — limited by taxable income; user enters amount"
+      },
+      "description": {
+        "summary": "The federal education and textbook tax credits were eliminated in 2017 . To see if you are eligible to claim a provincial or territorial amount, go to Get a T1 income tax package . To claim your tuition fees, you must have received one of the following forms from your educational institution: Form T2202 , Tuition and Enrolment Certificate Form TL11A , Tuition and Enrolment Certificate – University Outside Canada Form TL11C , Tuition and Enrolment Certificate – Commuter to the United States Form TL11D , Tuition Fees Certificate – Educational Institutions Outside Canada for a Deemed Resident of ...",
+        "full_description_path": "docs/extracted/lines/32300.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118.5",
+        "additional": [
+          "ITA s.118.6"
+        ],
+        "concept": "Tuition, education, and textbook amounts",
+        "ita_heading": "Tuition credit",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Tuition credit 118.5 (1) Subject to subsection (1.2), for the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted, (a) subject to subsection (1.1), where the individual was during the year a student enrolled at an educational institution in Canada that is (i) a university, college or other educational institution providing courses at a p"
+      }
+    },
+    "45350": {
+      "title": "Canada training credit (refundable)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "feeds_t1_line": "45350",
+        "comment": "Min of (50% of tuition, accumulated CTC balance). Manual until balance tracking added."
+      },
+      "description": {
+        "summary": "Personal income tax Canada training credit – Personal income tax Federal: Line 45350 Tax year: 2025 | Prior tax years: 2024 and earlier The Canada training credit (CTC) is a refundable tax credit available to help Canadians with the cost of eligible training fees . You can claim the CTC for tuition and other fees paid for courses that you took in the year. On this page Who can claim the Canada training credit How much you can claim How to claim Who can claim the Canada training credit Generally, you can claim the Canada training credit (CTC) if you meet all of the following conditions: You fil...",
+        "full_description_path": "docs/extracted/lines/45350.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.122.91",
+        "additional": [],
+        "concept": "Canada Training Credit (refundable)",
+        "ita_heading": "Claimed amount",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Canada Training Credit"
+        ],
+        "ita_text_excerpt": "Claimed amount 122.91 (1) An individual who is resident in Canada throughout a taxation year, files a return of income for the taxation year and makes a claim under this subsection is deemed to have paid, at the end of the taxation year, on account of tax payable under this Part for the taxation year, an amount claimed by the individual that does not exceed the lesser of (a) the training amount li"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "form_code": "SK_CORP_CREDITS",
+  "title": "SK Corporate Tax Credits",
+  "form_type": "provincial_corp_credit",
+  "feeds_form": "FORM_T2_CORP_SK",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "sk_rd_qualifying": {
+      "title": "SK R&D qualifying expenditures",
+      "type": "money",
+      "section": "rd_credit",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('sk_rd_expenditures')"
+      }
+    },
+    "sk_rd_credit": {
+      "title": "SK R&D Tax Credit (10%)",
+      "type": "money",
+      "section": "rd_credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('sk_rd_qualifying') * 0.1"
+      }
+    },
+    "total_refundable": {
+      "title": "Total SK refundable corp credits",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('sk_rd_credit')"
+      }
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "form_code": "T776",
+  "title": "Statement of Real Estate Rentals",
+  "form_type": "supporting_statement",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 55900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 52400.0,
+      "rate_employee_employer": 0.0495,
+      "max_contribution_employee": 2593.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 51700.0,
+        "rate": 0.0166,
+        "max_premium_employee": 858.22,
+        "max_premium_employer": 1201.51
+      },
+      "quebec": {
+        "max_insurable": 51700.0,
+        "rate": 0.013000000000000001,
+        "max_premium_employee": 672.1,
+        "max_premium_employer": 940.94
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": {
+    "parts": [
+      {
+        "id": 1,
+        "title": "Identification"
+      },
+      {
+        "id": 2,
+        "title": "Details of other co-owners and partners"
+      },
+      {
+        "id": 3,
+        "title": "Income"
+      },
+      {
+        "id": 4,
+        "title": "Expenses"
+      },
+      {
+        "id": 5,
+        "title": "Capital cost allowance"
+      },
+      {
+        "id": 6,
+        "title": "Summary"
+      }
+    ]
+  },
+  "lines": {
+    "8141": {
+      "title": "Gross rents",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "8230": {
+      "title": "Other income",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "8299": {
+      "title": "Total gross rental income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(8141) + line(8230)",
+        "formula_resolved": "line(8141) + line(8230)"
+      }
+    },
+    "9281": {
+      "title": "Motor vehicle expenses",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "9947": {
+      "title": "Total expenses",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Sum of T776 expense lines 8521 through 9281; manual until line-by-line input wired."
+      }
+    },
+    "9369": {
+      "title": "Net income (loss) before adjustments",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(8299) - line(9947)",
+        "formula_resolved": "line(8299) - line(9947)"
+      }
+    },
+    "9946": {
+      "title": "Your net rental income (loss) — bottom of T776",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "feeds_t1_line": "12600",
+        "comment": "Net rental income after share-to-co-owners and CCA. Manual entry from completed T776."
+      }
+    }
+  }
+}

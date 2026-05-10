@@ -1,0 +1,138 @@
+{
+  "form_code": "T2_SCHEDULE_12",
+  "title": "Schedule 12 — Resource-Related Deductions",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "ccee_open": {
+      "title": "CCEE opening balance",
+      "type": "money",
+      "section": "ccee",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_ccee')"
+      }
+    },
+    "ccee_additions": {
+      "title": "CCEE additions this year",
+      "type": "money",
+      "section": "ccee",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "ccee_deduction": {
+      "title": "CCEE deduction (100% per s.66.1)",
+      "type": "money",
+      "section": "ccee",
+      "source": {
+        "kind": "computed",
+        "formula": "line('ccee_open') + line('ccee_additions')",
+        "comment": "ITA s.66.1. CCEE 100% deductible without time limit."
+      }
+    },
+    "ccee_close": {
+      "title": "CCEE closing",
+      "type": "money",
+      "section": "ccee",
+      "state_out_key": "corp_ccee",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('ccee_open') + line('ccee_additions') - line('ccee_deduction'))"
+      }
+    },
+    "cde_open": {
+      "title": "CDE opening balance",
+      "type": "money",
+      "section": "cde",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_cde')"
+      }
+    },
+    "cde_additions": {
+      "title": "CDE additions this year",
+      "type": "money",
+      "section": "cde",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "cde_deduction": {
+      "title": "CDE deduction (30% declining per s.66.2)",
+      "type": "money",
+      "section": "cde",
+      "source": {
+        "kind": "computed",
+        "formula": "(line('cde_open') + line('cde_additions') * 1.5) * 0.30",
+        "comment": "ITA s.66.2. 30% declining balance with AccII 1.5x for additions."
+      }
+    },
+    "cde_close": {
+      "title": "CDE closing",
+      "type": "money",
+      "section": "cde",
+      "state_out_key": "corp_cde",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('cde_open') + line('cde_additions') - line('cde_deduction'))"
+      }
+    },
+    "cogpe_open": {
+      "title": "COGPE opening",
+      "type": "money",
+      "section": "cogpe",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_cogpe')"
+      }
+    },
+    "cogpe_additions": {
+      "title": "COGPE additions",
+      "type": "money",
+      "section": "cogpe",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "cogpe_deduction": {
+      "title": "COGPE deduction (10% declining per s.66.4)",
+      "type": "money",
+      "section": "cogpe",
+      "source": {
+        "kind": "computed",
+        "formula": "(line('cogpe_open') + line('cogpe_additions') * 1.5) * 0.10"
+      }
+    },
+    "cogpe_close": {
+      "title": "COGPE closing",
+      "type": "money",
+      "section": "cogpe",
+      "state_out_key": "corp_cogpe",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('cogpe_open') + line('cogpe_additions') - line('cogpe_deduction'))"
+      }
+    },
+    "total_resource_deduction": {
+      "title": "Total resource deduction (Sch 1 deduction)",
+      "type": "money",
+      "section": "total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('ccee_deduction') + line('cde_deduction') + line('cogpe_deduction')"
+      }
+    }
+  }
+}

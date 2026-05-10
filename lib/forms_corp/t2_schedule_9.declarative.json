@@ -1,0 +1,37 @@
+{
+  "form_code": "T2_SCHEDULE_9",
+  "title": "Schedule 9 — Related and Associated Corporations",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "is_associated_with_other_corps": {
+      "title": "Associated with other corps?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('has_associated_corps')"
+      }
+    },
+    "associated_corp_count": {
+      "title": "Number of associated corps",
+      "type": "int",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('associated_corp_count')"
+      }
+    }
+  }
+}

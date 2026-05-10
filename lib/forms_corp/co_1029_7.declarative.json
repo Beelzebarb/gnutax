@@ -1,0 +1,55 @@
+{
+  "form_code": "CO_1029_7",
+  "title": "CO-1029.7 — Quebec R&D Wage Tax Credit",
+  "form_type": "co17_schedule",
+  "feeds_form": "CO17",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "QC R&D wage credit. Refundable for CCPC SMEs, partially refundable for larger corps. Replaces some PMD calculation; specific to wages.",
+  "lines": {
+    "rd_wages_qualifying": {
+      "title": "Qualifying R&D wages and salaries",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "is_qc_ccpc_sme": {
+      "title": "QC CCPC SME?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('qc_ccpc_sme')"
+      }
+    },
+    "wage_credit_rate": {
+      "title": "Wage credit rate (30% SME / 14% large)",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_qc_ccpc_sme'), 0.30, 0.14)"
+      }
+    },
+    "rd_wage_credit": {
+      "title": "R&D wage tax credit",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('rd_wages_qualifying') * line('wage_credit_rate')"
+      }
+    }
+  }
+}

@@ -1,0 +1,1330 @@
+{
+  "province": "NS",
+  "name": "Nova Scotia",
+  "act_title": "Income Tax Act",
+  "source_url": "https://nslegislature.ca/sites/default/files/legc/statutes/income%20tax.pdf",
+  "sections": [
+    {
+      "kind": "Section",
+      "section_number": "217",
+      "heading": null,
+      "marginal_note": "217 OF THE REVISED STATUTES, 1989 as amended by 1987, c",
+      "subsections": [],
+      "text_excerpt": "217 OF THE REVISED STATUTES, 1989 as amended by 1987, c. 3, s. 206; 1990, c. 10, ss. 7-11; 1992, c. 10, s. 35; 1992, c. 15, ss. 10-12; 1993, c. 3, s. 29; 1993, c. 26; 1994, c. 9, ss. 20-23; 1995, c. 2, ss. 5-9; 1996, c. 5, ss. 15-19; 1997, c. 3, ss. 5-9; 1997 (2nd Sess.), c. 4; 1998, c. 13, ss. 4-9; 1999 (2nd Sess.), c. 5, ss. 4-7; 2000, c. 4, ss. 21-61; 2000, c. 29, ss. 17-20; 2001, c. 3, ss. 10-18; 2002, c. 5, ss. 27-30; 2003, c. 4, ss. 15-23; 2004, c. 3, ss. 26-28; 2005, c. 6, ss. 7-25; 2006, c. 2, ss. 16-30; 2007, c. 1, s. 9; 2007, c. 9, ss. 13-27; 2008, c. 2, ss. 8-23; 2009, c. 5, ss. 11,",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "1",
+      "heading": null,
+      "marginal_note": "1 PART I - Interpretation and Exemptions Interpretation.................................................................",
+      "subsections": [],
+      "text_excerpt": "1 PART I - Interpretation and Exemptions Interpretation.....................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "2",
+      "heading": null,
+      "marginal_note": "2 Application of federal provisions.....................................................................................................",
+      "subsections": [],
+      "text_excerpt": "2 Application of federal provisions...................................................................................................... 3 Exemptions........................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4",
+      "heading": null,
+      "marginal_note": "4 PART II - Income Tax Division A - Liability for Tax Liability of individual ..........................................",
+      "subsections": [],
+      "text_excerpt": "4 PART II - Income Tax Division A - Liability for Tax Liability of individual .......................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "5",
+      "heading": null,
+      "marginal_note": "5 Liability of corporation .............................................................................................",
+      "subsections": [],
+      "text_excerpt": "5 Liability of corporation .....................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "6",
+      "heading": null,
+      "marginal_note": "6 Division B - Computation of Tax for Individuals Subdivision a - Computation of Tax Interpretation of Division.........",
+      "subsections": [],
+      "text_excerpt": "6 Division B - Computation of Tax for Individuals Subdivision a - Computation of Tax Interpretation of Division..................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "7",
+      "heading": null,
+      "marginal_note": "7 Tax payable by individual ............................................................................................",
+      "subsections": [],
+      "text_excerpt": "7 Tax payable by individual .................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "8",
+      "heading": null,
+      "marginal_note": "8 Subdivision b - Adjustments to Tax Adjustments .......................................................................",
+      "subsections": [],
+      "text_excerpt": "8 Subdivision b - Adjustments to Tax Adjustments ......................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "9",
+      "heading": null,
+      "marginal_note": "9 Subdivision c - Tax Credits, Rebates and Other Deductions Spousal, age and child deductions ..........................",
+      "subsections": [],
+      "text_excerpt": "9 Subdivision c - Tax Credits, Rebates and Other Deductions Spousal, age and child deductions ....................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "10",
+      "heading": null,
+      "marginal_note": "10 Basic personal amount .....................................................................................................................",
+      "subsections": [],
+      "text_excerpt": "10 Basic personal amount ...................................................................................................................... 10B Spousal amount ................................................................................................................................. 10C Dependant amount ............................................................................................................................ 10D Caregiver amount.............................................................................................................................. 10E Infirm dep",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11",
+      "heading": null,
+      "marginal_note": "11 Medical expense credit ..............................................................................................",
+      "subsections": [],
+      "text_excerpt": "11 Medical expense credit ......................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "12",
+      "heading": null,
+      "marginal_note": "12 Naturopath tax credit ........................................................................................................................",
+      "subsections": [],
+      "text_excerpt": "12 Naturopath tax credit ......................................................................................................................... 12B Impairment credit............................................................................................................................... 13 2007 to 2010 years............................................................................................................................. 13A Tuition credit......................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "14",
+      "heading": null,
+      "marginal_note": "14 Education credit ....................................................................................................",
+      "subsections": [],
+      "text_excerpt": "14 Education credit .................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "15",
+      "heading": null,
+      "marginal_note": "15 Unused tuition and education tax credits.............................................................................",
+      "subsections": [],
+      "text_excerpt": "15 Unused tuition and education tax credits...........................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "16",
+      "heading": null,
+      "marginal_note": "16 Credit for interest on student loan .................................................................................",
+      "subsections": [],
+      "text_excerpt": "16 Credit for interest on student loan .....................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "17",
+      "heading": null,
+      "marginal_note": "17 Graduate tax credit............................................................................................................................",
+      "subsections": [],
+      "text_excerpt": "17 Graduate tax credit............................................................................................................................. 17A Credit for EI premium and CPP.........................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "18",
+      "heading": null,
+      "marginal_note": "18 Transfer of credits..................................................................................................",
+      "subsections": [],
+      "text_excerpt": "18 Transfer of credits..............................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "19",
+      "heading": null,
+      "marginal_note": "19 Deemed overpayment .......................................................................................................................",
+      "subsections": [],
+      "text_excerpt": "19 Deemed overpayment ........................................................................................................................ 19A Income not earned in Province ..........................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "20",
+      "heading": null,
+      "marginal_note": "20 Deduction for taxable dividends......................................................................................",
+      "subsections": [],
+      "text_excerpt": "20 Deduction for taxable dividends........................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "21",
+      "heading": null,
+      "marginal_note": "21 Deduction for employment out of Canada........................................................................................",
+      "subsections": [],
+      "text_excerpt": "21 Deduction for employment out of Canada......................................................................................... 22 2025 and subsequent taxation years .................................................................................................. 22A Subdivision d - Restrictions on Credits and Other Rules Part-year residents .............................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "23",
+      "heading": null,
+      "marginal_note": "23 Ordering of credits..................................................................................................",
+      "subsections": [],
+      "text_excerpt": "23 Ordering of credits.............................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "24",
+      "heading": null,
+      "marginal_note": "24 Credits in separate returns .........................................................................................",
+      "subsections": [],
+      "text_excerpt": "24 Credits in separate returns .................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "25",
+      "heading": null,
+      "marginal_note": "25 Tax payable by non-resident .........................................................................................",
+      "subsections": [],
+      "text_excerpt": "25 Tax payable by non-resident ..............................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "26",
+      "heading": null,
+      "marginal_note": "26 Credits in year of bankruptcy .......................................................................................",
+      "subsections": [],
+      "text_excerpt": "26 Credits in year of bankruptcy ............................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "27",
+      "heading": null,
+      "marginal_note": "27 Tax payable by inter vivos trust.....................................................................................",
+      "subsections": [],
+      "text_excerpt": "27 Tax payable by inter vivos trust.........................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "28",
+      "heading": null,
+      "marginal_note": "28 Where individual bankrupt ...........................................................................................",
+      "subsections": [],
+      "text_excerpt": "28 Where individual bankrupt ................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "29",
+      "heading": null,
+      "marginal_note": "29 Subdivision e - Other Taxes Payable Tax on split income...........................................................................................................................",
+      "subsections": [],
+      "text_excerpt": "29 Subdivision e - Other Taxes Payable Tax on split income............................................................................................................................ 30 Minimum tax .....................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "31",
+      "heading": null,
+      "marginal_note": "31 Subdivision f - Multi-jurisdictional and Non-resident Individuals Where income earned outside Province ..............",
+      "subsections": [],
+      "text_excerpt": "31 Subdivision f - Multi-jurisdictional and Non-resident Individuals Where income earned outside Province ............................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "32",
+      "heading": null,
+      "marginal_note": "32 Restriction on tax credits where out-of-Province income ................................................................",
+      "subsections": [],
+      "text_excerpt": "32 Restriction on tax credits where out-of-Province income ................................................................. 32A Subdivision h - Foreign Tax Deduction Foreign tax deduction ........................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "34",
+      "heading": null,
+      "marginal_note": "34 Subdivision i - Low Income Tax Reduction Low income deduction .....................................................................................................................",
+      "subsections": [],
+      "text_excerpt": "34 Subdivision i - Low Income Tax Reduction Low income deduction ...................................................................................................................... 35 Regulations ........................................................................................................................................ 35A Subdivision j - Nova Scotia Post-Secondary Graduate Tax Credit Post-secondary graduate tax credit ....................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "36",
+      "heading": null,
+      "marginal_note": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......................................................................................",
+      "subsections": [],
+      "text_excerpt": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate .......................................................................................... 36A Subdivision jb - Age Tax Credit for Low Income Seniors Age tax credit..................................................................................................................................... 36B R.S., c. 217 income tax",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "3",
+      "heading": null,
+      "marginal_note": "3 MARCH 26, 2025 Subdivision k - Equity Tax Credits Equity tax credit ..................................................",
+      "subsections": [],
+      "text_excerpt": "3 MARCH 26, 2025 Subdivision k - Equity Tax Credits Equity tax credit ................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "37",
+      "heading": null,
+      "marginal_note": "37 Innovation equity tax credit..............................................................................................................",
+      "subsections": [],
+      "text_excerpt": "37 Innovation equity tax credit............................................................................................................... 37A V enture capital tax credit................................................................................................................... 37B Labour-sponsored venture-capital tax credit.....................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "38",
+      "heading": null,
+      "marginal_note": "38 Subdivision ka - V olunteer Firefighter and V olunteer Ground Search and Rescue Worker Tax Credit V olunteer firefighter and ground search and rescue tax credit.....................................",
+      "subsections": [],
+      "text_excerpt": "38 Subdivision ka - V olunteer Firefighter and V olunteer Ground Search and Rescue Worker Tax Credit V olunteer firefighter and ground search and rescue tax credit.......................................................... 38A Subdivision kb - Fertility and Surrogacy Rebate [Tax Credit] Fertility and surrogacy tax credit....................................................................................................... 38B Subdivision kc - Children’s Sports and Arts Tax Credit Children’s sports and arts tax credit ..............................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "39",
+      "heading": null,
+      "marginal_note": "39 Division C - Computation of Tax for Corporations Subdivision a - Computation of Tax Tax payable by corporation ......",
+      "subsections": [],
+      "text_excerpt": "39 Division C - Computation of Tax for Corporations Subdivision a - Computation of Tax Tax payable by corporation ...............................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "40",
+      "heading": null,
+      "marginal_note": "40 Subdivision b - Research and Development Tax Credit Research and development tax credit..............................",
+      "subsections": [],
+      "text_excerpt": "40 Subdivision b - Research and Development Tax Credit Research and development tax credit................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "41",
+      "heading": null,
+      "marginal_note": "41 Subdivision c - Nova Scotia Corporate Tax Holiday Corporate tax holiday .............................................",
+      "subsections": [],
+      "text_excerpt": "41 Subdivision c - Nova Scotia Corporate Tax Holiday Corporate tax holiday ........................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "42",
+      "heading": null,
+      "marginal_note": "42 Subdivision d - Foreign Tax Deduction Foreign tax deduction..........................................................",
+      "subsections": [],
+      "text_excerpt": "42 Subdivision d - Foreign Tax Deduction Foreign tax deduction........................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "43",
+      "heading": null,
+      "marginal_note": "43 Subdivision e - Capital Gains Refund to Mutual Fund Corporation Capital gains refund to mutual fund corporation......",
+      "subsections": [],
+      "text_excerpt": "43 Subdivision e - Capital Gains Refund to Mutual Fund Corporation Capital gains refund to mutual fund corporation...............................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "44",
+      "heading": null,
+      "marginal_note": "44 Subdivision f - ISO9000 Certification ISO9000 Certification .........................................................",
+      "subsections": [],
+      "text_excerpt": "44 Subdivision f - ISO9000 Certification ISO9000 Certification .......................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "45",
+      "heading": null,
+      "marginal_note": "45 Subdivision g - Prospectus Filing Expenses Prospectus filing expenses................................................",
+      "subsections": [],
+      "text_excerpt": "45 Subdivision g - Prospectus Filing Expenses Prospectus filing expenses.................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "46",
+      "heading": null,
+      "marginal_note": "46 Subdivision h - Film Industry Tax Credit Film industry tax credit ...................................................",
+      "subsections": [],
+      "text_excerpt": "46 Subdivision h - Film Industry Tax Credit Film industry tax credit .....................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "47",
+      "heading": null,
+      "marginal_note": "47 Subdivision ha - Computer-assisted Labour Incentives Digital media tax credit ....................................................................................................................",
+      "subsections": [],
+      "text_excerpt": "47 Subdivision ha - Computer-assisted Labour Incentives Digital media tax credit ..................................................................................................................... 47A Digital animation tax credit............................................................................................................... 47B 4 income tax R.S., c.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "48",
+      "heading": null,
+      "marginal_note": "48 Subdivision j - Manufacturing and Processing Investment Tax Credit Manufacturing and processing investment tax credit",
+      "subsections": [],
+      "text_excerpt": "48 Subdivision j - Manufacturing and Processing Investment Tax Credit Manufacturing and processing investment tax credit ........................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "49",
+      "heading": null,
+      "marginal_note": "49 Subdivision k - Capital Investment Tax Credit Capital investment tax credit ............................................................................................................",
+      "subsections": [],
+      "text_excerpt": "49 Subdivision k - Capital Investment Tax Credit Capital investment tax credit ............................................................................................................. 49A Division D - Deductions Available to All Taxpayers Political Contributions Political contributions........................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "50",
+      "heading": null,
+      "marginal_note": "50 Food Bank Tax Credit for Farmers Food bank tax credit for farmers ......................................................................................................",
+      "subsections": [],
+      "text_excerpt": "50 Food Bank Tax Credit for Farmers Food bank tax credit for farmers ....................................................................................................... 50A Division E - Returns, Assessments, Payment and Appeals Returns, estimate of tax and assessment............................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "51",
+      "heading": null,
+      "marginal_note": "51 Where collection agreement ..........................................................................................",
+      "subsections": [],
+      "text_excerpt": "51 Where collection agreement ..............................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "52",
+      "heading": null,
+      "marginal_note": "52 Payment of tax by farmers and fishermen .............................................................................",
+      "subsections": [],
+      "text_excerpt": "52 Payment of tax by farmers and fishermen .........................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "53",
+      "heading": null,
+      "marginal_note": "53 Payment of tax by other individuals .................................................................................",
+      "subsections": [],
+      "text_excerpt": "53 Payment of tax by other individuals ..................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "54",
+      "heading": null,
+      "marginal_note": "54 Payment of tax by corporation........................................................................................",
+      "subsections": [],
+      "text_excerpt": "54 Payment of tax by corporation...........................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "55",
+      "heading": null,
+      "marginal_note": "55 Application of Federal Act provisions..............................................................................................",
+      "subsections": [],
+      "text_excerpt": "55 Application of Federal Act provisions............................................................................................... 56 Refund................................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "57",
+      "heading": null,
+      "marginal_note": "57 Where collection agreement .............................................................................................................",
+      "subsections": [],
+      "text_excerpt": "57 Where collection agreement .............................................................................................................. 58 Penalties.............................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "59",
+      "heading": null,
+      "marginal_note": "59 Failure to report, false statements and omissions ...................................................................",
+      "subsections": [],
+      "text_excerpt": "59 Failure to report, false statements and omissions ..............................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "60",
+      "heading": null,
+      "marginal_note": "60 Penalty for late or deficient instalments ...........................................................................................",
+      "subsections": [],
+      "text_excerpt": "60 Penalty for late or deficient instalments ............................................................................................ 61 Refunds .............................................................................................................................................. 62 Objections ..........................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "63",
+      "heading": null,
+      "marginal_note": "63 Division F - Appeals to the Supreme Court of Nova Scotia Appeals ....................................................",
+      "subsections": [],
+      "text_excerpt": "63 Division F - Appeals to the Supreme Court of Nova Scotia Appeals ..............................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "64",
+      "heading": null,
+      "marginal_note": "64 Reply of Minister....................................................................................................",
+      "subsections": [],
+      "text_excerpt": "64 Reply of Minister...............................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "65",
+      "heading": null,
+      "marginal_note": "65 Appeal deemed action in Court .......................................................................................",
+      "subsections": [],
+      "text_excerpt": "65 Appeal deemed action in Court .........................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "66",
+      "heading": null,
+      "marginal_note": "66 Irregularities, extension of time and disposal of appeal ............................................................",
+      "subsections": [],
+      "text_excerpt": "66 Irregularities, extension of time and disposal of appeal ....................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "67",
+      "heading": null,
+      "marginal_note": "67 Practice and procedure...............................................................................................",
+      "subsections": [],
+      "text_excerpt": "67 Practice and procedure.......................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "68",
+      "heading": null,
+      "marginal_note": "68 PART III - Financial Institutions Capital Tax Interpretation of Part.................................................",
+      "subsections": [],
+      "text_excerpt": "68 PART III - Financial Institutions Capital Tax Interpretation of Part..........................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "69",
+      "heading": null,
+      "marginal_note": "69 Liability to pay tax............................................................................................................................",
+      "subsections": [],
+      "text_excerpt": "69 Liability to pay tax............................................................................................................................. 70 Regulations ........................................................................................................................................ 71 Partial year .........................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "72",
+      "heading": null,
+      "marginal_note": "72 Application of Part..................................................................................................",
+      "subsections": [],
+      "text_excerpt": "72 Application of Part.............................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "73",
+      "heading": null,
+      "marginal_note": "73 PART IV - Administration and Enforcement Administration Application of Federal Act administration provisions......................................................................",
+      "subsections": [],
+      "text_excerpt": "73 PART IV - Administration and Enforcement Administration Application of Federal Act administration provisions....................................................................... 79 Regulations ........................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "80",
+      "heading": null,
+      "marginal_note": "80 Anti-avoidance rules.........................................................................................................................",
+      "subsections": [],
+      "text_excerpt": "80 Anti-avoidance rules.......................................................................................................................... 80A Restriction on issuance of tax-credit certificate................................................................................. 80B R.S., c. 217 income tax",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "81",
+      "heading": null,
+      "marginal_note": "81 Application of certain Federal Act provisions........................................................................",
+      "subsections": [],
+      "text_excerpt": "81 Application of certain Federal Act provisions...................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "82",
+      "heading": null,
+      "marginal_note": "82 Warrant to recover amount payable....................................................................................",
+      "subsections": [],
+      "text_excerpt": "82 Warrant to recover amount payable...................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "83",
+      "heading": null,
+      "marginal_note": "83 Acquisition of debtor’s property ....................................................................................",
+      "subsections": [],
+      "text_excerpt": "83 Acquisition of debtor’s property .......................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "84",
+      "heading": null,
+      "marginal_note": "84 Payment of moneys seized from tax debtor ............................................................................",
+      "subsections": [],
+      "text_excerpt": "84 Payment of moneys seized from tax debtor ......................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "85",
+      "heading": null,
+      "marginal_note": "85 Seizure of chattels .................................................................................................",
+      "subsections": [],
+      "text_excerpt": "85 Seizure of chattels .............................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "86",
+      "heading": null,
+      "marginal_note": "86 Taxpayer leaving Canada .............................................................................................",
+      "subsections": [],
+      "text_excerpt": "86 Taxpayer leaving Canada ..................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "87",
+      "heading": null,
+      "marginal_note": "87 Withholding taxes....................................................................................................",
+      "subsections": [],
+      "text_excerpt": "87 Withholding taxes..............................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "88",
+      "heading": null,
+      "marginal_note": "88 Liability of directors for failure to deduct ........................................................................",
+      "subsections": [],
+      "text_excerpt": "88 Liability of directors for failure to deduct .........................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "89",
+      "heading": null,
+      "marginal_note": "89 Application of general provisions ...................................................................................",
+      "subsections": [],
+      "text_excerpt": "89 Application of general provisions .....................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "90",
+      "heading": null,
+      "marginal_note": "90 Application of certain Federal Act provisions........................................................................",
+      "subsections": [],
+      "text_excerpt": "90 Application of certain Federal Act provisions...................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "91",
+      "heading": null,
+      "marginal_note": "91 Violation of regulations under Federal Act ..........................................................................",
+      "subsections": [],
+      "text_excerpt": "91 Violation of regulations under Federal Act .......................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "92",
+      "heading": null,
+      "marginal_note": "92 Offences Failure to file ....................................................................................................................................",
+      "subsections": [],
+      "text_excerpt": "92 Offences Failure to file ..................................................................................................................................... 93 Offences.............................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "94",
+      "heading": null,
+      "marginal_note": "94 Where collection agreement...........................................................................................",
+      "subsections": [],
+      "text_excerpt": "94 Where collection agreement..............................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "95",
+      "heading": null,
+      "marginal_note": "95 Revealing confidential information..................................................................................................",
+      "subsections": [],
+      "text_excerpt": "95 Revealing confidential information................................................................................................... 96 Officers, etc., of corporations ............................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "97",
+      "heading": null,
+      "marginal_note": "97 Power to decrease punishment ........................................................................................",
+      "subsections": [],
+      "text_excerpt": "97 Power to decrease punishment ..........................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "98",
+      "heading": null,
+      "marginal_note": "98 Procedure and Evidence Procedure and evidence....................................................................................................................",
+      "subsections": [],
+      "text_excerpt": "98 Procedure and Evidence Procedure and evidence..................................................................................................................... 99 Tax avoidance....................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "100",
+      "heading": null,
+      "marginal_note": "100 PART V - Collection of Tax Subdivision a - Collection Agreement Ratification of Collection Agreement................",
+      "subsections": [],
+      "text_excerpt": "100 PART V - Collection of Tax Subdivision a - Collection Agreement Ratification of Collection Agreement................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "101",
+      "heading": null,
+      "marginal_note": "101 Payments on Account Application of tax payment .....................................................................",
+      "subsections": [],
+      "text_excerpt": "101 Payments on Account Application of tax payment ...............................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "102",
+      "heading": null,
+      "marginal_note": "102 Deductions at Source Restriction on application of tax payment......................................................",
+      "subsections": [],
+      "text_excerpt": "102 Deductions at Source Restriction on application of tax payment.........................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "103",
+      "heading": null,
+      "marginal_note": "103 Restriction on application of tax payment...........................................................................",
+      "subsections": [],
+      "text_excerpt": "103 Restriction on application of tax payment.........................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "104",
+      "heading": null,
+      "marginal_note": "104 Subdivision b - Non-agreeing Provinces Non-agreeing provinces ......................................................",
+      "subsections": [],
+      "text_excerpt": "104 Subdivision b - Non-agreeing Provinces Non-agreeing provinces ....................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "105",
+      "heading": null,
+      "marginal_note": "105 Subdivision c - Reciprocal Enforcement of Judgments Regulations.....................................................",
+      "subsections": [],
+      "text_excerpt": "105 Subdivision c - Reciprocal Enforcement of Judgments Regulations........................................................................................................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "106",
+      "heading": null,
+      "marginal_note": "106 PART VI - Offshore Area No payment by corporation for offshore area profits.......................................................................",
+      "subsections": [],
+      "text_excerpt": "106 PART VI - Offshore Area No payment by corporation for offshore area profits........................................................................ 107 __________ Short title",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "13",
+      "heading": null,
+      "marginal_note": "13 MARCH 26, 2025 (e) “income for the year” means (i) in the case of an individual resident in Canada during only part of the taxation year in respect of whom section 114 of the Federal Act applies or",
+      "subsections": [],
+      "text_excerpt": "13 MARCH 26, 2025 (e) “income for the year” means (i) in the case of an individual resident in Canada during only part of the taxation year in respect of whom section 114 of the Federal Act applies or in the case of an individual not resident in Canada at any time in the taxation year, the individual’s income for the year as computed under subsection 120(3) of the Federal Act, and (ii) in the case of any other individual, the individual’s income for the year as determined in accordance with, and for the purposes of, the Federal Act; (f) “provincial percentage” for a taxation year means 57.5%;",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "33",
+      "heading": null,
+      "marginal_note": "33 MARCH 26, 2025 Transfer of credits 19 (1) For the purpose of computing the tax payable under this Part for a taxation year by an individual who, at any time in the year, is a married person or a pe",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Part for a taxation year"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Where for a taxation year a parent or grandparent of an individ- ual, other than"
+        }
+      ],
+      "text_excerpt": "33 MARCH 26, 2025 Transfer of credits 19 (1) For the purpose of computing the tax payable under this Part for a taxation year by an individual who, at any time in the year, is a married person or a person who is in a common-law partnership, other than an individual who, by reason of a breakdown of the individual’s marriage or common-law partnership, is living separate and apart from the individual’s spouse or common-law partner at the end of the year and for a period of ninety days commencing in the year, there may be deducted an amount determined by the formula A + B - C where A is the tuitio",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "35",
+      "heading": null,
+      "marginal_note": "35 MARCH 26, 2025 (b) the Minister of Finance assesses an amount of tax pay - able under this Act on or before December 31st of the immediately following taxation year; (c) the individual is resident ",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "An individual who filed a return of income for the 2001, 2002 or 2003 calendar ye"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "An individual who would be eligible for a refund with respect to a return of inco"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "The Minister of Finance shall determine, without an applica - tion by an individu"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "After making a determination under subsection"
+        }
+      ],
+      "text_excerpt": "35 MARCH 26, 2025 (b) the Minister of Finance assesses an amount of tax pay - able under this Act on or before December 31st of the immediately following taxation year; (c) the individual is resident in the Province as at May 1, 2003, if the eligibility determination is made in June 2003, and for eligibility determinations made in months subsequent to June 2003, the individual is resident in the Province at the beginning of that month; and (d) the amount of tax payable by the individual for the tax - ation year, as determined on assessment or reassessment by the Min - ister of Finance, is equa",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "22",
+      "heading": null,
+      "marginal_note": "22 For the purposes of computing tax payable under this Part by an indi- vidual who was resident in the Province on the last day of the taxation year, there may be deducted an amount equal to the prov",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this Section,"
+        }
+      ],
+      "text_excerpt": "22 For the purposes of computing tax payable under this Part by an indi- vidual who was resident in the Province on the last day of the taxation year, there may be deducted an amount equal to the provincial percentage of the amount that the individual may deduct under section 122.3 of the Federal Act for that taxation year. 2000, c. 4, s. 61; 2005, c. 6, s. 13. 2025 and subsequent taxation years 22A (1) In this Section, (a) “consumer price index” means the consumer price index for the Province published under the Statistics Act (Canada); (b) “relevant Section” means Section 8, subsection 10B(1",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "61",
+      "heading": null,
+      "marginal_note": "61 MARCH 26, 2025 (19) A regulation made pursuant to this Section may be made ret - roactive to a date not earlier than April 1, 2019",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(19)",
+          "marginal_note": null,
+          "text_excerpt": "A regulation made pursuant to this Section may be made ret - roactive to a date n"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this Section,"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Where, in respect of a taxation year, a taxpayer has been issued a tax-credit cer"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "A taxpayer who is entitled to a deduction pursuant to this Sec- tion shall file,"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "Notwithstanding Section 51 and subsection 62"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "For greater certainty, subsection 18A"
+        }
+      ],
+      "text_excerpt": "61 MARCH 26, 2025 (19) A regulation made pursuant to this Section may be made ret - roactive to a date not earlier than April 1, 2019. 2019, c. 16, s. 3; 2024, c. 3, s. 65. Labour-sponsored venture-capital tax credit 38 (1) In this Section, (a) “labour-sponsored venture-capital tax credit” means a credit in respect of a tax-credit certificate issued to a taxpayer pursu - ant to subsection 18(2) of the Equity Tax Credit Act; (b) “tax otherwise payable” means the amount that would, but for this ection, be the tax otherwise payable pursuant to this Act. (2) Where, in respect of a taxation year, a",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "71",
+      "heading": null,
+      "marginal_note": "71 MARCH 26, 2025 (c) $500,000 for the period commencing on January 1, 2017; and (d) $700,000 for the period commencing on April 1, 2025",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this Section,"
+        }
+      ],
+      "text_excerpt": "71 MARCH 26, 2025 (c) $500,000 for the period commencing on January 1, 2017; and (d) $700,000 for the period commencing on April 1, 2025. (7) For the purpose of subsection (2), the rate of tax A is (a) 5% for the period ending December 31, 2010; (b) 4.5% for the period commencing on January 1, 2011, and ending on December 31, 2011; (c) 4% for the period commencing on January 1, 2012, and ending on December 31, 2012; (d) 3.5% for the period commencing on January 1, 2013, and ending on December 31, 2013; (e) 3.0% for the period commencing on January 1, 2014, and ending on March 31, 2020; (f) 2.5",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "75",
+      "heading": null,
+      "marginal_note": "75 MARCH 26, 2025 converted to commercial use, the particular property or another prop- erty that incorporates the particular property, there shall be added to the corporation’s tax otherwise payable ",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(12)",
+          "marginal_note": null,
+          "text_excerpt": "Where a corporation is a member of a partnership that has received a research and"
+        }
+      ],
+      "text_excerpt": "75 MARCH 26, 2025 converted to commercial use, the particular property or another prop- erty that incorporates the particular property, there shall be added to the corporation’s tax otherwise payable under this Part for the year the lesser of the amount that can reasonably be considered to be included in computing the corporation’s research and development tax credit in respect of the particular property and the amount that is the percentage, described in clause (c), of (e) where the particular property or the other property is disposed of to a person who deals at arm’s length with the corpora",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "77",
+      "heading": null,
+      "marginal_note": "77 MARCH 26, 2025 and, for greater certainty, does not include amounts paid by the corporation to main- tain, modify or transform the particular property",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(15)",
+          "marginal_note": null,
+          "text_excerpt": "Subsections"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(16)",
+          "marginal_note": null,
+          "text_excerpt": "Where, at any particular time in a taxation year and after March 31, 2002, a purc"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(17)",
+          "marginal_note": null,
+          "text_excerpt": "Where, at any particular time in a taxation year and after March 31, 2002, a purc"
+        }
+      ],
+      "text_excerpt": "77 MARCH 26, 2025 and, for greater certainty, does not include amounts paid by the corporation to main- tain, modify or transform the particular property. (15) Subsections (11) to (13) and (16) to (19) do not apply to a cor- poration or a partnership, in this subsection referred to as the “transferor”, that dis - poses of a property to another person or a partnership, in this subsection and subsections (16) to (19), referred to as the “purchaser”, that does not deal at arm’s length with the transferor, if the purchaser acquired the property in circumstances described under subsection 127(33) o",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "79",
+      "heading": null,
+      "marginal_note": "79 MARCH 26, 2025 (c) the amount included, in respect of the property, in the research and development tax credit of the original user; and (d) the amount determined by applying the percentage that wa",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(19)",
+          "marginal_note": null,
+          "text_excerpt": "Where, at any particular time in a taxation year and after March 31, 2002, a purc"
+        }
+      ],
+      "text_excerpt": "79 MARCH 26, 2025 (c) the amount included, in respect of the property, in the research and development tax credit of the original user; and (d) the amount determined by applying the percentage that was applied in computing the research and development tax credit referred to in clause (c) to (i) where the property or the other property is dis - posed of to a person who deals at arm’s length with the pur - chaser, the proceeds of disposition of that property, and (ii) in any other case, the fair market value of the property or the other property at the time of the conversion or disposition. (19)",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "93",
+      "heading": null,
+      "marginal_note": "93 MARCH 26, 2025 (b) requiring a corporation to supply information or docu - ments respecting any matter required in assessing eligibility and compliance with this Section; (c) prescribing the criter",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(10)",
+          "marginal_note": null,
+          "text_excerpt": "A regulation made pursuant to this Section may be made ret - roactive to a date n"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this Section,"
+        }
+      ],
+      "text_excerpt": "93 MARCH 26, 2025 (b) requiring a corporation to supply information or docu - ments respecting any matter required in assessing eligibility and compliance with this Section; (c) prescribing the criteria for determining when an expenditure has been incurred in an eligible geographic area; (d) prescribing eligible geographic areas of the Province; (e) designating the date for expenditures for the purpose of subsection (6); (f) defining any word or expression used but not defined in this Section; (g) to carry out effectively the intent and purpose of this Section. (10) A regulation made pursuant",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "99",
+      "heading": null,
+      "marginal_note": "99 MARCH 26, 2025 seven taxation years immediately preceding or the three taxa - tion years immediately following the year, exceeds (v) the total of all amounts each of which is that portion of the am",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "There may be deducted from the tax otherwise payable pursu- ant to this Act by a"
+        }
+      ],
+      "text_excerpt": "99 MARCH 26, 2025 seven taxation years immediately preceding or the three taxa - tion years immediately following the year, exceeds (v) the total of all amounts each of which is that portion of the amount deducted pursuant to subsection (2) from the tax otherwise payable under this Act by the corpora - tion for a preceding taxation year that is in respect of property acquired in the year or in the seven taxation years immedi - ately preceding or the two taxation years immediately follow- ing the year; (c) “manufacturing or processing” has the meaning assigned by the definition “manufacturing o",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "107",
+      "heading": null,
+      "marginal_note": "107 MARCH 26, 2025 (5) A trust is not entitled to a tax credit under this Section",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "A trust is not entitled to a tax credit under this Section"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "On or after December 31, 2020, the Minister of Finance and Treasury Board of the"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "The Minister of Finance and Treasury Board of the Province shall table the report"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(8)",
+          "marginal_note": null,
+          "text_excerpt": "The Governor in Council may make regulations"
+        }
+      ],
+      "text_excerpt": "107 MARCH 26, 2025 (5) A trust is not entitled to a tax credit under this Section. (6) On or after December 31, 2020, the Minister of Finance and Treasury Board of the Province, or a person designated by the Minister of Finance and Treasury Board of the Province, shall conduct a review of the tax credit estab - lished by this Section and prepare a written report of the results of the review no later than December 31, 2021. (7) The Minister of Finance and Treasury Board of the Province shall table the report referred to in subsection (6) in the Assembly if the Assembly is then sitting or, where",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "56",
+      "heading": null,
+      "marginal_note": "56 Subsection 70(2), paragraphs 104(23)(d) and (e), sections 158, 159 and 160, subsections 160.1(1), (3) and (4), sections 160.2 and 160.3, and subsec - tions 161(1) to (7), (9) and (11) of the Federa",
+      "subsections": [],
+      "text_excerpt": "56 Subsection 70(2), paragraphs 104(23)(d) and (e), sections 158, 159 and 160, subsections 160.1(1), (3) and (4), sections 160.2 and 160.3, and subsec - tions 161(1) to (7), (9) and (11) of the Federal Act apply for the purpose of this Act. 2000, c. 4, s. 61. Refund",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "109",
+      "heading": null,
+      "marginal_note": "109 MARCH 26, 2025 described in paragraph 161(4.01)(a), (b), (c) or (d) of the Federal Act, notwithstand- ing subsection 161(4.01) of the Federal Act, as it applies for the purposes of this Act, the i",
+      "subsections": [],
+      "text_excerpt": "109 MARCH 26, 2025 described in paragraph 161(4.01)(a), (b), (c) or (d) of the Federal Act, notwithstand- ing subsection 161(4.01) of the Federal Act, as it applies for the purposes of this Act, the individual is deemed for the purposes of subsection 161(2) of the Federal Act, as it applies for the purposes of this Act, to be liable to pay, in respect of tax payable under this Act for the year, a part or instalment computed by reference to the same paragraph, as it applies for the purposes of this Act. 2000, c. 4, s. 61. Penalties",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "111",
+      "heading": null,
+      "marginal_note": "111 MARCH 26, 2025 appellant and file in the Court a reply to the notice of appeal admitting or denying the facts alleged and containing a statement of such further allegations of fact and of such sta",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "The Court or a judge may, in the Court’s or the judge’s discre- tion, strike out"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "The Court or a judge may, in the Court’s or the judge’s discre- tion,"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "Where a notice of appeal is struck out for failure to comply with subsection 64"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Where a reply is not filed as required by this Section or is struck out under thi"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Upon the filing of the material referred to in Sections 64 and 65, the matter is"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Any fact or statutory provision not set out in the notice of appeal or reply may"
+        }
+      ],
+      "text_excerpt": "111 MARCH 26, 2025 appellant and file in the Court a reply to the notice of appeal admitting or denying the facts alleged and containing a statement of such further allegations of fact and of such statutory provisions and reasons as the Minister of Finance intends to rely on. (2) The Court or a judge may, in the Court’s or the judge’s discre- tion, strike out a notice of appeal or any part thereof for failure to comply with sub - section 64(5) and may permit an amendment to be made to a notice of appeal or a new notice of appeal to be substituted for the one struck out. (3) The Court or a judg",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "113",
+      "heading": null,
+      "marginal_note": "113 MARCH 26, 2025 (f) “guidelines” means the risk-weighting guidelines issued by the superintendent; (g) “long-term debt” means a financial institution’s subor - dinated indebtedness evidenced by obl",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Notwithstanding clause"
+        }
+      ],
+      "text_excerpt": "113 MARCH 26, 2025 (f) “guidelines” means the risk-weighting guidelines issued by the superintendent; (g) “long-term debt” means a financial institution’s subor - dinated indebtedness evidenced by obligations issued for a term of not less than five years; (h) “reserves” means reserves as defined in section 190 of the Federal Act; (i) “subordinated indebtedness” means subordinated indebtedness as defined in the Bank Act (Canada) with those changes that the circumstances may require; (j) “superintendent” means the federal Superintendent of Financial Institutions; (k) “taxable capital” means the",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "115",
+      "heading": null,
+      "marginal_note": "115 MARCH 26, 2025 PART IV - ADMINISTRA TION AND ENFORCEMENT Administration Application of Federal Act administration provisions 79 Sections 220, 221.1, 224, 225.1 and 225.2 of the Federal Act apply f",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "The Governor in Council may make regulations"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Except to the extent that they are inconsistent with any regula- tions made under"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "No regulation made under this Act or under the Federal Act where it is applicable"
+        }
+      ],
+      "text_excerpt": "115 MARCH 26, 2025 PART IV - ADMINISTRA TION AND ENFORCEMENT Administration Application of Federal Act administration provisions 79 Sections 220, 221.1, 224, 225.1 and 225.2 of the Federal Act apply for the purpose of this Act. 2000, c. 4, s. 61. Regulations 80 (1) The Governor in Council may make regulations (a) prescribing anything that, by this Act, is to be pre - scribed or is to be determined or regulated by regulation; (aa) establishing a refund of tax for individuals in pre - scribed skilled occupations; (ab) prescribing the eligibility criteria and payment amounts for the refund establ",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "117",
+      "heading": null,
+      "marginal_note": "117 MARCH 26, 2025 (d) “tax consequences” to a person means (i) the amount of the person’s (A) income for the year, within the meaning of Section 7, (B) loss, (C) taxable income, (D) taxable income ea",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Where a transaction is an avoidance transaction, the tax con - sequences to a per"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "Without limiting subsection"
+        }
+      ],
+      "text_excerpt": "117 MARCH 26, 2025 (d) “tax consequences” to a person means (i) the amount of the person’s (A) income for the year, within the meaning of Section 7, (B) loss, (C) taxable income, (D) taxable income earned in Canada, (E) income earned in the taxation year in the Province, within the meaning of Section 7, (F) income earned in the taxation year out - side the Province, within the meaning of Section 7, or (G) taxable income earned in the year in the Province, within the meaning of Section 40, or (ii) any amount, other than an amount referred to in subclause (i), that is payable or refundable to th",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "119",
+      "heading": null,
+      "marginal_note": "119 MARCH 26, 2025 Warrant to recover amount payable 83 The Minister of Finance may issue a warrant directed to the sheriff of any county or district in which any property of the taxpayer is located o",
+      "subsections": [],
+      "text_excerpt": "119 MARCH 26, 2025 Warrant to recover amount payable 83 The Minister of Finance may issue a warrant directed to the sheriff of any county or district in which any property of the taxpayer is located or situate, for the amount of the tax, interest and penalty, or any of them, owing by the taxpayer, together with interest thereon from the date of the issue of the warrant and the costs, expenses and poundage of the sheriff, and such warrant shall have the same force and effect as an execution order issued out of the Court. 2000, c. 4, s. 61. Acquisition of debtor’s property 84 Section 224.2 of th",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "121",
+      "heading": null,
+      "marginal_note": "121 MARCH 26, 2025 (b) both the fine referred to in clause (a) and imprisonment for a term not exceeding twelve months",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Subsection 238"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "Where a person is convicted pursuant to this Section for fail - ure to comply wit"
+        }
+      ],
+      "text_excerpt": "121 MARCH 26, 2025 (b) both the fine referred to in clause (a) and imprisonment for a term not exceeding twelve months. (2) Subsection 238(2) of the Federal Act applies for the purpose of this Act. (3) Where a person is convicted pursuant to this Section for fail - ure to comply with a provision of this Act or a regulation or a provision of the Fed - eral Act or of the Federal Regulations that applies, for the purpose of this Act, that person is not liable to a penalty pursuant to subsection 227(8), (8.5), (9) or (9.5) of the Federal Act, as those subsections apply for the purpose of this Act,",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "123",
+      "heading": null,
+      "marginal_note": "123 MARCH 26, 2025 (3) For the purpose of this Act, anything sent by first-class mail or its equivalent is deemed to have been received by the person to whom it is sent on the day that it was mailed e",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of this Act, anything sent by first-class mail or its equivalent"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "A document purporting to be a collection agreement entered into under this Act or"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Every certificate by the Minister of Finance as to"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "Where a collection agreement is entered into, any document or certificate that is"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "Where no collection agreement is entered into, a reference in this Section to the"
+        }
+      ],
+      "text_excerpt": "123 MARCH 26, 2025 (3) For the purpose of this Act, anything sent by first-class mail or its equivalent is deemed to have been received by the person to whom it is sent on the day that it was mailed except that a remittance of an amount deducted or with - held as required by this Act or a regulation or by a provision of the Federal Act or of the Federal Regulations, that applies for the purpose of this Act, as it applies for the purpose of this Act, is deemed to have been remitted on the day it is received by the Minister of Finance. (4) A document purporting to be a collection agreement enter",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "125",
+      "heading": null,
+      "marginal_note": "125 MARCH 26, 2025 Payments on Account Application of tax payment 102 (1) A collection agreement may provide that where a payment is received by the Minister of Finance on account of tax payable by a ",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "A collection agreement may provide that where a payment is received by the Minist"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Any payment or part thereof applied by the Minister in accordance with a collecti"
+        }
+      ],
+      "text_excerpt": "125 MARCH 26, 2025 Payments on Account Application of tax payment 102 (1) A collection agreement may provide that where a payment is received by the Minister of Finance on account of tax payable by a taxpayer for a taxation year under this Act, the Federal Act or an income tax statute of another agreeing province, or under any two or more of such Acts or statutes, the payment so received may be applied by the Minister towards the tax payable by the taxpayer under any such Act or statute in such manner as may be specified in the agreement, notwithstanding that the taxpayer directed that the pay",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "127",
+      "heading": null,
+      "marginal_note": "127 MARCH 26, 2025 (6) Where an adjusting payment to a non-agreeing province is to be made under this Section for a taxation year, an individual resident in the Province on the last day of the taxatio",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "Where an adjusting payment to a non-agreeing province is to be made under this Se"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "Where an adjusting payment to a non-agreeing province is to be made under this Se"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(8)",
+          "marginal_note": null,
+          "text_excerpt": "Where a collection agreement is entered into and the Govern - ment of Canada has"
+        }
+      ],
+      "text_excerpt": "127 MARCH 26, 2025 (6) Where an adjusting payment to a non-agreeing province is to be made under this Section for a taxation year, an individual resident in the Province on the last day of the taxation year is not required to remit any amount on account of income tax payable, or that might have been payable, by the individual under this Act for the taxation year to the extent of the amount deducted or withheld on account of the individual’s income tax for that year under the law of that non- agreeing province. (7) Where an adjusting payment to a non-agreeing province is to be made under this S",
+      "part_path": []
+    }
+  ],
+  "heading_tree": []
+}

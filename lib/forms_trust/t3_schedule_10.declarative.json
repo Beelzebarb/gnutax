@@ -1,0 +1,37 @@
+{
+  "form_code": "T3_SCHEDULE_10",
+  "title": "T3 Schedule 10 — Part XII.2 Tax",
+  "form_type": "trust_schedule",
+  "feeds_form": "T3",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "designated_income": {
+      "title": "Designated income (paid/payable to designated beneficiary)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "part_xii_2_tax": {
+      "title": "Part XII.2 tax (40% × designated income)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('designated_income') * 0.40",
+        "comment": "ITA s.210.2. 40% tax on income to non-resident or otherwise designated beneficiaries."
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "form_code": "ON_CORP_CREDITS",
+  "title": "Ontario Corporate Tax Credits",
+  "form_type": "provincial_corp_credit",
+  "feeds_form": "FORM_T2_CORP_ON",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "on_mp_income": {
+      "title": "ON M&P income (Sch 27 ratio × ABI)",
+      "type": "money",
+      "section": "mp_credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2_SCHEDULE_27', 'mp_profits')",
+        "comment": "From federal Sch 27 Reg 5202 calc."
+      }
+    },
+    "on_mp_credit": {
+      "title": "ON M&P credit (5% × M&P income)",
+      "type": "money",
+      "section": "mp_credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('on_mp_income') * 0.05",
+        "comment": "ON M&P 5% rate reduction since 2010."
+      }
+    },
+    "on_itc_qualifying": {
+      "title": "ON Innovation TC qualifying expenditures",
+      "type": "money",
+      "section": "innovation",
+      "source": {
+        "kind": "computed",
+        "formula": "min(filing('on_innovation_tc_expenditures'), 20000000)"
+      }
+    },
+    "on_innovation_credit": {
+      "title": "ON Innovation TC (3.5% refundable)",
+      "type": "money",
+      "section": "innovation",
+      "source": {
+        "kind": "computed",
+        "formula": "line('on_itc_qualifying') * 0.035"
+      }
+    },
+    "on_roitc_capital": {
+      "title": "ON ROITC qualifying capital",
+      "type": "money",
+      "section": "roitc",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_roitc_capital_amount')"
+      }
+    },
+    "on_roitc_credit": {
+      "title": "ON ROITC (10% × qualifying capital, max $45,000)",
+      "type": "money",
+      "section": "roitc",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('on_roitc_capital') * 0.10, 45000)"
+      }
+    },
+    "on_coop_wages": {
+      "title": "ON co-op education wages paid",
+      "type": "money",
+      "section": "coop",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_coop_education_wages')"
+      }
+    },
+    "on_coop_credit": {
+      "title": "ON Co-op Education TC",
+      "type": "money",
+      "section": "coop",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('on_coop_wages') * if_else(line('T2', 360) < 400000, 0.25, 0.15), 3000)"
+      }
+    },
+    "total_refundable": {
+      "title": "Total ON refundable corp credits",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('on_innovation_credit') + line('on_roitc_credit') + line('on_coop_credit')"
+      }
+    },
+    "total_nonrefundable": {
+      "title": "Total ON non-refundable (M&P credit)",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('on_mp_credit')"
+      }
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "form_code": "RC381",
+  "title": "Inter-provincial Calculation for CPP/QPP Contributions and Overpayments",
+  "form_type": "supporting_form",
+  "tax_year": 2023,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 53359.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 53359.0,
+        "upper": 106717.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 106717.0,
+        "upper": 165430.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 165430.0,
+        "upper": 235675.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 235675.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 66600.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 63100.0,
+      "rate_employee_employer": 0.059500000000000004,
+      "max_contribution_employee": 3754.45
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 61500.0,
+        "rate": 0.0163,
+        "max_premium_employee": 1002.45,
+        "max_premium_employer": 1403.43
+      },
+      "quebec": {
+        "max_insurable": 61500.0,
+        "rate": 0.0127,
+        "max_premium_employee": 781.05,
+        "max_premium_employer": 1093.47
+      }
+    },
+    "indexed_amounts_keys": [
+      "indexation_increase_per_year__indexation_increase",
+      "tax_bracket_thresholds__taxable_income_above_which_the_20_5_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_26_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_29_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_33_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__maximum_enhanced_amount_of_the_basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_less_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_children_under_age_18_a_dependant_spouse_or_common_law_partner_an_eligible_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__canada_employment_amount_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_other_infirm_dependants_age_18_or_older_maximum_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_canada_caregiver_amount",
+      "amounts_relating_to_non_refundable_tax_credits__disability_amount",
+      "amounts_relating_to_non_refundable_tax_credits__supplement_for_children_with_disabilities_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__threshold_relating_to_allowable_child_care_and_attendant_care_expenses",
+      "amounts_relating_to_non_refundable_tax_credits__adoption_expenses_maximum_per_adoption",
+      "amounts_relating_to_non_refundable_tax_credits__medical_expense_tax_credit_3_of_net_income_ceiling",
+      "old_age_security_repayment__old_age_security_repayment_threshold",
+      "certain_board_and_lodging_allowances_paid_to_players_on_sports_teams_or_members_of_recreation_programs__income_exclusion_maximum_per_month",
+      "tradesperson_s_tools_deduction__threshold_amount_relating_to_cost_of_eligible_tools",
+      "canada_training_credit_ctc__minimum_working_income_threshold",
+      "canada_training_credit_ctc__maximum_net_income",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__adult_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__child_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__phase_in_threshold_for_the_single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__family_net_income_at_which_credit_begins_to_phase_out",
+      "tax_free_savings_account_tfsa__annual_tfsa_dollar_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_before_june_25_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_after_june_24_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_exemption_amount_for_qualified_farm_or_fishing_property",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_deduction_amount_for_qualified_farm_or_fishing_property_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_before_june_25_2024_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_after_june_24_2024_since_of_the_capital_gain_is_taxable",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_under_age_6",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_aged_6_to_17",
+      "canada_child_benefit_ccb__adjusted_family_net_income_at_which_phase_out_begins",
+      "canada_child_benefit_ccb__second_phase_out_threshold",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_one_eligible_child",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_two_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_three_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_four_or_more_eligible_children",
+      "child_disability_benefit_cdb__maximum_benefit",
+      "child_disability_benefit_cdb__family_net_income_threshold_for_phase_out",
+      "children_s_special_allowance_csa__csa_base_amount",
+      "federal_canada_workers_benefit_cwb__minimum_working_income_threshold",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_families",
+      "federal_canada_workers_benefit_cwb__adjusted_net_income_at_which_the_benefit_begins_to_phase_out_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__adjusted_family_net_income_at_which_the_benefit_begins_to_phase_out_for_families",
+      "federal_canada_workers_benefit_cwb__secondary_earner_exemption",
+      "cwb_disability_supplement__minimum_working_income_threshold",
+      "cwb_disability_supplement__maximum_supplement",
+      "cwb_disability_supplement__adjusted_net_income_at_which_the_supplement_begins_to_phase_out_for_single_individuals_with_no_children",
+      "cwb_disability_supplement__adjusted_family_net_income_at_which_the_supplement_begins_to_phase_out_for_families"
+    ]
+  },
+  "structure": null,
+  "lines": {
+    "30800": {
+      "title": "Combined CPP+QPP base contributions through employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "30800"
+      },
+      "description": {
+        "summary": "For individuals 60 to 70 years of age , go to Canada Pension Plan (CPP) contributions for CPP working beneficiaries . Your CPP or Quebec Pension Plan (QPP) contributions are shown in boxes 16 , 16A , 17 , and 17A of your T4 Slip . Canada Pension Plan (CPP) and Quebec Pension Plan (QPP) rates for base contributions are different. Your CPP or QPP contributions consist of: a base amount a first additional amount, depending on your year's maximum pensionable earnings (YMPE) a second additional amount if your pensionable earnings are more than the YMPE but not more than the year's additional maximu...",
+        "full_description_path": "docs/extracted/lines/30800.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118.7",
+        "additional": [],
+        "concept": "CPP/QPP base contributions through employment (credit)",
+        "ita_heading": "Credit for EI and QPIP premiums and CPP contributions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Credit for EI and QPIP premiums and CPP contributions 118.7 For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted the amount determined by the formula A × B where A is the appropriate percentage for the year; and B is the total of (a) the total of all amounts each of which is an amount payable by the individual as an employee’s pre"
+      }
+    },
+    "31000": {
+      "title": "Combined CPP+QPP contributions on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "31000"
+      },
+      "description": {
+        "summary": "For individuals 60 to 70 years of age For more information, see Canada Pension Plan (CPP) contributions for CPP working beneficiaries . You can claim your total CPP and Quebec Pension Plan (QPP) contributions calculated on your self-employment income and other earnings using whichever applies to you: Schedule 8 , Canada Pension Plan Contributions and Overpayment Schedule 8 , Quebec Pension Plan Contributions Form RC381 , Inter-Provincial Calculation for CPP and QPP Contributions and Overpayments For more information, see line 22200 . Completing your tax return Enter, in dollars and cents, the ...",
+        "full_description_path": "docs/extracted/lines/31000.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118.7",
+        "additional": [],
+        "concept": "CPP/QPP base contributions on self-employment (credit, 50%)",
+        "ita_heading": "Credit for EI and QPIP premiums and CPP contributions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Credit for EI and QPIP premiums and CPP contributions 118.7 For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted the amount determined by the formula A × B where A is the appropriate percentage for the year; and B is the total of (a) the total of all amounts each of which is an amount payable by the individual as an employee’s pre"
+      }
+    },
+    "22215": {
+      "title": "Deduction for enhanced contributions on employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "22215"
+      },
+      "description": {
+        "summary": "Canada Pension Plan (CPP) and Quebec Pension Plan (QPP) rates for base contributions are different. Your CPP or QPP contributions consist of: a base amount a first additional amount, depending on your year's maximum pensionable earnings (YMPE) a second additional amount if your pensionable earnings are more than the YMPE but not more than the year's additional maximum pensionable earnings (YAMPE) For 2025, the YMPE is $71,300 and the YAMPE is $81,200. You can claim a deduction for the enhanced contributions on CPP and QPP pensionable earnings that you made through your employment income. Calcu...",
+        "full_description_path": "docs/extracted/lines/22215.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.60(e.1)",
+        "additional": [],
+        "concept": "Deduction for enhanced CPP/QPP contributions on employment income",
+        "ita_heading": "Other deductions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Deductions in Computing Income"
+        ],
+        "ita_text_excerpt": "Other deductions 60 There may be deducted in computing a taxpayer’s income for a taxation year such of the following amounts as are applicable Capital element of annuity payments (a) the capital element of each annuity payment included by virtue of paragraph 56(1)(d) in computing the taxpayer’s income for the year, that is to say, (i) if the annuity was paid under a contract, an amount equal to th"
+      }
+    },
+    "44800": {
+      "title": "CPP/QPP overpayment (refundable)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "44800"
+      },
+      "description": {
+        "summary": "Residents of a province or territory other than Quebec on December 31, 2025 Complete Schedule 8, Canada Pension Plan Contributions and Overpayment , or Form RC381, Inter-Provincial Calculation for CPP and QPP Contributions and Overpayments , whichever applies, to calculate the amount, if any, of your overpayment to enter on line 44800 of your return. The CRA will refund the excess contributions to you or use them to reduce your balance owing. Residents of Quebec on December 31, 2025 Line 44800 does not apply to you. If after completing Schedule 8, Quebec Pension Plan Contributions or Form RC38...",
+        "full_description_path": "docs/extracted/lines/44800.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118.7",
+        "additional": [
+          "CPP Act"
+        ],
+        "concept": "CPP / QPP overpayment",
+        "ita_heading": "Credit for EI and QPIP premiums and CPP contributions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Credit for EI and QPIP premiums and CPP contributions 118.7 For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted the amount determined by the formula A × B where A is the appropriate percentage for the year; and B is the total of (a) the total of all amounts each of which is an amount payable by the individual as an employee’s pre"
+      }
+    },
+    "42100": {
+      "title": "CPP contributions payable on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_31000",
+        "feeds_t1_line": "42100",
+        "formula_resolved": "line_31000"
+      },
+      "description": {
+        "summary": "For individuals 60 to 70 years of age only For more information, go to Canada Pension Plan (CPP) contributions for CPP working beneficiaries . Residents of a province or territory other than Quebec on December 31, 2025 Complete Schedule 8, Canada Pension Plan Contributions and Overpayment , or Form RC381, Inter-Provincial calculation for CPP and QPP contributions and overpayments , whichever applies, to calculate the amount to enter on line 42100 of your return. Residents of Quebec on December 31, 2025 Line 42100 does not apply to you. Claim the Quebec Pension Plan contributions that you have ...",
+        "full_description_path": "docs/extracted/lines/42100.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.60(e)",
+        "additional": [
+          "CPP Act s.10"
+        ],
+        "concept": "CPP contributions payable on self-employment",
+        "ita_heading": "Other deductions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Deductions in Computing Income"
+        ],
+        "ita_text_excerpt": "Other deductions 60 There may be deducted in computing a taxpayer’s income for a taxation year such of the following amounts as are applicable Capital element of annuity payments (a) the capital element of each annuity payment included by virtue of paragraph 56(1)(d) in computing the taxpayer’s income for the year, that is to say, (i) if the annuity was paid under a contract, an amount equal to th"
+      }
+    }
+  }
+}

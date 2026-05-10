@@ -1,0 +1,184 @@
+{
+  "form_code": "T2_SCHEDULE_125",
+  "title": "Schedule 125 — Income Statement Information (GIFI)",
+  "form_type": "corp_schedule",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "sales_revenue": {
+      "title": "Sales / trading revenue (GIFI 8000-8089)",
+      "type": "money",
+      "section": "revenue",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "other_operating_revenue": {
+      "title": "Other operating revenue",
+      "type": "money",
+      "section": "revenue",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "non_operating_revenue": {
+      "title": "Non-operating revenue (interest, dividends)",
+      "type": "money",
+      "section": "revenue",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_revenue": {
+      "title": "Total revenue (GIFI 8299)",
+      "type": "money",
+      "section": "revenue_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('sales_revenue') + line('other_operating_revenue') + line('non_operating_revenue')"
+      }
+    },
+    "cogs_materials": {
+      "title": "Cost of goods sold — materials",
+      "type": "money",
+      "section": "cogs",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "cogs_labour": {
+      "title": "Cost of goods sold — labour",
+      "type": "money",
+      "section": "cogs",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "cogs_other": {
+      "title": "Cost of goods sold — other",
+      "type": "money",
+      "section": "cogs",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_cogs": {
+      "title": "Total cost of goods sold",
+      "type": "money",
+      "section": "cogs_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('cogs_materials') + line('cogs_labour') + line('cogs_other')"
+      }
+    },
+    "gross_profit": {
+      "title": "Gross profit (revenue - COGS)",
+      "type": "money",
+      "section": "gross_profit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('total_revenue') - line('total_cogs')"
+      }
+    },
+    "salaries_wages": {
+      "title": "Salaries and wages (admin)",
+      "type": "money",
+      "section": "opex",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "rent_occupancy": {
+      "title": "Rent / occupancy",
+      "type": "money",
+      "section": "opex",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "amortization_depreciation": {
+      "title": "Amortization / depreciation (per books)",
+      "type": "money",
+      "section": "opex",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Book amortization; replaced with CCA on Sch 8 via Sch 1 addback."
+      }
+    },
+    "interest_expense": {
+      "title": "Interest expense",
+      "type": "money",
+      "section": "opex",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "professional_fees": {
+      "title": "Professional fees",
+      "type": "money",
+      "section": "opex",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "meals_entertainment_total": {
+      "title": "Meals + entertainment (50% non-deductible)",
+      "type": "money",
+      "section": "opex",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "charitable_donations_per_books": {
+      "title": "Charitable donations (added back via Sch 1)",
+      "type": "money",
+      "section": "opex",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "income_tax_provision": {
+      "title": "Income tax expense (per books)",
+      "type": "money",
+      "section": "opex",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "other_opex": {
+      "title": "Other operating expenses",
+      "type": "money",
+      "section": "opex",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_expenses": {
+      "title": "Total expenses",
+      "type": "money",
+      "section": "expenses_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('total_cogs') + line('salaries_wages') + line('rent_occupancy') + line('amortization_depreciation') + line('interest_expense') + line('professional_fees') + line('meals_entertainment_total') + line('charitable_donations_per_books') + line('income_tax_provision') + line('other_opex')"
+      }
+    },
+    "net_income_per_fs": {
+      "title": "Net income (loss) per F/S (GIFI 9999)",
+      "type": "money",
+      "section": "net_income",
+      "source": {
+        "kind": "computed",
+        "formula": "line('total_revenue') - line('total_expenses')"
+      }
+    }
+  }
+}

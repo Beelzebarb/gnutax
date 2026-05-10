@@ -1,0 +1,77 @@
+{
+  "form_code": "T2_SCHEDULE_35",
+  "title": "Schedule 35 — Taxable Capital Detail (Financial Institutions)",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "long_term_debt": {
+      "title": "Long-term debt",
+      "type": "money",
+      "section": "capital_components",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_stock": {
+      "title": "Capital stock (paid-up + premium)",
+      "type": "money",
+      "section": "capital_components",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "retained_earnings": {
+      "title": "Retained earnings",
+      "type": "money",
+      "section": "capital_components",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "contributed_surplus": {
+      "title": "Contributed surplus",
+      "type": "money",
+      "section": "capital_components",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "reserves_for_capital": {
+      "title": "Other reserves for capital purposes",
+      "type": "money",
+      "section": "capital_components",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "investment_allowance": {
+      "title": "Investment allowance (deductions per s.181.3(3))",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "taxable_capital_employed_canada": {
+      "title": "Taxable capital employed in Canada (FI)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('long_term_debt') + line('capital_stock') + line('retained_earnings') + line('contributed_surplus') + line('reserves_for_capital') - line('investment_allowance')",
+        "comment": "Per s.181.3. Feeds Sch 38 Part VI tax calc."
+      }
+    }
+  }
+}

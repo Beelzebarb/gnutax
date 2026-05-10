@@ -1,0 +1,32 @@
+{
+  "name": "T3 Qualified Disability Trust (QDT) — graduated rates for DTC beneficiary",
+  "description": "Testamentary trust whose sole beneficiary is a DTC-eligible electing beneficiary. Per ITA s.122(3) the QDT election preserves graduated brackets indefinitely (unlike GRE 36-month limit). $80,000 retained income → straddles bracket 1 & 2.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T3": {
+      "trust_type": 4,
+      "06": 80000,
+      "23": 0
+    }
+  },
+  "expected": {
+    "T3": {
+      "trust_type": 4,
+      "06": 80000,
+      "11": 80000,
+      "24": 80000,
+      "47": 12958
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "QDT = Qualified Disability Trust. Beneficiary must hold a valid DTC certificate (T2201).",
+    "Graduated rates persist as long as QDT election is filed each year + beneficiary qualifies.",
+    "Tax: bracket 1 (57,375 × 14.5% = $8,319.375) + bracket 2 portion (80,000 - 57,375 = 22,625 × 20.5% = $4,638.125) = $12,957.50.",
+    "Recovery tax (Form T3QDT-WS) applies if non-DTC distribution made — out of scope for now.",
+    "Trust beneficiary association limit: each DTC individual can be electing beneficiary of only one QDT."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "form_code": "T2_SCHEDULE_91",
+  "title": "Schedule 91 — Designated Investments",
+  "form_type": "corp_schedule",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "designated_property_amount": {
+      "title": "Designated property at year-end",
+      "type": "money",
+      "section": "info",
+      "source": {
+        "kind": "manual_entry"
+      }
+    }
+  }
+}

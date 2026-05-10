@@ -1,0 +1,34 @@
+{
+  "name": "T2 associated corporations sharing the SBD limit",
+  "description": "ON CCPC. Two associated corporations file an agreement to allocate the $500K SBD limit. This corp gets $300K, the related corp gets $200K. ITA s.125(3).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T2": {
+      "300": 350000,
+      "360": 350000,
+      "400": 350000,
+      "405": 300000,
+      "410": 500000,
+      "415": 300000
+    }
+  },
+  "expected": {
+    "T2": {
+      "300": 350000,
+      "360": 350000,
+      "400": 350000,
+      "405": 300000,
+      "410": 500000,
+      "415": 300000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "ITA s.125(3): associated corporations share the small business limit. They must file Schedule 23 (Agreement Among Associated CCPCs).",
+    "This corp's allocated portion = $300K. Active business income = $350K, so only $300K SBD-eligible.",
+    "Per Schedule 23 filing the limit is divided across all associated corps."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slip_code": "T5008",
+  "title": "Statement of Securities Transactions",
+  "tax_year": 2022,
+  "source": "pdf-extract",
+  "source_guides": [],
+  "boxes": {
+    "20": {
+      "title": "The amount in box 20 may or may not reflect your adjusted cost titre de créance au porteur.",
+      "description": "base (ACB) for the purpose of determining the gain or loss from the disposition T5008 Program of the security. You are required to make the adjustments, as needed, to the Case 20 – Il se pourrait que le montant de la case 20 indique votre prix de Jonquière Tax Centre amount indicated in box 20, at the time of determining and reporting your gain base rajusté (PBR) aux fins du calcul du gain ou de la perte d'une disposition Post Office Box 1300, LCD Jonquière or loss from the disposition. d'un titre. Au moment d'établir ou de déclarer votre gain ou votre perte Jonquière QC G7S 0L5 provenant d'une disposition, vous êtes tenu d'effectuer des rajustements,",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t5008-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5008.json"
+    },
+    "21": {
+      "title": "If the amount being reported is negative and there are no other slips, lorsque requis, au montant indiqué dans la case 20.",
+      "description": "enter 1 on line 13199 and the negative amount on line 13200. Case 21 – Si le montant déclaré est négatif et qu'il n'y a pas d'autres feuillets, You may have to pay taxes by instalments. For more information, go inscrivez 1 à la ligne 13199 et le montant négatif à la ligne 13200. to canada.ca/taxes-instalments or call at 1-800-959-8281. Comment remplir ce formulaire Il se peut que vous ayez à payer votre impôt par acomptes provisionnels. Pour en savoir plus, allez à canada.ca/impots-acomptes-provisionnels ou Vous pouvez utiliser ce formulaire si vous produisez votre déclaration par voie électronique ou composez le 1-800-959-7383. sur papier. Avant de remplir les feuillets T5008, consultez la publication T4091, Guide T5008 – Déclaration des opérations sur titres. Vous pouvez en obtenir un exemplaire en allant à canada.ca/arc-formulaires ou en composant le 1-800-959-7775. Pour en savoir plus sur la façon de produire par voie électronique, allez à canada.ca/declarations-renseignements. Si vous produisez vos feuillets T5008 sur papier : • Utilisez une page pour trois bénéficiaires distincts pour la copie que vous nous envoyez. Ne séparez pas les feuillets avant de nous les envoyer avec le T5008 Sommaire. • Utilisez une page distincte pour les deux copies que vous remettez à chaque bénéficiaire et la copie que vous gardez dans vos dossiers. Envoyez une copie avec le formulaire T5008 Sommaire à : Programme T5008 Centre fiscal de Jonquière Case postale 1300, PDF Jonquière Jonquière Q",
+      "destination_t1_lines": [
+        "13199",
+        "13200"
+      ],
+      "from_form_pdf": "t5008-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5008.json"
+    }
+  },
+  "codes": {},
+  "summary_lines": []
+}

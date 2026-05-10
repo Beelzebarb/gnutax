@@ -1,0 +1,31 @@
+{
+  "name": "T2 Schedule 54 LRIP — non-CCPC must pay non-eligible first",
+  "description": "Public corp (non-CCPC) with LRIP opening $25,000 + $10,000 additions from foreign affiliate dividend. Pays $20,000 non-eligible dividend. LRIP closing = $15,000 carried forward.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T2_SCHEDULE_54": {
+      "lrip_open": 25000,
+      "lrip_additions": 10000,
+      "non_eligible_dividends_paid": 20000
+    }
+  },
+  "expected": {
+    "T2_SCHEDULE_54": {
+      "lrip_open": 25000,
+      "lrip_additions": 10000,
+      "non_eligible_dividends_paid": 20000,
+      "lrip_close": 15000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "LRIP = Low Rate Income Pool. Opposite of GRIP — applies to non-CCPCs (public, foreign-controlled).",
+    "Default rule for non-CCPC: dividends ARE eligible UNLESS they have positive LRIP. Then must designate non-eligible until LRIP cleared.",
+    "ITA s.89(14.1): excess eligible-dividend designation while LRIP positive → 20% Part III.1 penalty on the excess.",
+    "Closing LRIP = 25K + 10K - 20K = $15K. Next year corp must still pay $15K non-eligible before any eligible.",
+    "LRIP additions: certain foreign-affiliate dividends, prior-year non-CCPC general-rate carryover, etc."
+  ]
+}

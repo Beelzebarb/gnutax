@@ -1,0 +1,41 @@
+{
+  "name": "Self-employed farming income (T2042)",
+  "description": "SK, age 50, single, farms wheat. Net farming income $45,000 reported on T2042 → T1 line 14100.",
+  "year": 2025,
+  "province": "SK",
+  "filing": {
+    "marital_status": "single",
+    "age": 50
+  },
+  "slips": [
+    {
+      "type": "AGR-1",
+      "boxes": {
+        "14": 12000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {},
+    "T2042": {
+      "gross_revenue": 50000,
+      "expenses": 5000
+    }
+  },
+  "expected": {
+    "T1": {
+      "14100": 45000,
+      "15000": 45000,
+      "23600": 45000,
+      "26000": 45000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "T2042 = Statement of Farming Activities (sole proprietor or partnership).",
+    "Net farming income → T1 line 14100 (gross), 14199 (net).",
+    "AGR-1 slip = farm support payments (taxable income, partial offset for farmers).",
+    "Restricted farm losses (s.31) limit deductibility if farming isn't chief income source.",
+    "Tests SK farming with auto-flow to line 14100."
+  ]
+}

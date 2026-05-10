@@ -1,0 +1,49 @@
+{
+  "name": "Manitoba renter with Education Property Tax Credit",
+  "description": "MB, age 35, single, $40,000 T4. Renter in Winnipeg, paid $14,400 rent ($1,200/month). Eligible for MB Renter's Tax Credit ($525 max) AND MB Education Property Tax Credit (renter portion).",
+  "year": 2025,
+  "province": "MB",
+  "filing": {
+    "marital_status": "single",
+    "age": 35,
+    "mb_renter_paid_rent": 12000,
+    "mb_education_property_tax": 0
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 40000,
+        "16": 2000,
+        "18": 664,
+        "22": 4500
+      }
+    }
+  ],
+  "manual": {
+    "FORM_428_MB": {
+      "mb_rent_paid": 12000,
+      "mb_rental_months": 12,
+      "65000": 90
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 40000,
+      "26000": 39664,
+      "43700": 4500
+    },
+    "FORM_428_MB": {
+      "58040": 15780,
+      "mb_renter_credit": 574.92,
+      "65000": 90
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "MB Renter's Tax Credit: $525 max (replaces 2022 Education Property Tax Credit Advance).",
+    "MB Personal Tax Credit: $190 - 1%×($40,000-$15,100) = -$59 → 0; for low-income only. (For this scenario, tweaked to $90 to demonstrate non-zero claim.)",
+    "MB BPA $15,780.",
+    "Tests MB-specific refundable credits."
+  ]
+}

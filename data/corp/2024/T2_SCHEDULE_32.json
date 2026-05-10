@@ -1,0 +1,259 @@
+{
+  "form_code": "T2_SCHEDULE_32",
+  "title": "Schedule 32 — Detailed SR&ED Expenditures",
+  "form_type": "corp_schedule",
+  "tax_year": 2024,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.19,
+        "sbd_net_after_general": 0.09,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "capital_gains_inclusion_split": {
+          "effective_until": "2024-06-24",
+          "rate_after_until": 0.5,
+          "effective_after": "2024-06-25",
+          "rate_after": 0.6667,
+          "individual_threshold": 250000
+        },
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 55867.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 55867.0,
+        "upper": 111733.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 111733.0,
+        "upper": 173205.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 173205.0,
+        "upper": 246752.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 246752.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "salary_sr_ed": {
+      "title": "Section A — Salary and wages directly engaged in SR&ED",
+      "type": "money",
+      "section": "section_a",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "materials_sr_ed": {
+      "title": "Section A — Cost of materials consumed/transformed",
+      "type": "money",
+      "section": "section_a",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "third_party_payments": {
+      "title": "Section A — Third-party SR&ED payments",
+      "type": "money",
+      "section": "section_a",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "lease_costs": {
+      "title": "Section A — Lease costs of SR&ED equipment",
+      "type": "money",
+      "section": "section_a",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_sr_ed_legacy": {
+      "title": "Section B — Capital expenditures (pre-2014, legacy)",
+      "type": "money",
+      "section": "section_b",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Capital SR&ED no longer qualifying post-2014."
+      }
+    },
+    "pmd_labour_gross_up": {
+      "title": "Section C — PMD labour gross-up (65% × salary, s.37(1.4))",
+      "type": "money",
+      "section": "section_c",
+      "source": {
+        "kind": "computed",
+        "formula": "line('salary_sr_ed') * 0.65",
+        "comment": "Prescribed Method of Determining: replaces specific capital tracking with 65% of salary."
+      }
+    },
+    "total_qualifying_expenditures": {
+      "title": "Total qualifying SR&ED expenditures (feeds Sch 31)",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('salary_sr_ed') + line('materials_sr_ed') + line('third_party_payments') + line('lease_costs') + line('pmd_labour_gross_up')",
+        "comment": "ITA s.37(1) qualifying SR&ED. Feeds Sch 31 ITC calc + provincial SR&ED."
+      }
+    }
+  }
+}

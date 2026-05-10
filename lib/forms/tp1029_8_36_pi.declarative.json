@@ -1,0 +1,62 @@
+{
+  "form_code": "TP1029_8_36_PI",
+  "title": "TP-1029.8.36.PI — Quebec Pension Income Split with Spouse",
+  "form_type": "election",
+  "feeds_form": "TP1",
+  "feeds_lines": [
+    "111",
+    "123"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "QC equivalent of federal T1032. Allows transfer of up to 50% of eligible pension income to spouse, reducing primary filer's tax.",
+  "lines": {
+    "eligible_pension_income": {
+      "title": "Eligible pension income (line 110 of TP-1)",
+      "type": "money",
+      "section": "election",
+      "eligibility": {
+        "age_at_least": 65,
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "line('TP1', 110)",
+        "comment": "Includes RPP, RRIF, LIF, annuity income for age 65+."
+      }
+    },
+    "elected_split_pct": {
+      "title": "Elected percentage (0-50%)",
+      "type": "pct",
+      "section": "election",
+      "source": {
+        "kind": "computed",
+        "formula": "min(0.5, max(0, filing('qc_pension_split_pct')))",
+        "comment": "Filer chooses 0-50%. Same election must apply on federal T1032."
+      }
+    },
+    "amount_split": {
+      "title": "Amount transferred to spouse (line 123 deduction; line 111 spouse income)",
+      "type": "money",
+      "section": "election",
+      "source": {
+        "kind": "computed",
+        "formula": "line('eligible_pension_income') * line('elected_split_pct')",
+        "feeds_t1_line": "123",
+        "comment": "Reduces primary filer's TP-1 line 110; reported as line 111 on spouse's TP-1."
+      }
+    }
+  }
+}

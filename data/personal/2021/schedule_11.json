@@ -1,0 +1,156 @@
+{
+  "form_code": "SCHEDULE_11",
+  "title": "Federal Tuition, Education, and Textbook Amounts and Canada Training Credit",
+  "form_type": "schedule",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 61600.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 58100.0,
+      "rate_employee_employer": 0.0545,
+      "max_contribution_employee": 3166.45
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 56300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 889.54,
+        "max_premium_employer": 1245.36
+      },
+      "quebec": {
+        "max_insurable": 56300.0,
+        "rate": 0.0118,
+        "max_premium_employee": 664.34,
+        "max_premium_employer": 930.08
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "32000": {
+      "title": "Eligible tuition fees paid for the year",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T2202",
+        "box": "Eligible tuition fees",
+        "box_info": {
+          "slip_code": "T2202",
+          "box": "Eligible tuition fees",
+          "title": "Eligible tuition fees (alias for box A)",
+          "description_excerpt": ""
+        }
+      }
+    },
+    "32001": {
+      "title": "Tuition transferred to designated person",
+      "type": "money"
+    },
+    "32100": {
+      "title": "Education and textbook amounts (pre-2017 carry-forward)",
+      "type": "money"
+    },
+    "32200": {
+      "title": "Total tuition + carry-forward available",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(32000) + line('T1_CARRYOVER', 'open_tuition_cf_federal')",
+        "comment": "Total tuition available = current year (line 32000) + opening federal tuition CF from prior years.",
+        "formula_resolved": "line(32000) + line('T1_CARRYOVER', 'open_tuition_cf_federal')"
+      }
+    },
+    "carry_forward_prior": {
+      "title": "Unused tuition carry-forward from prior years",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "32300": {
+      "title": "Tuition, education, textbook amounts claimed",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "feeds_t1_line": "32300",
+        "comment": "Tuition claimed — limited by taxable income; user enters amount"
+      },
+      "description": {
+        "summary": "The federal education and textbook tax credits were eliminated in 2017 . To see if you are eligible to claim a provincial or territorial amount, go to Get a T1 income tax package . To claim your tuition fees, you must have received one of the following forms from your educational institution: Form T2202 , Tuition and Enrolment Certificate Form TL11A , Tuition and Enrolment Certificate – University Outside Canada Form TL11C , Tuition and Enrolment Certificate – Commuter to the United States Form TL11D , Tuition Fees Certificate – Educational Institutions Outside Canada for a Deemed Resident of ...",
+        "full_description_path": "docs/extracted/lines/32300.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118.5",
+        "additional": [
+          "ITA s.118.6"
+        ],
+        "concept": "Tuition, education, and textbook amounts",
+        "ita_heading": "Tuition credit",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Tuition credit 118.5 (1) Subject to subsection (1.2), for the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted, (a) subject to subsection (1.1), where the individual was during the year a student enrolled at an educational institution in Canada that is (i) a university, college or other educational institution providing courses at a p"
+      }
+    },
+    "45350": {
+      "title": "Canada training credit (refundable)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "feeds_t1_line": "45350",
+        "comment": "Min of (50% of tuition, accumulated CTC balance). Manual until balance tracking added."
+      },
+      "description": {
+        "summary": "Personal income tax Canada training credit – Personal income tax Federal: Line 45350 Tax year: 2025 | Prior tax years: 2024 and earlier The Canada training credit (CTC) is a refundable tax credit available to help Canadians with the cost of eligible training fees . You can claim the CTC for tuition and other fees paid for courses that you took in the year. On this page Who can claim the Canada training credit How much you can claim How to claim Who can claim the Canada training credit Generally, you can claim the Canada training credit (CTC) if you meet all of the following conditions: You fil...",
+        "full_description_path": "docs/extracted/lines/45350.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.122.91",
+        "additional": [],
+        "concept": "Canada Training Credit (refundable)",
+        "ita_heading": "Claimed amount",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Canada Training Credit"
+        ],
+        "ita_text_excerpt": "Claimed amount 122.91 (1) An individual who is resident in Canada throughout a taxation year, files a return of income for the taxation year and makes a claim under this subsection is deemed to have paid, at the end of the taxation year, on account of tax payable under this Part for the taxation year, an amount claimed by the individual that does not exceed the lesser of (a) the training amount li"
+      }
+    }
+  }
+}

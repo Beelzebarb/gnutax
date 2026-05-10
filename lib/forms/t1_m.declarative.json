@@ -1,0 +1,66 @@
+{
+  "form_code": "T1-M",
+  "title": "Moving Expenses Deduction (T1-M)",
+  "form_type": "supplementary_t1",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "21900"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "ITA s.62. Move must be at least 40km closer to new work/school. Eligible: transportation, storage, temporary lodging, lease cancellation, real estate commissions, legal fees, mortgage interest on old home (limit). Capped at income earned at new location.",
+  "lines": {
+    "transportation_storage": {
+      "title": "Transportation + storage of household effects",
+      "type": "money",
+      "section": "t1m",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "temp_lodging": {
+      "title": "Temporary living expenses (max 15 days)",
+      "type": "money",
+      "section": "t1m",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "old_home_costs": {
+      "title": "Cost of selling old home",
+      "type": "money",
+      "section": "t1m",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "new_home_costs": {
+      "title": "Cost of buying new home (legal fees, transfer tax)",
+      "type": "money",
+      "section": "t1m",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "21900": {
+      "title": "Moving expenses deduction (T1 line 21900)",
+      "type": "money",
+      "section": "t1m_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('transportation_storage') + line('temp_lodging') + line('old_home_costs') + line('new_home_costs')",
+        "feeds_t1_line": "21900",
+        "comment": "Capped externally at income earned at new location (filer self-checks)."
+      }
+    }
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "form_code": "CO17",
+  "title": "Quebec Corporate Tax Return (CO-17)",
+  "form_type": "corporate_return_qc",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.19,
+        "sbd_net_after_general": 0.09,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "qc_business_number": {
+      "title": "QC business number (NEQ)",
+      "type": "string",
+      "section": "identification",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "fed_taxable_income": {
+      "title": "Federal taxable income (T2.360)",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2', 360)",
+        "comment": "Starts from federal taxable income; QC may have its own adjustments."
+      }
+    },
+    "qc_adjustments": {
+      "title": "QC-specific adjustments (additions/deductions)",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "QC provincial-only addbacks/deductions."
+      }
+    },
+    "qc_taxable_income": {
+      "title": "QC taxable income",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('fed_taxable_income') + line('qc_adjustments'))"
+      }
+    },
+    "qc_abi": {
+      "title": "QC active business income",
+      "type": "money",
+      "section": "tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('T2', 400), 500000)",
+        "comment": "Capped at SBD limit for the SBD calc."
+      }
+    },
+    "qc_general_rate_income": {
+      "title": "QC general-rate income",
+      "type": "money",
+      "section": "tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('qc_taxable_income') - line('qc_abi'))"
+      }
+    },
+    "qc_general_tax": {
+      "title": "QC general corporate tax (11.5%)",
+      "type": "money",
+      "section": "tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('qc_general_rate_income') * rates.t2_corporate.provinces.QC.general"
+      }
+    },
+    "qc_sbd_tax": {
+      "title": "QC small-business tax (3.2%)",
+      "type": "money",
+      "section": "tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('qc_abi') * rates.t2_corporate.provinces.QC.sbd"
+      }
+    },
+    "qc_basic_tax": {
+      "title": "QC basic corporate tax",
+      "type": "money",
+      "section": "tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('qc_general_tax') + line('qc_sbd_tax')"
+      }
+    },
+    "qc_credit_research_dev": {
+      "title": "QC R&D refundable credit (CO-1029.8.36.SM)",
+      "type": "money",
+      "section": "credits",
+      "source": {
+        "kind": "computed",
+        "formula": "line('CO_1029_8_36_SM', 'sr_ed_credit')",
+        "comment": "Computed on CO-1029.8.36.SM schedule."
+      }
+    },
+    "qc_credit_film": {
+      "title": "QC film and television production credit",
+      "type": "money",
+      "section": "credits",
+      "source": {
+        "kind": "computed",
+        "formula": "line('QC_FILM_CREDITS', 'total_qc_film_credits')",
+        "comment": "QC Cdn Film TC + Production Services TC."
+      }
+    },
+    "qc_credit_foreign_researcher": {
+      "title": "QC foreign researcher tax holiday (CO-737.SI)",
+      "type": "money",
+      "section": "credits",
+      "source": {
+        "kind": "computed",
+        "formula": "line('CO_737_SI', 'deduction')"
+      }
+    },
+    "qc_total_credits": {
+      "title": "Total QC corporate credits",
+      "type": "money",
+      "section": "credits",
+      "source": {
+        "kind": "computed",
+        "formula": "line('qc_credit_research_dev') + line('qc_credit_film') + line('qc_credit_foreign_researcher') + line('qc_credit_wage_rd')"
+      }
+    },
+    "qc_total_tax_payable": {
+      "title": "QC corporate tax payable",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('qc_basic_tax') - line('qc_total_credits'))"
+      }
+    },
+    "qc_instalments_paid": {
+      "title": "QC instalments paid",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "qc_balance_owing": {
+      "title": "QC balance owing",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('qc_total_tax_payable') - line('qc_instalments_paid'))"
+      }
+    },
+    "qc_refund": {
+      "title": "QC refund",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('qc_instalments_paid') - line('qc_total_tax_payable'))"
+      }
+    },
+    "qc_credit_wage_rd": {
+      "title": "QC R&D wage credit (CO-1029.7)",
+      "type": "money",
+      "section": "credits",
+      "source": {
+        "kind": "computed",
+        "formula": "line('CO_1029_7', 'rd_wage_credit')"
+      }
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "form_code": "T2125",
+  "title": "Statement of Business or Professional Activities",
+  "form_type": "supporting_statement",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 57400.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 53900.0,
+      "rate_employee_employer": 0.051,
+      "max_contribution_employee": 2748.9
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 53100.0,
+        "rate": 0.016200000000000003,
+        "max_premium_employee": 860.22,
+        "max_premium_employer": 1204.31
+      },
+      "quebec": {
+        "max_insurable": 53100.0,
+        "rate": 0.0125,
+        "max_premium_employee": 663.75,
+        "max_premium_employer": 929.25
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": {
+    "parts": [
+      {
+        "id": 1,
+        "title": "Identification (business info, NAICS code, fiscal period)"
+      },
+      {
+        "id": 2,
+        "title": "Internet business activities"
+      },
+      {
+        "id": 3,
+        "title": "Income (Part 3A: business / Part 3B: professional / Part 3C: commissions)"
+      },
+      {
+        "id": 4,
+        "title": "Cost of goods sold and gross profit (business only)"
+      },
+      {
+        "id": 5,
+        "title": "Net income (loss) before adjustments — expenses"
+      },
+      {
+        "id": 6,
+        "title": "Your net income (loss) — partnership share, GST/HST etc."
+      },
+      {
+        "id": 7,
+        "title": "Capital cost allowance"
+      },
+      {
+        "id": 8,
+        "title": "Business-use-of-home expenses"
+      },
+      {
+        "id": 9,
+        "title": "Vehicle expenses"
+      }
+    ]
+  },
+  "lines": {
+    "8000": {
+      "title": "Sales, commissions, or fees",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "8290": {
+      "title": "Reserves deducted last year",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "8230": {
+      "title": "Other income",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "8299": {
+      "title": "Gross business income / fees",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_8000 + line_8290 + line_8230",
+        "formula_resolved": "line_8000 + line_8290 + line_8230"
+      }
+    },
+    "8518": {
+      "title": "Cost of goods sold (closing inventory + purchases - opening inventory)",
+      "type": "money"
+    },
+    "8519": {
+      "title": "Gross profit",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_8299 - line_8518",
+        "formula_resolved": "line_8299 - line_8518"
+      }
+    },
+    "9368": {
+      "title": "Total expenses",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "sum_expense_lines(8521..9270)",
+        "formula_resolved": "sum_expense_lines(8521..9270)"
+      }
+    },
+    "9369": {
+      "title": "Net income (loss) before adjustments",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_8519 - line_9368",
+        "formula_resolved": "line_8519 - line_9368"
+      }
+    },
+    "9931": {
+      "title": "Your share of net income (loss) (partnership)",
+      "type": "money"
+    },
+    "9943": {
+      "title": "Other amounts deductible from your share",
+      "type": "money"
+    },
+    "9945": {
+      "title": "Business-use-of-home expenses",
+      "type": "money"
+    },
+    "9946": {
+      "title": "Your net income (loss) — bottom of T2125",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_9931 - line_9943 - line_9945",
+        "feeds_t1_line": "13500",
+        "formula_resolved": "line_9931 - line_9943 - line_9945"
+      }
+    }
+  }
+}

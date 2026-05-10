@@ -1,0 +1,47 @@
+{
+  "slip_code": "T4A(OAS)",
+  "title": "Statement of Old Age Security",
+  "tax_year": 2023,
+  "source": "stub",
+  "source_guides": [],
+  "boxes": {
+    "18": {
+      "title": "Taxable pension paid",
+      "description": "Total OAS pension paid in the year",
+      "destination_t1_lines": [
+        "11300"
+      ]
+    },
+    "19": {
+      "title": "Gross OAS pension",
+      "description": "Gross OAS pension before recovery tax",
+      "destination_t1_lines": []
+    },
+    "20": {
+      "title": "OAS overpayment recovered",
+      "destination_t1_lines": []
+    },
+    "21": {
+      "title": "Net federal supplements paid (GIS, allowance)",
+      "destination_t1_lines": [
+        "14600"
+      ]
+    },
+    "22": {
+      "title": "Income tax deducted",
+      "destination_t1_lines": [
+        "43700"
+      ]
+    },
+    "23": {
+      "title": "Quebec tax deducted",
+      "destination_t1_lines": []
+    },
+    "27": {
+      "title": "Place of payment / country code",
+      "destination_t1_lines": []
+    }
+  },
+  "codes": {},
+  "summary_lines": []
+}

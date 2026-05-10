@@ -1,0 +1,53 @@
+{
+  "form_code": "TP1_SCH_K",
+  "title": "TP-1 Schedule K — Premium for Prescription Drug Insurance Plan",
+  "form_type": "schedule",
+  "feeds_form": "TP1",
+  "feeds_lines": [
+    "447"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "Loi sur l'assurance médicaments. Required for all QC residents not covered by private/exempt plan. Maximum $744 per filer (2025). Computed from net income above thresholds.",
+  "lines": {
+    "exempt": {
+      "title": "Exempt from drug insurance premium?",
+      "type": "boolean",
+      "section": "exemption",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('drug_insurance_exempt')",
+        "comment": "True if covered by private plan or RAMQ public exemption (low income, age 65+ on guaranteed income supplement, etc.)."
+      }
+    },
+    "family_income": {
+      "title": "Family income (filer + spouse)",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "line('TP1', 276) + filing('spouse_net_income')"
+      }
+    },
+    "premium": {
+      "title": "Drug insurance premium",
+      "type": "money",
+      "section": "premium",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('exempt'), 0, if_else(line('family_income') < 18910, 0, min(744, (line('family_income') - 18910) * 0.07262)))",
+        "feeds_t1_line": "447",
+        "comment": "2025: threshold $18,910 single, max $744. Rate ~7.26% above threshold (simplified single-band; actual is graduated)."
+      }
+    }
+  }
+}

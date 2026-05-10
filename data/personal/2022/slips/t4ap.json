@@ -1,0 +1,59 @@
+{
+  "slip_code": "T4A(P)",
+  "title": "Statement of Canada Pension Plan Benefits",
+  "tax_year": 2022,
+  "source": "stub",
+  "source_guides": [],
+  "boxes": {
+    "14": {
+      "title": "Retirement benefit",
+      "destination_t1_lines": [
+        "11400"
+      ]
+    },
+    "15": {
+      "title": "Survivor benefit",
+      "destination_t1_lines": [
+        "11400"
+      ]
+    },
+    "16": {
+      "title": "Disability benefit",
+      "destination_t1_lines": [
+        "11410"
+      ]
+    },
+    "17": {
+      "title": "Child benefit",
+      "destination_t1_lines": [
+        "11400"
+      ]
+    },
+    "18": {
+      "title": "Death benefit",
+      "destination_t1_lines": [
+        "13000"
+      ]
+    },
+    "19": {
+      "title": "Post-retirement benefit",
+      "destination_t1_lines": [
+        "11400"
+      ]
+    },
+    "20": {
+      "title": "Taxable CPP/QPP benefits (sum)",
+      "destination_t1_lines": [
+        "11400"
+      ]
+    },
+    "22": {
+      "title": "Income tax deducted",
+      "destination_t1_lines": [
+        "43700"
+      ]
+    }
+  },
+  "codes": {},
+  "summary_lines": []
+}

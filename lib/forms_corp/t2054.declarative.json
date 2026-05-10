@@ -1,0 +1,71 @@
+{
+  "form_code": "T2054",
+  "title": "T2054 — Election for a Capital Dividend",
+  "form_type": "corp_election",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "cda_open": {
+      "title": "Opening CDA balance",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_cda')"
+      }
+    },
+    "cda_additions_capital_gains": {
+      "title": "Additions: 50% of net capital gains",
+      "type": "money",
+      "section": "additions",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2_SCHEDULE_6', 'net_capital_gain_loss') * 0.5"
+      }
+    },
+    "cda_additions_life_insurance": {
+      "title": "Additions: life insurance proceeds (death benefit - ACB)",
+      "type": "money",
+      "section": "additions",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_dividends_paid": {
+      "title": "Capital dividends paid",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "cda_close": {
+      "title": "Closing CDA balance",
+      "type": "money",
+      "section": "output",
+      "state_out_key": "corp_cda",
+      "source": {
+        "kind": "computed",
+        "formula": "line('cda_open') + line('cda_additions_capital_gains') + line('cda_additions_life_insurance') - line('capital_dividends_paid')"
+      }
+    },
+    "excess_election_part_iii_tax": {
+      "title": "Excess election Part III tax (60%)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('capital_dividends_paid') - (line('cda_open') + line('cda_additions_capital_gains') + line('cda_additions_life_insurance'))) * 0.60"
+      }
+    }
+  }
+}

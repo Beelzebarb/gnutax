@@ -1,0 +1,66 @@
+{
+  "form_code": "T3_SCHEDULE_3",
+  "title": "T3 Schedule 3 — Eligible Taxable Capital Gains",
+  "form_type": "trust_schedule",
+  "tax_year": 2024,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 55867.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 55867.0,
+        "upper": 111733.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 111733.0,
+        "upper": 173205.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 173205.0,
+        "upper": 246752.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 246752.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "qsbc_gain": {
+      "title": "QSBC share gain (eligible for LCGE)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "qfp_gain": {
+      "title": "QFP gain (qualified farm/fishing property)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_eligible_gain": {
+      "title": "Total eligible capital gain (LCGE-flowable)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('qsbc_gain') + line('qfp_gain')",
+        "comment": "Trust may flow LCGE-eligible gain through to beneficiaries who use their personal LCGE."
+      }
+    }
+  }
+}

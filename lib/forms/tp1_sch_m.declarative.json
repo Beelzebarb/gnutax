@@ -1,0 +1,93 @@
+{
+  "form_code": "TP1_SCH_M",
+  "title": "TP-1 Schedule M — Tax Credits for Tuition, Examination Fees, and Student Loan Interest",
+  "form_type": "schedule",
+  "feeds_form": "TP1",
+  "feeds_lines": [
+    "381",
+    "385"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "QC tuition credit per Loi sur les impots art. 752.0.18.1. Rate is 8% (not 14% like other QC credits).",
+  "lines": {
+    "current_year_tuition": {
+      "title": "Tuition and examination fees this year (T2202 box A)",
+      "type": "money",
+      "section": "tuition",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T2202', 'A') + filing('qc_tuition_outside_t2202')",
+        "comment": "Includes Quebec institutions and out-of-province if eligible."
+      }
+    },
+    "tuition_carryforward_qc": {
+      "title": "QC tuition carryforward from prior years",
+      "type": "money",
+      "section": "tuition",
+      "source": {
+        "kind": "computed",
+        "formula": "state('tuition_cf_qc')",
+        "comment": "QC has its own tuition carryforward separate from federal."
+      }
+    },
+    "total_tuition_available": {
+      "title": "Total tuition available",
+      "type": "money",
+      "section": "tuition",
+      "source": {
+        "kind": "computed",
+        "formula": "line('current_year_tuition') + line('tuition_carryforward_qc')"
+      }
+    },
+    "tuition_credit_at_8pct": {
+      "title": "Tuition credit at 8% (feeds TP1 line 381)",
+      "type": "money",
+      "section": "credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('total_tuition_available') * 0.08",
+        "feeds_t1_line": "381",
+        "comment": "QC tuition credit rate 8% (vs federal 14%)."
+      }
+    },
+    "student_loan_interest": {
+      "title": "Student loan interest paid",
+      "type": "money",
+      "section": "loan_interest",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('student_loan_interest')",
+        "comment": "QC matches federal: full amount eligible. Credit at 14%."
+      }
+    },
+    "loan_interest_credit": {
+      "title": "Student loan interest credit at 14%",
+      "type": "money",
+      "section": "credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('student_loan_interest') * 0.14"
+      }
+    },
+    "close_tuition_cf_qc": {
+      "title": "Closing QC tuition CF",
+      "type": "money",
+      "section": "tuition",
+      "state_out_key": "tuition_cf_qc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('total_tuition_available') - filing('qc_tuition_used_this_year'))"
+      }
+    }
+  }
+}

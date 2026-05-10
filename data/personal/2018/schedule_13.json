@@ -1,0 +1,105 @@
+{
+  "form_code": "SCHEDULE_13",
+  "title": "Employment Insurance Premiums on Self-Employment (Schedule 13)",
+  "form_type": "schedule",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 55900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 52400.0,
+      "rate_employee_employer": 0.0495,
+      "max_contribution_employee": 2593.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 51700.0,
+        "rate": 0.0166,
+        "max_premium_employee": 858.22,
+        "max_premium_employer": 1201.51
+      },
+      "quebec": {
+        "max_insurable": 51700.0,
+        "rate": 0.013000000000000001,
+        "max_premium_employee": 672.1,
+        "max_premium_employer": 940.94
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "self_emp_insurable_earnings": {
+      "title": "Self-employment insurable earnings (capped at federal max)",
+      "type": "money",
+      "section": "schedule_13",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('T1', 13500) + line('T1', 14100) + line('T1', 14300), rates.ei.federal.max_insurable)",
+        "comment": "Capped at $65,700 (2025).",
+        "formula_resolved": "min(line('T1', 13500) + line('T1', 14100) + line('T1', 14300), rates.ei.federal.max_insurable)"
+      }
+    },
+    "ei_rate": {
+      "title": "EI rate (1.64% federal, 1.31% QC)",
+      "type": "pct",
+      "section": "schedule_13",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('province') == 'QC', rates.ei.quebec.rate, rates.ei.federal.rate)",
+        "formula_resolved": "if_else(filing('province') == 'QC', rates.ei.quebec.rate, rates.ei.federal.rate)"
+      }
+    },
+    "ei_self_emp_premium": {
+      "title": "EI self-employment premium",
+      "type": "money",
+      "section": "schedule_13",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('opt_in_ei_self_emp'), line('self_emp_insurable_earnings') * line('ei_rate'), 0)",
+        "feeds_t1_line": "42120",
+        "comment": "Only computed if filer opted in. Same dollar amount feeds both 31217 (credit) and 42120 (payable).",
+        "formula_resolved": "if_else(filing('opt_in_ei_self_emp'), line('self_emp_insurable_earnings') * line('ei_rate'), 0)"
+      }
+    },
+    "ei_credit": {
+      "title": "EI credit (line 31217)",
+      "type": "money",
+      "section": "schedule_13",
+      "source": {
+        "kind": "computed",
+        "formula": "line('ei_self_emp_premium')",
+        "feeds_t1_line": "31217",
+        "formula_resolved": "line('ei_self_emp_premium')"
+      }
+    }
+  }
+}

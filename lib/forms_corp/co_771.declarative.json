@@ -1,0 +1,56 @@
+{
+  "form_code": "CO_771",
+  "title": "CO-771 — Quebec Small Business Deduction",
+  "form_type": "co17_schedule",
+  "feeds_form": "CO17",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "qc_abi": {
+      "title": "QC active business income",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('CO17', 'qc_abi'), 500000)"
+      }
+    },
+    "qualifying_hours": {
+      "title": "Total qualifying hours (full-time equiv)",
+      "type": "int",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('qc_qualifying_hours')",
+        "comment": "Need 5500+ hours/year for full SBD rate."
+      }
+    },
+    "sbd_rate_eff": {
+      "title": "Effective SBD rate (3.2-4%)",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('qualifying_hours') >= 5500, 0.0325, 0.0)"
+      }
+    },
+    "sbd_amount": {
+      "title": "QC SBD amount",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('qc_abi') * line('sbd_rate_eff')"
+      }
+    }
+  }
+}

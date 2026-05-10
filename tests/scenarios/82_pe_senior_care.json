@@ -1,0 +1,29 @@
+{
+  "name": "PEI Seniors Care at Home Tax Credit",
+  "description": "PE, age 72, single, $35,000 RRIF + $8,400 OAS. Paid $4,000 for at-home care services. Eligible for PE Seniors Care at Home Tax Credit ($750 max).",
+  "year": 2025,
+  "province": "PE",
+  "filing": {"marital_status": "single", "age": 72},
+  "slips": [
+    {"type": "T4A(OAS)", "boxes": {"18": 8400}},
+    {"type": "T4RIF",    "boxes": {"16": 35000}}
+  ],
+  "manual": {
+    "FORM_428_PE": {"pe_senior_care_at_home": 750}
+  },
+  "expected": {
+    "T1": {
+      "11300": 8400,
+      "11500": 35000,
+      "15000": 43400,
+      "23600": 43400
+    },
+    "FORM_428_PE": {"pe_senior_care_at_home": 750}
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "PE Seniors Care at Home: $750 refundable for 65+ paying for in-home care.",
+    "Includes meals, personal care, medical alert, etc.",
+    "Refundable on Form PE479."
+  ]
+}

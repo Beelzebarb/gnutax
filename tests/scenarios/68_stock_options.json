@@ -1,0 +1,46 @@
+{
+  "name": "Stock option benefit (T4 box 38) + s.110(1)(d) deduction",
+  "description": "ON, age 38, single, $90,000 T4 base + $30,000 stock option benefit (box 38 included in box 14 = $120,000). Eligible for 50% deduction at line 24900 (s.110(1)(d)) since options met holding-period rules.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 38
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 120000,
+        "16": 4034,
+        "18": 1077,
+        "22": 25000,
+        "38": 30000,
+        "39": 15000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "24900": 15000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 120000,
+      "24900": 15000,
+      "23600": 119322,
+      "25700": 15000,
+      "26000": 104322,
+      "43700": 25000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "T4 box 38 = security options benefits (already in box 14 — informational).",
+    "T4 box 39 = security options deduction amount = 50% of box 38 (if eligible).",
+    "Line 24900 = s.110(1)(d) security options deduction → reduces taxable income.",
+    "Net effect: stock option benefit is taxed at 50% inclusion (similar to capital gain) when options qualify.",
+    "Annual cap on 50% deduction = $200K of options vesting per year (post-2021)."
+  ]
+}

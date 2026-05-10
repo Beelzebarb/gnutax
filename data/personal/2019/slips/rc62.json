@@ -1,0 +1,23 @@
+{
+  "slip_code": "RC62",
+  "title": "Universal Child Care Benefit Statement",
+  "tax_year": 2019,
+  "source": "stub",
+  "source_guides": [],
+  "boxes": {
+    "10": {
+      "title": "UCCB payments",
+      "destination_t1_lines": [
+        "11700"
+      ]
+    },
+    "12": {
+      "title": "UCCB repayments designated",
+      "destination_t1_lines": [
+        "21300"
+      ]
+    }
+  },
+  "codes": {},
+  "summary_lines": []
+}

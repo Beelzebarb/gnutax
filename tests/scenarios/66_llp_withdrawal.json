@@ -1,0 +1,46 @@
+{
+  "name": "Lifelong Learning Plan (LLP) RRSP withdrawal",
+  "description": "ON, age 28, single, $40,000 T4 + $10,000 LLP withdrawal from RRSP for full-time studies. T4RSP box 25 (LLP). Non-taxable but creates 10-year repayment obligation.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 28
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 40000,
+        "16": 1900,
+        "18": 664,
+        "22": 4500
+      }
+    },
+    {
+      "type": "T4RSP",
+      "boxes": {
+        "16": 0,
+        "25": 10000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 40000,
+      "12900": 0,
+      "15000": 40000,
+      "23600": 39681,
+      "26000": 39681,
+      "43700": 4500
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "T4RSP box 25 = LLP withdrawal — NOT taxable per ITA s.146.02.",
+    "Max $10,000/year, $20,000 lifetime total.",
+    "Repayment: 1/10 each year over 10 years starting 5 years after first withdrawal (or 2 years after leaving school, whichever first).",
+    "Tests LLP box 25 ignored for income."
+  ]
+}

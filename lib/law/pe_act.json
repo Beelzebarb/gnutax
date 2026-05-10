@@ -1,0 +1,1354 @@
+{
+  "province": "PE",
+  "name": "Prince Edward Island",
+  "act_title": "Income Tax Act",
+  "source_url": "user-supplied PDF (official provincial legislative source)",
+  "acts": [
+    {
+      "title": "Income Tax Act",
+      "kind": "act",
+      "key_prefix": "PE",
+      "source_file": "docs/law/pe/income_tax_act.pdf",
+      "sections": [
+        {
+          "kind": "Section",
+          "section_number": "3",
+          "heading": null,
+          "marginal_note": "3",
+          "subsections": [],
+          "text_excerpt": "3. Liability of individual ............................................................................................................................ 11",
+          "part_path": [],
+          "key": "PE s.3"
+        },
+        {
+          "kind": "Section",
+          "section_number": "4",
+          "heading": null,
+          "marginal_note": "4",
+          "subsections": [],
+          "text_excerpt": "4. Liability of corporation .......................................................................................................................... 11",
+          "part_path": [],
+          "key": "PE s.4"
+        },
+        {
+          "kind": "Section",
+          "section_number": "5",
+          "heading": null,
+          "marginal_note": "5",
+          "subsections": [],
+          "text_excerpt": "5. Exemption from tax ............................................................................................................................... 12 DIVISION B — COMPUTATION OF TAX FOR INDIVIDUALS 12 Subdivision a — Computation of Tax .................................................................................................................. 12 6. Interpretation .......................................................................................................................................... 12",
+          "part_path": [],
+          "key": "PE s.5"
+        },
+        {
+          "kind": "Section",
+          "section_number": "7",
+          "heading": null,
+          "marginal_note": "7",
+          "subsections": [],
+          "text_excerpt": "7. Amount of tax payable ........................................................................................................................... 12 Subdivision b - Adjustments to Tax ..................................................................................................................... 13 8. CPP/QPP disability benefits and other lump sum payments for previous years .................................... 13 Subdivision c - Tax Credits, Rebates and Other Deductions ................................................................................ 13 9. Personal Credits ............",
+          "part_path": [],
+          "key": "PE s.7"
+        },
+        {
+          "kind": "Section",
+          "section_number": "10",
+          "heading": null,
+          "marginal_note": "10",
+          "subsections": [],
+          "text_excerpt": "10. Charitable and other gifts ....................................................................................................................... 17",
+          "part_path": [],
+          "key": "PE s.10"
+        },
+        {
+          "kind": "Section",
+          "section_number": "11",
+          "heading": null,
+          "marginal_note": "11",
+          "subsections": [],
+          "text_excerpt": "11. Medical expense tax credit ..................................................................................................................... 17 11.1 Children’s wellness tax credit ................................................................................................................ 17",
+          "part_path": [],
+          "key": "PE s.11"
+        },
+        {
+          "kind": "Section",
+          "section_number": "12",
+          "heading": null,
+          "marginal_note": "12",
+          "subsections": [],
+          "text_excerpt": "12. Credit for mental or physical impairment .............................................................................................. 20 13. Tuition credit .......................................................................................................................................... 21 14. Education credit ..................................................................................................................................... 21",
+          "part_path": [],
+          "key": "PE s.12"
+        },
+        {
+          "kind": "Section",
+          "section_number": "15",
+          "heading": null,
+          "marginal_note": "15",
+          "subsections": [],
+          "text_excerpt": "15. Unused tuition and education tax credits ............................................................................................... 22 15.1 Definitions.............................................................................................................................................. 23",
+          "part_path": [],
+          "key": "PE s.15"
+        },
+        {
+          "kind": "Section",
+          "section_number": "16",
+          "heading": null,
+          "marginal_note": "16",
+          "subsections": [],
+          "text_excerpt": "16. Interest on student loan tax credit .......................................................................................................... 24 17. EI premium and CPP contribution credit ............................................................................................... 24",
+          "part_path": [],
+          "key": "PE s.16"
+        },
+        {
+          "kind": "Section",
+          "section_number": "18",
+          "heading": null,
+          "marginal_note": "18",
+          "subsections": [],
+          "text_excerpt": "18. Transfer of tax credits ............................................................................................................................ 24",
+          "part_path": [],
+          "key": "PE s.18"
+        },
+        {
+          "kind": "Section",
+          "section_number": "19",
+          "heading": null,
+          "marginal_note": "19",
+          "subsections": [],
+          "text_excerpt": "19. Minimum tax carry-over ........................................................................................................................ 26",
+          "part_path": [],
+          "key": "PE s.19"
+        },
+        {
+          "kind": "Section",
+          "section_number": "20",
+          "heading": null,
+          "marginal_note": "20",
+          "subsections": [],
+          "text_excerpt": "20. Dividend tax credit ................................................................................................................................. 26",
+          "part_path": [],
+          "key": "PE s.20"
+        },
+        {
+          "kind": "Section",
+          "section_number": "21",
+          "heading": null,
+          "marginal_note": "21",
+          "subsections": [],
+          "text_excerpt": "21. Overseas employment tax credit ............................................................................................................ 27 Subdivision d - Restrictions on Credits and Other Rules ..................................................................................... 27",
+          "part_path": [],
+          "key": "PE s.21"
+        },
+        {
+          "kind": "Section",
+          "section_number": "22",
+          "heading": null,
+          "marginal_note": "22",
+          "subsections": [],
+          "text_excerpt": "22. Part-year residents .................................................................................................................................. 27",
+          "part_path": [],
+          "key": "PE s.22"
+        },
+        {
+          "kind": "Section",
+          "section_number": "23",
+          "heading": null,
+          "marginal_note": "23",
+          "subsections": [],
+          "text_excerpt": "23. Ordering of credits ................................................................................................................................. 27",
+          "part_path": [],
+          "key": "PE s.23"
+        },
+        {
+          "kind": "Section",
+          "section_number": "24",
+          "heading": null,
+          "marginal_note": "24",
+          "subsections": [],
+          "text_excerpt": "24. Credits in separate returns ...................................................................................................................... 27",
+          "part_path": [],
+          "key": "PE s.24"
+        },
+        {
+          "kind": "Section",
+          "section_number": "25",
+          "heading": null,
+          "marginal_note": "25",
+          "subsections": [],
+          "text_excerpt": "25. Tax payable by non-resident .................................................................................................................. 28",
+          "part_path": [],
+          "key": "PE s.25"
+        },
+        {
+          "kind": "Section",
+          "section_number": "26",
+          "heading": null,
+          "marginal_note": "26",
+          "subsections": [],
+          "text_excerpt": "26. Credits in year of bankruptcy ................................................................................................................. 28",
+          "part_path": [],
+          "key": "PE s.26"
+        },
+        {
+          "kind": "Section",
+          "section_number": "27",
+          "heading": null,
+          "marginal_note": "27",
+          "subsections": [],
+          "text_excerpt": "27. Tax payable by inter vivos trust ............................................................................................................. 28",
+          "part_path": [],
+          "key": "PE s.27"
+        },
+        {
+          "kind": "Section",
+          "section_number": "28",
+          "heading": null,
+          "marginal_note": "28",
+          "subsections": [],
+          "text_excerpt": "28. Bankrupt individuals .............................................................................................................................. 28 Table of Contents Income Tax Act Page 4 Current to: January 1, 2026 t c Subdivision e - Other Taxes Payable .................................................................................................................... 29",
+          "part_path": [],
+          "key": "PE s.28"
+        },
+        {
+          "kind": "Section",
+          "section_number": "29",
+          "heading": null,
+          "marginal_note": "29",
+          "subsections": [],
+          "text_excerpt": "29. Tax on split income ................................................................................................................................ 29 30. Minimum tax .......................................................................................................................................... 29 Subdivision f - Surtax ........................................................................................................................................... 29 31. Surtax .............................................................................................................",
+          "part_path": [],
+          "key": "PE s.29"
+        },
+        {
+          "kind": "Section",
+          "section_number": "33",
+          "heading": null,
+          "marginal_note": "33",
+          "subsections": [],
+          "text_excerpt": "33. Multi-jurisdictional and non-resident individuals ................................................................................... 32 33.1 Additional deduction for multi-jurisdictional individuals ...................................................................... 32 Subdivision i - Foreign Tax Deduction ................................................................................................................. 32",
+          "part_path": [],
+          "key": "PE s.33"
+        },
+        {
+          "kind": "Section",
+          "section_number": "34",
+          "heading": null,
+          "marginal_note": "34",
+          "subsections": [],
+          "text_excerpt": "34. Foreign tax deduction ............................................................................................................................. 32 Subdivision j - Capital Gains Refund to Mutual Fund Trust ................................................................................ 34",
+          "part_path": [],
+          "key": "PE s.34"
+        },
+        {
+          "kind": "Section",
+          "section_number": "35",
+          "heading": null,
+          "marginal_note": "35",
+          "subsections": [],
+          "text_excerpt": "35. Capital gains refund to mutual fund trust ............................................................................................... 34 Subdivision k - Labour Sponsored Venture Capital Corporation Credit .............................................................. 34",
+          "part_path": [],
+          "key": "PE s.35"
+        },
+        {
+          "kind": "Section",
+          "section_number": "36",
+          "heading": null,
+          "marginal_note": "36",
+          "subsections": [],
+          "text_excerpt": "36. Deduction, labour-sponsored venture capital corporation ...................................................................... 34 Subdivision L - Equity Tax Credit ........................................................................................................................ 35 36.1 Equity Tax Credit ................................................................................................................................... 35 Subdivision m - Volunteer Firefighter, Volunteer Search and Rescue Personnel Tax Credit .............................. 36 36.2 Volunteer firefighter a",
+          "part_path": [],
+          "key": "PE s.36"
+        },
+        {
+          "kind": "Section",
+          "section_number": "37",
+          "heading": null,
+          "marginal_note": "37",
+          "subsections": [],
+          "text_excerpt": "37. Tax payable by corporation .................................................................................................................... 42 37.1 Where corporation eligible for small business deduction ....................................................................... 43 37.2 Where credit union eligible for small business deduction ...................................................................... 44 37.3 Where corporation eligible for small business deduction ....................................................................... 45 37.4 Where credit union eligible for smal",
+          "part_path": [],
+          "key": "PE s.37"
+        },
+        {
+          "kind": "Section",
+          "section_number": "38",
+          "heading": null,
+          "marginal_note": "38",
+          "subsections": [],
+          "text_excerpt": "38. Manufacturing and processing profits deduction.................................................................................... 63 38.1 Application ............................................................................................................................................. 63 38.2 Transitional ............................................................................................................................................. 63 Subdivision c - Prince Edward Island Corporate Investment Tax Credit ............................................................. 63 Inc",
+          "part_path": [],
+          "key": "PE s.38"
+        },
+        {
+          "kind": "Section",
+          "section_number": "39",
+          "heading": null,
+          "marginal_note": "39",
+          "subsections": [],
+          "text_excerpt": "39. Prince Edward Island corporate investment tax credit ........................................................................... 63 Subdivision d - Foreign Tax Deduction ............................................................................................................... 65",
+          "part_path": [],
+          "key": "PE s.39"
+        },
+        {
+          "kind": "Section",
+          "section_number": "40",
+          "heading": null,
+          "marginal_note": "40",
+          "subsections": [],
+          "text_excerpt": "40. Foreign Tax deduction ........................................................................................................................... 65 Subdivision e - Capital Gains Refund to Mutual Fund Corporation .................................................................... 66",
+          "part_path": [],
+          "key": "PE s.40"
+        },
+        {
+          "kind": "Section",
+          "section_number": "41",
+          "heading": null,
+          "marginal_note": "41",
+          "subsections": [],
+          "text_excerpt": "41. Capital gains refund to mutual fund corporation and investment corporation ....................................... 66 DIVISION D — DEDUCTIONS AVAILABLE TO ALL TAXPAYERS 67 Political Contributions .......................................................................................................................................... 67 42. 67 DIVISION E — RETURNS, ASSESSMENTS, PAYMENT AND APPEALS 67",
+          "part_path": [],
+          "key": "PE s.41"
+        },
+        {
+          "kind": "Section",
+          "section_number": "43",
+          "heading": null,
+          "marginal_note": "43",
+          "subsections": [],
+          "text_excerpt": "43. Returns, estimate of tax, assessment, and withholding .......................................................................... 67 44. Reassessment ......................................................................................................................................... 67",
+          "part_path": [],
+          "key": "PE s.43"
+        },
+        {
+          "kind": "Section",
+          "section_number": "45",
+          "heading": null,
+          "marginal_note": "45",
+          "subsections": [],
+          "text_excerpt": "45. Instalments, farmers - fishermen ............................................................................................................ 67",
+          "part_path": [],
+          "key": "PE s.45"
+        },
+        {
+          "kind": "Section",
+          "section_number": "46",
+          "heading": null,
+          "marginal_note": "46",
+          "subsections": [],
+          "text_excerpt": "46. Instalments by other individuals ............................................................................................................ 67",
+          "part_path": [],
+          "key": "PE s.46"
+        },
+        {
+          "kind": "Section",
+          "section_number": "47",
+          "heading": null,
+          "marginal_note": "47",
+          "subsections": [],
+          "text_excerpt": "47. Payment of tax by corporations .............................................................................................................. 67",
+          "part_path": [],
+          "key": "PE s.47"
+        },
+        {
+          "kind": "Section",
+          "section_number": "48",
+          "heading": null,
+          "marginal_note": "48",
+          "subsections": [],
+          "text_excerpt": "48. Application of Federal Act provisions, returns, payments and interest .................................................. 68",
+          "part_path": [],
+          "key": "PE s.48"
+        },
+        {
+          "kind": "Section",
+          "section_number": "49",
+          "heading": null,
+          "marginal_note": "49",
+          "subsections": [],
+          "text_excerpt": "49. Refund for tax credits ............................................................................................................................. 68",
+          "part_path": [],
+          "key": "PE s.49"
+        },
+        {
+          "kind": "Section",
+          "section_number": "50",
+          "heading": null,
+          "marginal_note": "50",
+          "subsections": [],
+          "text_excerpt": "50. Computing Instalments .......................................................................................................................... 68 51. Penalties ................................................................................................................................................. 68",
+          "part_path": [],
+          "key": "PE s.50"
+        },
+        {
+          "kind": "Section",
+          "section_number": "52",
+          "heading": null,
+          "marginal_note": "52",
+          "subsections": [],
+          "text_excerpt": "52. Repeated failures to report income and gross negligence ...................................................................... 68",
+          "part_path": [],
+          "key": "PE s.52"
+        },
+        {
+          "kind": "Section",
+          "section_number": "53",
+          "heading": null,
+          "marginal_note": "53",
+          "subsections": [],
+          "text_excerpt": "53. Penalty - late or deficient ....................................................................................................................... 69 54. Refunds .................................................................................................................................................. 69",
+          "part_path": [],
+          "key": "PE s.53"
+        },
+        {
+          "kind": "Section",
+          "section_number": "55",
+          "heading": null,
+          "marginal_note": "55",
+          "subsections": [],
+          "text_excerpt": "55. Objections to assessments ...................................................................................................................... 69 DIVISION F — APPEALS TO THE SUPREME COURT OF PRINCE EDWARD ISLAND 69 56. Appeals .................................................................................................................................................. 69",
+          "part_path": [],
+          "key": "PE s.55"
+        },
+        {
+          "kind": "Section",
+          "section_number": "57",
+          "heading": null,
+          "marginal_note": "57",
+          "subsections": [],
+          "text_excerpt": "57. Reply of Minister ................................................................................................................................... 70",
+          "part_path": [],
+          "key": "PE s.57"
+        },
+        {
+          "kind": "Section",
+          "section_number": "58",
+          "heading": null,
+          "marginal_note": "58",
+          "subsections": [],
+          "text_excerpt": "58. Appeal deemed action in Court .............................................................................................................. 71",
+          "part_path": [],
+          "key": "PE s.58"
+        },
+        {
+          "kind": "Section",
+          "section_number": "59",
+          "heading": null,
+          "marginal_note": "59",
+          "subsections": [],
+          "text_excerpt": "59. Irregularities, etc. ................................................................................................................................... 71",
+          "part_path": [],
+          "key": "PE s.59"
+        },
+        {
+          "kind": "Section",
+          "section_number": "60",
+          "heading": null,
+          "marginal_note": "60",
+          "subsections": [],
+          "text_excerpt": "60. Practice and procedure ........................................................................................................................... 71 PART III — ADMINISTRATION AND ENFORCEMENT 71 ADMINISTRATION 71",
+          "part_path": [],
+          "key": "PE s.60"
+        },
+        {
+          "kind": "Section",
+          "section_number": "61",
+          "heading": null,
+          "marginal_note": "61",
+          "subsections": [],
+          "text_excerpt": "61. Application of Federal Act ..................................................................................................................... 71",
+          "part_path": [],
+          "key": "PE s.61"
+        },
+        {
+          "kind": "Section",
+          "section_number": "62",
+          "heading": null,
+          "marginal_note": "62",
+          "subsections": [],
+          "text_excerpt": "62. Remission of provincial portion of federal tax remitted ........................................................................ 71 62.1 Definition, “Minister of Finance” .......................................................................................................... 72 63. Regulations ............................................................................................................................................ 72 ENFORCEMENT 72",
+          "part_path": [],
+          "key": "PE s.62"
+        },
+        {
+          "kind": "Section",
+          "section_number": "64",
+          "heading": null,
+          "marginal_note": "64",
+          "subsections": [],
+          "text_excerpt": "64. Debts to Her Majesty ............................................................................................................................. 72",
+          "part_path": [],
+          "key": "PE s.64"
+        },
+        {
+          "kind": "Section",
+          "section_number": "65",
+          "heading": null,
+          "marginal_note": "65",
+          "subsections": [],
+          "text_excerpt": "65. Certificate regarding amount payable .................................................................................................... 73",
+          "part_path": [],
+          "key": "PE s.65"
+        },
+        {
+          "kind": "Section",
+          "section_number": "66",
+          "heading": null,
+          "marginal_note": "66",
+          "subsections": [],
+          "text_excerpt": "66. Warrant to recover amount payable ....................................................................................................... 73",
+          "part_path": [],
+          "key": "PE s.66"
+        },
+        {
+          "kind": "Section",
+          "section_number": "67",
+          "heading": null,
+          "marginal_note": "67",
+          "subsections": [],
+          "text_excerpt": "67. Acquisition of debtor’s property ............................................................................................................ 73",
+          "part_path": [],
+          "key": "PE s.67"
+        },
+        {
+          "kind": "Section",
+          "section_number": "68",
+          "heading": null,
+          "marginal_note": "68",
+          "subsections": [],
+          "text_excerpt": "68. Payment of money seized ...................................................................................................................... 73",
+          "part_path": [],
+          "key": "PE s.68"
+        },
+        {
+          "kind": "Section",
+          "section_number": "69",
+          "heading": null,
+          "marginal_note": "69",
+          "subsections": [],
+          "text_excerpt": "69. Seizure of chattels .................................................................................................................................. 73",
+          "part_path": [],
+          "key": "PE s.69"
+        },
+        {
+          "kind": "Section",
+          "section_number": "70",
+          "heading": null,
+          "marginal_note": "70",
+          "subsections": [],
+          "text_excerpt": "70. Taxpayer leaving Canada ....................................................................................................................... 73",
+          "part_path": [],
+          "key": "PE s.70"
+        },
+        {
+          "kind": "Section",
+          "section_number": "71",
+          "heading": null,
+          "marginal_note": "71",
+          "subsections": [],
+          "text_excerpt": "71. Rules regarding withholding taxes ......................................................................................................... 73",
+          "part_path": [],
+          "key": "PE s.71"
+        },
+        {
+          "kind": "Section",
+          "section_number": "72",
+          "heading": null,
+          "marginal_note": "72",
+          "subsections": [],
+          "text_excerpt": "72. Liability of directors............................................................................................................................... 74",
+          "part_path": [],
+          "key": "PE s.72"
+        },
+        {
+          "kind": "Section",
+          "section_number": "73",
+          "heading": null,
+          "marginal_note": "73",
+          "subsections": [],
+          "text_excerpt": "73. Books and records .................................................................................................................................. 74",
+          "part_path": [],
+          "key": "PE s.73"
+        },
+        {
+          "kind": "Section",
+          "section_number": "74",
+          "heading": null,
+          "marginal_note": "74",
+          "subsections": [],
+          "text_excerpt": "74. Rules regarding audit and inspection ..................................................................................................... 74",
+          "part_path": [],
+          "key": "PE s.74"
+        },
+        {
+          "kind": "Section",
+          "section_number": "75",
+          "heading": null,
+          "marginal_note": "75",
+          "subsections": [],
+          "text_excerpt": "75. Violation of paragraph 221(1)(d) or (e) of Federal Act ......................................................................... 74 OFFENCES 74 76. Failure to file .......................................................................................................................................... 74",
+          "part_path": [],
+          "key": "PE s.75"
+        },
+        {
+          "kind": "Section",
+          "section_number": "77",
+          "heading": null,
+          "marginal_note": "77",
+          "subsections": [],
+          "text_excerpt": "77. Other offences and punishment .............................................................................................................. 75",
+          "part_path": [],
+          "key": "PE s.77"
+        },
+        {
+          "kind": "Section",
+          "section_number": "78",
+          "heading": null,
+          "marginal_note": "78",
+          "subsections": [],
+          "text_excerpt": "78. Offences under both Acts ....................................................................................................................... 75 Table of Contents Income Tax Act Page 6 Current to: January 1, 2026 t c",
+          "part_path": [],
+          "key": "PE s.78"
+        },
+        {
+          "kind": "Section",
+          "section_number": "79",
+          "heading": null,
+          "marginal_note": "79",
+          "subsections": [],
+          "text_excerpt": "79. Revealing confidential information ........................................................................................................ 75 80. Officers, etc., of corporations ................................................................................................................. 76",
+          "part_path": [],
+          "key": "PE s.79"
+        },
+        {
+          "kind": "Section",
+          "section_number": "81",
+          "heading": null,
+          "marginal_note": "81",
+          "subsections": [],
+          "text_excerpt": "81. Power to decrease punishment ............................................................................................................... 76 PROCEDURE AND EVIDENCE 76",
+          "part_path": [],
+          "key": "PE s.81"
+        },
+        {
+          "kind": "Section",
+          "section_number": "82",
+          "heading": null,
+          "marginal_note": "82",
+          "subsections": [],
+          "text_excerpt": "82. Rules regarding procedure and evidence ................................................................................................ 76",
+          "part_path": [],
+          "key": "PE s.82"
+        },
+        {
+          "kind": "Section",
+          "section_number": "83",
+          "heading": null,
+          "marginal_note": "83",
+          "subsections": [],
+          "text_excerpt": "83. General anti-avoidance rule .................................................................................................................... 77",
+          "part_path": [],
+          "key": "PE s.83"
+        },
+        {
+          "kind": "Section",
+          "section_number": "84",
+          "heading": null,
+          "marginal_note": "84",
+          "subsections": [],
+          "text_excerpt": "84. Benefit conferred on a person ................................................................................................................. 77 PART IV — COLLECTION OF TAX 77 Subdivision a - Collection Agreement .................................................................................................................. 77",
+          "part_path": [],
+          "key": "PE s.84"
+        },
+        {
+          "kind": "Section",
+          "section_number": "85",
+          "heading": null,
+          "marginal_note": "85",
+          "subsections": [],
+          "text_excerpt": "85. Collection agreement .............................................................................................................................. 77 PAYMENTS ON ACCOUNT 78",
+          "part_path": [],
+          "key": "PE s.85"
+        },
+        {
+          "kind": "Section",
+          "section_number": "86",
+          "heading": null,
+          "marginal_note": "86",
+          "subsections": [],
+          "text_excerpt": "86. Application of tax payment .................................................................................................................... 78 DEDUCTIONS AT SOURCE 78",
+          "part_path": [],
+          "key": "PE s.86"
+        },
+        {
+          "kind": "Section",
+          "section_number": "87",
+          "heading": null,
+          "marginal_note": "87",
+          "subsections": [],
+          "text_excerpt": "87. Restriction on application of tax payment .............................................................................................. 78",
+          "part_path": [],
+          "key": "PE s.87"
+        },
+        {
+          "kind": "Section",
+          "section_number": "88",
+          "heading": null,
+          "marginal_note": "88",
+          "subsections": [],
+          "text_excerpt": "88. Where tax deducted in another province ................................................................................................ 79 Subdivision b - Non-agreeing Provinces .............................................................................................................. 79 89. Definitions .............................................................................................................................................. 79 Subdivision c - Reciprocal Enforcement of Judgments ........................................................................................ 8",
+          "part_path": [],
+          "key": "PE s.88"
+        },
+        {
+          "kind": "Section",
+          "section_number": "90",
+          "heading": null,
+          "marginal_note": "90",
+          "subsections": [],
+          "text_excerpt": "90. Reciprocal enforcement of judgments .................................................................................................... 80",
+          "part_path": [],
+          "key": "PE s.90"
+        },
+        {
+          "kind": "Section",
+          "section_number": "91",
+          "heading": null,
+          "marginal_note": "91",
+          "subsections": [],
+          "text_excerpt": "91. Deemed commencement ........................................................................................................................ 81 Income Tax Act PART I — INTERPRETATION Section 1 c t Current to: January 1, 2026 Page 7 c INCOME TAX ACT CHAPTER I-1 PART I — INTERPRETATION",
+          "part_path": [],
+          "key": "PE s.91"
+        },
+        {
+          "kind": "Section",
+          "section_number": "1",
+          "heading": null,
+          "marginal_note": "1",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this Act"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The expression “last day of the taxation year” shall, in the case of an individua"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "The tax payable by a taxpayer under this Act or under Part I of the Federal Act m"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of this Act, except where they are at variance with the definiti"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "In any case of doubt, the provisions of this Act shall be applied and interpreted"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 104"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(7)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection 248"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(8)",
+              "marginal_note": null,
+              "text_excerpt": "Section 257 of the Federal Act applies for the purposes of this Act"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(9)",
+              "marginal_note": null,
+              "text_excerpt": "Where a provision"
+            }
+          ],
+          "text_excerpt": "1. Definitions (1) In this Act (a) “agreeing province” means a province that has entered into an agreement with the Government of Canada under which the Government of Canada will collect taxes payable under that province ’s income tax statute and will make payments to that province in respect of the taxes so collected; (b) “collection agreement ” means an agreement entered into pursuant to subsection 85(1), as amended in accordance with subsection 85(2); (c) “Commissioner of Customs and Revenue” means the Commissioner of Customs and Revenue, appointed under section 25 of the Canada Customs and",
+          "part_path": [],
+          "key": "PE s.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "2",
+          "heading": null,
+          "marginal_note": "2",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where a federal application rule governs the application of a federal provision o"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where a federal provision or a federal amendment comes into force, or is deemed t"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Where a federal provision is repealed and another provision is not substituted th"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of this Act, where a particular federal provision is replaced by"
+            }
+          ],
+          "text_excerpt": "2. Definitions (1) In this section (a) “federal amendment” means an amendment to a federal provision; (b) “federal application rule ” means a provision (in this clause referred to as “ the provision”) of an Act of the Parliament of Canada that makes a federal provision, a federal amendment or the repeal of a federal provision or federal amendment apply (i) in respect of specified taxation years, (ii) in respect of specified fiscal periods, (iii) before or after a specified time, (iv) in respect of transactions or events that occur before or after a specified time or in specified taxation years",
+          "part_path": [],
+          "key": "PE s.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "6",
+          "heading": null,
+          "marginal_note": "6",
+          "subsections": [],
+          "text_excerpt": "6. Interpretation In this Division, (a) “appropriate percentage” for a taxation year means the lowest percentage referred to in section 7 that is applicable in determining tax payable under this Part for the year; (b) “highest percentage” for a taxation year means the highest percentage referred to in section 7 that is applicable in determining tax payable under this Part for the year; (c) “income earned in the taxation year in Prince Edward Island ” means income earned in the year in Prince Edward Island as determined in accordance with Federal Regulations made for the purposes of the definit",
+          "part_path": [],
+          "key": "PE s.6"
+        },
+        {
+          "kind": "Section",
+          "section_number": "13",
+          "heading": null,
+          "marginal_note": "13",
+          "subsections": [],
+          "text_excerpt": "13. Tuition credit Section 118.5 of the Federal Act applies for the purposes of this Act, except that any reference to “appropriate percentage” in that section is to be read as a reference to “appropriate percentage” (as that term is defined for the purposes of this Division ) for the purposes of this Act. R.S.P.E.I. 1974, Cap. I-1, s.11; 1990,c.23,s.4; 1993,c.11,s.6; 2000,c.1,s.11; 2000,c.12,s.2.",
+          "part_path": [],
+          "key": "PE s.13"
+        },
+        {
+          "kind": "Section",
+          "section_number": "14",
+          "heading": null,
+          "marginal_note": "14",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of computing the tax payable under this Part by an individual wh"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 118"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where the individual who is a qualifying student is eligible for a deduction unde"
+            }
+          ],
+          "text_excerpt": "14. Education credit (1) For the purposes of computing the tax payable under this Part by an individual who is a qualifying student for a taxation year, there may be deducted an amount determined by the formula A × B where A is the appropriate percentage for the year; and B is the total of the products obtained when (a) $400 is multiplied by the number of months in the year during which the individual is enrolled in a qualifying educational program as a full -time student at a designated educational institution; and PART II — INCOME TAX Section 15 Income Tax Act Page 22 Current to: January 1,",
+          "part_path": [],
+          "key": "PE s.14"
+        },
+        {
+          "kind": "Section",
+          "section_number": "30",
+          "heading": null,
+          "marginal_note": "30",
+          "subsections": [],
+          "text_excerpt": "30. Minimum tax If an individual is required to pay tax under section 127.5 of the Federal Act in respect of a taxation year, there shall be added to the individual’s tax payable under this Part for the taxation year an amount determined by the formula A × B where A is the provincial percentage; and B i s the individual ’s additional tax for the taxation year determined pursuant to subsection 120.2(3) of the Federal Act. R.S.P.E.I. 1974, Cap. I-1, s.28; 2000,c.12,s.",
+          "part_path": [],
+          "key": "PE s.30"
+        },
+        {
+          "kind": "Section",
+          "section_number": "500",
+          "heading": null,
+          "marginal_note": "500",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection"
+            }
+          ],
+          "text_excerpt": "500. Applicable (2) Subsection (1) does not apply to taxation years ending after 2023. R.S.P.E.I. 1974, Cap. I -1, s.29; 1990,c.23,s.15; 2000,c.12,s.2; 2007,c.26,s.4, 2007,c.26,s.7; 2023,c.3,s.",
+          "part_path": [],
+          "key": "PE s.500"
+        },
+        {
+          "kind": "Section",
+          "section_number": "13.01",
+          "heading": null,
+          "marginal_note": "13.01",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where, in respect of a taxation year, a taxpayer has been issued a tax-credit cer"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "A taxpayer who is entitled to a deduction pursuant to this section shall file, wi"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "A taxpayer is not entitled to a deduction pursuant to this section unless the tax"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "Where a taxpayer"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "A taxpayer may not, under subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of computing the tax payable under this Part by an individual, ot"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subject to subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where an individual is liable or about to become liable to make a payment to the"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "No amount may be deducted pursuant to this section on a separate return of income"
+            }
+          ],
+          "text_excerpt": "13.01. Deduction (2) Where, in respect of a taxation year, a taxpayer has been issued a tax-credit certificate pursuant to subsection 6(2) of the Community Development Equity Tax Credit Act , there may be deducted from the tax otherwise payable by that taxpayer under this Part in respect of that taxation year the lesser of (a) the aggregate of the equity tax credit; (b) $7,000. Filing copy of tax-credit certificate (3) A taxpayer who is entitled to a deduction pursuant to this section shall file, with the taxpayer’s annual return for any taxation year in respect of which a deduction is claimed",
+          "part_path": [],
+          "key": "PE s.13.01"
+        },
+        {
+          "kind": "Section",
+          "section_number": "44",
+          "heading": null,
+          "marginal_note": "44",
+          "subsections": [],
+          "text_excerpt": "44. Reassessment When a collection agreement is in effect, notwithstanding that the normal reassessment period for a taxpayer in respect of a taxation year has elapsed, if the tax payable under Part I of the Federal Act by the taxpayer for the year is reassessed, the Minis ter of Finance shall reassess, make additional assessments or assess tax, interest or penalties, as the circumstances require. R.S.P.E.I. 1974, Cap. I -1, s.39; 1990,c.23,s.23; 1993,c.29,s.4; 2000,c.1,s.21; 2000,c.12,s.2; 2010,c.31,s.3; 2012,c.17,s.2; 2015,c.28,s.3.",
+          "part_path": [],
+          "key": "PE s.44"
+        },
+        {
+          "kind": "Section",
+          "section_number": "51",
+          "heading": null,
+          "marginal_note": "51",
+          "subsections": [],
+          "text_excerpt": "51. Penalties Subsections 162(1) to (3),(5),(7) and (11) and section 235 of the Federal Act apply for the purposes of this Act. R.S.P.E.I. 1974, Cap. I -1, s.46; 1990,c.23,s.27; 1993,c.11,s.19; 2000,c.1,s.23; 2000,c.12,s.2.",
+          "part_path": [],
+          "key": "PE s.51"
+        },
+        {
+          "kind": "Section",
+          "section_number": "54",
+          "heading": null,
+          "marginal_note": "54",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 164"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is in effect and by reason of a decision referred to"
+            }
+          ],
+          "text_excerpt": "54. Refunds (1) Subsections 164(1) to (1.31) and (1.5), (2), (2.01) and (3) to (7) of the Federal Act apply for the purposes of this Act. Where collection agreement (2) Where a collection agreement is in effect and by reason of a decision referred to in subsection 164(4.1) of the Federal Act a repayment of tax, interest or penalties pursuant to that Act for a taxation year is made to a taxpayer or any security accepted pursuant to that Act for such tax, interest or penalties is surrendered to the taxpayer, subsection 164(4.1) of the Federal Act, as it applies for the purposes of this Act, appl",
+          "part_path": [],
+          "key": "PE s.54"
+        },
+        {
+          "kind": "Section",
+          "section_number": "56",
+          "heading": null,
+          "marginal_note": "56",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Section 169 of the Federal Act applies for the purposes of this Act"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "An appeal from an assessment under this Act may be taken in respect of any questi"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "An appeal to the Court shall be instituted by serving upon the Minister of Financ"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "A notice of appeal shall be served upon the Minister of Finance by being sent by"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "The taxpayer appealing shall set out in the notice of appeal a statement of the a"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "The taxpayer appealing shall pay to the registrar of the Court the fee prescribed"
+            }
+          ],
+          "text_excerpt": "56. Appeals (1) Section 169 of the Federal Act applies for the purposes of this Act. Subject of appeal (2) An appeal from an assessment under this Act may be taken in respect of any question relating, (a) in the case of an individual, to the determination of (i) the individual’s residence for the purposes of this Act, (ii) the individual’s income earned in the taxation year in Prince Edward Island, as defined in clause 6(c), and the individual’s income for the year, as defined in clause 6(e), (iii) the amount of tax payable for a taxation year to the extent that tax payable is based on the tax",
+          "part_path": [],
+          "key": "PE s.56"
+        },
+        {
+          "kind": "Section",
+          "section_number": "63",
+          "heading": null,
+          "marginal_note": "63",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "The Lieutenant Governor in Council may make regulations"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Except to the extent that they are inconsistent with any regulations made under s"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "No regulation made under this Act or under the Federal Act where it is applicable"
+            }
+          ],
+          "text_excerpt": "63. Regulations (1) The Lieutenant Governor in Council may make regulations (a) prescribing anything that, by this Act, is to be prescribed or is to be determined or regulated by regulation; (a.1) providing for overpayments of tax for specific purposes and the refund of those overpayments; (b) providing in any case of doubt, the circumstances in which, and the extent to which, the Federal Regulations apply; and (c) generally to carry out the purposes and the provisions of this Act. Application of Federal Regulations (2) Except to the extent that they are inconsistent with any regulations made",
+          "part_path": [],
+          "key": "PE s.63"
+        },
+        {
+          "kind": "Section",
+          "section_number": "76",
+          "heading": null,
+          "marginal_note": "76",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Every person who fails to file a return as and when required by or pursuant to th"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection 238"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where a person is convicted pursuant to this section for failure to comply with a"
+            }
+          ],
+          "text_excerpt": "76. Failure to file (1) Every person who fails to file a return as and when required by or pursuant to this Act or a regulation, or by or pursuant to a provision of the Federal Act or of the Federal Regulations as the provision applies for the purpose of this Act, or who fails to comply with any of subsections 153(1),227(5) and 230(3),(4) and (6) and sections 231 to 231.5 and 232 of the Federal Act, as it applies for the purpose of this Act, or with an order made pursuant to subsection (2), is guilty of an offence and, in addition to any penalty otherwise provided, is liable on summary convict",
+          "part_path": [],
+          "key": "PE s.76"
+        }
+      ]
+    },
+    {
+      "title": "Income Tax Regulations",
+      "kind": "regulation",
+      "key_prefix": "PE Reg",
+      "source_file": "docs/law/pe/income_tax_regulations.pdf",
+      "sections": [
+        {
+          "kind": "Section",
+          "section_number": "1",
+          "heading": null,
+          "marginal_note": "1",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In these regulations"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 100"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of these regulations, where an employer deducts or withholds fro"
+            }
+          ],
+          "text_excerpt": "1. Definitions (1) In these regulations (a) “Act” means the Income Tax Act R.S.P.E.I. 1988, Cap. I-1; (a.1) “approval form” means the Prince Edward Island Teacher School Supply Tax Credit Form provided by the Department of Education or the Prince Edward Island Child Care Provider Tax Credit Form provided by the Child Care Facilities Boar d; (a.11) “Child Care Facilities Board ” means the Board established pursuant to section 3 of the Child Care Facilities Act R.S.P.E.I. 1988, Cap. C-5; (a.2) “employee” means any person receiving remuneration who reports for work at an establishment of the empl",
+          "part_path": [],
+          "key": "PE Reg s.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "2",
+          "heading": null,
+          "marginal_note": "2",
+          "subsections": [],
+          "text_excerpt": "2. Deductions and remittances Every person who makes a payment described in subsection 153(1) of the Federal Act, as that subsection applies for the purpose of section 43 of the Act, in a taxation year shall deduct or withhold therefrom, and remit to the Provincial Treasurer, such amount, if any, as is determined in accordance with rules prescribed in these regulations. (EC505/01)",
+          "part_path": [],
+          "key": "PE Reg s.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "3",
+          "heading": null,
+          "marginal_note": "3",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Except as otherwise provided in these regulations, the amount to be deducted or w"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where an employee has elected pursuant to subsection 107"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Notwithstanding subsections"
+            }
+          ],
+          "text_excerpt": "3. Periodic payments (1) Except as otherwise provided in these regulations, the amount to be deducted or withheld by an employer (a) from any pa yment of remuneration made to an employee in the employee’s taxation year where the employee reports for work at an establishment of the employer in Prince Edward Island; and (b) for any pay period in which the payment is made by the employer shall be determined for each payment in accordance with the following rules: (c) an amount that is a notional remuneration for the year in respect of a payment to the employee is deemed to be the amount determine",
+          "part_path": [],
+          "key": "PE Reg s.3"
+        },
+        {
+          "kind": "Section",
+          "section_number": "4",
+          "heading": null,
+          "marginal_note": "4",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Where a payment in respect of a bonus or retroactive increase in remuneration is"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where a payment in respect of a bonus is made by an employer to an employee whose"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where a payment in respect of a retroactive increase in remuneration is made by a"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Subject to subsection"
+            }
+          ],
+          "text_excerpt": "4. Non-periodic payments (1) Where a payment in respect of a bonus or retroactive increase in remuneration is made by an employer to an employee whose total remuneration from the employer, including the bonus or retroactive increase, may reasonably be expected not to exceed $5,000 in the taxation year of the employee in which the payment is made, the employer shall deduct or withhold 5 per cent of such payment in lieu of the amount determined under section 3. Section 4 Income Tax Act Regulations Page 8 Updated February 1, 2004 t c Deduction or withholding, bonus (2) Where a payment in respect",
+          "part_path": [],
+          "key": "PE Reg s.4"
+        },
+        {
+          "kind": "Section",
+          "section_number": "5",
+          "heading": null,
+          "marginal_note": "5",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "No amount shall be deducted or withheld from a payment in accordance with section"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 104"
+            }
+          ],
+          "text_excerpt": "5. Deductions not required (1) No amount shall be deducted or withheld from a payment in accordance with section 3 or 4 in respect of an employee who was neither employed nor resident in Canada at the time of payment except in respect of (a) remuneration described in subparagraph 115(2)(e)(i) of the Federal Act that is paid to a non-resident person who has in the year, or had in any previou s year, ceased to be resident in Canada; or (b) remuneration reasonably attributable to the duties of any office or employment performed or to be performed in Canada by the non -resident person. Application",
+          "part_path": [],
+          "key": "PE Reg s.5"
+        },
+        {
+          "kind": "Section",
+          "section_number": "6",
+          "heading": null,
+          "marginal_note": "6",
+          "subsections": [],
+          "text_excerpt": "6. Variations in deductions Where an employer makes a payment of remuneration to an employee in the employee’s taxation year (a) for a period for which no provision is made in Schedule I; or (b) for a pay period referred to in Schedule I in an amount that is greater than any amount provided for therein, the amount to be deducted or withheld by the employer from any such payment is that proportion of the payment that the tax that may reasonably be expected to be payable under the Act by the employee with respect to the aggregate of all remuneration that may reasonably be expected to be paid by",
+          "part_path": [],
+          "key": "PE Reg s.6"
+        },
+        {
+          "kind": "Section",
+          "section_number": "7",
+          "heading": null,
+          "marginal_note": "7",
+          "subsections": [],
+          "text_excerpt": "7. Employee’s returns Section 107 of the Federal Regulations applies for the purpose of these regulations. (EC505/01)",
+          "part_path": [],
+          "key": "PE Reg s.7"
+        },
+        {
+          "kind": "Section",
+          "section_number": "8",
+          "heading": null,
+          "marginal_note": "8",
+          "subsections": [],
+          "text_excerpt": "8. Remittances to Provincial Treasurer Section 108 of the Federal Regulations applies for the purpose of these regulations. (EC505/01) Section 9 Income Tax Act Regulations Page 10 Updated February 1, 2004 t c",
+          "part_path": [],
+          "key": "PE Reg s.8"
+        },
+        {
+          "kind": "Section",
+          "section_number": "9",
+          "heading": null,
+          "marginal_note": "9",
+          "subsections": [],
+          "text_excerpt": "9. Elections to increase deductions Section 109 of the Federal Regulations applies for the purpose of these regulations. (EC505/01)",
+          "part_path": [],
+          "key": "PE Reg s.9"
+        },
+        {
+          "kind": "Section",
+          "section_number": "10",
+          "heading": null,
+          "marginal_note": "10",
+          "subsections": [],
+          "text_excerpt": "10. Prescribed persons Section 110 of the Federal Regulations applies for the purpose of these regulations. (EC505/01)",
+          "part_path": [],
+          "key": "PE Reg s.10"
+        },
+        {
+          "kind": "Section",
+          "section_number": "11",
+          "heading": null,
+          "marginal_note": "11",
+          "subsections": [],
+          "text_excerpt": "11. Eligible supplies For the purposes of section 15.1 of the Act and section 12 of these regulations, “ eligible supplies” means those supplies (a) that fit the description and conditions of allowable su pplies given in the guidelines; and (b) that have been approved, (i) in the case of a claim by an eligible individual who is a teacher, by the school principal as indicated by the principal’s signature on a completed approval form, or (ii) in the case of a claim by an eligible individual who is a child care provider, by either a child care facility owner or the chairperson of a board that ope",
+          "part_path": [],
+          "key": "PE Reg s.11"
+        },
+        {
+          "kind": "Section",
+          "section_number": "12",
+          "heading": null,
+          "marginal_note": "12",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "An eligible individual who wishes to claim a tax credit under section 15"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where an eligible individual is employed in more than one school or child care fa"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "School principals, child care facility owners and chairpersons of boards that ope"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "A school principal, child care facility owner or chairperson of a board that oper"
+            }
+          ],
+          "text_excerpt": "12. Approval form submission (1) An eligible individual who wishes to claim a tax credit under section 15.1 of the Act in respect of the purchase of eligible supplies shall submit to (a) the principal of the school at which the eligible individual is employed, a completed approval form together with receipts for the supplies the eligible individual has purchased; or (b) the child care facility owner or chairperson of the board that operates the child care facility at which the eligible individual is employed, a completed approval form together with receipts for the supplies the eligible indivi",
+          "part_path": [],
+          "key": "PE Reg s.12"
+        }
+      ]
+    }
+  ],
+  "section_count_by_act": {
+    "Income Tax Act": 85,
+    "Income Tax Regulations": 12
+  }
+}

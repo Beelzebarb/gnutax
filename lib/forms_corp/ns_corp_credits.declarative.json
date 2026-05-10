@@ -1,0 +1,46 @@
+{
+  "form_code": "NS_CORP_CREDITS",
+  "title": "NS Corporate Tax Credits",
+  "form_type": "provincial_corp_credit",
+  "feeds_form": "FORM_T2_CORP_NS",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "ns_rd_qualifying": {
+      "title": "NS R&D qualifying expenditures",
+      "type": "money",
+      "section": "rd_credit",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('ns_rd_expenditures')"
+      }
+    },
+    "ns_rd_credit": {
+      "title": "NS R&D Tax Credit (15%)",
+      "type": "money",
+      "section": "rd_credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('ns_rd_qualifying') * 0.15"
+      }
+    },
+    "total_refundable": {
+      "title": "Total NS refundable corp credits",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('ns_rd_credit')"
+      }
+    }
+  }
+}

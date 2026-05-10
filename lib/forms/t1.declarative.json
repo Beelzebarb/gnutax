@@ -1,0 +1,2026 @@
+{
+  "form_code": "T1",
+  "title": "Income Tax and Benefit Return",
+  "form_type": "personal_return",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "structure": {
+    "steps": [
+      {
+        "step": 1,
+        "title": "Identification and other information",
+        "section": "identification"
+      },
+      {
+        "step": 2,
+        "title": "Total income",
+        "section": "income",
+        "ranges": [
+          [
+            10000,
+            14999
+          ]
+        ]
+      },
+      {
+        "step": 3,
+        "title": "Net income",
+        "section": "deductions",
+        "ranges": [
+          [
+            20000,
+            23299
+          ]
+        ]
+      },
+      {
+        "step": 4,
+        "title": "Taxable income",
+        "section": "taxable_deductions",
+        "ranges": [
+          [
+            24000,
+            25699
+          ]
+        ]
+      },
+      {
+        "step": 5,
+        "title": "Federal non-refundable credits",
+        "section": "non_refundable_credits",
+        "ranges": [
+          [
+            30000,
+            33499
+          ]
+        ]
+      },
+      {
+        "step": 5,
+        "title": "Federal tax calculation",
+        "section": "tax",
+        "ranges": [
+          [
+            40000,
+            41999
+          ]
+        ]
+      },
+      {
+        "step": 6,
+        "title": "Refund or balance owing",
+        "section": "refund_or_balance",
+        "ranges": [
+          [
+            43000,
+            48199
+          ]
+        ]
+      }
+    ]
+  },
+  "lines": {
+    "5": {
+      "title": "Real estate, depreciable property, and other properties",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/5.json",
+      "step": null,
+      "section": null
+    },
+    "8": {
+      "title": "Other mortgage foreclosures and conditional sales repossessions",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/8.json",
+      "step": null,
+      "section": null
+    },
+    "9": {
+      "title": "Unused federal tuition",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/9.json",
+      "step": null,
+      "section": null
+    },
+    "17": {
+      "title": "Total federal tuition amount",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/17.json",
+      "step": null,
+      "section": null
+    },
+    "18": {
+      "title": "Transfer or Carry forward of unused federal tuition amount",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/18.json",
+      "step": null,
+      "section": null
+    },
+    "19": {
+      "title": "Transfer or Carry forward of unused federal tuition amount",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/19.json",
+      "step": null,
+      "section": null
+    },
+    "20": {
+      "title": "Transfer or Carry forward of unused federal tuition amount",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/20.json",
+      "step": null,
+      "section": null
+    },
+    "21": {
+      "title": "Transfer or Carry forward of unused federal tuition amount",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/21.json",
+      "step": null,
+      "section": null
+    },
+    "22": {
+      "title": "Transfer or Carry forward of unused federal tuition amount",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/22.json",
+      "step": null,
+      "section": null
+    },
+    "23": {
+      "title": "Transfer or Carry forward of unused federal tuition amount",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/23.json",
+      "step": null,
+      "section": null
+    },
+    "24": {
+      "title": "Transfer or Carry forward of unused federal tuition amount",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/24.json",
+      "step": null,
+      "section": null
+    },
+    "25": {
+      "title": "Transfer or Carry forward of unused federal tuition amount",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/25.json",
+      "step": null,
+      "section": null
+    },
+    "125": {
+      "title": "Line 12500 - Registered disability savings plan income",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/125.json",
+      "step": null,
+      "section": null
+    },
+    "129": {
+      "title": "Line 12900 – Registered retirement savings plan (RRSP) income",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/129.json",
+      "step": null,
+      "section": null
+    },
+    "132": {
+      "title": "Federal surtax",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/132.json",
+      "step": null,
+      "section": null
+    },
+    "136": {
+      "title": "Recapture of investment tax credit",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/136.json",
+      "step": null,
+      "section": null
+    },
+    "138": {
+      "title": "Federal logging tax credit",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/138.json",
+      "step": null,
+      "section": null
+    },
+    "144": {
+      "title": "Line 14400 – Workers' compensation benefits",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/144.json",
+      "step": null,
+      "section": null
+    },
+    "145": {
+      "title": "Line 14500 – Social assistance payments",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/145.json",
+      "step": null,
+      "section": null
+    },
+    "205": {
+      "title": "Line 20810 – Pooled registered pension plan (PRPP) employer contributions",
+      "type": "money",
+      "source": {
+        "kind": "info_only",
+        "reason": "extracted from sub-page; not a real T1 line"
+      },
+      "description_ref": "docs/extracted/lines/205.json",
+      "step": null,
+      "section": null
+    },
+    "10100": {
+      "title": "Employment income",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "14"
+      },
+      "description_ref": "docs/extracted/lines/10100.json",
+      "step": 2,
+      "section": "income"
+    },
+    "10105": {
+      "title": "Tax-exempt income for emergency services volunteers (already in box 14, deduct here)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/10105.json",
+      "step": 2,
+      "section": "income"
+    },
+    "10120": {
+      "title": "Commissions included on line 10100",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "42"
+      },
+      "description_ref": "docs/extracted/lines/10120.json",
+      "step": 2,
+      "section": "income"
+    },
+    "10130": {
+      "title": "Wage-loss replacement contributions",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/10130.json",
+      "step": 2,
+      "section": "income"
+    },
+    "10400": {
+      "title": "Other employment income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "components": [
+          {
+            "kind": "slip_sum",
+            "slip": "T4A",
+            "box": "20"
+          },
+          {
+            "kind": "manual_entry",
+            "label": "Foreign employment income"
+          },
+          {
+            "kind": "manual_entry",
+            "label": "Tips and gratuities not on T4"
+          }
+        ]
+      },
+      "description_ref": "docs/extracted/lines/10400.json",
+      "step": 2,
+      "section": "income"
+    },
+    "11300": {
+      "title": "Old age security pension",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4A(OAS)",
+        "box": "18"
+      },
+      "description_ref": "docs/extracted/lines/11300.json",
+      "step": 2,
+      "section": "income"
+    },
+    "11400": {
+      "title": "CPP or QPP benefits",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4A(P)",
+        "box": "20"
+      },
+      "description_ref": "docs/extracted/lines/11400.json",
+      "step": 2,
+      "section": "income"
+    },
+    "11410": {
+      "title": "Disability benefits from CPP/QPP (included in line 11400)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T4A(P)', 16)",
+        "comment": "DISCLOSURE-ONLY: a subset of line 11400 already counted there. T4A(P) box 16 is the disability portion of the total in box 20. Used for CWB / GIS calculations, NOT added to total income."
+      },
+      "section": "info_only"
+    },
+    "11500": {
+      "title": "Other pensions and superannuation",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T4A', '016') + slip_sum('T4RIF', 16) + slip_sum('T4RSP', 16) + slip_sum('T3', 31)",
+        "comment": "T4A box 016 (pension), T4RIF box 16 (RRIF), T4RSP box 16 (annuity), T3 box 31 (qualifying pension from trust)."
+      },
+      "description_ref": "docs/extracted/lines/11500.json",
+      "step": 2,
+      "section": "income"
+    },
+    "11600": {
+      "title": "Elected split-pension amount",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T1032"
+      },
+      "description_ref": "docs/extracted/lines/11600.json",
+      "step": 2,
+      "section": "income"
+    },
+    "11700": {
+      "title": "Universal child care benefit (UCCB)",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "RC62",
+        "box": "10"
+      },
+      "description_ref": "docs/extracted/lines/11700.json",
+      "step": 2,
+      "section": "income"
+    },
+    "11701": {
+      "title": "UCCB amount designated to a dependant",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/11701.json",
+      "step": 2,
+      "section": "income"
+    },
+    "11900": {
+      "title": "Employment insurance and other benefits",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4E",
+        "box": "14"
+      },
+      "description_ref": "docs/extracted/lines/11900.json",
+      "step": 2,
+      "section": "income"
+    },
+    "11905": {
+      "title": "EI maternity and parental benefits + provincial parental insurance plan benefits",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "DISCLOSURE-ONLY: a subset of line 11900 already counted there. T4E box 14 doesn't break out maternity/parental — get from Service Canada records and enter manually if applicable. Used for CWB / GST credit eligibility, NOT added to total income."
+      },
+      "description_ref": "docs/extracted/lines/11905.json",
+      "step": 2,
+      "section": "info_only"
+    },
+    "12000": {
+      "title": "Taxable amount of dividends from taxable Canadian corporations",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T5', 11) + slip_sum('T5', 25) + slip_sum('T3', 32) + slip_sum('T3', 51) + slip_sum('T4PS', 34) + slip_sum('T4PS', 35) + slip_sum('T5013', 132) + slip_sum('T5013', 133)",
+        "comment": "Total taxable dividends (eligible + non-eligible) from Canadian corps. T5 boxes 25/11 (elig/non-elig). T3 boxes 51/32 (elig/non-elig from trust). T4PS boxes 34/35. T5013 boxes 132/133 (partnership)."
+      },
+      "description_ref": "docs/extracted/lines/12000.json",
+      "step": 2,
+      "section": "income"
+    },
+    "12010": {
+      "title": "Taxable amount of dividends other than eligible dividends",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T5', 11) + slip_sum('T3', 32) + slip_sum('T5013', 133)",
+        "comment": "DISCLOSURE-ONLY: a subset of line 12000 already counted there. Reports the NON-ELIGIBLE portion of dividends for dividend-tax-credit rate selection. NOT added to total income."
+      },
+      "description_ref": "docs/extracted/lines/12010.json",
+      "step": 2,
+      "section": "info_only"
+    },
+    "12100": {
+      "title": "Interest and other investment income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "components": [
+          {
+            "kind": "slip_sum",
+            "slip": "T5",
+            "box": "13"
+          },
+          {
+            "kind": "slip_sum",
+            "slip": "T3",
+            "box": "26"
+          }
+        ]
+      },
+      "description_ref": "docs/extracted/lines/12100.json",
+      "step": 2,
+      "section": "income"
+    },
+    "12200": {
+      "title": "Line 12200 – Net partnership income (limited or non-active partners only)",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T5013",
+        "box": "104"
+      },
+      "description_ref": "docs/extracted/lines/12200.json",
+      "step": 2,
+      "section": "income"
+    },
+    "12500": {
+      "title": "Registered disability savings plan (RDSP) income",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/12500.json",
+      "step": 2,
+      "section": "income"
+    },
+    "12600": {
+      "title": "Net rental income",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T776"
+      },
+      "section": "income"
+    },
+    "12700": {
+      "title": "Taxable capital gains",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_3"
+      },
+      "description_ref": "docs/extracted/lines/12700.json",
+      "step": 2,
+      "section": "income"
+    },
+    "12900": {
+      "title": "Registered retirement savings plan (RRSP) income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T4RSP', 18) + slip_sum('T4RSP', 20) + slip_sum('T4RSP', 22) + slip_sum('T4RSP', 26) + line('T1_CARRYOVER', 'hbp_shortfall_to_income') + line('T1_CARRYOVER', 'llp_shortfall_to_income')",
+        "comment": "Taxable RRSP income: box 18 (refund of premiums), 20 (refund of excess contribs), 22 (withdrawals/commutation), 26 (deemed received on deregistration). EXCLUDES: box 16 (annuity → line 11500), box 25 (LLP — non-taxable if qualifying, user enters manually if not), box 27 (HBP — non-taxable if qualifying), box 28 (tax deducted → line 43700). Plus HBP/LLP missed-repayment income inclusion (s.146.01(4) / s.146.02(4))."
+      },
+      "description_ref": "docs/extracted/lines/12900.json",
+      "step": 2,
+      "section": "income"
+    },
+    "12905": {
+      "title": "Taxable First Home Savings Account (FHSA) income",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4FHSA",
+        "box": "22"
+      },
+      "description_ref": "docs/extracted/lines/12905.json",
+      "step": 2,
+      "section": "income"
+    },
+    "12906": {
+      "title": "Line 12906 – Taxable FHSA income – other",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "components": [
+          {
+            "kind": "slip_sum",
+            "slip": "T4FHSA",
+            "box": "24"
+          },
+          {
+            "kind": "slip_sum",
+            "slip": "T4FHSA",
+            "box": "26"
+          },
+          {
+            "kind": "slip_sum",
+            "slip": "T4FHSA",
+            "box": "28"
+          }
+        ]
+      },
+      "description_ref": "docs/extracted/lines/12906.json",
+      "step": 2,
+      "section": "income"
+    },
+    "13000": {
+      "title": "Other income",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/13000.json",
+      "step": 2,
+      "section": "income"
+    },
+    "13010": {
+      "title": "Scholarships, fellowships, bursaries, artists' project grants, awards",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4A",
+        "box": "105"
+      },
+      "description_ref": "docs/extracted/lines/13010.json",
+      "step": 2,
+      "section": "income"
+    },
+    "13500": {
+      "title": "Self-employment - business income (net)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T2125"
+      },
+      "step": 2,
+      "section": "income",
+      "description_ref": "docs/extracted/lines/13500.json"
+    },
+    "13700": {
+      "title": "Self-employment - professional income (net)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T2125"
+      },
+      "section": "income"
+    },
+    "13900": {
+      "title": "Self-employment - commission income (net)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T2125"
+      },
+      "section": "income"
+    },
+    "14100": {
+      "title": "Self-employment - farming income (net)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T2042"
+      },
+      "section": "income"
+    },
+    "14300": {
+      "title": "Self-employment - fishing income (net)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T2121"
+      },
+      "section": "income"
+    },
+    "14400": {
+      "title": "Workers' compensation benefits",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T5007",
+        "box": "10"
+      },
+      "description_ref": "docs/extracted/lines/14400.json",
+      "step": 2,
+      "section": "income"
+    },
+    "14500": {
+      "title": "Social assistance payments",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T5007",
+        "box": "11"
+      },
+      "description_ref": "docs/extracted/lines/14500.json",
+      "step": 2,
+      "section": "income"
+    },
+    "14600": {
+      "title": "Net federal supplements",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4A(OAS)",
+        "box": "21"
+      },
+      "description_ref": "docs/extracted/lines/14600.json",
+      "step": 2,
+      "section": "income"
+    },
+    "15000": {
+      "title": "Total income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "sum_section('income')"
+      },
+      "step": null,
+      "section": "income_total",
+      "description_ref": "docs/extracted/lines/15000.json"
+    },
+    "20600": {
+      "title": "Pension adjustment",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "52"
+      },
+      "description_ref": "docs/extracted/lines/20600.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "20700": {
+      "title": "Registered pension plan deduction",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "20"
+      },
+      "description_ref": "docs/extracted/lines/20700.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "20800": {
+      "title": "RRSP deduction",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/20800.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "20805": {
+      "title": "FHSA deduction",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4FHSA",
+        "box": "18"
+      },
+      "description_ref": "docs/extracted/lines/20805.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "20810": {
+      "title": "Pooled registered pension plan (PRPP) employer contributions",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/20810.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "21000": {
+      "title": "Deduction for elected split-pension amount (transferring spouse)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T1032"
+      },
+      "description_ref": "docs/extracted/lines/21000.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "21200": {
+      "title": "Annual union, professional, and like dues",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "44"
+      },
+      "description_ref": "docs/extracted/lines/21200.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "21300": {
+      "title": "UCCB repayment",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/21300.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "21400": {
+      "title": "Child care expenses",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T778"
+      },
+      "description_ref": "docs/extracted/lines/21400.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "21500": {
+      "title": "Disability supports deduction",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T929"
+      },
+      "description_ref": "docs/extracted/lines/21500.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "21700": {
+      "title": "Allowable business investment loss",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/21700.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "21900": {
+      "title": "Moving expenses",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T1-M"
+      },
+      "description_ref": "docs/extracted/lines/21900.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "22000": {
+      "title": "Support payments made",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "section": "deductions"
+    },
+    "22100": {
+      "title": "Carrying charges, interest expenses, and other expenses",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/22100.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "22200": {
+      "title": "Deduction for CPP/QPP contributions on self-employment income",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_8"
+      },
+      "description_ref": "docs/extracted/lines/22200.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "22215": {
+      "title": "Deduction for CPP/QPP enhanced contributions on employment income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (1.0 / 5.95) + slip_sum('T4', '16A') + slip_sum('T4', '17A')",
+        "comment": "Enhanced CPP/QPP deduction (ITA s.20(1)(s)). Box 16/17 × 1/5.95 (CPP1 enhanced portion) + full box 16A/17A (CPP2 — entirely enhanced)."
+      },
+      "description_ref": "docs/extracted/lines/22215.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "22300": {
+      "title": "Deduction for PPIP premiums on self-employment income",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Eligible amount transferred from invested registered pension plan (legacy). Schedule 10 obsolete since 1994; rare manual entry only."
+      },
+      "description_ref": "docs/extracted/lines/22300.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "22400": {
+      "title": "Exploration and development expenses",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T1229"
+      },
+      "description_ref": "docs/extracted/lines/22400.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "22900": {
+      "title": "Other employment expenses",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T777"
+      },
+      "description_ref": "docs/extracted/lines/22900.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "23100": {
+      "title": "Clergy residence deduction",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T1223"
+      },
+      "description_ref": "docs/extracted/lines/23100.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "23200": {
+      "title": "Other deductions",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/23200.json",
+      "step": 3,
+      "section": "deductions"
+    },
+    "23300": {
+      "title": "Subtotal of net-income deductions",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "sum_section('deductions')"
+      }
+    },
+    "23400": {
+      "title": "Net income before adjustments",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(15000) - sum_section('deductions'))"
+      },
+      "step": null,
+      "section": "net_income_intermediate",
+      "description_ref": "docs/extracted/lines/23400.json"
+    },
+    "23500": {
+      "title": "Social benefits repayment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line(11300), max(0, line(23400) - 93454) * 0.15)",
+        "comment": "ITA s.180.2 OAS recovery tax: 15% on income above threshold ($93,454 in 2025), capped at OAS received."
+      },
+      "description_ref": "docs/extracted/lines/23500.json",
+      "step": null,
+      "section": "social_benefits_repayment"
+    },
+    "23600": {
+      "title": "Net income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(23400) - line(23500))"
+      },
+      "description_ref": "docs/extracted/lines/23600.json",
+      "step": null,
+      "section": "net_income"
+    },
+    "24400": {
+      "title": "Canadian Forces personnel and police deduction",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "43"
+      },
+      "description_ref": "docs/extracted/lines/24400.json",
+      "step": 4,
+      "section": "taxable_deductions"
+    },
+    "24900": {
+      "title": "Security options deductions",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T4', 39) + slip_sum('T4', 41)",
+        "comment": "Security options deductions — T4 box 39 = s.110(1)(d) public co. ½ deduction; box 41 = s.110(1)(d.1) CCPC ½ deduction held 2+ yrs."
+      },
+      "description_ref": "docs/extracted/lines/24900.json",
+      "step": 4,
+      "section": "taxable_deductions"
+    },
+    "24901": {
+      "title": "Additional security options deduction",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/24901.json",
+      "step": 4,
+      "section": "taxable_deductions"
+    },
+    "25000": {
+      "title": "Other payments deduction",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(14400) + line(14500) + line(14600)",
+        "comment": "ITA s.110(1)(f): WCB + social assistance + net federal supplements (GIS). CPP retirement benefits are taxable, not deductible here."
+      },
+      "description_ref": "docs/extracted/lines/25000.json",
+      "step": 4,
+      "section": "taxable_deductions"
+    },
+    "25100": {
+      "title": "Limited partnership losses of other years",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/25100.json",
+      "step": 4,
+      "section": "taxable_deductions"
+    },
+    "25200": {
+      "title": "Non-capital losses of other years",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1_CARRYOVER', 'noncap_loss_applied_current_year')",
+        "comment": "ITA s.111(1)(a). Auto-applied from opening non-capital loss CF in T1_CARRYOVER, capped at line 23400."
+      },
+      "description_ref": "docs/extracted/lines/25200.json",
+      "step": 4,
+      "section": "taxable_deductions"
+    },
+    "25300": {
+      "title": "Net capital losses of other years",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1_CARRYOVER', 'capital_loss_applied_current_year')",
+        "comment": "ITA s.111(1)(b). Auto-applied from opening capital loss CF, capped at T1.12700 (taxable cap gains)."
+      },
+      "description_ref": "docs/extracted/lines/25300.json",
+      "step": 4,
+      "section": "taxable_deductions"
+    },
+    "25395": {
+      "title": "Capital gains deduction for qualifying business transfer",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T657"
+      },
+      "description_ref": "docs/extracted/lines/25395.json",
+      "step": 4,
+      "section": "taxable_deductions"
+    },
+    "25400": {
+      "title": "Capital gains deduction",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T657"
+      },
+      "description_ref": "docs/extracted/lines/25400.json",
+      "step": 4,
+      "section": "taxable_deductions"
+    },
+    "25500": {
+      "title": "Northern residents deductions",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T2222"
+      },
+      "description_ref": "docs/extracted/lines/25500.json",
+      "step": 4,
+      "section": "taxable_deductions"
+    },
+    "25600": {
+      "title": "Additional deductions",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/25600.json",
+      "step": 4,
+      "section": "taxable_deductions"
+    },
+    "25700": {
+      "title": "Total deductions from net income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "sum_lines([24400, 24900, 25000, 25100, 25200, 25300, 25395, 25400, 25500, 25600])"
+      },
+      "step": null,
+      "section": "taxable_deductions_total",
+      "description_ref": "docs/extracted/lines/25700.json"
+    },
+    "26000": {
+      "title": "Taxable income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(23600) - line(25700))"
+      },
+      "description_ref": "docs/extracted/lines/26000.json",
+      "step": null,
+      "section": "taxable_income"
+    },
+    "30000": {
+      "title": "Basic personal amount",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(max(14538, indexed('basic_personal_amount') - 1591 * min(1.0, max(0.0, (line(23600) - 177882) / 75532))) * if_else(filing('personal_credit_proration') > 0, filing('personal_credit_proration'), 1.0))",
+        "comment": "ITA s.118(1.1) BPA phase-out range. ITA s.118.91 newcomer/emigrant proration: multiply by filing('personal_credit_proration') (default 1.0) = days resident / 365. Same flag prorates other personal credits. For bankruptcy-year split returns, use the # days in pre/post period over 365."
+      },
+      "description_ref": "docs/extracted/lines/30000.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "30100": {
+      "title": "Age amount",
+      "type": "money",
+      "eligibility": {
+        "age_at_least": 65
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "phase_out(indexed('age_amount'), line(23600), 45522, 0.15) * if_else(filing('personal_credit_proration') > 0, filing('personal_credit_proration'), 1.0)",
+        "comment": "ITA s.118(2). Age 65+. Phase-out 15% above $45,522 net income. Multiplied by personal_credit_proration (default 1.0) for newcomers/bankruptcy."
+      },
+      "description_ref": "docs/extracted/lines/30100.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "30300": {
+      "title": "Spouse or common-law partner amount",
+      "type": "money",
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "(if_else(filing('claim_eligible_dependant_instead'), 0, line('Schedule_5', 30300))) * if_else(filing('personal_credit_proration') > 0, filing('personal_credit_proration'), 1.0)",
+        "comment": "ITA s.118(1)(a). Spouse credit. Mutually exclusive with eligible dependant credit (s.118(1)(b)) — filer with `claim_eligible_dependant_instead: true` defers to 30400."
+      },
+      "description_ref": "docs/extracted/lines/30300.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "30400": {
+      "title": "Amount for an eligible dependant",
+      "type": "money",
+      "eligibility": {
+        "has_eligible_dependant": true
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "(if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', if_else(filing('claim_eligible_dependant_instead'), line('Schedule_5', 30400), 0), line('Schedule_5', 30400))) * if_else(filing('personal_credit_proration') > 0, filing('personal_credit_proration'), 1.0)",
+        "comment": "ITA s.118(1)(b). Eligible dependant credit. Married/common-law filers must elect via filing flag `claim_eligible_dependant_instead: true` to claim this instead of the spouse credit."
+      },
+      "description_ref": "docs/extracted/lines/30400.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "30425": {
+      "title": "Canada caregiver amount for spouse / eligible dependant",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_5"
+      },
+      "description_ref": "docs/extracted/lines/30425.json",
+      "step": 5,
+      "section": "non_refundable_credits",
+      "eligibility": {
+        "any_of": [
+          {
+            "all_of": [
+              {
+                "marital_status_in": [
+                  "married",
+                  "common_law"
+                ]
+              }
+            ]
+          },
+          {
+            "has_eligible_dependant": true
+          }
+        ]
+      }
+    },
+    "30450": {
+      "title": "Canada caregiver amount for other infirm dependants 18+",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_5"
+      },
+      "description_ref": "docs/extracted/lines/30450.json",
+      "step": 5,
+      "section": "non_refundable_credits",
+      "eligibility": {
+        "has_infirm_dependant_18plus": true
+      }
+    },
+    "30499": {
+      "title": "Canada caregiver amount for infirm children under 18 (subtotal box)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_5"
+      },
+      "description_ref": "docs/extracted/lines/30499.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "30500": {
+      "title": "Canada caregiver amount for infirm children under 18",
+      "type": "money",
+      "eligibility": {
+        "has_infirm_child_under_18": true
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "indexed('canada_caregiver_amount') * filing('infirm_children_under_18_count')",
+        "comment": "ITA s.118(1)(b.1). Amount per infirm child under 18 (indexed). Multiplied by count of qualifying children."
+      },
+      "description_ref": "docs/extracted/lines/30500.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "30800": {
+      "title": "CPP/QPP contributions through employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)",
+        "comment": "Base CPP/QPP contribution credit base. T4 box 16/17 × (4.95/5.95). The enhanced 1.0% portion goes to line 22215 as a deduction, not a credit."
+      },
+      "description_ref": "docs/extracted/lines/30800.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "31000": {
+      "title": "CPP/QPP contributions on self-employment income",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_8"
+      },
+      "description_ref": "docs/extracted/lines/31000.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "31200": {
+      "title": "EI premiums through employment",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "18"
+      },
+      "description_ref": "docs/extracted/lines/31200.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "31205": {
+      "title": "Provincial parental insurance plan (PPIP) premiums paid",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "55"
+      },
+      "description_ref": "docs/extracted/lines/31205.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "31210": {
+      "title": "PPIP premiums payable on employment income (QC) — additional",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('ppip_additional_employment_premium')",
+        "comment": "Additional PPIP premiums payable when employer didn't deduct enough. Filer enters manually (rare — only when employer error). T4 box 55 covers normal case at line 31205."
+      },
+      "description_ref": "docs/extracted/lines/31210.json",
+      "step": 5,
+      "section": "non_refundable_credits",
+      "eligibility": {
+        "province": "QC"
+      }
+    },
+    "31215": {
+      "title": "PPIP premiums payable on self-employment income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('ppip_self_emp_opted_in'), non_neg(line('T1', 13500) + line('T1', 14100) + line('T1', 14300)) * rates.qpip.rate_self_employed, 0)",
+        "comment": "PPIP self-employment portion. Only when filer opted in via filing flag. Uses self-employment income (lines 13500/14100/14300), NOT employment box 56."
+      },
+      "description_ref": "docs/extracted/lines/31215.json",
+      "step": 5,
+      "section": "non_refundable_credits",
+      "eligibility": {
+        "province": "QC"
+      }
+    },
+    "31217": {
+      "title": "EI premiums on self-employment and other eligible earnings",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_13"
+      },
+      "description_ref": "docs/extracted/lines/31217.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "31220": {
+      "title": "Volunteer firefighters' amount",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/31220.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "31240": {
+      "title": "Search and rescue volunteers' amount",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "section": "non_refundable_credits"
+    },
+    "31260": {
+      "title": "Canada employment amount",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line(10100) + line(10400), indexed('canada_employment_amount'))"
+      },
+      "description_ref": "docs/extracted/lines/31260.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "31270": {
+      "title": "Home buyers' amount (first-time)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/31270.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "31285": {
+      "title": "Home accessibility expenses",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/31285.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "31300": {
+      "title": "Adoption expenses",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "ITA s.118.01: max claimable amount = adoption_expenses_max indexed amount ($19,066 in 2025)."
+      },
+      "description_ref": "docs/extracted/lines/31300.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "31350": {
+      "title": "Digital news subscription credit",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "ITA s.118.02: 15% credit on up to $500 of qualifying digital news subscriptions per year (max credit $75). Available 2020-2024 inclusive (sunset)."
+      },
+      "section": "non_refundable_credits"
+    },
+    "31400": {
+      "title": "Pension income amount",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line(11500) + line(11600), 2000)"
+      },
+      "description_ref": "docs/extracted/lines/31400.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "31600": {
+      "title": "Disability amount (self)",
+      "type": "money",
+      "eligibility": {
+        "has_dtc_certificate": true
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "indexed('disability_amount') * if_else(filing('personal_credit_proration') > 0, filing('personal_credit_proration'), 1.0)",
+        "comment": "ITA s.118.3. Disability amount (self), prorated for newcomers/bankruptcy via personal_credit_proration."
+      },
+      "description_ref": "docs/extracted/lines/31600.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "31800": {
+      "title": "Disability amount transferred from a dependant",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "ITA s.118.3(2). Disability amount transferred from a dependant. Filer enters dependant's unused DTC after their own tax reduction."
+      },
+      "description_ref": "docs/extracted/lines/31800.json",
+      "step": 5,
+      "section": "non_refundable_credits",
+      "eligibility": {
+        "has_dtc_dependant": true
+      }
+    },
+    "31900": {
+      "title": "Interest paid on student loans",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/31900.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "32300": {
+      "title": "Tuition, education, textbook amounts",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_11"
+      },
+      "description_ref": "docs/extracted/lines/32300.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "32400": {
+      "title": "Tuition amount transferred from a child or grandchild",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/32400.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "32600": {
+      "title": "Amounts transferred from spouse or common-law partner",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_2"
+      },
+      "description_ref": "docs/extracted/lines/32600.json",
+      "step": 5,
+      "section": "non_refundable_credits"
+    },
+    "33099": {
+      "title": "Total medical expenses for self, spouse, dependants under 18",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "section": "non_refundable_credits"
+    },
+    "33199": {
+      "title": "Total medical expenses for other dependants",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "section": "non_refundable_credits"
+    },
+    "33500": {
+      "title": "Total non-refundable tax credit amounts",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "sum_section('non_refundable_credits')"
+      },
+      "step": null,
+      "section": "credits_subtotal",
+      "description_ref": "docs/extracted/lines/33500.json"
+    },
+    "33800": {
+      "title": "Federal non-refundable tax credits",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(33500) * rates.federal.non_refundable_credit_rate"
+      },
+      "step": null,
+      "section": "credits_total",
+      "description_ref": "docs/extracted/lines/33800.json"
+    },
+    "34900": {
+      "title": "Donations and gifts",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_9"
+      },
+      "description_ref": "docs/extracted/lines/34900.json",
+      "step": null,
+      "section": "donations_credit"
+    },
+    "34990": {
+      "title": "Top-up tax credit",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/34990.json",
+      "step": null,
+      "section": null
+    },
+    "35000": {
+      "title": "Total federal non-refundable tax credits",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_33800 + line_34900"
+      },
+      "description_ref": "docs/extracted/lines/35000.json",
+      "step": null,
+      "section": "fed_non_ref_total"
+    },
+    "40400": {
+      "title": "Federal tax on taxable income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line(26000), rates.federal.tax_brackets)"
+      },
+      "step": 5,
+      "section": "tax",
+      "description_ref": "docs/extracted/lines/40400.json"
+    },
+    "40424": {
+      "title": "Federal tax on split income (TOSI)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T1206"
+      },
+      "description_ref": "docs/extracted/lines/40424.json",
+      "step": 5,
+      "section": "tax"
+    },
+    "40425": {
+      "title": "Federal dividend tax credit",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T5', 12) + slip_sum('T3', 51)) + (slip_sum('T5', 26) + slip_sum('T3', 39))"
+      },
+      "description_ref": "docs/extracted/lines/40425.json",
+      "step": 5,
+      "section": "tax"
+    },
+    "40427": {
+      "title": "Minimum tax carryover",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1_CARRYOVER', 'amt_recovery_used')",
+        "comment": "ITA s.120.2(1). Auto-recovered from opening AMT CF, lesser of AMT pool and (regular - AMT)."
+      },
+      "description_ref": "docs/extracted/lines/40427.json",
+      "step": 5,
+      "section": "tax"
+    },
+    "40500": {
+      "title": "Federal foreign tax credit",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2209', 'total_ftc')",
+        "comment": "ITA s.126(1)/(2). Per-country FTC computed on T2209."
+      },
+      "description_ref": "docs/extracted/lines/40500.json",
+      "step": 5,
+      "section": "tax"
+    },
+    "41200": {
+      "title": "Investment tax credit",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/41200.json",
+      "step": 5,
+      "section": "tax"
+    },
+    "41400": {
+      "title": "Labour-sponsored funds tax credit",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/41400.json",
+      "step": 5,
+      "section": "tax"
+    },
+    "41500": {
+      "title": "Advance Canada workers benefit (CWB)",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "RC210",
+        "box": "10"
+      },
+      "description_ref": "docs/extracted/lines/41500.json",
+      "step": 5,
+      "section": "tax"
+    },
+    "41700": {
+      "title": "Net federal tax",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "max(non_neg(line(40400) - line(33800) - line(40425) - line(40500) - line(41200)), line('T691', 'amt_calculated'))",
+        "comment": "Per ITA s.117 + s.127.5: net federal tax is the GREATER of regular tax minus credits, or AMT. AMT triggers when the alternative calculation exceeds regular tax."
+      },
+      "description_ref": "docs/extracted/lines/41700.json",
+      "step": null,
+      "section": "net_federal_tax"
+    },
+    "41800": {
+      "title": "Special taxes (Part X.X / X.X1 / X.X2 / X.X3 / X.X4)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/41800.json",
+      "step": 5,
+      "section": "tax"
+    },
+    "42000": {
+      "title": "Net federal tax (after surtax)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(41700)"
+      },
+      "description_ref": "docs/extracted/lines/42000.json",
+      "step": null,
+      "section": "net_federal_tax_after"
+    },
+    "42100": {
+      "title": "CPP contributions payable on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_8"
+      },
+      "description_ref": "docs/extracted/lines/42100.json",
+      "step": null,
+      "section": "cpp_self_emp_payable"
+    },
+    "42120": {
+      "title": "EI premiums payable on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_13"
+      },
+      "description_ref": "docs/extracted/lines/42120.json",
+      "step": null,
+      "section": null
+    },
+    "42200": {
+      "title": "Social benefits repayment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(23500)"
+      },
+      "description_ref": "docs/extracted/lines/42200.json",
+      "step": null,
+      "section": "social_benefits_repayment_payable"
+    },
+    "42800": {
+      "title": "Provincial or territorial tax",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Form_428"
+      },
+      "description_ref": "docs/extracted/lines/42800.json",
+      "step": null,
+      "section": "provincial_tax"
+    },
+    "43500": {
+      "title": "Total payable",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(42000) + line(42100) + line(42200) + line(42800)"
+      },
+      "description_ref": "docs/extracted/lines/43500.json",
+      "step": null,
+      "section": "total_payable"
+    },
+    "43700": {
+      "title": "Total income tax deducted",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "components": [
+          {
+            "kind": "slip_sum",
+            "slip": "T4",
+            "box": "22"
+          },
+          {
+            "kind": "slip_sum",
+            "slip": "T4A",
+            "box": "22"
+          },
+          {
+            "kind": "slip_sum",
+            "slip": "T4A(P)",
+            "box": "22"
+          },
+          {
+            "kind": "slip_sum",
+            "slip": "T4A(OAS)",
+            "box": "22"
+          },
+          {
+            "kind": "slip_sum",
+            "slip": "T4E",
+            "box": "22"
+          },
+          {
+            "kind": "slip_sum",
+            "slip": "T5",
+            "box": "22"
+          },
+          {
+            "kind": "slip_sum",
+            "slip": "NR4",
+            "box": "17"
+          }
+        ]
+      },
+      "description_ref": "docs/extracted/lines/43700.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "43800": {
+      "title": "Tax transfer for residents of Quebec",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "QC residents only"
+      },
+      "description_ref": "docs/extracted/lines/43800.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "44000": {
+      "title": "Refundable Quebec abatement",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(42000) * 0.165",
+        "comment": "QC abatement per ITA s.120(2): 16.5% of basic federal tax (line 42000). Auto-gated by eligibility {province: 'QC'} on the line definition."
+      },
+      "description_ref": "docs/extracted/lines/44000.json",
+      "step": 6,
+      "section": "refund_or_balance",
+      "eligibility": {
+        "province": "QC"
+      }
+    },
+    "44800": {
+      "title": "CPP overpayment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(slip_sum('T4', 16) + slip_sum('T4', 17) - rates.cpp.max_contribution_employee)",
+        "comment": "ITA s.118.7. Refund of CPP/QPP contributions in excess of max for the year. T4 box 16/17 is total contribution (5.95% / 6.40%); refund excess over max_contribution_employee ($4,034.10 for 2025)."
+      },
+      "description_ref": "docs/extracted/lines/44800.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "45000": {
+      "title": "EI overpayment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(slip_sum('T4', 18) - if_else(filing('province') == 'QC', rates.ei.quebec.max_premium_employee, rates.ei.federal.max_premium_employee))",
+        "comment": "ITA s.118.7. Refund of EI premiums in excess of max for the year. Federal max $1,077.48 (2025), QC max $860.67 (2025)."
+      },
+      "description_ref": "docs/extracted/lines/45000.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "45200": {
+      "title": "Refundable medical expense supplement",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Refundable medical expense supplement — needs medical_total + family_net_income inputs"
+      },
+      "description_ref": "docs/extracted/lines/45200.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "45300": {
+      "title": "Canada workers benefit (CWB)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_6"
+      },
+      "description_ref": "docs/extracted/lines/45300.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "45350": {
+      "title": "Canada training credit",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Canada training credit — claim from accumulated CTC balance, max 50% of eligible tuition"
+      },
+      "description_ref": "docs/extracted/lines/45350.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "45355": {
+      "title": "Multigenerational home renovation tax credit",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_12"
+      },
+      "description_ref": "docs/extracted/lines/45355.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "45400": {
+      "title": "Refundable investment tax credit",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "T2038-IND"
+      },
+      "description_ref": "docs/extracted/lines/45400.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "45600": {
+      "title": "Part XII.2 trust tax credit",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T3",
+        "box": "38"
+      },
+      "description_ref": "docs/extracted/lines/45600.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "45700": {
+      "title": "Employee and partner GST/HST rebate",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "GST370"
+      },
+      "description_ref": "docs/extracted/lines/45700.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "46900": {
+      "title": "Eligible educator school supply tax credit",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/46900.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "47555": {
+      "title": "Canadian journalism labour tax credit",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/47555.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "47556": {
+      "title": "Other refundable credits",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/47556.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "47600": {
+      "title": "Tax paid by instalments",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_ref": "docs/extracted/lines/47600.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "47900": {
+      "title": "Provincial or territorial credits",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Form_479"
+      },
+      "description_ref": "docs/extracted/lines/47900.json",
+      "step": 6,
+      "section": "refund_or_balance"
+    },
+    "48200": {
+      "title": "Total credits (sum of refundable amounts)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "sum_lines([43700, 43800, 44000, 44800, 45000, 45200, 45300, 45350, 45355, 45400, 45600, 45700, 47555, 47556, 47600, 47900])"
+      },
+      "step": null,
+      "section": "total_credits",
+      "description_ref": "docs/extracted/lines/48200.json"
+    },
+    "48400": {
+      "title": "Refund",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(48200) - line(43500))"
+      },
+      "description_ref": "docs/extracted/lines/48400.json",
+      "step": null,
+      "section": "refund"
+    },
+    "48500": {
+      "title": "Balance owing",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(43500) - line(48200))"
+      },
+      "description_ref": "docs/extracted/lines/48500.json",
+      "step": null,
+      "section": "balance_owing"
+    }
+  }
+}

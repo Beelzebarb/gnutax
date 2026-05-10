@@ -1,0 +1,55 @@
+{
+  "name": "Real-world 2024 NOA penny-perfect verification (Phase 7 calibration)",
+  "description": "ON, age 39, single. Single-T4 employee, filed via a major commercial tax program. NOA refund: $470.32. GNUTax target: within $0.01 (sub-cent rounding through 13 chained calcs). Re-verifies after Phase 14 bug fixes (line 12010 dividends, line 11410 disability, line 12900 T4RSP routing). Identifying details anonymized; all numeric values are exactly as filed and assessed.",
+  "year": 2024,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 39,
+    "first_name": "Test",
+    "last_name": "Filer"
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 41979.16,
+        "16": 2289.49,
+        "18": 696.24,
+        "22": 5121.37,
+        "24": 41943.42,
+        "26": 41979.16,
+        "40": 35.74,
+        "45": 3
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 41979.16,
+      "15000": 41979.16,
+      "22215": 384.79,
+      "23600": 41594.37,
+      "26000": 41594.37,
+      "30800": 1904.71,
+      "31200": 696.24,
+      "31260": 1433,
+      "43500": 4651.06,
+      "43700": 5121.37,
+      "48400": 470.32
+    }
+  },
+  "tolerance_cents": 100,
+  "notes": [
+    "Box 14 = $41,979.16 → line 10100 → 15000.",
+    "CPP base/enhanced split: box 16 = $2,289.49.",
+    "  Enhanced (1/5.95): $384.79 → deducted on line 22215.",
+    "  Base (4.95/5.95): $1,904.71 → credit base at line 30800.",
+    "Net income: 41,979.16 - 384.79 = $41,594.37.",
+    "Taxable income same (no other deductions).",
+    "Credits @ 15% (2024): BPA $15,705 + CPP base + EI + Canada employment $1,433.",
+    "Total payable includes ON tax with LIFT credit $420.28 and Health Premium $450.",
+    "Withheld $5,121.37 - payable ~$4,651.05 = refund $470.32 per CRA's NOA."
+  ]
+}

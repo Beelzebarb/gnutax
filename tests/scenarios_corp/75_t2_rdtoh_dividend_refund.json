@@ -1,0 +1,40 @@
+{
+  "name": "T2 RDTOH (Refundable Dividend Tax on Hand) → dividend refund",
+  "description": "CCPC with $80K aggregate investment income. Pays $30K eligible dividend to shareholder. Recovers RDTOH refund: 38⅓% of dividend paid up to RDTOH balance.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T2_SCHEDULE_7": {
+      "aii_interest_income": 80000
+    },
+    "T2_SCHEDULE_89": {
+      "erdtoh_open": 25000,
+      "nerdtoh_open": 0,
+      "dividends_paid_eligible": 30000
+    },
+    "T2": {
+      "300": 200000,
+      "360": 200000
+    }
+  },
+  "expected": {
+    "T2": {"300": 200000, "360": 200000},
+    "T2_SCHEDULE_89": {
+      "erdtoh_open": 25000,
+      "dividends_paid_eligible": 30000
+    },
+    "T2_SCHEDULE_7": {
+      "aii_interest_income": 80000,
+      "aggregate_investment_income": 80000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "RDTOH refund: 38⅓% × min(dividend paid, RDTOH balance).",
+    "Eligible dividend $30K × 38⅓% = $11,500 refund (capped at $25K eRDTOH balance — no cap binding here).",
+    "Aggregate investment income $80K → $30K above $50K threshold → SBD limit reduced by $30K × 5 = $150K (ITA s.125(5.1)).",
+    "Tests Schedule 7 + Schedule 89 RDTOH integration."
+  ]
+}

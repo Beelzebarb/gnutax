@@ -1,0 +1,71 @@
+{
+  "slip_code": "T5003",
+  "title": "Statement of Tax Shelter Information",
+  "tax_year": 2018,
+  "source": "pdf-extract",
+  "source_guides": [],
+  "boxes": {
+    "1": {
+      "title": "This is our identification number for administrative purposes. Enter this administratives. Inscrivez ce numéro sur le formulaire T5004. Box 6 – Enter the unpaid principal amount of any indebtedness for which recourse is limited. This amount includes the",
+      "description": "number on Form T5004. indebtedness of the investor and of all other persons that the investor does not deal with at arm's length, if we consider Case 2 – Numéro d'assurance sociale (NAS) de l'investisseur si celui-ci est un that the amounts are reasonably related to the tax shelter. It also includes the deemed limited recourse amount",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t5003-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5003.json"
+    },
+    "2": {
+      "title": "This is the social insurance number (SIN) if the investor is an individual, the particulier, numéro d'entreprise s'il s'agit d'une société, numéro de compte d'une provided for in subsection 143.2(8) of the Income Tax Act (the Act).",
+      "description": "Business Number if the investor is a corporation, the partnership account number if société de personnes si l'investisseur est une société de personnes ou numéro de Box 7 – The at-risk adjustment is defined in subsection 143.2(2) of the Act. Enter the amount or benefit to which the compte de fiducie s'il s'agit d'une fiducie. investor (or any person the investor does not deal with at arm's length) is entitled that is to reduce any loss that the the investor is a partnership, or the trust account number if the investor is a trust. investor may have from the holding or disposing of the tax shelter before applying other paragraphs in section 143.2",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t5003-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5003.json"
+    },
+    "3": {
+      "title": "This is the number of units in the tax shelter that you bought in the year. Case 3 – Nombre d'unités de l'abri fiscal acquises dans l'année par l'investisseur. of the Act. Case 4 – Coût d'acquisition de chaque unité de l'abri fiscal acquise par l'investisseur Box 8 – Enter the amount of any indirect reduction of the expenditure under subparagraph 143.2(6)(b)(iii) of the Act.",
+      "description": "",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t5003-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5003.json"
+    },
+    "4": {
+      "title": "This is the cost of each unit that you bought in the tax shelter in the year. dans l'année. Box 9 – Enter the investor's share of the capital cost allowance you included to arrive at the tax shelter's net income",
+      "description": "or net loss.",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t5003-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5003.json"
+    },
+    "5": {
+      "title": "This is the total cost of the units (the amount in box 3 multiplied by the Case 5 – Coût total des unités (montant de la case 3 multiplié par celui de la case 4). Box 10 – Enter the investor's share of carrying charges that the tax shelter incurred for earning all investment income.",
+      "description": "amount in box 4). Cases 6, 7, 8 et 9 – Nous utilisons ces renseignements. This includes all amounts covered in paragraphs 20(1)(c) to (f) of the Act. Do not include this amount again in box 11. Case 10 – Votre part des frais financiers engagés par l'abri fiscal pour gagner un Box 11 – Enter the \"reduced amount of the expenditure\" you calculate under subsection 143.2(6) of the Act. Do not Boxes 6, 7, 8, and 9 – We use this information. revenu de placement. Utilisez ce montant pour calculer votre perte ou déduction pour include carrying charges shown in box 10 in this reduced amount.",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t5003-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5003.json"
+    },
+    "12": {
+      "title": "This describes the tax shelter's principal business activity. If you are an Déclaration de revenus et de prestations vous devez inscrire la perte indiquée à la comment distribuer les feuillets et où envoyer la déclaration de renseignements, lisez la",
+      "description": "individual, this information will help you determine the line on your Income Tax and case 11. Vous devez indiquer le numéro de cette ligne dans la dernière colonne du page 2 du formulaire T5003 Sommaire. formulaire T5004. Benefit Return where you should claim the loss shown in box 11. You have to enter Comment remplir les feuillets T5003 this line number in the last column on Form T5004. C un a s d e o n 1 3 à u – n S d i o l'a na b t r a i i f r i e sc r a e l c e o s n t n u u n , il a s rr 'a a g n i g t e d m u e m n o t n d ta e n d t o a n d m au is x s t ib e l r e m d e u s d d o u n q u in e s l c v ri o t u s s u r a l v e e r z e ç fa u i t Sur chaque feuillet T5003, dactylographiez ou inscrivez en lettres majuscules les Box 13 – If the tax shelter is a gifting arrangement under which you made a gift to a officiel de don. Utilisez ce montant pour faire votre demande sur le formulaire T5004 et renseignements suivants : qualified donee, this is the eligible amount of the gift on your official donation receipt. inscrivez « ligne 34900 » dans la dernière colonne du formulaire T5004. Inscrivez le Année – Les quatre chiffres de l'année pour laquelle le feuillet est émis. Use this amount when you make your claim on Form T5004, and enter \"line 34900\" montant à l'annexe 9 de votre Déclaration de revenus et de prestations. Case 1 – Numéro d'inscription que nous avons attribué à l'abri fiscal à des fins administratives. in the last column of that form. Enter the amount on Sch",
+      "destination_t1_lines": [
+        "34900"
+      ],
+      "from_form_pdf": "t5003-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5003.json"
+    },
+    "11": {
+      "title": "This amount is the loss or deduction you can claim for this tax shelter. Use de l'impôt sur le revenu. Par exemple, les dispositions du paragraphe 96(2.2) de la Loi,",
+      "description": "this amount when you make your claim on Form T5004, unless other provisions of visant la fraction à risques, pourraient s'appliquer. Quand et comment remplir la Déclaration de the Income Tax Act reduce any loss that you can claim. For example, the at-risk Case 12 – La principale activité commerciale de l'abri fiscal. Si vous êtes un particulier, renseignements sur un abri fiscal, T5003 amount provisions in subsection 96(2.2) of the Act may apply. vous avez besoin de ces renseignements pour déterminer à quelle ligne de votre Vous devez produire cette déclaration au plus tard le dernier jour de février. Pour savoir",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t5003-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5003.json"
+    },
+    "14": {
+      "title": "If the tax shelter is a gifting arrangement under which you made a ou un candidat à une élection fédérale, il s'agit du montant admissible inscrit sur votre Case 4 – Coût d'acquisition de chaque unité de l'abri fiscal acquise par l'investisseur dans l'année. monetary contribution to a registered political party, a registered association, or a reçu officiel de contribution politique. Utilisez ce montant pour faire votre demande Case 5 – Coût total des unités (multipliez le montant de la case 3 par celui de la case 4).",
+      "description": "candidate at a federal election, this is the eligible amount on your official political sur le formulaire T5004 et inscrivez « ligne 40900 » dans la dernière colonne du Case 6 – Montant impayé du principal d'une dette à l'égard de laquelle le recours est limité. contribution receipt. Use this amount when you make your claim on Form T5004, formulaire T5004. Inscrivez le montant de la ligne 40900 à sur votre Déclaration de Ce montant comprend la dette de l'investisseur et de toutes les personnes avec qui il a un lien de dépendance, si and enter \"line 40900\" in the last column of that form. Enter the amount on revenus et de prestations. Ne demandez pas le crédit deux fois. nous considérons que les montants sont raisonnablement reliés à l'abri fiscal. Il comprend également le montant à line 40900 on your Income Tax and Benefit Return. Do not claim it twice. recours limité réputé prévu au paragraphe 143.2(8) de la Loi de l'impôt sur le revenu (la Loi). Selon la Loi de l'impôt sur le revenu, vous devez fournir sur demande votre NAS à Case 7 – Le montant de rajustement à risque est défini au paragraphe 143.2(2) de la Loi. Inscrivez le montant ou toute personne qui émet un feuillet de renseignements à votre nom. Si vous n'avez l'avantage auquel l'investisseur (ou toute personne avec qui il a un lien de dépendance) a droit en vue de réduire Under the Income Tax Act, you have to give your SIN on request to any person pas de NAS, vous devez en obtenir un auprès d'un Centre Service Canad",
+      "destination_t1_lines": [
+        "40900"
+      ],
+      "from_form_pdf": "t5003-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5003.json"
+    }
+  },
+  "codes": {},
+  "summary_lines": []
+}

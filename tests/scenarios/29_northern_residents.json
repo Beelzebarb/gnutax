@@ -1,0 +1,44 @@
+{
+  "name": "Northern residents deduction (T2222)",
+  "description": "NU, age 35, single, $80,000 T4 income. Lived in prescribed northern zone for full year. Tests line 25500 northern residents deduction (T2222).",
+  "year": 2025,
+  "province": "NU",
+  "filing": {
+    "marital_status": "single",
+    "age": 35,
+    "northern_days_zone_a": 365,
+    "northern_days_zone_b": 0,
+    "northern_self_contained_establishment": true
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 80000,
+        "16": 4034,
+        "18": 1077,
+        "22": 12000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {}
+  },
+  "expected": {
+    "T1": {
+      "10100": 80000,
+      "23600": 79322,
+      "25500": 8030,
+      "25700": 8030,
+      "26000": 71292,
+      "43700": 12000
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Northern residents deduction (Form T2222): basic + additional residency at $11/day Zone A.",
+    "Single filer maintaining own home: 365 × ($11 basic + $11 additional) = $8,030.",
+    "Net income $79,322 - $8,030 = $71,292 taxable income.",
+    "Engine auto-computes via filing flags; no manual override."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "BC Renter's Tax Credit (refundable, NEW 2023+)",
+  "description": "BC, age 28, single, $48,000 T4. Rents in Vancouver. Eligible for BC Renter's Tax Credit ($400 max, phased out above $63K family income).",
+  "year": 2025,
+  "province": "BC",
+  "filing": {
+    "marital_status": "single",
+    "age": 28
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 48000,
+        "16": 2380,
+        "18": 796,
+        "22": 6000
+      }
+    }
+  ],
+  "manual": {
+    "FORM_428_BC": {
+      "bc_renter_tax_credit": 400,
+      "bc_sales_tax_credit": 75,
+      "bc_climate_action": 0
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 48000,
+      "26000": 47600,
+      "43700": 6000
+    },
+    "FORM_428_BC": {
+      "bc_renter_tax_credit": 400,
+      "bc_sales_tax_credit": 75
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "BC Renter's Tax Credit: Up to $400 (refundable). Income $48k < $63K threshold → full credit.",
+    "BC Sales Tax Credit: $75 single low-income.",
+    "BC Climate Action Credit now paid quarterly direct deposit (not on T1)."
+  ]
+}

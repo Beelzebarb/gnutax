@@ -1,0 +1,389 @@
+{
+  "2023": {
+    "Indexation increase per year": {
+      "Indexation increase": "6.3%"
+    },
+    "Tax bracket thresholds": {
+      "Taxable income above which the 20.5% bracket begins": "$53,359",
+      "Taxable income above which the 26% bracket begins": "$106,717",
+      "Taxable income above which the 29% bracket begins": "$165,430",
+      "Taxable income above which the 33% bracket begins": "$235,675"
+    },
+    "Amounts relating to non-refundable tax credits": {
+      "Basic personal amount for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins": "$13,520",
+      "Maximum enhanced amount of the basic personal amount for individuals whose net income for the year is less than the amount at which the 33% tax bracket begins": "$1,480",
+      "Basic personal amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins": "$15,000",
+      "Spouse or common-law partner amount (maximum) for individuals whose net income for the year is greater than the amount at which the 33% tax bracket begins": "$13,520",
+      "Spouse or common-law partner amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins": "$15,000",
+      "Spouse or common-law partner amount for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependent spouse or common-law partner)": "$16,019",
+      "Spouse or common-law partner amount for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependent spouse or common-law partner)": "$17,499",
+      "Amount for an eligible dependant (maximum) for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins": "$13,520",
+      "Amount for an eligible dependant (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins": "$15,000",
+      "Amount for an eligible dependant for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependant)": "$16,019",
+      "Amount for an eligible dependant for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependant)": "$17,499",
+      "Canada caregiver amount for children under age 18, a dependant spouse or common-law partner, an eligible dependant": "$2,499",
+      "Age amount": "$8,396",
+      "Net income threshold for age amount": "$42,335",
+      "Canada employment amount (maximum)": "$1,368",
+      "Canada caregiver amount for other infirm dependants age 18 or older (maximum amount)": "$7,999",
+      "Net income threshold for Canada caregiver amount": "$18,783",
+      "Disability amount": "$9,428",
+      "Supplement for children with disabilities (maximum)": "$5,500",
+      "Threshold relating to allowable child care and attendant care expenses": "$3,221",
+      "Adoption expenses (maximum per adoption)": "$18,210",
+      "Medical expense tax credit (3% of net income ceiling)": "$2,635"
+    },
+    "Old age security repayment": {
+      "Old age security repayment threshold": "$86,912"
+    },
+    "Certain board and lodging allowances paid to players on sports teams or members of recreation programs": {
+      "Income exclusion (maximum per month)": "$411"
+    },
+    "Tradesperson’s tools deduction": {
+      "Threshold amount relating to cost of eligible tools": "$1,368"
+    },
+    "Canada training credit (CTC)": {
+      "Minimum working income threshold": "$10,994",
+      "Maximum net income": "$155,625"
+    },
+    "Canada Groceries and Essentials Benefit (formerly Goods and services tax/harmonized sales tax credit)": {
+      "Adult maximum": "$325",
+      "Child maximum": "$171",
+      "Single supplement": "$171",
+      "Phase-in threshold for the single supplement": "$10,544",
+      "Family net income at which credit begins to phase out": "$42,335"
+    },
+    "Tax-free savings account (TFSA)": {
+      "Annual TFSA dollar limit": "$6,500"
+    },
+    "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares": {
+      "Exemption limit": "$971,190",
+      "Exemption limit – before June 25, 2024": "NA",
+      "Exemption limit – after June 24, 2024": "NA",
+      "Additional exemption amount for qualified farm or fishing property": "$28,810",
+      "Additional deduction amount for qualified farm or fishing property (since ½ of the capital gain is taxable)": "$14,405",
+      "Deduction limit (since ½ of the capital gain is taxable)": "$485,595",
+      "Deduction limit before June 25, 2024 (since ½ of the capital gain is taxable)": "NA",
+      "Deduction limit after June 24, 2024 (since ½ of the capital gain is taxable)": "NA"
+    },
+    "Canada child benefit (CCB)": {
+      "CCB (base benefit, child under age 6)": "$7,437",
+      "CCB (base benefit, child aged 6 to 17)": "$6,275",
+      "Adjusted family net income at which phase out begins": "$34,863",
+      "Second phase out threshold": "$75,537",
+      "Base phase out amount for one eligible child": "$2,847",
+      "Base phase out amount for two eligible children": "$5,491",
+      "Base phase out amount for three eligible children": "$7,728",
+      "Base phase out amount for four or more eligible children": "$9,355"
+    },
+    "Child disability benefit (CDB)": {
+      "Maximum benefit": "$3,173",
+      "Family net income threshold for phase out": "$75,537"
+    },
+    "Children’s special allowance (CSA)": {
+      "CSA base amount": ""
+    },
+    "Federal Canada Workers Benefit (CWB)": {
+      "Minimum working income threshold": "$3,000",
+      "Maximum benefit for single individuals with no children": "$1,518",
+      "Maximum benefit for families": "$2,616",
+      "Adjusted net income at which the benefit begins to phase out for single individuals with no children": "$24,975",
+      "Adjusted family net income at which the benefit begins to phase out for families": "$28,494",
+      "Secondary earner exemption": "$15,239"
+    },
+    "CWB disability supplement": {
+      "Minimum working income threshold": "$1,150",
+      "Maximum supplement": "$784",
+      "Adjusted net income at which the supplement begins to phase out for single individuals with no children": "$35,098",
+      "Adjusted family net income at which the supplement begins to phase out for families": "$45,932"
+    }
+  },
+  "2024": {
+    "Indexation increase per year": {
+      "Indexation increase": "4.7%"
+    },
+    "Tax bracket thresholds": {
+      "Taxable income above which the 20.5% bracket begins": "$55,867",
+      "Taxable income above which the 26% bracket begins": "$111,733",
+      "Taxable income above which the 29% bracket begins": "$173,205",
+      "Taxable income above which the 33% bracket begins": "$246,752"
+    },
+    "Amounts relating to non-refundable tax credits": {
+      "Basic personal amount for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins": "$14,156",
+      "Maximum enhanced amount of the basic personal amount for individuals whose net income for the year is less than the amount at which the 33% tax bracket begins": "$1,549",
+      "Basic personal amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins": "$15,705",
+      "Spouse or common-law partner amount (maximum) for individuals whose net income for the year is greater than the amount at which the 33% tax bracket begins": "$14,156",
+      "Spouse or common-law partner amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins": "$15,705",
+      "Spouse or common-law partner amount for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependent spouse or common-law partner)": "$16,772",
+      "Spouse or common-law partner amount for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependent spouse or common-law partner)": "$18,321",
+      "Amount for an eligible dependant (maximum) for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins": "$14,156",
+      "Amount for an eligible dependant (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins": "$15,705",
+      "Amount for an eligible dependant for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependant)": "$16,772",
+      "Amount for an eligible dependant for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependant)": "$18,321",
+      "Canada caregiver amount for children under age 18, a dependant spouse or common-law partner, an eligible dependant": "$2,616",
+      "Age amount": "$8,790",
+      "Net income threshold for age amount": "$44,325",
+      "Canada employment amount (maximum)": "$1,433",
+      "Canada caregiver amount for other infirm dependants age 18 or older (maximum amount)": "$8,375",
+      "Net income threshold for Canada caregiver amount": "$19,666",
+      "Disability amount": "$9,872",
+      "Supplement for children with disabilities (maximum)": "$5,758",
+      "Threshold relating to allowable child care and attendant care expenses": "$3,373",
+      "Adoption expenses (maximum per adoption)": "$19,066",
+      "Medical expense tax credit (3% of net income ceiling)": "$2,759"
+    },
+    "Old age security repayment": {
+      "Old age security repayment threshold": "$90,997"
+    },
+    "Certain board and lodging allowances paid to players on sports teams or members of recreation programs": {
+      "Income exclusion (maximum per month)": "$430"
+    },
+    "Tradesperson’s tools deduction": {
+      "Threshold amount relating to cost of eligible tools": "$1,433"
+    },
+    "Canada training credit (CTC)": {
+      "Minimum working income threshold": "$11,511",
+      "Maximum net income": "$165,430"
+    },
+    "Canada Groceries and Essentials Benefit (formerly Goods and services tax/harmonized sales tax credit)": {
+      "Adult maximum": "$340",
+      "Child maximum": "$179",
+      "Single supplement": "$179",
+      "Phase-in threshold for the single supplement": "$11,039",
+      "Family net income at which credit begins to phase out": "$44,324"
+    },
+    "Tax-free savings account (TFSA)": {
+      "Annual TFSA dollar limit": "$7,000"
+    },
+    "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares": {
+      "Exemption limit": "",
+      "Exemption limit – before June 25, 2024": "$1,016,836",
+      "Exemption limit – after June 24, 2024": "$1,250,000",
+      "Additional exemption amount for qualified farm or fishing property": "NA",
+      "Additional deduction amount for qualified farm or fishing property (since ½ of the capital gain is taxable)": "NA",
+      "Deduction limit (since ½ of the capital gain is taxable)": "",
+      "Deduction limit before June 25, 2024 (since ½ of the capital gain is taxable)": "$508,418",
+      "Deduction limit after June 24, 2024 (since ½ of the capital gain is taxable)": "$625,000"
+    },
+    "Canada child benefit (CCB)": {
+      "CCB (base benefit, child under age 6)": "$7,787",
+      "CCB (base benefit, child aged 6 to 17)": "$6,570",
+      "Adjusted family net income at which phase out begins": "$36,502",
+      "Second phase out threshold": "$79,087",
+      "Base phase out amount for one eligible child": "$2,981",
+      "Base phase out amount for two eligible children": "$5,749",
+      "Base phase out amount for three eligible children": "$8,091",
+      "Base phase out amount for four or more eligible children": "$9,795"
+    },
+    "Child disability benefit (CDB)": {
+      "Maximum benefit": "$3,322",
+      "Family net income threshold for phase out": "$79,087"
+    },
+    "Federal Canada Workers Benefit (CWB)": {
+      "Minimum working income threshold": "$3,000",
+      "Maximum benefit for single individuals with no children": "$1,590",
+      "Maximum benefit for families": "$2,739",
+      "Adjusted net income at which the benefit begins to phase out for single individuals with no children": "$26,149",
+      "Adjusted family net income at which the benefit begins to phase out for families": "$29,833",
+      "Secondary earner exemption": "$15,955"
+    },
+    "CWB disability supplement": {
+      "Minimum working income threshold": "$1,150",
+      "Maximum supplement": "$821",
+      "Adjusted net income at which the supplement begins to phase out for single individuals with no children": "$36,748",
+      "Adjusted family net income at which the supplement begins to phase out for families": "$48,091"
+    }
+  },
+  "2025": {
+    "Indexation increase per year": {
+      "Indexation increase": "2.7%"
+    },
+    "Tax bracket thresholds": {
+      "Taxable income above which the 20.5% bracket begins": "$57,375",
+      "Taxable income above which the 26% bracket begins": "$114,750",
+      "Taxable income above which the 29% bracket begins": "$177,882",
+      "Taxable income above which the 33% bracket begins": "$253,414"
+    },
+    "Amounts relating to non-refundable tax credits": {
+      "Basic personal amount for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins": "$14,538",
+      "Maximum enhanced amount of the basic personal amount for individuals whose net income for the year is less than the amount at which the 33% tax bracket begins": "$1,591",
+      "Basic personal amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins": "$16,129",
+      "Spouse or common-law partner amount (maximum) for individuals whose net income for the year is greater than the amount at which the 33% tax bracket begins": "$14,538",
+      "Spouse or common-law partner amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins": "$16,129",
+      "Spouse or common-law partner amount for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependent spouse or common-law partner)": "$17,225",
+      "Spouse or common-law partner amount for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependent spouse or common-law partner)": "$18,816",
+      "Amount for an eligible dependant (maximum) for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins": "$14,538",
+      "Amount for an eligible dependant (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins": "$16,129",
+      "Amount for an eligible dependant for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependant)": "$17,225",
+      "Amount for an eligible dependant for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependant)": "$18,816",
+      "Canada caregiver amount for children under age 18, a dependant spouse or common-law partner, an eligible dependant": "$2,687",
+      "Age amount": "$9,028",
+      "Net income threshold for age amount": "$45,522",
+      "Canada employment amount (maximum)": "$1,471",
+      "Canada caregiver amount for other infirm dependants age 18 or older (maximum amount)": "$8,601",
+      "Net income threshold for Canada caregiver amount": "$20,197",
+      "Disability amount": "$10,138",
+      "Supplement for children with disabilities (maximum)": "$5,914",
+      "Threshold relating to allowable child care and attendant care expenses": "$3,464",
+      "Adoption expenses (maximum per adoption)": "$19,580",
+      "Medical expense tax credit (3% of net income ceiling)": "$2,834"
+    },
+    "Old age security repayment": {
+      "Old age security repayment threshold": "$93,454"
+    },
+    "Certain board and lodging allowances paid to players on sports teams or members of recreation programs": {
+      "Income exclusion (maximum per month)": "$441"
+    },
+    "Tradesperson’s tools deduction": {
+      "Threshold amount relating to cost of eligible tools": "$1,471"
+    },
+    "Canada training credit (CTC)": {
+      "Minimum working income threshold": "$11,821",
+      "Maximum net income": "$173,205"
+    },
+    "Canada Groceries and Essentials Benefit (formerly Goods and services tax/harmonized sales tax credit)": {
+      "Adult maximum": "$349",
+      "Child maximum": "$184",
+      "Single supplement": "$184",
+      "Phase-in threshold for the single supplement": "$11,337",
+      "Family net income at which credit begins to phase out": "$45,521"
+    },
+    "Tax-free savings account (TFSA)": {
+      "Annual TFSA dollar limit": "$7,000"
+    },
+    "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares": {
+      "Exemption limit": "$1,250,000",
+      "Exemption limit – before June 25, 2024": "NA",
+      "Exemption limit – after June 24, 2024": "NA",
+      "Additional exemption amount for qualified farm or fishing property": "NA",
+      "Additional deduction amount for qualified farm or fishing property (since ½ of the capital gain is taxable)": "NA",
+      "Deduction limit (since ½ of the capital gain is taxable)": "$625,000",
+      "Deduction limit before June 25, 2024 (since ½ of the capital gain is taxable)": "NA",
+      "Deduction limit after June 24, 2024 (since ½ of the capital gain is taxable)": "NA"
+    },
+    "Canada child benefit (CCB)": {
+      "CCB (base benefit, child under age 6)": "$7,997",
+      "CCB (base benefit, child aged 6 to 17)": "$6,748",
+      "Adjusted family net income at which phase out begins": "$37,487",
+      "Second phase out threshold": "$81,222",
+      "Base phase out amount for one eligible child": "$3,061",
+      "Base phase out amount for two eligible children": "$5,904",
+      "Base phase out amount for three eligible children": "$8,310",
+      "Base phase out amount for four or more eligible children": "$10,059"
+    },
+    "Child disability benefit (CDB)": {
+      "Maximum benefit": "$3,411",
+      "Family net income threshold for phase out": "$81,222"
+    },
+    "Federal Canada Workers Benefit (CWB)": {
+      "Minimum working income threshold": "$3,000",
+      "Maximum benefit for single individuals with no children": "$1,633",
+      "Maximum benefit for families": "$2,813",
+      "Adjusted net income at which the benefit begins to phase out for single individuals with no children": "$26,855",
+      "Adjusted family net income at which the benefit begins to phase out for families": "$30,639",
+      "Secondary earner exemption": "$16,386"
+    },
+    "CWB disability supplement": {
+      "Minimum working income threshold": "$1,150",
+      "Maximum supplement": "$843",
+      "Adjusted net income at which the supplement begins to phase out for single individuals with no children": "$37,740",
+      "Adjusted family net income at which the supplement begins to phase out for families": "$49,389"
+    }
+  },
+  "2026": {
+    "Indexation increase per year": {
+      "Indexation increase": "2.0 %"
+    },
+    "Tax bracket thresholds": {
+      "Taxable income above which the 20.5% bracket begins": "$58,523",
+      "Taxable income above which the 26% bracket begins": "$117,045",
+      "Taxable income above which the 29% bracket begins": "$181,440",
+      "Taxable income above which the 33% bracket begins": "$258,482"
+    },
+    "Amounts relating to non-refundable tax credits": {
+      "Basic personal amount for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins": "$14,829",
+      "Maximum enhanced amount of the basic personal amount for individuals whose net income for the year is less than the amount at which the 33% tax bracket begins": "$1,623",
+      "Basic personal amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins": "$16,452",
+      "Spouse or common-law partner amount (maximum) for individuals whose net income for the year is greater than the amount at which the 33% tax bracket begins": "$14,829",
+      "Spouse or common-law partner amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins": "$16,452",
+      "Spouse or common-law partner amount for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependent spouse or common-law partner)": "$17,569",
+      "Spouse or common-law partner amount for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependent spouse or common-law partner)": "$19,192",
+      "Amount for an eligible dependant (maximum) for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins": "$14,829",
+      "Amount for an eligible dependant (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins": "$16,452",
+      "Amount for an eligible dependant for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependant)": "$17,569",
+      "Amount for an eligible dependant for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependant)": "$19,192",
+      "Canada caregiver amount for children under age 18, a dependant spouse or common-law partner, an eligible dependant": "$2,740",
+      "Age amount": "$9,208",
+      "Net income threshold for age amount": "$46,432",
+      "Canada employment amount (maximum)": "$1,501",
+      "Canada caregiver amount for other infirm dependants age 18 or older (maximum amount)": "$8,773",
+      "Net income threshold for Canada caregiver amount": "$20,601",
+      "Disability amount": "$10,341",
+      "Supplement for children with disabilities (maximum)": "$6,032",
+      "Threshold relating to allowable child care and attendant care expenses": "$3,533",
+      "Adoption expenses (maximum per adoption)": "$19,972",
+      "Medical expense tax credit (3% of net income ceiling)": "$2,890"
+    },
+    "Old age security repayment": {
+      "Old age security repayment threshold": "$95,323"
+    },
+    "Certain board and lodging allowances paid to players on sports teams or members of recreation programs": {
+      "Income exclusion (maximum per month)": "$450"
+    },
+    "Tradesperson’s tools deduction": {
+      "Threshold amount relating to cost of eligible tools": "$1,501"
+    },
+    "Canada training credit (CTC)": {
+      "Minimum working income threshold": "$12,058",
+      "Maximum net income": "$177,882"
+    },
+    "Canada Groceries and Essentials Benefit (formerly Goods and services tax/harmonized sales tax credit)": {
+      "Adult maximum": "$445",
+      "Child maximum": "$234",
+      "Single supplement": "$234",
+      "Phase-in threshold for the single supplement": "$11,564",
+      "Family net income at which credit begins to phase out": "$46,432"
+    },
+    "Tax-free savings account (TFSA)": {
+      "Annual TFSA dollar limit": "$7,000"
+    },
+    "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares": {
+      "Exemption limit": "$1,275,000",
+      "Exemption limit – before June 25, 2024": "NA",
+      "Exemption limit – after June 24, 2024": "NA",
+      "Additional exemption amount for qualified farm or fishing property": "NA",
+      "Additional deduction amount for qualified farm or fishing property (since ½ of the capital gain is taxable)": "NA",
+      "Deduction limit (since ½ of the capital gain is taxable)": "$637,500",
+      "Deduction limit before June 25, 2024 (since ½ of the capital gain is taxable)": "NA",
+      "Deduction limit after June 24, 2024 (since ½ of the capital gain is taxable)": "NA"
+    },
+    "Canada child benefit (CCB)": {
+      "CCB (base benefit, child under age 6)": "$8,157",
+      "CCB (base benefit, child aged 6 to 17)": "$6,883",
+      "Adjusted family net income at which phase out begins": "$38,237",
+      "Second phase out threshold": "$82,847",
+      "Base phase out amount for one eligible child": "$3,123",
+      "Base phase out amount for two eligible children": "$6,022",
+      "Base phase out amount for three eligible children": "$8,476",
+      "Base phase out amount for four or more eligible children": "$10,260"
+    },
+    "Child disability benefit (CDB)": {
+      "Maximum benefit": "$3,480",
+      "Family net income threshold for phase out": "$82,847"
+    },
+    "Federal Canada Workers Benefit (CWB)": {
+      "Minimum working income threshold": "$3,000",
+      "Maximum benefit for single individuals with no children": "$1,665",
+      "Maximum benefit for families": "$2,869",
+      "Adjusted net income at which the benefit begins to phase out for single individuals with no children": "$27,392",
+      "Adjusted family net income at which the benefit begins to phase out for families": "$31,251",
+      "Secondary earner exemption": "$16,714"
+    },
+    "CWB disability supplement": {
+      "Minimum working income threshold": "$1,150",
+      "Maximum supplement": "$860",
+      "Adjusted net income at which the supplement begins to phase out for single individuals with no children": "$38,495",
+      "Adjusted family net income at which the supplement begins to phase out for families": "$50,377"
+    }
+  }
+}

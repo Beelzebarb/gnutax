@@ -1,0 +1,257 @@
+{
+  "form_code": "FORM_T2_CORP_MB",
+  "title": "Provincial Corporate Tax — MB",
+  "form_type": "provincial_corp",
+  "tax_year": 2023,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.19,
+        "sbd_net_after_general": 0.09,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 53359.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 53359.0,
+        "upper": 106717.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 106717.0,
+        "upper": 165430.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 165430.0,
+        "upper": 235675.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 235675.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "provincial_taxable_income": {
+      "title": "MB taxable income (from Sch 5)",
+      "type": "money",
+      "section": "tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2_SCHEDULE_5', '390')",
+        "comment": "Allocated to MB per Reg 402."
+      }
+    },
+    "abi_in_prov": {
+      "title": "MB ABI (allocated, SBD-eligible)",
+      "type": "money",
+      "section": "tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('T2', 400), line('T2', 405), line('T2', 426)) * line('T2_SCHEDULE_5', 'allocation_ratio')",
+        "comment": "ABI eligible for provincial SBD = min of (federal ABI, federal TI for SBD, AAII-reduced biz limit) × provincial allocation ratio."
+      }
+    },
+    "general_rate_income": {
+      "title": "MB general-rate income",
+      "type": "money",
+      "section": "tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('provincial_taxable_income') - line('abi_in_prov'))"
+      }
+    },
+    "provincial_general_tax": {
+      "title": "MB general corporate tax",
+      "type": "money",
+      "section": "tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('general_rate_income') * rates.t2_corporate.provinces.MB.general"
+      }
+    },
+    "provincial_sbd_tax": {
+      "title": "MB small-business tax",
+      "type": "money",
+      "section": "tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('abi_in_prov') * rates.t2_corporate.provinces.MB.sbd"
+      }
+    },
+    "total_provincial_tax": {
+      "title": "MB total provincial corporate tax",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('provincial_general_tax') + line('provincial_sbd_tax')"
+      }
+    },
+    "refundable_credits_total": {
+      "title": "MB refundable corporate tax credits",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('MB_CORP_CREDITS', 'total_refundable')",
+        "comment": "Refundable credits computed on MB_CORP_CREDITS."
+      }
+    }
+  }
+}

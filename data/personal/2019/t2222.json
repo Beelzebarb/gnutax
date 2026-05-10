@@ -1,0 +1,150 @@
+{
+  "form_code": "T2222",
+  "title": "Northern Residents Deductions (T2222)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 57400.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 53900.0,
+      "rate_employee_employer": 0.051,
+      "max_contribution_employee": 2748.9
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 53100.0,
+        "rate": 0.016200000000000003,
+        "max_premium_employee": 860.22,
+        "max_premium_employer": 1204.31
+      },
+      "quebec": {
+        "max_insurable": 53100.0,
+        "rate": 0.0125,
+        "max_premium_employee": 663.75,
+        "max_premium_employer": 929.25
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "days_in_zone_a": {
+      "title": "Days resident in Zone A (prescribed northern)",
+      "type": "int",
+      "section": "t2222",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('northern_days_zone_a')",
+        "formula_resolved": "filing('northern_days_zone_a')"
+      }
+    },
+    "days_in_zone_b": {
+      "title": "Days resident in Zone B (prescribed intermediate)",
+      "type": "int",
+      "section": "t2222",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('northern_days_zone_b')",
+        "formula_resolved": "filing('northern_days_zone_b')"
+      }
+    },
+    "residency_basic": {
+      "title": "Basic residency amount",
+      "type": "money",
+      "section": "t2222",
+      "source": {
+        "kind": "computed",
+        "formula": "line('days_in_zone_a') * 11.0 + line('days_in_zone_b') * 5.50",
+        "comment": "$11/day Zone A, $5.50/day Zone B (2025 rates).",
+        "formula_resolved": "line('days_in_zone_a') * 11.0 + line('days_in_zone_b') * 5.50"
+      }
+    },
+    "residency_additional": {
+      "title": "Additional residency amount (self-contained establishment)",
+      "type": "money",
+      "section": "t2222",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('northern_self_contained_establishment'), line('days_in_zone_a') * 11.0 + line('days_in_zone_b') * 5.50, 0)",
+        "comment": "Same per-day rate AGAIN if filer maintained a self-contained domestic establishment alone (no one else in household claimed basic).",
+        "formula_resolved": "if_else(filing('northern_self_contained_establishment'), line('days_in_zone_a') * 11.0 + line('days_in_zone_b') * 5.50, 0)"
+      }
+    },
+    "residency_deduction": {
+      "title": "Total residency deduction",
+      "type": "money",
+      "section": "t2222",
+      "source": {
+        "kind": "computed",
+        "formula": "line('residency_basic') + line('residency_additional')",
+        "formula_resolved": "line('residency_basic') + line('residency_additional')"
+      }
+    },
+    "travel_deduction": {
+      "title": "Travel deduction (up to 2 trips/year)",
+      "type": "money",
+      "section": "t2222",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Actual cost of vacation or medical travel from northern zones, capped per CRA rules."
+      }
+    },
+    "25500": {
+      "title": "Northern residents deduction total (T1 line 25500)",
+      "type": "money",
+      "section": "t2222_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('residency_deduction') + line('travel_deduction')",
+        "feeds_t1_line": "25500",
+        "formula_resolved": "line('residency_deduction') + line('travel_deduction')"
+      },
+      "description": {
+        "summary": "On this page Claiming a northern residents travel deduction Lowest return airfare tables Using one of the tables Airfare tables Claiming a northern residents travel deduction To claim a northern residents travel deduction, you must use the applicable lowest return airfare (LRA). The LRA is the cost of the cheapest round-trip airfare available when your travel began, between the airport closest to your residence and the nearest designated city . For more details about the LRA, see notes 3 and 4 on Form T2222, Northern Residents Deductions . Learn how to identify an LRA by visiting Line 25500 – ...",
+        "full_description_path": "docs/extracted/lines/25500.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.110.7",
+        "additional": [],
+        "concept": "Northern residents deductions",
+        "ita_heading": "Residing in prescribed zone",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Taxable Income",
+          "Lump-sum Payments"
+        ],
+        "ita_text_excerpt": "Residing in prescribed zone 110.7 (1) Where, throughout a period (in this section referred to as the “qualifying period”) of not less than 6 consecutive months beginning or ending in a taxation year, a taxpayer who is an individual has resided in one or more particular areas each of which is a prescribed northern zone or prescribed intermediate zone for the year and files for the year a claim in p"
+      }
+    }
+  }
+}

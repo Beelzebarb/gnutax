@@ -1,0 +1,130 @@
+{
+  "form_code": "SCHEDULE_8_T2",
+  "title": "Capital Cost Allowance (CCA)",
+  "form_type": "schedule",
+  "tax_year": 2022,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 50197.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 50197.0,
+        "upper": 100392.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 100392.0,
+        "upper": 155625.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 155625.0,
+        "upper": 221708.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 221708.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 64900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 61400.0,
+      "rate_employee_employer": 0.057,
+      "max_contribution_employee": 3499.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 60300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 952.74,
+        "max_premium_employer": 1333.84
+      },
+      "quebec": {
+        "max_insurable": 60300.0,
+        "rate": 0.012,
+        "max_premium_employee": 723.6,
+        "max_premium_employer": 1013.04
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "uccc_class_8": {
+      "title": "Class 8 UCC opening (furniture, fixtures — 20% DB)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "additions_class_8": {
+      "title": "Class 8 additions during year",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "disposals_class_8": {
+      "title": "Class 8 disposals during year",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "max_cca_class_8": {
+      "title": "Class 8 max CCA (20% × adjusted UCC)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(line('uccc_class_8') + line('additions_class_8') * 1.5 - line('disposals_class_8')) * 0.20",
+        "comment": "AccII (Accelerated Investment Incentive) provides 1.5× first-year CCA on new additions before phase-out.",
+        "formula_resolved": "(line('uccc_class_8') + line('additions_class_8') * 1.5 - line('disposals_class_8')) * 0.20"
+      }
+    },
+    "cca_claimed_class_8": {
+      "title": "CCA claimed for Class 8 this year",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Corporation chooses 0 ≤ claim ≤ max_cca to manage taxable income across years."
+      }
+    },
+    "uccc_class_10": {
+      "title": "Class 10 UCC opening (general motor vehicles — 30% DB)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "uccc_class_50": {
+      "title": "Class 50 UCC opening (computers post-2007 — 55% DB)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "uccc_class_53": {
+      "title": "Class 53 UCC opening (M&P equipment — 50% DB, 100% AccII)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "299": {
+      "title": "Total CCA claimed (sum of all classes)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "feeds_t2_line": "299",
+        "comment": "Sum of cca_claimed across all classes; goes into Sch1 deductions."
+      }
+    }
+  }
+}

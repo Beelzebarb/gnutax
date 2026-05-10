@@ -1,0 +1,98 @@
+{
+  "form_code": "T2054",
+  "title": "Election for Capital Dividend (Form T2054 + CDA worksheet)",
+  "form_type": "election",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 58700.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 55200.0,
+      "rate_employee_employer": 0.0525,
+      "max_contribution_employee": 2898.0
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 54200.0,
+        "rate": 0.0158,
+        "max_premium_employee": 856.36,
+        "max_premium_employer": 1198.9
+      },
+      "quebec": {
+        "max_insurable": 54200.0,
+        "rate": 0.012,
+        "max_premium_employee": 650.4,
+        "max_premium_employer": 910.56
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "cda_opening": {
+      "title": "CDA balance — opening",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "cda_additions_capital_gains": {
+      "title": "Tax-free portion of net capital gains (50% of net realized capital gains)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "cda_additions_life_insurance": {
+      "title": "Tax-free portion of life insurance proceeds (death benefit minus ACB)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_dividends_paid": {
+      "title": "Capital dividends paid this year (s.83(2) election)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "cda_closing": {
+      "title": "CDA closing balance",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('cda_opening') + line('cda_additions_capital_gains') + line('cda_additions_life_insurance') - line('capital_dividends_paid'))",
+        "formula_resolved": "non_neg(line('cda_opening') + line('cda_additions_capital_gains') + line('cda_additions_life_insurance') - line('capital_dividends_paid'))"
+      }
+    }
+  }
+}

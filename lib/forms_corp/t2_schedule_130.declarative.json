@@ -1,0 +1,87 @@
+{
+  "form_code": "T2_SCHEDULE_130",
+  "title": "Schedule 130 — Excessive Interest and Financing Expenses Limitation (EIFEL)",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "interest_financing_expense": {
+      "title": "Total interest and financing expense (IFE)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "interest_financing_revenue": {
+      "title": "Interest and financing revenue (IFR)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "tax_ebitda": {
+      "title": "Tax EBITDA (taxable income + IFE - IFR + CCA + amort)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2', 360) + line('interest_financing_expense') - line('interest_financing_revenue') + line('T2_SCHEDULE_8', 'total_cca_claimed')"
+      }
+    },
+    "ratio": {
+      "title": "Allowed ratio (30% steady state, 40% transition 2023)",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "0.30",
+        "comment": "30% post-2024. Was 40% in 2023 transition."
+      }
+    },
+    "permitted_ife": {
+      "title": "Permitted IFE (30% × tax EBITDA + IFR)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('tax_ebitda')) * line('ratio') + line('interest_financing_revenue')"
+      }
+    },
+    "denied_ife": {
+      "title": "Denied IFE (excess)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('interest_financing_expense') - line('permitted_ife'))",
+        "comment": "ITA s.18.21. Added back to T2.300 via Sch 1."
+      }
+    },
+    "eifel_cf_open": {
+      "title": "EIFEL CF opening (denied IFE from prior years)",
+      "type": "money",
+      "section": "carryover",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_eifel_cf')"
+      }
+    },
+    "eifel_cf_close": {
+      "title": "EIFEL CF closing",
+      "type": "money",
+      "section": "carryover",
+      "state_out_key": "corp_eifel_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "line('eifel_cf_open') + line('denied_ife')",
+        "comment": "Indefinite carryforward; deductible when sufficient capacity."
+      }
+    }
+  }
+}

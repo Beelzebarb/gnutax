@@ -1,0 +1,54 @@
+{
+  "form_code": "CO_1029_8_36_SM",
+  "title": "CO-1029.8.36.SM — Quebec SR&ED Tax Credit",
+  "form_type": "co17_schedule",
+  "feeds_form": "CO17",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "sr_ed_qualifying_expenditures": {
+      "title": "QC SR&ED qualifying expenditures",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "is_qc_ccpc_sme": {
+      "title": "QC CCPC SME (assets < $50M)?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('qc_ccpc_sme')"
+      }
+    },
+    "sr_ed_rate": {
+      "title": "QC SR&ED rate (30% SME / 14% large)",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_qc_ccpc_sme'), 0.30, 0.14)"
+      }
+    },
+    "sr_ed_credit": {
+      "title": "QC SR&ED credit",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('sr_ed_qualifying_expenditures') * line('sr_ed_rate')"
+      }
+    }
+  }
+}

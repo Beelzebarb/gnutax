@@ -1,0 +1,355 @@
+{
+  "form_code": "T2_SURPLUS",
+  "title": "Foreign Affiliate Surplus Accounts (s.113)",
+  "form_type": "corp_schedule",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.19,
+        "sbd_net_after_general": 0.09,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "exempt_surplus_open": {
+      "title": "Opening exempt surplus",
+      "type": "money",
+      "section": "balances",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_exempt_surplus')"
+      }
+    },
+    "taxable_surplus_open": {
+      "title": "Opening taxable surplus",
+      "type": "money",
+      "section": "balances",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_taxable_surplus')"
+      }
+    },
+    "hybrid_surplus_open": {
+      "title": "Opening hybrid surplus",
+      "type": "money",
+      "section": "balances",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_hybrid_surplus')"
+      }
+    },
+    "pre_acquisition_surplus_open": {
+      "title": "Opening pre-acquisition surplus",
+      "type": "money",
+      "section": "balances",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_pre_acq_surplus')"
+      }
+    },
+    "dividend_from_exempt_surplus": {
+      "title": "Dividend from exempt surplus",
+      "type": "money",
+      "section": "dividends",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "dividend_from_taxable_surplus": {
+      "title": "Dividend from taxable surplus",
+      "type": "money",
+      "section": "dividends",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "dividend_from_hybrid_surplus": {
+      "title": "Dividend from hybrid surplus",
+      "type": "money",
+      "section": "dividends",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "dividend_from_pre_acquisition_surplus": {
+      "title": "Dividend from pre-acquisition surplus",
+      "type": "money",
+      "section": "dividends",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "fat_factor": {
+      "title": "FAT factor (taxable surplus deduction multiplier)",
+      "type": "pct",
+      "section": "factors",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_fat_factor')",
+        "comment": "FAT factor for taxable surplus. Typically 1/(1 - effective foreign tax rate)."
+      }
+    },
+    "deduction_exempt": {
+      "title": "s.113(1)(a) deduction — exempt surplus (100%)",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "computed",
+        "formula": "line('dividend_from_exempt_surplus')"
+      }
+    },
+    "deduction_taxable": {
+      "title": "s.113(1)(b) deduction — taxable surplus (× FAT)",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "computed",
+        "formula": "line('dividend_from_taxable_surplus') * line('fat_factor')",
+        "comment": "Effective: deduction = dividend / (1 - foreign tax rate)."
+      }
+    },
+    "deduction_hybrid_50pct": {
+      "title": "s.113(1)(c) deduction — hybrid surplus (50% if elected)",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "computed",
+        "formula": "line('dividend_from_hybrid_surplus') * 0.5"
+      }
+    },
+    "deduction_pre_acquisition": {
+      "title": "s.113(1)(d) deduction — pre-acquisition surplus (100%)",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "computed",
+        "formula": "line('dividend_from_pre_acquisition_surplus')"
+      }
+    },
+    "total_s113_deduction": {
+      "title": "Total s.113 deduction (feeds T2.320 component)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('deduction_exempt') + line('deduction_taxable') + line('deduction_hybrid_50pct') + line('deduction_pre_acquisition')"
+      }
+    },
+    "exempt_surplus_close": {
+      "title": "Closing exempt surplus",
+      "type": "money",
+      "section": "balances_close",
+      "state_out_key": "corp_exempt_surplus",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('exempt_surplus_open') - line('dividend_from_exempt_surplus'))"
+      }
+    },
+    "taxable_surplus_close": {
+      "title": "Closing taxable surplus",
+      "type": "money",
+      "section": "balances_close",
+      "state_out_key": "corp_taxable_surplus",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('taxable_surplus_open') - line('dividend_from_taxable_surplus'))"
+      }
+    },
+    "hybrid_surplus_close": {
+      "title": "Closing hybrid surplus",
+      "type": "money",
+      "section": "balances_close",
+      "state_out_key": "corp_hybrid_surplus",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('hybrid_surplus_open') - line('dividend_from_hybrid_surplus'))"
+      }
+    },
+    "pre_acquisition_surplus_close": {
+      "title": "Closing pre-acquisition surplus",
+      "type": "money",
+      "section": "balances_close",
+      "state_out_key": "corp_pre_acq_surplus",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('pre_acquisition_surplus_open') - line('dividend_from_pre_acquisition_surplus'))"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Bankrupt individual — pre-bankruptcy return",
+  "description": "ON, age 45, single, declared bankruptcy June 1, 2025. Pre-bankruptcy return covers Jan 1 - May 31. T4 employment $30,000 from that period. (Trustee files post-bankruptcy return separately.)",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 45,
+    "is_bankrupt": true,
+    "bankruptcy_date": "2025-06-01",
+    "personal_credit_proration": 0.4137
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 30000,
+        "16": 1500,
+        "18": 498,
+        "22": 4000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 30000,
+      "26000": 29748,
+      "43700": 4000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Bankruptcy splits the year into pre-bankruptcy and post-bankruptcy periods.",
+    "Pre-bankruptcy return: filed by individual covering income to bankruptcy date.",
+    "Post-bankruptcy return: filed by trustee covering income from bankruptcy date forward.",
+    "Personal credits prorated by # days in pre-bankruptcy period (151/365 ≈ 0.4137 here).",
+    "Engine auto-prorates via filing('personal_credit_proration'). $16,129 × 0.4137 = $6,672."
+  ]
+}

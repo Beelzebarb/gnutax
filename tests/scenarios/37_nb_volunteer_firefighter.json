@@ -1,0 +1,41 @@
+{
+  "name": "New Brunswick volunteer firefighter with low-income reduction",
+  "description": "NB, age 28, single, $22,000 T4 + $3,000 search-and-rescue volunteer credit (line 31240). Tests NB low-income reduction (1-person eligible) and federal volunteer credit.",
+  "year": 2025,
+  "province": "NB",
+  "filing": {
+    "marital_status": "single",
+    "age": 28
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 22000,
+        "16": 1100,
+        "18": 366,
+        "22": 1500
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "31240": 3000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 22000,
+      "31240": 3000,
+      "26000": 21815,
+      "43700": 1500
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Federal: line 31240 = $3,000 (search & rescue volunteer amount, ITA s.118.07).",
+    "NB reduction for single with no spouse: max(0, 665 - 0.05*(22000-19177)) = max(0, 665 - 141.15) = $523.85.",
+    "Capped at NB tax (which on $22k at 9.4% = $2,068, less credits ~$1,316 = ~$752). Reduction kicks in fully.",
+    "Tests cross-province + volunteer credit interaction."
+  ]
+}

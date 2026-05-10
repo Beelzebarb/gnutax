@@ -1,0 +1,45 @@
+{
+  "form_code": "T2_SCHEDULE_88",
+  "title": "Schedule 88 — Internet Business Activities",
+  "form_type": "corp_schedule",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "has_internet_business": {
+      "title": "Earned income from internet business?",
+      "type": "boolean",
+      "section": "info",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('has_internet_business')"
+      }
+    },
+    "internet_revenue_pct": {
+      "title": "% of gross revenue from internet",
+      "type": "pct",
+      "section": "info",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('internet_revenue_pct')"
+      }
+    },
+    "websites_disclosed": {
+      "title": "Websites disclosed (count)",
+      "type": "int",
+      "section": "info",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('websites_disclosed')"
+      }
+    }
+  }
+}

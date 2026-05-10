@@ -1,0 +1,79 @@
+{
+  "form_code": "T2_SCHEDULE_2",
+  "title": "Schedule 2 — Charitable Donations and Gifts (corporate)",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "feeds_lines": [
+    "311"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "donations_current_year": {
+      "title": "Donations made this year",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('charitable_donations_per_books')"
+      }
+    },
+    "donations_carryforward": {
+      "title": "Unused donations CF (5-yr expiry)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_donations_cf')"
+      }
+    },
+    "donations_available": {
+      "title": "Total donations available",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('donations_current_year') + line('donations_carryforward')"
+      }
+    },
+    "75pct_net_income_cap": {
+      "title": "75% of net income cap",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('T2', 300)) * 0.75",
+        "comment": "ITA s.110.1(1)(a)."
+      }
+    },
+    "total_donations_claimed": {
+      "title": "Donations claimed (T2 line 311)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('donations_available'), line('75pct_net_income_cap'))",
+        "feeds_t2_line": "311"
+      }
+    },
+    "close_corp_donations_cf": {
+      "title": "Closing donations CF",
+      "type": "money",
+      "section": "output",
+      "state_out_key": "corp_donations_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('donations_available') - line('total_donations_claimed'))"
+      }
+    }
+  }
+}

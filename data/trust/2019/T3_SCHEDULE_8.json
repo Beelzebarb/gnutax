@@ -1,0 +1,85 @@
+{
+  "form_code": "T3_SCHEDULE_8",
+  "title": "T3 Schedule 8 — Capital Cost Allowance",
+  "form_type": "trust_schedule",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "uccc_class_1_open": {
+      "title": "Class 1 (buildings) UCC opening",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "computed",
+        "formula": "state('trust_class_1_ucc')"
+      }
+    },
+    "additions_class_1": {
+      "title": "Class 1 additions",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "cca_class_1": {
+      "title": "Class 1 CCA (4%)",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_1_open') + line('additions_class_1') * 1.5) * 0.04"
+      }
+    },
+    "uccc_class_1_close": {
+      "title": "Class 1 UCC closing",
+      "type": "money",
+      "section": "class_1",
+      "state_out_key": "trust_class_1_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_1_open') + line('additions_class_1') - line('cca_class_1'))"
+      }
+    },
+    "total_cca": {
+      "title": "Total CCA (deducted in computing trust income)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('cca_class_1')"
+      }
+    }
+  }
+}

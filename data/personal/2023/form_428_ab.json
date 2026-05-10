@@ -1,0 +1,635 @@
+{
+  "form_code": "FORM_428_AB",
+  "title": "Alberta Tax — Form AB428",
+  "form_type": "provincial_tax_form",
+  "tax_year": 2023,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 53359.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 53359.0,
+        "upper": 106717.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 106717.0,
+        "upper": 165430.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 165430.0,
+        "upper": 235675.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 235675.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 66600.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 63100.0,
+      "rate_employee_employer": 0.059500000000000004,
+      "max_contribution_employee": 3754.45
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 61500.0,
+        "rate": 0.0163,
+        "max_premium_employee": 1002.45,
+        "max_premium_employer": 1403.43
+      },
+      "quebec": {
+        "max_insurable": 61500.0,
+        "rate": 0.0127,
+        "max_premium_employee": 781.05,
+        "max_premium_employer": 1093.47
+      }
+    },
+    "indexed_amounts_keys": [
+      "indexation_increase_per_year__indexation_increase",
+      "tax_bracket_thresholds__taxable_income_above_which_the_20_5_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_26_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_29_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_33_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__maximum_enhanced_amount_of_the_basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_less_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_children_under_age_18_a_dependant_spouse_or_common_law_partner_an_eligible_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__canada_employment_amount_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_other_infirm_dependants_age_18_or_older_maximum_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_canada_caregiver_amount",
+      "amounts_relating_to_non_refundable_tax_credits__disability_amount",
+      "amounts_relating_to_non_refundable_tax_credits__supplement_for_children_with_disabilities_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__threshold_relating_to_allowable_child_care_and_attendant_care_expenses",
+      "amounts_relating_to_non_refundable_tax_credits__adoption_expenses_maximum_per_adoption",
+      "amounts_relating_to_non_refundable_tax_credits__medical_expense_tax_credit_3_of_net_income_ceiling",
+      "old_age_security_repayment__old_age_security_repayment_threshold",
+      "certain_board_and_lodging_allowances_paid_to_players_on_sports_teams_or_members_of_recreation_programs__income_exclusion_maximum_per_month",
+      "tradesperson_s_tools_deduction__threshold_amount_relating_to_cost_of_eligible_tools",
+      "canada_training_credit_ctc__minimum_working_income_threshold",
+      "canada_training_credit_ctc__maximum_net_income",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__adult_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__child_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__phase_in_threshold_for_the_single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__family_net_income_at_which_credit_begins_to_phase_out",
+      "tax_free_savings_account_tfsa__annual_tfsa_dollar_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_before_june_25_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_after_june_24_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_exemption_amount_for_qualified_farm_or_fishing_property",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_deduction_amount_for_qualified_farm_or_fishing_property_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_before_june_25_2024_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_after_june_24_2024_since_of_the_capital_gain_is_taxable",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_under_age_6",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_aged_6_to_17",
+      "canada_child_benefit_ccb__adjusted_family_net_income_at_which_phase_out_begins",
+      "canada_child_benefit_ccb__second_phase_out_threshold",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_one_eligible_child",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_two_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_three_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_four_or_more_eligible_children",
+      "child_disability_benefit_cdb__maximum_benefit",
+      "child_disability_benefit_cdb__family_net_income_threshold_for_phase_out",
+      "children_s_special_allowance_csa__csa_base_amount",
+      "federal_canada_workers_benefit_cwb__minimum_working_income_threshold",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_families",
+      "federal_canada_workers_benefit_cwb__adjusted_net_income_at_which_the_benefit_begins_to_phase_out_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__adjusted_family_net_income_at_which_the_benefit_begins_to_phase_out_for_families",
+      "federal_canada_workers_benefit_cwb__secondary_earner_exemption",
+      "cwb_disability_supplement__minimum_working_income_threshold",
+      "cwb_disability_supplement__maximum_supplement",
+      "cwb_disability_supplement__adjusted_net_income_at_which_the_supplement_begins_to_phase_out_for_single_individuals_with_no_children",
+      "cwb_disability_supplement__adjusted_family_net_income_at_which_the_supplement_begins_to_phase_out_for_families"
+    ]
+  },
+  "structure": null,
+  "lines": {
+    "50990": {
+      "title": "Alberta tax on taxable income",
+      "type": "money",
+      "section": "prov_tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line('T1', 26000), @rates.provinces.AB.tax_brackets)",
+        "formula_resolved": "apply_brackets(line('T1', 26000), @rates.provinces.AB.tax_brackets(=[{'lower': 0, 'upper': 142292.0, 'rate': 0.1}, {'lower': 142292.0, 'upper': 170751.0, 'rate': 0.12}, {'lower': 170751.0, 'upper': 227668.0, 'rate': 0.13}, {'lower': 227668.0, 'upper': 341502.0, 'rate': 0.14}, {'lower': 341502.0, 'upper': None, 'rate': 0.15}]))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.5 — Taxable income 6.1 Amount of tax payable for 2015 and subsequent taxation years",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "5",
+        "provincial_heading": "Taxable income 6.1 Amount of tax payable for 2015 and subsequent taxation years",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58040": {
+      "title": "Provincial basic personal amount",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.AB.basic_personal_amount",
+        "resolved": null
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.79 — Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 79 form, obtained by or on behalf of the Provincial Minister under or for t",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "79",
+        "provincial_heading": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 79 form, obtained by or on behalf of the Provincial Minister under or for t",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58080": {
+      "title": "Provincial age amount",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.AB.age_amount",
+        "resolved": null
+      },
+      "eligibility": {
+        "age_at_least": 65
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.72 — The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "72",
+        "provincial_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58120": {
+      "title": "Provincial spouse or common-law partner amount",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.AB.indexed_amounts.spouse_or_partner_amount - filing('spouse_net_income'))",
+        "formula_resolved": "non_neg(rates.provinces.AB.indexed_amounts.spouse_or_partner_amount - filing('spouse_net_income'))"
+      },
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Affordability Program Regulation s.1 — In this Regulation, (a) “Act” means the Alberta Personal Income Tax Act; (b) “cohabiting spouse or common-law partner” h",
+        "provincial_source": "Alberta Affordability Program Regulation",
+        "provincial_section": "1",
+        "provincial_heading": "In this Regulation, (a) “Act” means the Alberta Personal Income Tax Act; (b) “cohabiting spouse or common-law partner” h",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58160": {
+      "title": "Provincial amount for an eligible dependant",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.AB.indexed_amounts.eligible_dependant_amount - filing('eligible_dependant_net_income'))",
+        "formula_resolved": "non_neg(rates.provinces.AB.indexed_amounts.eligible_dependant_amount - filing('eligible_dependant_net_income'))"
+      },
+      "eligibility": {
+        "has_eligible_dependant": true
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.14 — Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 28 adoption period in respect of an eligible child of the individual, there",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "14",
+        "provincial_heading": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 28 adoption period in respect of an eligible child of the individual, there",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58185": {
+      "title": "Provincial caregiver amount",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.72 — The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "72",
+        "provincial_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58280": {
+      "title": "Provincial CPP/QPP contributions through employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)",
+        "formula_resolved": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.72 — The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "72",
+        "provincial_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58300": {
+      "title": "Provincial CPP/QPP contributions on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.72 — The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "72",
+        "provincial_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58305": {
+      "title": "Provincial EI premiums through employment",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "18",
+        "box_info": {
+          "slip_code": "T4",
+          "box": "18",
+          "title": "Employee’s EI premiums",
+          "description_excerpt": "Report the amount of EI premiums you deducted from your employee’s earnings. If you report an amount in box 18, you have to report insurable earnings in box 24. For information about EI rates and maximums, go to EI premium rates and maximums . Do not report any amount in box 18 if you did not deduct..."
+        }
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.72 — The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "72",
+        "provincial_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58315": {
+      "title": "Provincial PPIP premiums (Quebec only)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.72 — The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "72",
+        "provincial_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58330": {
+      "title": "Provincial volunteer firefighter / search & rescue amount",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.72 — The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "72",
+        "provincial_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58360": {
+      "title": "AB Pension income amount (line 58360, max $1,719)",
+      "type": "money",
+      "section": "prov_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "min(1719, line('T1', 11500) + line('T1', 11600))",
+        "comment": "AB Personal Income Tax Act s.22. Up to $1,719 of qualifying pension income.",
+        "formula_resolved": "min(1719, line('T1', 11500) + line('T1', 11600))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.3.1 — Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 10 (c) who, not being resident in Canada on the last day of a calendar year",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "3.1",
+        "provincial_heading": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 10 (c) who, not being resident in Canada on the last day of a calendar year",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58440": {
+      "title": "Provincial disability amount (self)",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.AB.disability_amount",
+        "resolved": null
+      },
+      "eligibility": {
+        "has_dtc_certificate": true
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.72 — The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "72",
+        "provincial_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58480": {
+      "title": "Provincial disability transferred from dependant",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.72 — The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "72",
+        "provincial_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58520": {
+      "title": "Provincial interest paid on student loans",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.8 — Interest on student loan credit 1",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "8",
+        "provincial_heading": "Interest on student loan credit 1",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58560": {
+      "title": "Provincial tuition + education amounts",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.72 — The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "72",
+        "provincial_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58600": {
+      "title": "Provincial tuition transferred from a child",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.27 — Child adoption credit 13.1",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "27",
+        "provincial_heading": "Child adoption credit 13.1",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58640": {
+      "title": "Provincial spouse amounts transferred",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.72 — The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "72",
+        "provincial_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58729": {
+      "title": "Provincial allowable medical expenses",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.72 — The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "72",
+        "provincial_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58800": {
+      "title": "Total provincial non-refundable tax credit amounts",
+      "type": "money",
+      "section": "prov_credits_subtotal",
+      "source": {
+        "kind": "computed",
+        "formula": "sum_section('prov_credits')",
+        "formula_resolved": "sum_section('prov_credits')"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.36.1 — Restriction on credit amounts for part-year residents 3",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "36.1",
+        "provincial_heading": "Restriction on credit amounts for part-year residents 3",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58840": {
+      "title": "Provincial donations and gifts",
+      "type": "money",
+      "section": "prov_credits_subtotal",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_9",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.12 — Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 23 C is the amount of the individual’s total gifts for the year u sed to cl",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "12",
+        "provincial_heading": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 23 C is the amount of the individual’s total gifts for the year u sed to cl",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58969": {
+      "title": "Total provincial non-refundable tax credit (value, after rate)",
+      "type": "money",
+      "section": "prov_credits_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line(58800) * rates.provinces.AB.non_refundable_credit_rate",
+        "formula_resolved": "line(58800) * rates.provinces.AB.non_refundable_credit_rate"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.9 — Age credit 1",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "9",
+        "provincial_heading": "Age credit 1",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "52000": {
+      "title": "Alberta tax after non-refundable credits",
+      "type": "money",
+      "section": "prov_tax_after_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(50990) - line(58969) - line(58840))",
+        "formula_resolved": "non_neg(line(50990) - line(58969) - line(58840))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.35.01 — Investor tax credits Division 4.02 Alberta Affordability Program",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "35.01",
+        "provincial_heading": "Investor tax credits Division 4.02 Alberta Affordability Program",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "62120": {
+      "title": "Alberta dividend tax credit",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T5', 25) + slip_sum('T3', 50)) * 0.0812 + (slip_sum('T5', 11) + slip_sum('T3', 32)) * 0.0218",
+        "formula_resolved": "(slip_sum('T5', 25) + slip_sum('T3', 50)) * 0.0812 + (slip_sum('T5', 11) + slip_sum('T3', 32)) * 0.0218"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.9 — Age credit 1",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "9",
+        "provincial_heading": "Age credit 1",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "42800": {
+      "title": "Alberta tax (feeds T1 line 42800)",
+      "type": "money",
+      "section": "prov_tax_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(52000) + line('prov_surtax') - line('prov_reduction') + line('prov_special_credits'))",
+        "feeds_t1_line": "42800",
+        "formula_resolved": "non_neg(line(52000) + line('prov_surtax') - line('prov_reduction') + line('prov_special_credits'))"
+      },
+      "description": {
+        "summary": "Complete Form 428 for your province or territory of residence to calculate your provincial or territorial tax . Completing your tax return If you were not a resident of Quebec on December 31, 2025 Use Form 428 to calculate your provincial or territorial tax if one of the following applies: You were a resident of a province or territory in Canada (other than Quebec) at the end of the year You were a non-resident of Canada in 2025 and any of the following applies: You earned income from employment only in a province or territory in Canada (other than Quebec ) You received income from a business ...",
+        "full_description_path": "docs/extracted/lines/42800.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "Provincial Tax Acts",
+        "additional": [
+          "ITA s.120(1)"
+        ],
+        "concept": "Provincial / territorial tax (per province's own act)",
+        "provincial": "Alberta Personal Income Tax Act s.35.01 — Investor tax credits Division 4.02 Alberta Affordability Program",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "35.01",
+        "provincial_heading": "Investor tax credits Division 4.02 Alberta Affordability Program",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "prov_surtax": {
+      "title": "Alberta surtax (computed in subclass)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.35.01 — Investor tax credits Division 4.02 Alberta Affordability Program",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "35.01",
+        "provincial_heading": "Investor tax credits Division 4.02 Alberta Affordability Program",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "prov_reduction": {
+      "title": "Alberta tax reduction (low-income)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.35.08 — Protection for refund 35.09 Regulations RSA 2000 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 3 Division",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "35.08",
+        "provincial_heading": "Protection for refund 35.09 Regulations RSA 2000 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 3 Division",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "prov_special_credits": {
+      "title": "Alberta special credits / adjustments",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Alberta Personal Income Tax Act s.35.01 — Investor tax credits Division 4.02 Alberta Affordability Program",
+        "provincial_source": "Alberta Personal Income Tax Act",
+        "provincial_section": "35.01",
+        "provincial_heading": "Investor tax credits Division 4.02 Alberta Affordability Program",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    }
+  }
+}

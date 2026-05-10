@@ -1,0 +1,283 @@
+{
+  "form_code": "ON_CORP_CREDITS",
+  "title": "Ontario Corporate Tax Credits",
+  "form_type": "provincial_corp_credit",
+  "tax_year": 2026,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.19,
+        "sbd_net_after_general": 0.09,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 58523.0,
+        "rate": 0.14
+      },
+      {
+        "lower": 58523.0,
+        "upper": 117045.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 117045.0,
+        "upper": 181440.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 181440.0,
+        "upper": 258482.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 258482.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "on_mp_income": {
+      "title": "ON M&P income (Sch 27 ratio × ABI)",
+      "type": "money",
+      "section": "mp_credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2_SCHEDULE_27', 'mp_profits')",
+        "comment": "From federal Sch 27 Reg 5202 calc."
+      }
+    },
+    "on_mp_credit": {
+      "title": "ON M&P credit (5% × M&P income)",
+      "type": "money",
+      "section": "mp_credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('on_mp_income') * 0.05",
+        "comment": "ON M&P 5% rate reduction since 2010."
+      }
+    },
+    "on_itc_qualifying": {
+      "title": "ON Innovation TC qualifying expenditures",
+      "type": "money",
+      "section": "innovation",
+      "source": {
+        "kind": "computed",
+        "formula": "min(filing('on_innovation_tc_expenditures'), 20000000)"
+      }
+    },
+    "on_innovation_credit": {
+      "title": "ON Innovation TC (3.5% refundable)",
+      "type": "money",
+      "section": "innovation",
+      "source": {
+        "kind": "computed",
+        "formula": "line('on_itc_qualifying') * 0.035"
+      }
+    },
+    "on_roitc_capital": {
+      "title": "ON ROITC qualifying capital",
+      "type": "money",
+      "section": "roitc",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_roitc_capital_amount')"
+      }
+    },
+    "on_roitc_credit": {
+      "title": "ON ROITC (10% × qualifying capital, max $45,000)",
+      "type": "money",
+      "section": "roitc",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('on_roitc_capital') * 0.10, 45000)"
+      }
+    },
+    "on_coop_wages": {
+      "title": "ON co-op education wages paid",
+      "type": "money",
+      "section": "coop",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_coop_education_wages')"
+      }
+    },
+    "on_coop_credit": {
+      "title": "ON Co-op Education TC",
+      "type": "money",
+      "section": "coop",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('on_coop_wages') * if_else(line('T2', 360) < 400000, 0.25, 0.15), 3000)"
+      }
+    },
+    "total_refundable": {
+      "title": "Total ON refundable corp credits",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('on_innovation_credit') + line('on_roitc_credit') + line('on_coop_credit')"
+      }
+    },
+    "total_nonrefundable": {
+      "title": "Total ON non-refundable (M&P credit)",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('on_mp_credit')"
+      }
+    }
+  }
+}

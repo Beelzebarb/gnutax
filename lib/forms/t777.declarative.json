@@ -1,0 +1,83 @@
+{
+  "form_code": "T777",
+  "title": "Statement of Employment Expenses (T777)",
+  "form_type": "supplementary_t1",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "22900"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "ITA s.8. Requires T2200 from employer authorizing expense deduction. Categories: vehicle, home office (work-space-in-home), supplies, tools, travel, food/entertainment (50% rule), telecom.",
+  "lines": {
+    "vehicle_expenses": {
+      "title": "Vehicle expenses (% business use × actual costs)",
+      "type": "money",
+      "section": "t777",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "home_office": {
+      "title": "Work-space-in-home expenses",
+      "type": "money",
+      "section": "t777",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Detailed method only; flat-rate $2/day method ended 2022."
+      }
+    },
+    "supplies": {
+      "title": "Supplies and tools",
+      "type": "money",
+      "section": "t777",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "travel": {
+      "title": "Travel + lodging",
+      "type": "money",
+      "section": "t777",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "food_entertainment_50pct": {
+      "title": "Food / entertainment (50% deductible)",
+      "type": "money",
+      "section": "t777",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('t777_food_entertainment_total') * 0.5"
+      }
+    },
+    "other": {
+      "title": "Other employment expenses",
+      "type": "money",
+      "section": "t777",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "22900": {
+      "title": "Total employment expenses (T1 line 22900)",
+      "type": "money",
+      "section": "t777_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('vehicle_expenses') + line('home_office') + line('supplies') + line('travel') + line('food_entertainment_50pct') + line('other')",
+        "feeds_t1_line": "22900"
+      }
+    }
+  }
+}

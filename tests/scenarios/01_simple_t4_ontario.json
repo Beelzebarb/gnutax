@@ -1,0 +1,50 @@
+{
+  "name": "Simple T4 employee, Ontario, no dependants",
+  "description": "Single ON employee with one T4 ($50k income), basic personal amount only, no other deductions or credits.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 35
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 50000,
+        "16": 2975,
+        "18": 830,
+        "22": 5000,
+        "24": 50000,
+        "26": 50000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 50000,
+      "15000": 50000,
+      "23600": 49500,
+      "26000": 49500,
+      "30000": 16129,
+      "30800": 2475,
+      "31200": 830,
+      "31260": 1471,
+      "33500": 20905,
+      "33800": 3031.22,
+      "40400": 7178,
+      "41700": 4146.27,
+      "43700": 5000
+    }
+  },
+  "tolerance_cents": 100,
+  "notes": [
+    "Federal tax 2025: 14.5% blended on first $57,375 -> 50000 * 14.5% = 7250 (exact).",
+    "BPA = $16,129 (max for low-income filer in 2025).",
+    "Filer is single, age 35, no dependants, no DTC -> only BPA + CPP + EI + Canada-employment-amount apply.",
+    "Sum of credits: 16129 + 2975 + 830 + 1471 = 21405 -> *14.5% = 3103.73",
+    "Net federal tax = 7250 - 3103.73 = 4146.27",
+    "Provincial tax not yet asserted (would need full Form 428 ON wiring)."
+  ]
+}

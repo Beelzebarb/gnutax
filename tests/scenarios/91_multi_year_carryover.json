@@ -1,0 +1,75 @@
+{
+  "name": "Multi-year carryover — opening balances applied + closing emitted",
+  "description": "ON, $80K T4, with prior-year balances: $5K capital loss CF, $3K non-cap loss CF, $2K tuition CF, $20K HBP balance ($1,333 required), $1K AMT CF. Schedule 3 has $4K capital gain ($2K taxable). Verify carryover applied to current return AND closing balances emitted correctly.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 35,
+    "hbp_required_repayment": 1333,
+    "hbp_designated_this_year": 1333,
+    "donations_total_current_year": 0
+  },
+  "state_in": {
+    "rrsp_deduction_limit": 12000,
+    "prior_year_earned_income": 75000,
+    "capital_loss_cf": 5000,
+    "noncap_loss_cf": 3000,
+    "tuition_cf_federal": 2000,
+    "donations_cf": 0,
+    "hbp_balance": 20000,
+    "llp_balance": 0,
+    "amt_cf": 1000,
+    "itc_cf": 0,
+    "tfsa_room": 8000,
+    "tfsa_withdrawals_prior_year": 0,
+    "fhsa_carryforward": 0
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {"14": 80000, "16": 4055, "18": 1077, "22": 12000, "52": 5000}
+    }
+  ],
+  "manual": {
+    "Schedule_3": {
+      "13200": 4000,
+      "19700": 4000
+    }
+  },
+  "expected": {
+    "T1_CARRYOVER": {
+      "open_rrsp_room": 12000,
+      "rrsp_earned_income_addition": 13500,
+      "rrsp_pa_subtraction": 5000,
+      "open_capital_loss_cf": 5000,
+      "capital_loss_applied_current_year": 2000,
+      "open_noncap_loss_cf": 3000,
+      "open_tuition_cf_federal": 2000,
+      "open_hbp_balance": 20000,
+      "hbp_required_repayment": 1333,
+      "hbp_actual_repayment": 1333,
+      "hbp_shortfall_to_income": 0,
+      "open_amt_cf": 1000
+    },
+    "T1": {
+      "25300": 2000
+    }
+  },
+  "expected_state_out": {
+    "capital_loss_cf": 3000,
+    "hbp_balance": 18667,
+    "tuition_cf_federal": 2000,
+    "amt_cf": 0,
+    "tfsa_room": 15000
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Capital loss CF: opening $5K, $2K applied (capped at T1.12700 = $2K taxable cap gain), closing $3K.",
+    "HBP: 1/15 of $20K = $1,333 required; filer designates $1,333; balance closes at $18,667.",
+    "AMT CF: opening $1K. Per ITA s.120.2(1) recovery is min(pool, regular - AMT). With AMT=$0 (below exemption), recovery cap = whole regular tax, so all $1K drains. Closing CF = $0.",
+    "TFSA room: opening $8K + $7K annual = $15K closing (no contribs assumed).",
+    "RRSP earned income addition: $75K × 18% = $13,500 (not capped because $13,500 < $32,490 dollar limit).",
+    "PA subtraction: T4 box 52 = $5,000."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "form_code": "T929",
+  "title": "Disability Supports Deduction (T929)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 55900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 52400.0,
+      "rate_employee_employer": 0.0495,
+      "max_contribution_employee": 2593.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 51700.0,
+        "rate": 0.0166,
+        "max_premium_employee": 858.22,
+        "max_premium_employer": 1201.51
+      },
+      "quebec": {
+        "max_insurable": 51700.0,
+        "rate": 0.013000000000000001,
+        "max_premium_employee": 672.1,
+        "max_premium_employer": 940.94
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "expenses_paid": {
+      "title": "Total disability support expenses paid",
+      "type": "money",
+      "section": "t929",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('disability_supports_total')",
+        "formula_resolved": "filing('disability_supports_total')"
+      }
+    },
+    "21500": {
+      "title": "Disability supports deduction (T1 line 21500)",
+      "type": "money",
+      "section": "t929_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(min(line('expenses_paid'), line('T1', 10100) + line('T1', 13500)))",
+        "feeds_t1_line": "21500",
+        "comment": "Lesser of expenses or earned income (employment + business). Floored at 0.",
+        "formula_resolved": "non_neg(min(line('expenses_paid'), line('T1', 10100) + line('T1', 13500)))"
+      },
+      "description": {
+        "summary": "Individuals who have an impairment in physical or mental functions and have paid for certain medical expenses can, under certain conditions, claim the disability supports deduction. On this page Eligibility criteria Eligible expenses Amounts you cannot claim How to calculate your claim Reporting the amount on your tax return Eligibility criteria If you have an impairment in physical or mental functions, you may be able to deduct the expenses that you paid in the year so that you could: work go to school do research for which you received a grant Only the person with the disability can claim ex...",
+        "full_description_path": "docs/extracted/lines/21500.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.64",
+        "additional": [],
+        "concept": "Disability supports deduction",
+        "ita_heading": "Disability supports deduction",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Deductions in Computing Income"
+        ],
+        "ita_text_excerpt": "Disability supports deduction 64 If a taxpayer files with the taxpayer’s return of income (other than a return of income filed under subsection 70(2), paragraph 104(23)(d) or 128(2)(e) or subsection 150(4)) for the taxation year a prescribed form containing prescribed information, there may be deducted in computing the taxpayer’s income for the year the lesser of (a) the amount determined by the f"
+      }
+    }
+  }
+}

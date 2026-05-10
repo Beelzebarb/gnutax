@@ -1,0 +1,77 @@
+{
+  "form_code": "T2_SCHEDULE_73",
+  "title": "Schedule 73 — Life Insurance Corporations",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "is_life_insurer": {
+      "title": "Is a life insurance corporation?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('is_life_insurer')"
+      }
+    },
+    "policyholder_premiums": {
+      "title": "Net premium income from policyholders",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "investment_income_segregated": {
+      "title": "Investment income from segregated funds (excluded)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "investment_income_general": {
+      "title": "Investment income from general fund (taxable)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "claim_reserves": {
+      "title": "Claim reserves deductible (s.138(3))",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "policy_dividends": {
+      "title": "Policy dividends paid (deductible)",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "life_insurer_taxable_income": {
+      "title": "Life insurer taxable income (s.138 method)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_life_insurer'), line('policyholder_premiums') + line('investment_income_general') - line('claim_reserves') - line('policy_dividends'), 0)"
+      }
+    }
+  }
+}

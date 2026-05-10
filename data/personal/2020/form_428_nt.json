@@ -1,0 +1,354 @@
+{
+  "form_code": "FORM_428_NT",
+  "title": "Northwest Territories Tax — Form NT428",
+  "form_type": "provincial_tax_form",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 58700.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 55200.0,
+      "rate_employee_employer": 0.0525,
+      "max_contribution_employee": 2898.0
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 54200.0,
+        "rate": 0.0158,
+        "max_premium_employee": 856.36,
+        "max_premium_employer": 1198.9
+      },
+      "quebec": {
+        "max_insurable": 54200.0,
+        "rate": 0.012,
+        "max_premium_employee": 650.4,
+        "max_premium_employer": 910.56
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "50990": {
+      "title": "Northwest Territories tax on taxable income",
+      "type": "money",
+      "section": "prov_tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line('T1', 26000), @rates.provinces.NT.tax_brackets)",
+        "formula_resolved": "apply_brackets(line('T1', 26000), @rates.provinces.NT.tax_brackets(=[{'lower': 0, 'upper': 43957.0, 'rate': 0.059000000000000004}, {'lower': 43957.0, 'upper': 87916.0, 'rate': 0.086}, {'lower': 87916.0, 'upper': 142932.0, 'rate': 0.122}, {'lower': 142932.0, 'upper': None, 'rate': 0.1405}]))"
+      }
+    },
+    "58040": {
+      "title": "Provincial basic personal amount",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.NT.basic_personal_amount",
+        "resolved": null
+      },
+      "section": "prov_credits"
+    },
+    "58080": {
+      "title": "Provincial age amount",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.NT.age_amount",
+        "resolved": null
+      },
+      "eligibility": {
+        "age_at_least": 65
+      },
+      "section": "prov_credits"
+    },
+    "58120": {
+      "title": "Provincial spouse or common-law partner amount",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.NT.indexed_amounts.spouse_or_partner_amount - filing('spouse_net_income'))",
+        "formula_resolved": "non_neg(rates.provinces.NT.indexed_amounts.spouse_or_partner_amount - filing('spouse_net_income'))"
+      },
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "section": "prov_credits"
+    },
+    "58160": {
+      "title": "Provincial amount for an eligible dependant",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.NT.indexed_amounts.eligible_dependant_amount - filing('eligible_dependant_net_income'))",
+        "formula_resolved": "non_neg(rates.provinces.NT.indexed_amounts.eligible_dependant_amount - filing('eligible_dependant_net_income'))"
+      },
+      "eligibility": {
+        "has_eligible_dependant": true
+      },
+      "section": "prov_credits"
+    },
+    "58185": {
+      "title": "Provincial caregiver amount",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58280": {
+      "title": "Provincial CPP/QPP contributions through employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)",
+        "formula_resolved": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)"
+      },
+      "section": "prov_credits"
+    },
+    "58300": {
+      "title": "Provincial CPP/QPP contributions on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58305": {
+      "title": "Provincial EI premiums through employment",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "18",
+        "box_info": {
+          "slip_code": "T4",
+          "box": "18",
+          "title": "Employee’s EI premiums",
+          "description_excerpt": "Report the amount of EI premiums you deducted from your employee’s earnings. If you report an amount in box 18, you have to report insurable earnings in box 24. For information about EI rates and maximums, go to EI premium rates and maximums . Do not report any amount in box 18 if you did not deduct..."
+        }
+      },
+      "section": "prov_credits"
+    },
+    "58315": {
+      "title": "Provincial PPIP premiums (Quebec only)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58330": {
+      "title": "Provincial volunteer firefighter / search & rescue amount",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58360": {
+      "title": "Provincial Canada employment amount (some provinces)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58440": {
+      "title": "Provincial disability amount (self)",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.NT.disability_amount",
+        "resolved": null
+      },
+      "eligibility": {
+        "has_dtc_certificate": true
+      },
+      "section": "prov_credits"
+    },
+    "58480": {
+      "title": "Provincial disability transferred from dependant",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58520": {
+      "title": "Provincial interest paid on student loans",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58560": {
+      "title": "Provincial tuition + education amounts",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58600": {
+      "title": "Provincial tuition transferred from a child",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58640": {
+      "title": "Provincial spouse amounts transferred",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58729": {
+      "title": "Provincial allowable medical expenses",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58800": {
+      "title": "Total provincial non-refundable tax credit amounts",
+      "type": "money",
+      "section": "prov_credits_subtotal",
+      "source": {
+        "kind": "computed",
+        "formula": "sum_section('prov_credits')",
+        "formula_resolved": "sum_section('prov_credits')"
+      }
+    },
+    "58840": {
+      "title": "Provincial donations and gifts",
+      "type": "money",
+      "section": "prov_credits_subtotal",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_9",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "58969": {
+      "title": "Total provincial non-refundable tax credit (value, after rate)",
+      "type": "money",
+      "section": "prov_credits_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line(58800) * rates.provinces.NT.non_refundable_credit_rate",
+        "formula_resolved": "line(58800) * rates.provinces.NT.non_refundable_credit_rate"
+      }
+    },
+    "52000": {
+      "title": "Northwest Territories tax after non-refundable credits",
+      "type": "money",
+      "section": "prov_tax_after_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(50990) - line(58969) - line(58840))",
+        "formula_resolved": "non_neg(line(50990) - line(58969) - line(58840))"
+      }
+    },
+    "62120": {
+      "title": "NT dividend tax credit",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T5', 25) + slip_sum('T3', 50)) * 0.115 + (slip_sum('T5', 11) + slip_sum('T3', 32)) * 0.06",
+        "formula_resolved": "(slip_sum('T5', 25) + slip_sum('T3', 50)) * 0.115 + (slip_sum('T5', 11) + slip_sum('T3', 32)) * 0.06"
+      }
+    },
+    "63100": {
+      "title": "NT cost-of-living tax credit (refundable, on NT479)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(1300 + filing('num_dependants_under_18') * 100 - non_neg(line('T1', 23600) - 50000) * 0.02)",
+        "comment": "NT Cost of Living TC. $1,300 base + $100/child, 2% phase-out above $50K.",
+        "formula_resolved": "non_neg(1300 + filing('num_dependants_under_18') * 100 - non_neg(line('T1', 23600) - 50000) * 0.02)"
+      }
+    },
+    "42800": {
+      "title": "Northwest Territories tax (feeds T1 line 42800)",
+      "type": "money",
+      "section": "prov_tax_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(52000) + line('prov_surtax') - line('prov_reduction') + line('prov_special_credits'))",
+        "feeds_t1_line": "42800",
+        "formula_resolved": "non_neg(line(52000) + line('prov_surtax') - line('prov_reduction') + line('prov_special_credits'))"
+      },
+      "description": {
+        "summary": "Complete Form 428 for your province or territory of residence to calculate your provincial or territorial tax . Completing your tax return If you were not a resident of Quebec on December 31, 2025 Use Form 428 to calculate your provincial or territorial tax if one of the following applies: You were a resident of a province or territory in Canada (other than Quebec) at the end of the year You were a non-resident of Canada in 2025 and any of the following applies: You earned income from employment only in a province or territory in Canada (other than Quebec ) You received income from a business ...",
+        "full_description_path": "docs/extracted/lines/42800.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "Provincial Tax Acts",
+        "additional": [
+          "ITA s.120(1)"
+        ],
+        "concept": "Provincial / territorial tax (per province's own act)"
+      }
+    },
+    "prov_surtax": {
+      "title": "Northwest Territories surtax (computed in subclass)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      }
+    },
+    "prov_reduction": {
+      "title": "Northwest Territories tax reduction (low-income)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      }
+    },
+    "prov_special_credits": {
+      "title": "Northwest Territories special credits / adjustments",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      }
+    }
+  }
+}

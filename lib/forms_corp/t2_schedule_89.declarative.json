@@ -1,0 +1,117 @@
+{
+  "form_code": "T2_SCHEDULE_89",
+  "title": "Schedule 89 — Refundable Dividend Tax on Hand (RDTOH)",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "erdtoh_open": {
+      "title": "Opening ERDTOH",
+      "type": "money",
+      "section": "erdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_erdtoh')"
+      }
+    },
+    "erdtoh_additions": {
+      "title": "ERDTOH additions",
+      "type": "money",
+      "section": "erdtoh",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "dividends_paid_eligible": {
+      "title": "Eligible dividends paid",
+      "type": "money",
+      "section": "erdtoh",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "refund_from_erdtoh": {
+      "title": "Refund from ERDTOH",
+      "type": "money",
+      "section": "erdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('erdtoh_open') + line('erdtoh_additions'), line('dividends_paid_eligible') * rates.t2_corporate.federal.rdtoh_refund_rate)"
+      }
+    },
+    "erdtoh_close": {
+      "title": "Closing ERDTOH",
+      "type": "money",
+      "section": "erdtoh",
+      "state_out_key": "corp_erdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('erdtoh_open') + line('erdtoh_additions') - line('refund_from_erdtoh'))"
+      }
+    },
+    "nerdtoh_open": {
+      "title": "Opening NERDTOH",
+      "type": "money",
+      "section": "nerdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_nerdtoh')"
+      }
+    },
+    "nerdtoh_additions": {
+      "title": "NERDTOH additions (ART + Part IV non-elig)",
+      "type": "money",
+      "section": "nerdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2', 604) + filing('part_iv_non_eligible_addition')"
+      }
+    },
+    "dividends_paid_non_eligible": {
+      "title": "Non-eligible dividends paid",
+      "type": "money",
+      "section": "nerdtoh",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "refund_from_nerdtoh": {
+      "title": "Refund from NERDTOH",
+      "type": "money",
+      "section": "nerdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('nerdtoh_open') + line('nerdtoh_additions'), line('dividends_paid_non_eligible') * rates.t2_corporate.federal.rdtoh_refund_rate)"
+      }
+    },
+    "nerdtoh_close": {
+      "title": "Closing NERDTOH",
+      "type": "money",
+      "section": "nerdtoh",
+      "state_out_key": "corp_nerdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('nerdtoh_open') + line('nerdtoh_additions') - line('refund_from_nerdtoh'))"
+      }
+    },
+    "dividend_refund_total": {
+      "title": "Total dividend refund",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('refund_from_erdtoh') + line('refund_from_nerdtoh')"
+      }
+    }
+  }
+}

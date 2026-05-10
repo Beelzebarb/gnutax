@@ -1,0 +1,128 @@
+{
+  "form_code": "T1A",
+  "title": "Request for Loss Carryback (Form T1A)",
+  "form_type": "supplementary_request",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 57400.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 53900.0,
+      "rate_employee_employer": 0.051,
+      "max_contribution_employee": 2748.9
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 53100.0,
+        "rate": 0.016200000000000003,
+        "max_premium_employee": 860.22,
+        "max_premium_employer": 1204.31
+      },
+      "quebec": {
+        "max_insurable": 53100.0,
+        "rate": 0.0125,
+        "max_premium_employee": 663.75,
+        "max_premium_employer": 929.25
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "capital_loss_carryback_year_minus_1": {
+      "title": "Capital loss to carry back to prior year (line 67100)",
+      "type": "money",
+      "section": "t1a_capital",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_loss_carryback_year_minus_2": {
+      "title": "Capital loss to carry back to year minus 2 (line 67110)",
+      "type": "money",
+      "section": "t1a_capital",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_loss_carryback_year_minus_3": {
+      "title": "Capital loss to carry back to year minus 3 (line 67120)",
+      "type": "money",
+      "section": "t1a_capital",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "noncap_loss_carryback_year_minus_1": {
+      "title": "Non-capital loss to carry back to prior year (line 67200)",
+      "type": "money",
+      "section": "t1a_noncap",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "noncap_loss_carryback_year_minus_2": {
+      "title": "Non-capital loss to carry back to year minus 2 (line 67210)",
+      "type": "money",
+      "section": "t1a_noncap",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "noncap_loss_carryback_year_minus_3": {
+      "title": "Non-capital loss to carry back to year minus 3 (line 67220)",
+      "type": "money",
+      "section": "t1a_noncap",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "farm_loss_carryback_year_minus_1": {
+      "title": "Restricted farm loss to carry back to prior year (line 67300)",
+      "type": "money",
+      "section": "t1a_farm",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "t1a_total_carryback": {
+      "title": "Total loss carryback requested",
+      "type": "money",
+      "section": "t1a_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('capital_loss_carryback_year_minus_1') + line('capital_loss_carryback_year_minus_2') + line('capital_loss_carryback_year_minus_3') + line('noncap_loss_carryback_year_minus_1') + line('noncap_loss_carryback_year_minus_2') + line('noncap_loss_carryback_year_minus_3') + line('farm_loss_carryback_year_minus_1')",
+        "comment": "Total losses requested for carryback. Engine doesn't apply these to current year — they trigger CRA reassessment of prior years.",
+        "formula_resolved": "line('capital_loss_carryback_year_minus_1') + line('capital_loss_carryback_year_minus_2') + line('capital_loss_carryback_year_minus_3') + line('noncap_loss_carryback_year_minus_1') + line('noncap_loss_carryback_year_minus_2') + line('noncap_loss_carryback_year_minus_3') + line('farm_loss_carryback_year_minus_1')"
+      }
+    }
+  }
+}

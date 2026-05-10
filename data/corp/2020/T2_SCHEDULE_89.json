@@ -1,0 +1,336 @@
+{
+  "form_code": "T2_SCHEDULE_89",
+  "title": "Schedule 89 — Refundable Dividend Tax on Hand (RDTOH)",
+  "form_type": "corp_schedule",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.19,
+        "sbd_net_after_general": 0.09,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "erdtoh_open": {
+      "title": "Opening ERDTOH",
+      "type": "money",
+      "section": "erdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_erdtoh')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(4) 'eligible RDTOH'",
+        "concept": "Eligible RDTOH opening balance",
+        "ita_heading": "Post-2018 split: refundable tax on eligible-dividend Part IV refunds"
+      }
+    },
+    "erdtoh_additions": {
+      "title": "ERDTOH additions",
+      "type": "money",
+      "section": "erdtoh",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(3.1)(a)",
+        "concept": "Additions to Eligible RDTOH — Part IV tax on portfolio dividends from connected payer"
+      }
+    },
+    "dividends_paid_eligible": {
+      "title": "Eligible dividends paid",
+      "type": "money",
+      "section": "erdtoh",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.89(14)",
+        "concept": "Eligible dividends paid (drives ERDTOH refund)"
+      }
+    },
+    "refund_from_erdtoh": {
+      "title": "Refund from ERDTOH",
+      "type": "money",
+      "section": "erdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('erdtoh_open') + line('erdtoh_additions'), line('dividends_paid_eligible') * rates.t2_corporate.federal.rdtoh_refund_rate)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(1)(a)(ii)",
+        "concept": "Dividend refund from eligible RDTOH — 38⅓% × eligible dividends paid"
+      }
+    },
+    "erdtoh_close": {
+      "title": "Closing ERDTOH",
+      "type": "money",
+      "section": "erdtoh",
+      "state_out_key": "corp_erdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('erdtoh_open') + line('erdtoh_additions') - line('refund_from_erdtoh'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(4)",
+        "concept": "Eligible RDTOH closing balance"
+      }
+    },
+    "nerdtoh_open": {
+      "title": "Opening NERDTOH",
+      "type": "money",
+      "section": "nerdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_nerdtoh')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(4) 'non-eligible RDTOH'",
+        "concept": "Non-Eligible RDTOH opening balance",
+        "ita_heading": "Refundable tax pool drawn down by non-eligible dividend payments"
+      }
+    },
+    "nerdtoh_additions": {
+      "title": "NERDTOH additions (ART + Part IV non-elig)",
+      "type": "money",
+      "section": "nerdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2', 604) + filing('part_iv_non_eligible_addition')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(3) and s.123.3",
+        "concept": "Additions to Non-Eligible RDTOH — 30⅔% × AII + foreign investment income"
+      }
+    },
+    "dividends_paid_non_eligible": {
+      "title": "Non-eligible dividends paid",
+      "type": "money",
+      "section": "nerdtoh",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.89(1) (non-eligible dividend)",
+        "concept": "Non-eligible dividends paid (drives NERDTOH refund)"
+      }
+    },
+    "refund_from_nerdtoh": {
+      "title": "Refund from NERDTOH",
+      "type": "money",
+      "section": "nerdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('nerdtoh_open') + line('nerdtoh_additions'), line('dividends_paid_non_eligible') * rates.t2_corporate.federal.rdtoh_refund_rate)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(1)(a)(i)",
+        "concept": "Dividend refund from non-eligible RDTOH — 38⅓% × non-eligible dividends paid"
+      }
+    },
+    "nerdtoh_close": {
+      "title": "Closing NERDTOH",
+      "type": "money",
+      "section": "nerdtoh",
+      "state_out_key": "corp_nerdtoh",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('nerdtoh_open') + line('nerdtoh_additions') - line('refund_from_nerdtoh'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(4)",
+        "concept": "Non-Eligible RDTOH closing balance"
+      }
+    },
+    "dividend_refund_total": {
+      "title": "Total dividend refund",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('refund_from_erdtoh') + line('refund_from_nerdtoh')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(1)",
+        "concept": "Total dividend refund (sum of eligible + non-eligible refunds)",
+        "ita_heading": "Refundable amount — reduces Part I tax payable on T2 line 784"
+      }
+    }
+  }
+}

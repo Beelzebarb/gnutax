@@ -1,0 +1,90 @@
+{
+  "form_code": "Schedule_7",
+  "title": "RRSP, PRPP, and SPP Contributions and Deduction",
+  "form_type": "schedule",
+  "feeds_form": "T1",
+  "feeds_line": "20800",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "structure": {
+    "parts": [
+      {
+        "id": "A",
+        "title": "Contributions"
+      },
+      {
+        "id": "B",
+        "title": "Repayments under the HBP and LLP"
+      },
+      {
+        "id": "C",
+        "title": "RRSP/PRPP/SPP deduction"
+      },
+      {
+        "id": "D",
+        "title": "Unused contributions"
+      },
+      {
+        "id": "E",
+        "title": "Withdrawals (HBP/LLP)"
+      }
+    ]
+  },
+  "lines": {
+    "24500": {
+      "title": "Total RRSP/PRPP/SPP contributions",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "24600": {
+      "title": "Contributions to your spousal RRSP",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "24640": {
+      "title": "Unused contributions from prior years (carry-forward)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "24500_minus_repayments": {
+      "title": "Contributions available to deduct (after HBP/LLP designations)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_24500 - HBP_designated - LLP_designated"
+      }
+    },
+    "24640_total": {
+      "title": "Available contributions",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_24500_after + line_24640"
+      }
+    },
+    "24700": {
+      "title": "Total RRSP/PRPP/SPP deduction (claim on T1 line 20800)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(rrsp_deduction_limit, available_contributions)",
+        "feeds_t1_line": "20800"
+      }
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "form_code": "T1032",
+  "title": "Joint Election to Split Pension Income",
+  "form_type": "election",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 57400.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 53900.0,
+      "rate_employee_employer": 0.051,
+      "max_contribution_employee": 2748.9
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 53100.0,
+        "rate": 0.016200000000000003,
+        "max_premium_employee": 860.22,
+        "max_premium_employer": 1204.31
+      },
+      "quebec": {
+        "max_insurable": 53100.0,
+        "rate": 0.0125,
+        "max_premium_employee": 663.75,
+        "max_premium_employer": 929.25
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "transferring_spouse_eligible_pension": {
+      "title": "Eligible pension income of transferring spouse",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "elected_split_amount": {
+      "title": "Elected split-pension amount (max 50% of eligible pension)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Filer enters the elected amount (≤ 50% of eligible pension). Joint election with spouse, signed by both."
+      }
+    },
+    "11600": {
+      "title": "Elected split-pension amount (received by receiving spouse)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('pension_split_role') == 'receiving', line('elected_split_amount'), 0)",
+        "feeds_t1_line": "11600",
+        "comment": "Only populated for the RECEIVING spouse (filer received the split). Gate on filing flag pension_split_role.",
+        "formula_resolved": "if_else(filing('pension_split_role') == 'receiving', line('elected_split_amount'), 0)"
+      },
+      "description": {
+        "summary": "Tax year: 2025 Return type: Personal income tax and benefit return If the receiving spouse or common-law partner and transferring spouse or common-law partner have jointly elected to split their eligible pension income by completing Form T1032, Joint Election to Split Pension Income , the receiving spouse or common-law partner must enter on line 11600 of their return the elected split-pension amount from line 22 of Form T1032 . File Form T1032 by the filing due date for the year. This form must be completed, signed and attached to both spouses' or common-law partners' paper returns. The inform...",
+        "full_description_path": "docs/extracted/lines/11600.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.60.03",
+        "additional": [],
+        "concept": "Pension income split — receiving spouse",
+        "ita_heading": "Definitions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Deductions in Computing Income"
+        ],
+        "ita_text_excerpt": "Definitions 60.03 (1) The following definitions apply in this section. eligible pension income , of an individual for a taxation year, means the total of (a) the eligible pension income (as defined in subsection 118(7)) of the individual for the year, (b) if the individual has attained the age of 65 years before the end of the year, the lesser of (i) the total of all amounts each of which is a pay"
+      }
+    },
+    "21000": {
+      "title": "Deduction for elected split-pension amount (transferring spouse)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('pension_split_role') == 'transferring', line('elected_split_amount'), 0)",
+        "feeds_t1_line": "21000",
+        "comment": "Only populated for the TRANSFERRING spouse (filer gave up portion of own pension).",
+        "formula_resolved": "if_else(filing('pension_split_role') == 'transferring', line('elected_split_amount'), 0)"
+      },
+      "description": {
+        "summary": "Tax year: 2025 Return type: Personal income tax and benefit return If the transferring spouse or common-law partner and receiving spouse or common-law partner have jointly elected to split their eligible pension income by completing Form T1032, Joint Election to Split Pension Income , the transferring spouse or common-law partner must deduct on line 21000 of their return the elected split-pension amount from line 22 of Form T1032 . File Form T1032 by the filing due date for the year. This form must be completed, signed and attached to both spouses' or common-law partners' paper returns. The in...",
+        "full_description_path": "docs/extracted/lines/21000.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.60.03",
+        "additional": [],
+        "concept": "Pension income split — transferring spouse deduction",
+        "ita_heading": "Definitions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Deductions in Computing Income"
+        ],
+        "ita_text_excerpt": "Definitions 60.03 (1) The following definitions apply in this section. eligible pension income , of an individual for a taxation year, means the total of (a) the eligible pension income (as defined in subsection 118(7)) of the individual for the year, (b) if the individual has attained the age of 65 years before the end of the year, the lesser of (i) the total of all amounts each of which is a pay"
+      }
+    }
+  }
+}

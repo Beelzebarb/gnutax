@@ -1,0 +1,45 @@
+{
+  "name": "Nova Scotia Affordable Living Tax Credit (refundable)",
+  "description": "NS, age 30, married, 2 children, $35,000 T4 family income. Eligible for NS Affordable Living: $255 + $60×2 = $375 base, less 5% of income above $30K.",
+  "year": 2025,
+  "province": "NS",
+  "filing": {
+    "marital_status": "married",
+    "age": 30,
+    "spouse_net_income": 0,
+    "has_eligible_spouse_or_dependant_for_credit": true,
+    "num_dependants_under_18": 2
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 35000,
+        "16": 1750,
+        "18": 581,
+        "22": 3500
+      }
+    }
+  ],
+  "manual": {
+    "FORM_428_NS": {
+      "ns_affordable_living": 125
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 35000,
+      "26000": 34706,
+      "43700": 3500
+    },
+    "FORM_428_NS": {
+      "ns_affordable_living": 125
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "NS Affordable Living: $255 base + $60 per dependant child = $375 max.",
+    "Phased out 5% above family income $30K: 0.05 × ($35,000 - $30,000) = $250 reduction.",
+    "Net = $375 - $250 = $125. Refundable."
+  ]
+}

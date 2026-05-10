@@ -1,0 +1,35 @@
+# Force LF line endings on text files so Linux + Mac builds don't trip over
+# CRLF that Windows checkouts would otherwise introduce.
+* text=auto eol=lf
+
+# Python source — always LF
+*.py text eol=lf
+
+# JSON / Markdown / YAML — always LF
+*.json text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# Shell scripts — always LF, executable
+*.sh text eol=lf
+
+# Windows-only batch files — keep CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Treat these as binary — no line-ending mangling
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.ico  binary
+*.icns binary
+*.svg  binary
+*.zip  binary
+*.gz   binary
+*.tar  binary
+*.exe  binary
+*.dll  binary
+*.so   binary
+*.dylib binary

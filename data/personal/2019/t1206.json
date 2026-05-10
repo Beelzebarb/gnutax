@@ -1,0 +1,96 @@
+{
+  "form_code": "T1206",
+  "title": "Tax on Split Income (TOSI)",
+  "form_type": "supporting_form",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 57400.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 53900.0,
+      "rate_employee_employer": 0.051,
+      "max_contribution_employee": 2748.9
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 53100.0,
+        "rate": 0.016200000000000003,
+        "max_premium_employee": 860.22,
+        "max_premium_employer": 1204.31
+      },
+      "quebec": {
+        "max_insurable": 53100.0,
+        "rate": 0.0125,
+        "max_premium_employee": 663.75,
+        "max_premium_employer": 929.25
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "split_income": {
+      "title": "Total split income subject to TOSI",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "40424": {
+      "title": "Federal tax on split income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_split_income * @rates.federal.tax_brackets[-1].rate (=33% top marginal)",
+        "feeds_t1_line": "40424",
+        "formula_resolved": "line_split_income * @rates.federal.tax_brackets(=[{'lower': 0, 'upper': 47630.0, 'rate': 0.15}, {'lower': 47630.0, 'upper': 95259.0, 'rate': 0.205}, {'lower': 95259.0, 'upper': 147667.0, 'rate': 0.26}, {'lower': 147667.0, 'upper': 210371.0, 'rate': 0.29}, {'lower': 210371.0, 'upper': None, 'rate': 0.33}])[-1].rate (=33% top marginal)"
+      },
+      "description": {
+        "summary": "Personal income tax Federal tax on split income – Personal income tax Federal: Line 40424 Provincial or territorial: Line 61510 Tax year: 2025 | Prior tax years: 2025 and earlier Tax on split income (TOSI) applies to certain types of income of children under 18 years of age at the end of 2025, as well as to certain amounts received by adult individuals from a related business. Where TOSI applies, the disability tax credit, dividend tax credit and foreign tax credit can be used to reduce the individual's tax payable for the year. For more information, see Form T1206, Tax on Split Income . Tax o...",
+        "full_description_path": "docs/extracted/lines/40424.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.120.4",
+        "additional": [],
+        "concept": "Tax on split income (TOSI) — top marginal rate",
+        "ita_heading": "Definitions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Tax on Split Income"
+        ],
+        "ita_text_excerpt": "Definitions 120.4 (1) The definitions in this subsection apply in this section. arm’s length capital , of a specified individual, means property of the individual if the property, or property for which it is a substitute, was not (a) acquired as income from, or a taxable capital gain or profit from the disposition of, another property that was derived directly or indirectly from a related business"
+      }
+    }
+  }
+}

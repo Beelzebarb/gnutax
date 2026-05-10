@@ -1,0 +1,91 @@
+{
+  "form_code": "SCHEDULE_54_T2",
+  "title": "Low Rate Income Pool (LRIP) Calculation",
+  "form_type": "schedule",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 58700.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 55200.0,
+      "rate_employee_employer": 0.0525,
+      "max_contribution_employee": 2898.0
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 54200.0,
+        "rate": 0.0158,
+        "max_premium_employee": 856.36,
+        "max_premium_employer": 1198.9
+      },
+      "quebec": {
+        "max_insurable": 54200.0,
+        "rate": 0.012,
+        "max_premium_employee": 650.4,
+        "max_premium_employer": 910.56
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "lrip_opening": {
+      "title": "LRIP balance — opening",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "lrip_additions": {
+      "title": "Additions during year (low-rate income, certain dividends from foreign affiliates)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "non_eligible_dividends_paid": {
+      "title": "Non-eligible dividends paid this year",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "lrip_closing": {
+      "title": "LRIP closing balance",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('lrip_opening') + line('lrip_additions') - line('non_eligible_dividends_paid'))",
+        "formula_resolved": "non_neg(line('lrip_opening') + line('lrip_additions') - line('non_eligible_dividends_paid'))"
+      }
+    }
+  }
+}

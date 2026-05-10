@@ -1,0 +1,38 @@
+{
+  "name": "High-income filer (BPA phase-out scenario)",
+  "description": "ON resident, age 45, single, $300,000 T4 income. Tests that the engine correctly uses the MAX BPA (not the phased-out version) — phase-out logic for high-income filers is not yet wired into the engine; this scenario asserts the current (un-phased) behavior so the test is honest about what's modeled.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 45
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 300000,
+        "16": 4034,
+        "18": 1077,
+        "22": 90000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 300000,
+      "15000": 300000,
+      "23600": 299322,
+      "26000": 299322,
+      "30000": 14538,
+      "43700": 90000
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "BPA phase-out per ITA s.118(1.1) now active.",
+    "Net income $300,000 is well above the 33%-bracket threshold ($253,414 in 2025), so BPA floors at $14,538 (down from max $16,129).",
+    "Federal tax for $300,000 taxable: 8319.375 + 57375*0.205 + 63132*0.26 + 75532*0.29 + 46586*0.33 = 73773.23 (asserted in scenario 16)."
+  ]
+}

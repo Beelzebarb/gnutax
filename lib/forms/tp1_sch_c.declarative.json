@@ -1,0 +1,61 @@
+{
+  "form_code": "TP1_SCH_C",
+  "title": "TP-1 Schedule C — Tax Credit for Childcare Expenses",
+  "form_type": "schedule",
+  "feeds_form": "TP1",
+  "feeds_lines": [
+    "452"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "Refundable. Rate is family-income-graduated from 78% (low) down to 26% (high).",
+  "lines": {
+    "childcare_expenses": {
+      "title": "Total eligible childcare expenses",
+      "type": "money",
+      "section": "childcare",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('childcare_expenses_total')"
+      }
+    },
+    "family_income": {
+      "title": "Family income (filer + spouse)",
+      "type": "money",
+      "section": "childcare",
+      "source": {
+        "kind": "computed",
+        "formula": "line('TP1', 276) + filing('spouse_net_income')"
+      }
+    },
+    "credit_rate": {
+      "title": "Credit rate (family-income graduated)",
+      "type": "pct",
+      "section": "childcare",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('family_income') < 41090, 0.78, if_else(line('family_income') < 100000, 0.55, if_else(line('family_income') < 120000, 0.45, if_else(line('family_income') < 160000, 0.35, 0.26))))",
+        "comment": "Per Loi sur les impôts s.1029.8.79. Bands updated for 2025."
+      }
+    },
+    "credit": {
+      "title": "Refundable childcare credit",
+      "type": "money",
+      "section": "credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('childcare_expenses') * line('credit_rate')",
+        "feeds_t1_line": "452"
+      }
+    }
+  }
+}

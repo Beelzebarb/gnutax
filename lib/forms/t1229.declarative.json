@@ -1,0 +1,58 @@
+{
+  "form_code": "T1229",
+  "title": "Resource Expenses and Depletion Allowance (T1229)",
+  "form_type": "supplementary_t1",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "22400"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "ITA s.66. Reports CCEE (Cdn Exploration Expense), CDE (Cdn Development Expense), and depletion allowance from flow-through share investments. Filer enters per T101 / T5013 designations from the issuer.",
+  "lines": {
+    "cdn_exploration_expense": {
+      "title": "Canadian Exploration Expense (CCEE)",
+      "type": "money",
+      "section": "t1229",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "cdn_development_expense": {
+      "title": "Canadian Development Expense (CDE) — 30%",
+      "type": "money",
+      "section": "t1229",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "depletion": {
+      "title": "Depletion allowance",
+      "type": "money",
+      "section": "t1229",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "22400": {
+      "title": "Total resource expenses (T1 line 22400)",
+      "type": "money",
+      "section": "t1229_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('cdn_exploration_expense') + line('cdn_development_expense') * 0.30 + line('depletion')",
+        "feeds_t1_line": "22400",
+        "comment": "CCEE 100%, CDE 30% per s.66.2(2), plus depletion."
+      }
+    }
+  }
+}

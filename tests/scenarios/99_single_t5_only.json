@@ -1,0 +1,28 @@
+{
+  "name": "Single-source: T5 only — dividends + interest, no double-count",
+  "description": "Pure T5: $1,000 interest (box 13), $138 taxable eligible dividends (box 25, grossed-up from $100 box 24), $115 taxable non-eligible (box 11, grossed-up from $100 box 10). Total income must = $1,000 + $138 + $115 = $1,253.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {"marital_status": "single", "age": 40},
+  "slips": [
+    {"type": "T5", "boxes": {
+      "10": 100, "11": 115,
+      "13": 1000,
+      "24": 100, "25": 138
+    }}
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "12000": 253,
+      "12100": 1000,
+      "15000": 1253
+    }
+  },
+  "tolerance_cents": 100,
+  "notes": [
+    "Line 12000 = T5 box 11 + T5 box 25 = $115 + $138 = $253 (total taxable dividends).",
+    "Line 12100 = T5 box 13 = $1,000.",
+    "Total income = $1,253 — NO double-count from line 12010."
+  ]
+}

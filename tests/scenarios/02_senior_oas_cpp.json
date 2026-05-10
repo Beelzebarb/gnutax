@@ -1,0 +1,38 @@
+{
+  "name": "Senior in BC with OAS + CPP, no other income",
+  "description": "67-year-old retiree, BC resident, single. OAS $8,400 (T4A(OAS) box 18) + CPP $14,000 (T4A(P) box 20) + small T4A pension $5,000 (box 16). Tests age amount + pension income amount + low-income filer behavior.",
+  "year": 2025,
+  "province": "BC",
+  "filing": {
+    "marital_status": "single",
+    "age": 67,
+    "has_dtc_certificate": false
+  },
+  "slips": [
+    {"type": "T4A(OAS)", "boxes": {"18": 8400, "22": 0}},
+    {"type": "T4A(P)",   "boxes": {"20": 14000, "22": 0}},
+    {"type": "T4A",      "boxes": {"16": 5000,  "22": 500}}
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "11300": 8400,
+      "11400": 14000,
+      "11500": 5000,
+      "15000": 27400,
+      "23600": 27400,
+      "26000": 27400,
+      "30000": 16129,
+      "30100": 9028,
+      "31400": 2000,
+      "43700": 500
+    }
+  },
+  "tolerance_cents": 100,
+  "notes": [
+    "Age amount $9,028 (no phase-out — net income $27,400 is well below $45,522 threshold)",
+    "Pension income amount: capped at $2,000 (min of (T4A pension $5,000 + split-pension $0), $2,000)",
+    "Federal tax = 27400 * 14.5% = 3973 (1st bracket only)",
+    "Income is below taxable threshold once credits applied -> no federal tax payable likely"
+  ]
+}

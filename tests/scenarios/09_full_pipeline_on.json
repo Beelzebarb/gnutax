@@ -1,0 +1,63 @@
+{
+  "name": "Full federal + Ontario pipeline including refund/balance",
+  "description": "Same filer as scenario 1 (ON, age 35, single, $50k T4, $5k tax deducted) but now asserts the full pipeline through provincial tax, total payable, and balance owing.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 35
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 50000,
+        "16": 2975,
+        "18": 830,
+        "22": 5000,
+        "24": 50000,
+        "26": 50000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 50000,
+      "26000": 49500,
+      "33800": 3031.22,
+      "40400": 7178,
+      "41700": 4146.27,
+      "42000": 4146.27,
+      "42800": 2264.12,
+      "43500": 6410.4,
+      "43700": 5000,
+      "48200": 5000,
+      "48400": 0,
+      "48500": 1410.4
+    },
+    "FORM_428_ON": {
+      "50990": 2500,
+      "58040": 12747,
+      "58280": 2475,
+      "58305": 830,
+      "58800": 16052,
+      "58969": 810.63,
+      "52000": 1689.12,
+      "42800": 2264.12
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Federal tax: 50000 * 14.5% = 7250",
+    "Federal credits: (16129 + 2975 + 830 + 1471) * 14.5% = 21405 * 14.5% = 3103.73",
+    "Net federal tax: 7250 - 3103.73 = 4146.27",
+    "ON tax on income: 50000 * 5.05% = 2525",
+    "ON credits subtotal: 12747 (BPA) + 2975 (CPP) + 830 (EI) = 16552",
+    "ON credits value: 16552 * 5.05% = 835.88",
+    "ON tax after credits: 2525 - 835.88 = 1689.12 (no surtax since under $5,710)",
+    "Total payable: 4146.27 + 1689.12 = 5835.39",
+    "Income tax deducted: 5000",
+    "Balance owing: 5835.39 - 5000 = 835.39"
+  ]
+}

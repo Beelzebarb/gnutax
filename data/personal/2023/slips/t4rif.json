@@ -1,0 +1,159 @@
+{
+  "slip_code": "T4RIF",
+  "title": "Statement of Income From a Registered Retirement Income Fund",
+  "tax_year": 2023,
+  "source": "html-guide",
+  "source_guides": [
+    "T4079"
+  ],
+  "boxes": {
+    "12": {
+      "title": "Social insurance number",
+      "description": "Enter the recipient's social insurance number (SIN). You have to make a reasonable effort to get the recipient's SIN. However, when the recipient indicates that they do not have a SIN and either has to apply for one or has already applied for one, do not delay filling out the information return beyond the required filing date. If the recipient has not provided their SIN by the time you have to file the information slip, enter nine zeros. For more information, refer to Failure to provide information on a return .",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "14": {
+      "title": "Contract number",
+      "description": "Enter the contract number of the RRSP .",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "60": {
+      "title": "Name of payer (issuer) of plan",
+      "description": "Enter the full name of the RRSP payer (issuer) who remits the withholding tax to us and whose account number is shown in box 61 .",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "61": {
+      "title": "Account number",
+      "description": "Enter the account number of the RRSP payer (issuer). The 15-character account number that you use to send us your clients' deductions (which appears at the top of your PD7A statement of account ) consists of three parts: the nine-digit business number (BN) a two-letter program identifier a four-digit reference number When the CRA requires the whole 15-character number, the CRA now refers to the account number instead of the business number. Do not provide your account number ( box 61 ) on the copies you give to the recipient.",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "16": {
+      "title": "Taxable amounts",
+      "description": "Enter the taxable amounts from the RRIF that you paid to an annuitant or to another beneficiary in the year. These amounts include the following: The minimum amount payment you have to make out of the RRIF in the year and any excess amount you paid to the annuitant in the year. For more information on minimum amount, refer to Appendix D – Minimum amount from a RRIF . For more information on excess amounts, refer to Box 24 – Excess amount. The payments that the spouse or common-law partner continues to receive as the successor annuitant after the previous annuitant dies. For more information, refer to Spouse or common-law partner as successor annuitant. The RRSP property that was transferred to a RRIF, then identified as excess contributions and refunded from the RRIF. The amounts you paid to the deceased annuitant's spouse or common-law partner as a designated benefit from a RRIF . For more information on designated benefits, refer to Qualifying survivor and designated benefit. The taxable amounts shown in box 16 do not include: the amounts directly transferred on breakdown of a marriage or common-law partnership as reported in box 35 the amounts considered to have been received by the deceased annuitant just before death the amounts that the deceased annuitant's child or grandchild has received or is considered to have received as a designated benefit from a RRIF the income earned on RRIF property after the year that follows the year of the annuitant's death For more information about tax situations that can arise when an annuitant dies, refer to Deceased RRIF annuitant .",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "18": {
+      "title": "Refund of premiums",
+      "description": "This is an amount you paid from an unmatured RRSP to the spouse or common-law partner of the RRSP annuitant because the annuitant died. This amount does not include income that can be considered a refund of premiums if paid to other qualifying survivors because of the annuitant's death. Report this income in box 28 . For a death in 1993 and later years, the refund of premiums from a depositary and trusteed RRSP can include income earned in the RRSP after the annuitant's date of death, up to December 31 of the year after the year of death. Before you enter an amount in box 18 , refer to Deceased annuitant – Unmatured RRSPs for more information on situations that arise when an annuitant under an unmatured RRSP dies. The amount from a deceased annuitant’s RRSP that was rolled over to a registered disability savings plan (RDSP) is entered in box 28 of a T4RSP slip rather than in box 18 . For more information, refer to Information Sheet RC4177, Death of an RRSP Annuitant .",
+      "destination_t1_lines": [
+        "11500"
+      ],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "20": {
+      "title": "Amounts deemed received by the annuitant – Deregistration",
+      "description": "The terms of a RRIF contract can change after registration, or a new fund can be substituted. If a RRIF changes and no longer satisfies the requirements under which it was registered, the fund is no longer a RRIF. It becomes an amended fund under subsection 146.3(11) , and the fair market value (FMV) of all property held in the fund just before the revision or substitution is to be included as income of the annuitant. In this situation, enter in box 20 the FMV of all property of the fund just before it was revised or substituted. This is the only type of income you should report in box 20 .",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "22": {
+      "title": "Other income or deductions",
+      "description": "Although an annuitant has to include certain amounts in income, they can deduct other amounts. Calculate the income and deductions identified below and enter the difference in box 22 . If the deductions are greater than the income, enter the difference in brackets. Include the following amounts in the income of an annuitant of a trusteed RRIF : the FMV of the property when it began to be used as security for a loan, if the trustee used any of the trust’s property as security for a loan or allowed any of its property to be used as security for a loan during the year twice the difference between the FMV of a property and its proceeds of disposition, if the trustee disposed of the property during the year and the proceeds of disposition were nil or less than the FMV of the property when the trustee disposed of it twice the difference between the acquisition cost of the property and its FMV , if the trustee acquired the property during the year and its acquisition cost is greater than the FMV of the property when it was acquired The annuitant of a trusteed RRIF can deduct the following two amounts in calculating income: If the trustee disposed of a property during the year, and it was a non-qualified investment when it was acquired, the annuitant of a trusteed RRIF can deduct the lesser of the following two amounts in calculating income: the FMV of the non-qualified property when it was acquired, if a carrier reported that amount as income of the annuitant the proceeds of disposition of the non-qualified property",
+      "destination_t1_lines": [
+        "11500",
+        "13000",
+        "23200"
+      ],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "25": {
+      "title": "LLP withdrawal",
+      "description": "Enter the amount withdrawn from an RRSP by an eligible individual participating in the Lifelong Learning Plan (LLP). To make an eligible withdrawal, an individual has to use Form RC96, Lifelong Learning Plan (LLP) Request to Withdraw Funds from an RRSP . The individual can withdraw up to $10,000 a year, but cannot withdraw more than $20,000 in total over a four-year period. Any amount withdrawn that is more than the annual limit must be reported in box 22. For more information on the LLP, refer to Guide RC4112, Lifelong Learning Plan (LLP) .",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "26": {
+      "title": "Amounts deemed received on deregistration",
+      "description": "The terms of an RRSP can change after registration, or a new plan can be substituted for an old plan. If an RRSP changes and no longer satisfies the rules it was registered under, the plan is no longer an RRSP. It becomes an amended plan under subsection 146(12) , and the FMV of all property held by the plan just before the revision or substitution becomes taxable. In this situation, enter in box 26 the FMV of all the property of the plan just before it was revised or substituted. This is the only type of income you report in box 26 .",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "27": {
+      "title": "HBP withdrawal",
+      "description": "Enter the amount withdrawn from an RRSP by an eligible individual participating in the Home Buyers' Plan (HBP). To make an eligible withdrawal, an individual has to use Form T1036, Home Buyers' Plan (HBP) Request to Withdraw Funds from an RRSP . The maximum an individual can withdraw is $60,000 . Any amount withdrawn that is more than the withdrawal limit must be reported in box 22 . For more information on the HBP, refer to What is the Home Buyers' Plan (HBP)?",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "28": {
+      "title": "Other income or deductions",
+      "description": "Although an annuitant has to include certain amounts in income, they can deduct other amounts. Calculate the income and deductions indicated in this section and enter the difference in box 28 . If the deductions are greater than the income, enter the difference in brackets. Include the following amounts in the income of an annuitant of a trusteed RRSP : the FMV of the property when it began to be used as security for a loan, if the trustee used any of the trust's property as security for a loan or allowed any of its property to be used as security for a loan during the year the difference between the FMV of a property and its proceeds of disposition, if the trustee disposed of the property during the year and its proceeds of disposition were nil or less than its FMV when the trustee disposed of it the difference between the acquisition cost of the property and its FMV , if the trustee acquired the property during the year and its acquisition cost was greater than its FMV when it was acquired The annuitant of a trusteed RRSP can deduct the following two amounts in calculating income: If the trustee disposed of a property during the year and it was a non-qualified investment when it was acquired, the annuitant of a trusteed RRSP can deduct the lesser of the following two amounts in calculating income: the FMV of the non-qualified property when it was acquired, if an issuer reported that amount as income of the annuitant the proceeds of disposition of the non-qualified property",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "30": {
+      "title": "Income tax deducted",
+      "description": "Enter the amount of income tax you deducted. Leave the box blank if you did not deduct income tax. For more information on withholding rates, refer to \"Chapter 2 – Deducting Income Tax\" in Guide RC4157, Deducting Income Tax on Pension and Other Income, and Filing the T4A Slip and Summary . You have to withhold tax from all payments (including withdrawals and commutation payments) made during the lifetime of the original annuitant, other than : periodic annuity payments a refund of unused RRSP contributions for which the annuitant has given you an approved Form T3012A, Tax Deduction Waiver on the Refund of your Unused RRSP, PRPP, or SPP Contributions from your RRSP, PRPP or SPP amounts directly transferred on breakdown of a marriage or common-law partnership as reported in box 35 a withdrawal for which the annuitant has given you a completed Form T1036, Home Buyers' Plan (HBP) Request to Withdraw Funds from an RRSP a withdrawal for which the annuitant has given you a completed Form RC96, Lifelong Learning Plan (LLP) Request to Withdraw Funds from an RRSP",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "34": {
+      "title": "Amounts deemed received on death",
+      "description": "Matured RRSP s – The CRA considers the annuitant under a matured RRSP to have received, immediately before the time of death an amount equal to the FMV of all the property held by the RRSP at the time of death, minus the part of that amount that the surviving spouse or common-law partner can receive because of the annuitant's death. Unmatured RRSP s – The CRA considers the annuitant under an unmatured RRSP to have received, immediately before the time of death, an amount equal to the FMV of all the RRSP property held by the RRSP at the time of death.",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "35": {
+      "title": "Transfers on breakdown of marriage or common-law partnership",
+      "description": "Enter the amount directly transferred under a decree, order, or judgment of a court, or under a written agreement relating to a division of property between the individual's current or former spouse or common-law partner in settlement of rights arising from the breakdown of their relationship. Prepare the slip in the name of the individual whose funds are being transferred (the transferor). Enter the social insurance number of the annuitant of the plan receiving the funds (the transferee plan) in box 36 . Tick no in box 24 , unless the transferring plan is a spousal or common-law partner plan. Use Form T2220, Transfer from an RRSP, RRIF, PRPP or SPP to Another RRSP, RRIF, PRPP or SPP on Breakdown of Marriage or Common-law Partnership , to document the details of the transfer. You must review and keep on file the court order or separation agreement if you are unable to get the signature of both individuals. Keep Form T2220 for your records only. Do not send us a copy.",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "37": {
+      "title": "Advanced Life Deferred Annuity (ALDA) Purchase",
+      "description": "This is an amount you transferred to purchase an Advanced Life Deferred Annuity (ALDA). It is not reported on the income tax and benefit return and no deduction can be claimed for the amount transferred.",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "38": {
+      "title": "Fair market value (FMV) amount of RRSP",
+      "description": "This is the FMV amount of the RRSP at the end of the year that you have to report. When you report to the CRA the FMV of an RRSP, you do not need to provide copies of the slips to the recipients. The FMV can only be filed by Internet file transfer (XML) or Web Forms. The FMV must be reported in the T4RSP XML file regardless of the residency of the tax recipient or annuitant.",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "40": {
+      "title": "Tax-paid amount",
+      "description": "Report in box 40 the tax-paid amount that you paid to certain beneficiaries from a trusteed RRSP . The legal representative needs this amount to determine the amount to report on the deceased annuitant's final tax return.",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "24": {
+      "title": "Excess amount",
+      "description": "The terms of a RRIF contract can allow a payment that is over the minimum amount (for more information on the minimum amount, refer to Appendix D – Minimum amount from a RRIF ). Report the excess amount in box 24 . You must also report this excess amount in box 16 plus the minimum amount. If an annuitant chooses to have payments from the RRIF continue to the spouse or common-law partner after the annuitant's death, the surviving spouse or common-law partner becomes the successor annuitant. For more information on how to report the minimum and excess amounts when the annuitant dies, refer to Spouse or common-law partner as successor annuitant .",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    },
+    "36": {
+      "title": "Tax-paid amount",
+      "description": "For deaths occurring in 1993 and later years, you have to report in box 36 the tax-paid amount that you paid to certain beneficiaries from trusteed RRIFs. The legal representative needs this amount to determine the amount to report on the deceased annuitant's final tax return.",
+      "destination_t1_lines": [],
+      "from_guide": "T4079",
+      "description_ref": "docs/extracted/slips/t4rif.json"
+    }
+  },
+  "codes": {},
+  "summary_lines": []
+}

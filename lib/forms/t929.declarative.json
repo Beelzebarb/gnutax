@@ -1,0 +1,43 @@
+{
+  "form_code": "T929",
+  "title": "Disability Supports Deduction (T929)",
+  "form_type": "supplementary_t1",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "21500"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "ITA s.64. For impaired filers — costs of attendant care, devices, and other supports needed to work or attend school. Cap = lesser of expenses or earned income.",
+  "lines": {
+    "expenses_paid": {
+      "title": "Total disability support expenses paid",
+      "type": "money",
+      "section": "t929",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('disability_supports_total')"
+      }
+    },
+    "21500": {
+      "title": "Disability supports deduction (T1 line 21500)",
+      "type": "money",
+      "section": "t929_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(min(line('expenses_paid'), line('T1', 10100) + line('T1', 13500)))",
+        "feeds_t1_line": "21500",
+        "comment": "Lesser of expenses or earned income (employment + business). Floored at 0."
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "form_code": "SCHEDULE_1_T2",
+  "title": "Net Income for Income Tax Purposes (T2)",
+  "form_type": "schedule",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 55900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 52400.0,
+      "rate_employee_employer": 0.0495,
+      "max_contribution_employee": 2593.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 51700.0,
+        "rate": 0.0166,
+        "max_premium_employee": 858.22,
+        "max_premium_employer": 1201.51
+      },
+      "quebec": {
+        "max_insurable": 51700.0,
+        "rate": 0.013000000000000001,
+        "max_premium_employee": 672.1,
+        "max_premium_employer": 940.94
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "1": {
+      "title": "Net income (loss) per financial statements (Schedule 125)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_125_T2",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "addbacks_total": {
+      "title": "Total Schedule 1 additions",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Add: provision for income taxes, amortization, non-deductible reserves, capital items expensed, donations (will be deducted via Sch 2), entertainment 50%, club dues, life insurance, accrued bonuses unpaid 180+ days, etc."
+      }
+    },
+    "deductions_total": {
+      "title": "Total Schedule 1 deductions",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Less: CCA (Sch 8), reserves claimed under s.20(1)(l)/(m)/(n), section 110/111 deductions handled at T2 level, gain on sale (capital portion accounted separately), cumulative eligible capital pool, etc."
+      }
+    },
+    "300": {
+      "title": "Net income (loss) for income tax purposes",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(1) + line('addbacks_total') - line('deductions_total')",
+        "feeds_t2_line": "300",
+        "formula_resolved": "line(1) + line('addbacks_total') - line('deductions_total')"
+      }
+    }
+  }
+}

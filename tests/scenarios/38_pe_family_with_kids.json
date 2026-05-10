@@ -1,0 +1,44 @@
+{
+  "name": "PEI family with 3 kids, low-income reduction",
+  "description": "PE, age 35, single parent (eligible dependant), 3 dependants under 18, $40,000 T4. Tests PEI reduction = $250 + $200 + $125*3 = $825 phased out.",
+  "year": 2025,
+  "province": "PE",
+  "filing": {
+    "marital_status": "single",
+    "age": 35,
+    "has_eligible_dependant": true,
+    "has_eligible_spouse_or_dependant_for_credit": true,
+    "num_dependants_under_18": 3
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 40000,
+        "16": 2000,
+        "18": 664,
+        "22": 4000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 40000,
+      "26000": 39664,
+      "30400": 16129,
+      "43700": 4000
+    },
+    "FORM_428_PE": {
+      "58040": 14250
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Single parent gets eligible dependant amount on line 30400 (federal $16,129 - 0 = 16129... but PE BPA is 14,250).",
+    "Wait — federal eligible dependant amount $16,129. PE eligible dependant uses PE BPA $14,250.",
+    "Schedule_5 line 30400 auto-computes: non_neg(16129 - 0) = 16,129 → T1.30400.",
+    "PE reduction: max(0, (250 + 200 + 125*3) - 0.05*(40000-21500)) = max(0, 825 - 925) = 0. No reduction (income too high).",
+    "Tests federal eligible dependant + PE provincial chain."
+  ]
+}

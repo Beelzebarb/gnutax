@@ -1,0 +1,58 @@
+{
+  "form_code": "FORM_T3_PROV_MB",
+  "title": "Provincial Trust Tax — MB",
+  "form_type": "provincial_trust",
+  "feeds_form": "T3",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "eligibility": {
+    "province": "MB"
+  },
+  "lines": {
+    "uses_graduated_rates": {
+      "title": "Trust uses graduated rates?",
+      "type": "boolean",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 'uses_graduated_rates_proxy')"
+      }
+    },
+    "tax_at_graduated": {
+      "title": "MB tax at graduated brackets",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line('T3', 30), [{\"lower\": 0, \"upper\": 47564, \"rate\": 0.108}, {\"lower\": 47564, \"upper\": 101200, \"rate\": 0.1275}, {\"lower\": 101200, \"upper\": null, \"rate\": 0.174}])"
+      }
+    },
+    "tax_at_flat": {
+      "title": "MB tax at top-bracket flat rate (17.40%)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 30) * 0.174"
+      }
+    },
+    "provincial_tax": {
+      "title": "MB provincial trust tax",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('uses_graduated_rates'), line('tax_at_graduated'), line('tax_at_flat'))"
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "form_code": "Schedule_11",
+  "title": "Federal Tuition, Education, and Textbook Amounts and Canada Training Credit",
+  "form_type": "schedule",
+  "feeds_form": "T1",
+  "feeds_line": "32300",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "32000": {
+      "title": "Eligible tuition fees paid for the year",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T2202",
+        "box": "Eligible tuition fees"
+      }
+    },
+    "32001": {
+      "title": "Tuition transferred to designated person",
+      "type": "money"
+    },
+    "32100": {
+      "title": "Education and textbook amounts (pre-2017 carry-forward)",
+      "type": "money"
+    },
+    "32200": {
+      "title": "Total tuition + carry-forward available",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(32000) + line('T1_CARRYOVER', 'open_tuition_cf_federal')",
+        "comment": "Total tuition available = current year (line 32000) + opening federal tuition CF from prior years."
+      }
+    },
+    "carry_forward_prior": {
+      "title": "Unused tuition carry-forward from prior years",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "32300": {
+      "title": "Tuition, education, textbook amounts claimed",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "feeds_t1_line": "32300",
+        "comment": "Tuition claimed — limited by taxable income; user enters amount"
+      }
+    },
+    "45350": {
+      "title": "Canada training credit (refundable)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "feeds_t1_line": "45350",
+        "comment": "Min of (50% of tuition, accumulated CTC balance). Manual until balance tracking added."
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "form_code": "T2_SCHEDULE_28",
+  "title": "Schedule 28 — Election Not to Be a CCPC",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "election_made": {
+      "title": "Election made under s.89(11) not to be CCPC?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('election_not_ccpc_s89_11')"
+      }
+    },
+    "effective_corporation_type": {
+      "title": "Effective corporation type after election",
+      "type": "string",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('election_made'), 'NON_CCPC_ELECTED', filing('corporation_type'))"
+      }
+    },
+    "lost_sbd_amount": {
+      "title": "SBD lost due to election",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('election_made'), line('T2_SCHEDULE_7', 'active_business_income_canada') * 0.19, 0)",
+        "comment": "ITA s.125(1) cannot be claimed by elected non-CCPC."
+      }
+    },
+    "election_irrevocable": {
+      "title": "Election irrevocable for current and future years",
+      "type": "boolean",
+      "section": "info",
+      "source": {
+        "kind": "computed",
+        "formula": "line('election_made')"
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "form_code": "SCHEDULE_31_T2",
+  "title": "Investment Tax Credit",
+  "form_type": "schedule",
+  "tax_year": 2022,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 50197.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 50197.0,
+        "upper": 100392.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 100392.0,
+        "upper": 155625.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 155625.0,
+        "upper": 221708.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 221708.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 64900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 61400.0,
+      "rate_employee_employer": 0.057,
+      "max_contribution_employee": 3499.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 60300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 952.74,
+        "max_premium_employer": 1333.84
+      },
+      "quebec": {
+        "max_insurable": 60300.0,
+        "rate": 0.012,
+        "max_premium_employee": 723.6,
+        "max_premium_employer": 1013.04
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "qualifying_expenditures": {
+      "title": "Total qualifying expenditures",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "itc_rate_general": {
+      "title": "ITC rate (general — 10%)",
+      "type": "decimal",
+      "source": {
+        "kind": "computed",
+        "formula": "0.10",
+        "formula_resolved": "0.10"
+      }
+    },
+    "itc_rate_sred_ccpc": {
+      "title": "ITC rate (SR&ED for CCPC — 35% on first $3M)",
+      "type": "decimal",
+      "source": {
+        "kind": "computed",
+        "formula": "0.35",
+        "formula_resolved": "0.35"
+      }
+    },
+    "itc_rate_apprenticeship": {
+      "title": "ITC rate (Apprenticeship Job Creation — 10% to max $2,000/apprentice)",
+      "type": "decimal",
+      "source": {
+        "kind": "computed",
+        "formula": "0.10",
+        "formula_resolved": "0.10"
+      }
+    },
+    "638": {
+      "title": "Total investment tax credit claimed against Part I tax",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "feeds_t2_line": "638",
+        "comment": "Must be calculated per program. Refundable portion (40% for SR&ED-CCPC) goes to line 780."
+      }
+    }
+  }
+}

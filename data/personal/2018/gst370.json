@@ -1,0 +1,99 @@
+{
+  "form_code": "GST370",
+  "title": "Employee and Partner GST/HST Rebate (GST370)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 55900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 52400.0,
+      "rate_employee_employer": 0.0495,
+      "max_contribution_employee": 2593.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 51700.0,
+        "rate": 0.0166,
+        "max_premium_employee": 858.22,
+        "max_premium_employer": 1201.51
+      },
+      "quebec": {
+        "max_insurable": 51700.0,
+        "rate": 0.013000000000000001,
+        "max_premium_employee": 672.1,
+        "max_premium_employer": 940.94
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "expense_subject_to_gst": {
+      "title": "Employment expenses subject to GST/HST",
+      "type": "money",
+      "section": "gst370",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('gst370_eligible_expenses')",
+        "formula_resolved": "filing('gst370_eligible_expenses')"
+      }
+    },
+    "rebate_rate": {
+      "title": "Effective rebate rate",
+      "type": "pct",
+      "section": "gst370",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('province') == 'ON' or filing('province') == 'NB' or filing('province') == 'NL' or filing('province') == 'NS' or filing('province') == 'PE', 13.0/113.0, if_else(filing('province') == 'QC', 9.975/109.975, 5.0/105.0))",
+        "comment": "13% HST provinces / Quebec QST 9.975 / GST-only 5%.",
+        "formula_resolved": "if_else(filing('province') == 'ON' or filing('province') == 'NB' or filing('province') == 'NL' or filing('province') == 'NS' or filing('province') == 'PE', 13.0/113.0, if_else(filing('province') == 'QC', 9.975/109.975, 5.0/105.0))"
+      }
+    },
+    "45700": {
+      "title": "GST/HST rebate (T1 line 45700)",
+      "type": "money",
+      "section": "gst370_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('expense_subject_to_gst') * line('rebate_rate')",
+        "feeds_t1_line": "45700",
+        "comment": "Refundable. Goes into income next year (line 10400) as a recovered amount.",
+        "formula_resolved": "line('expense_subject_to_gst') * line('rebate_rate')"
+      },
+      "description": {
+        "summary": "If you deducted expenses from your income as an employee ( line 21200 or line 22900 ) or as a partner ( lines 13499 to 14300 ), you may be eligible for a rebate of the GST/HST you paid on those expenses. Generally, you can claim this rebate if either : Your employer is a GST/HST registrant , other than a listed financial institution You are a member of a GST/HST-registered partnership, and reported your share of the income from that partnership on your return For more information, see Guide T4044 , Employment Expenses . To claim this rebate, complete Form GST370 , Employee and Partner GST/HST ...",
+        "full_description_path": "docs/extracted/lines/45700.json",
+        "source_url": null
+      }
+    }
+  }
+}

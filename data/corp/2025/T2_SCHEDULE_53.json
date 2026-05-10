@@ -1,0 +1,275 @@
+{
+  "form_code": "T2_SCHEDULE_53",
+  "title": "Schedule 53 — General Rate Income Pool (GRIP)",
+  "form_type": "corp_schedule",
+  "tax_year": 2025,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.19,
+        "sbd_net_after_general": 0.09,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 57375.0,
+        "rate": 0.145
+      },
+      {
+        "lower": 57375.0,
+        "upper": 114750.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 114750.0,
+        "upper": 177882.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 177882.0,
+        "upper": 253414.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 253414.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "grip_open": {
+      "title": "Opening GRIP balance",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_grip')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.89(1) 'GRIP'",
+        "concept": "GRIP opening balance (carried from prior year)",
+        "ita_heading": "General Rate Income Pool — opening balance"
+      }
+    },
+    "grip_addition_this_year": {
+      "title": "GRIP addition this year",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('T2_SCHEDULE_7', 'active_business_income_canada') - min(line('T2', 400), line('T2', 415))) * 0.72"
+      },
+      "legal_basis": {
+        "primary": "ITA s.89(1) GRIP definition para. (a)",
+        "concept": "GRIP addition for the year",
+        "ita_heading": "72% × (taxable income − ABI eligible for SBD − AII) added to GRIP",
+        "ita_text_excerpt": "GRIP of a CCPC for a year is the amount by which (i) the prior year's GRIP plus 72% × (taxable income net of SBD-eligible income and AII) exceeds (ii) eligible dividends paid in the year."
+      }
+    },
+    "eligible_dividends_paid": {
+      "title": "Eligible dividends designated this year",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.89(14)",
+        "concept": "Eligible dividends paid during the year (designated under s.89(14))",
+        "ita_heading": "Eligible dividend designation — written notification to shareholder required"
+      }
+    },
+    "grip_close": {
+      "title": "Closing GRIP",
+      "type": "money",
+      "section": "output",
+      "state_out_key": "corp_grip",
+      "source": {
+        "kind": "computed",
+        "formula": "line('grip_open') + line('grip_addition_this_year') - line('eligible_dividends_paid')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.89(1) 'GRIP'",
+        "concept": "GRIP closing balance (carried to next year)"
+      }
+    },
+    "max_eligible_dividend_payable": {
+      "title": "Max eligible dividend payable without Part III.1 tax",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('grip_open') + line('grip_addition_this_year')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.89(14) and (14.1)",
+        "concept": "Maximum eligible dividend without Part III.1 tax",
+        "ita_heading": "Cap = opening GRIP + current-year addition; excess triggers Part III.1"
+      }
+    },
+    "excess_eligible_designation": {
+      "title": "Excess eligible div designation",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('eligible_dividends_paid') - line('max_eligible_dividend_payable'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.185.1 (Part III.1 tax)",
+        "concept": "Excess eligible-dividend designation — 20% penalty tax",
+        "ita_heading": "20% Part III.1 tax on the portion of an eligible dividend that exceeds GRIP"
+      }
+    }
+  }
+}

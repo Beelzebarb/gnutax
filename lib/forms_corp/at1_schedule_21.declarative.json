@@ -1,0 +1,60 @@
+{
+  "form_code": "AT1_SCHEDULE_21",
+  "title": "AT1 Schedule 21 — Innovation Employment Grant",
+  "form_type": "at1_schedule",
+  "feeds_form": "AT1",
+  "applicable_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "current_sr_ed": {
+      "title": "Current-year SR&ED expenditures (AB)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "average_base_period": {
+      "title": "Average base period SR&ED (3-yr)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "base_amount": {
+      "title": "Base amount (8% on first $4M)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('current_sr_ed'), 4000000) * 0.08"
+      }
+    },
+    "incremental_amount": {
+      "title": "Incremental amount (12% above base)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('current_sr_ed') - line('average_base_period')) * 0.12"
+      }
+    },
+    "ieg_credit": {
+      "title": "AB Innovation Employment Grant",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('base_amount') + line('incremental_amount')"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Clergy residence deduction (line 23100) — T1223",
+  "description": "ON, age 45, married, ordained minister of a registered religious denomination. T4 $55,000 + housing allowance $15,000 (T4 box 30). Claims clergy residence deduction at line 23100.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "married",
+    "age": 45,
+    "spouse_net_income": 0
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 70000,
+        "16": 4034,
+        "18": 1077,
+        "22": 9000,
+        "30": 15000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {},
+    "T1223": {
+      "rent_utilities": 15000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 70000,
+      "23100": 15000,
+      "23400": 54322,
+      "23600": 54322,
+      "26000": 54322,
+      "43700": 9000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "ITA s.8(1)(c): clergy residence deduction.",
+    "Eligible if filer is a member of clergy ministering to a congregation, or in full-time administrative service.",
+    "Deduction = lesser of (housing actually provided/paid + utilities) and 1/3 of remuneration, capped at fair-rental-value of housing.",
+    "Form T1223 details. Tests deduction line populating from T4 box 30."
+  ]
+}

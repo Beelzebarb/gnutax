@@ -1,0 +1,104 @@
+{
+  "form_code": "TP1_SCH_G",
+  "title": "TP-1 Schedule G — Capital Gains and Losses",
+  "form_type": "schedule",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 61600.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 58100.0,
+      "rate_employee_employer": 0.0545,
+      "max_contribution_employee": 3166.45
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 56300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 889.54,
+        "max_premium_employer": 1245.36
+      },
+      "quebec": {
+        "max_insurable": 56300.0,
+        "rate": 0.0118,
+        "max_premium_employee": 664.34,
+        "max_premium_employer": 930.08
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "capital_gains_proceeds": {
+      "title": "Total proceeds of disposition",
+      "type": "money",
+      "section": "gains",
+      "source": {
+        "kind": "computed",
+        "formula": "line('Schedule_3', 13200)",
+        "comment": "QC accepts the same net capital gains as federal Schedule 3.",
+        "formula_resolved": "line('Schedule_3', 13200)"
+      }
+    },
+    "capital_gains_dividends": {
+      "title": "Capital gain dividends from RL-3 box G",
+      "type": "money",
+      "section": "gains",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('RL-3', 'G')",
+        "formula_resolved": "slip_sum('RL-3', 'G')"
+      }
+    },
+    "net_capital_gains": {
+      "title": "Net capital gains (line 19700 of federal Sch 3)",
+      "type": "money",
+      "section": "gains",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('Schedule_3', 19700))",
+        "formula_resolved": "non_neg(line('Schedule_3', 19700))"
+      }
+    },
+    "taxable_capital_gains": {
+      "title": "Taxable capital gains (50% inclusion rate)",
+      "type": "money",
+      "section": "gains",
+      "source": {
+        "kind": "computed",
+        "formula": "line('net_capital_gains') * 0.5",
+        "feeds_t1_line": "128",
+        "comment": "50% inclusion for 2025 (federal change to 67% above $250K under bill C-69 was deferred).",
+        "formula_resolved": "line('net_capital_gains') * 0.5"
+      }
+    }
+  }
+}

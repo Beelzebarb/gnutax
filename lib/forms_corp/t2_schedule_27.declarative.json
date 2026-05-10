@@ -1,0 +1,88 @@
+{
+  "form_code": "T2_SCHEDULE_27",
+  "title": "Schedule 27 — M&P Profits Calculation (Reg 5202)",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "mp_labour_cost": {
+      "title": "M&P labour cost (qualified activities)",
+      "type": "money",
+      "section": "mp_inputs",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "mp_capital_cost": {
+      "title": "M&P capital cost",
+      "type": "money",
+      "section": "mp_inputs",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_labour_cost": {
+      "title": "Total labour cost",
+      "type": "money",
+      "section": "mp_inputs",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_capital_cost": {
+      "title": "Total capital cost",
+      "type": "money",
+      "section": "mp_inputs",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "numerator": {
+      "title": "Numerator (M&P labour + 100/85 × M&P capital)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('mp_labour_cost') + line('mp_capital_cost') * (100/85)"
+      }
+    },
+    "denominator": {
+      "title": "Denominator (Total labour + Total capital)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('total_labour_cost') + line('total_capital_cost')"
+      }
+    },
+    "mp_profits_ratio": {
+      "title": "M&P profits ratio (Reg 5202)",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('denominator') > 0, min(1.0, line('numerator') / line('denominator')), 0)",
+        "comment": "Capped at 1.0 (cannot exceed 100% of ABI)."
+      }
+    },
+    "mp_profits": {
+      "title": "M&P profits (ratio × ABI)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2', 555) * line('mp_profits_ratio')"
+      }
+    }
+  }
+}

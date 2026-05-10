@@ -1,0 +1,77 @@
+{
+  "form_code": "T2_SCHEDULE_31",
+  "title": "Schedule 31 — Investment Tax Credit (corporate)",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "feeds_lines": [
+    "638"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "qualifying_expenditures": {
+      "title": "Qualifying expenditures",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "itc_open": {
+      "title": "Opening ITC carryforward",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_itc_cf')"
+      }
+    },
+    "itc_rate": {
+      "title": "ITC rate",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('itc_sr_ed_eligible_corp'), 0.35, 0.10)"
+      }
+    },
+    "itc_earned": {
+      "title": "ITC earned this year",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('qualifying_expenditures') * line('itc_rate')"
+      }
+    },
+    "itc_claimed_current_year": {
+      "title": "ITC claimed (T2 line 638)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('itc_earned') + line('itc_open'), line('T2', 360) * 0.5)",
+        "feeds_t2_line": "638"
+      }
+    },
+    "close_corp_itc_cf": {
+      "title": "Closing ITC CF",
+      "type": "money",
+      "section": "output",
+      "state_out_key": "corp_itc_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('itc_open') + line('itc_earned') - line('itc_claimed_current_year'))"
+      }
+    }
+  }
+}

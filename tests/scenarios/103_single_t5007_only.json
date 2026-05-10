@@ -1,0 +1,23 @@
+{
+  "name": "Single-source: T5007 only — social assistance reported AND deducted",
+  "description": "Pure T5007 social assistance of $5,000 (box 11). Reported on line 14500, then DEDUCTED at line 25000 (ITA s.110(1)(f)) so taxable income = 0.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {"marital_status": "single", "age": 40},
+  "slips": [{"type": "T5007", "boxes": {"11": 5000}}],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "14500": 5000,
+      "15000": 5000,
+      "25000": 5000,
+      "23600": 5000,
+      "26000": 0
+    }
+  },
+  "tolerance_cents": 100,
+  "notes": [
+    "ITA s.110(1)(f): social assistance is reported but offset by line 25000 deduction.",
+    "Net result: taxable income = 0, but income IS reported (matters for CWB / GST credit)."
+  ]
+}

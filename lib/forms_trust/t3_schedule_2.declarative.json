@@ -1,0 +1,54 @@
+{
+  "form_code": "T3_SCHEDULE_2",
+  "title": "T3 Schedule 2 — Reserves and Trustee Transactions",
+  "form_type": "trust_schedule",
+  "feeds_form": "T3",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "capital_gain_reserve_open": {
+      "title": "Capital gain reserve opening",
+      "type": "money",
+      "section": "reserves",
+      "source": {
+        "kind": "computed",
+        "formula": "state('trust_capital_gain_reserve')"
+      }
+    },
+    "capital_gain_reserve_addition": {
+      "title": "Capital gain reserve added",
+      "type": "money",
+      "section": "reserves",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_gain_reserve_used": {
+      "title": "Reserve used (income inclusion)",
+      "type": "money",
+      "section": "reserves",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_gain_reserve_close": {
+      "title": "Reserve closing",
+      "type": "money",
+      "section": "reserves",
+      "state_out_key": "trust_capital_gain_reserve",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('capital_gain_reserve_open') + line('capital_gain_reserve_addition') - line('capital_gain_reserve_used'))"
+      }
+    }
+  }
+}

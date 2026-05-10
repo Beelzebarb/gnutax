@@ -1,0 +1,299 @@
+{
+  "form_code": "T2_SCHEDULE_7",
+  "title": "Schedule 7 — Aggregate Investment Income & Active Business Income",
+  "form_type": "corp_schedule",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.18,
+        "sbd_net_after_general": 0.1,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "aii_interest_income": {
+      "title": "Interest income",
+      "type": "money",
+      "section": "aaii",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(4) 'aggregate investment income'",
+        "concept": "AII — interest income component",
+        "ita_heading": "Component of aggregate investment income for RDTOH and SBD grind"
+      }
+    },
+    "aii_taxable_capital_gains": {
+      "title": "Taxable capital gains (from Sch 6)",
+      "type": "money",
+      "section": "aaii",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2_SCHEDULE_6', 'taxable_capital_gains')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(4)(a)",
+        "concept": "AII — taxable capital gains",
+        "ita_heading": "50% inclusion rate on capital gains feeds the AII pool"
+      }
+    },
+    "aii_rental_net": {
+      "title": "Net rental income",
+      "type": "money",
+      "section": "aaii",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(4)(b)",
+        "concept": "AII — net rental income from passive property"
+      }
+    },
+    "aii_royalties": {
+      "title": "Royalties",
+      "type": "money",
+      "section": "aaii",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(4)(b)",
+        "concept": "AII — royalties from passive property"
+      }
+    },
+    "aii_other_property_income": {
+      "title": "Other income from property",
+      "type": "money",
+      "section": "aaii",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(4)(b)",
+        "concept": "AII — other income from property (catch-all)"
+      }
+    },
+    "aggregate_investment_income": {
+      "title": "Aggregate investment income (T2 line 440)",
+      "type": "money",
+      "section": "aaii_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('aii_interest_income') + line('aii_taxable_capital_gains') + line('aii_rental_net') + line('aii_royalties') + line('aii_other_property_income')",
+        "feeds_t2_line": "440"
+      },
+      "legal_basis": {
+        "primary": "ITA s.129(4)",
+        "concept": "Aggregate Investment Income (AII)",
+        "ita_heading": "Definition used for RDTOH additions and the SBD passive-income grind",
+        "ita_text_excerpt": "'Aggregate investment income' of a corporation for a taxation year is the amount, if any, by which the aggregate of (a) eligible portion of taxable capital gains net of losses and (b) income from property exceeds (c) losses from property."
+      }
+    },
+    "aaii_reduction": {
+      "title": "Business limit reduction for passive income",
+      "type": "money",
+      "section": "aaii_total",
+      "source": {
+        "kind": "computed",
+        "formula": "min(500000, max(0, (line('aggregate_investment_income') - 50000) * 5))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.125(5.1)",
+        "concept": "Adjusted Aggregate Investment Income (AAII) — passive-income SBD grind",
+        "ita_heading": "$5 reduction in SBD limit for every $1 of AAII over $50,000 (eliminated at $150K)",
+        "ita_text_excerpt": "Where the AAII of an associated group exceeds $50,000 in the prior year, the small business deduction limit is reduced by $5 for every $1 of AAII above $50,000, fully eliminated at $150,000."
+      }
+    },
+    "active_business_income_canada": {
+      "title": "Active business income from Canada (T2 line 400)",
+      "type": "money",
+      "section": "abi",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('T2', 300) - line('aggregate_investment_income') - filing('foreign_business_income_amount'))",
+        "feeds_t2_line": "400"
+      },
+      "legal_basis": {
+        "primary": "ITA s.125(7) 'active business carried on by a corporation'",
+        "concept": "Active Business Income (ABI) earned in Canada — eligible for SBD"
+      }
+    }
+  }
+}

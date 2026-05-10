@@ -1,0 +1,58 @@
+{
+  "form_code": "FORM_T3_PROV_NL",
+  "title": "Provincial Trust Tax — NL",
+  "form_type": "provincial_trust",
+  "feeds_form": "T3",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "eligibility": {
+    "province": "NL"
+  },
+  "lines": {
+    "uses_graduated_rates": {
+      "title": "Trust uses graduated rates?",
+      "type": "boolean",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 'uses_graduated_rates_proxy')"
+      }
+    },
+    "tax_at_graduated": {
+      "title": "NL tax at graduated brackets",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line('T3', 30), [{\"lower\": 0, \"upper\": 44192, \"rate\": 0.087}, {\"lower\": 44192, \"upper\": 88382, \"rate\": 0.145}, {\"lower\": 88382, \"upper\": 157792, \"rate\": 0.158}, {\"lower\": 157792, \"upper\": 220910, \"rate\": 0.178}, {\"lower\": 220910, \"upper\": 282214, \"rate\": 0.198}, {\"lower\": 282214, \"upper\": 564429, \"rate\": 0.208}, {\"lower\": 564429, \"upper\": 1128858, \"rate\": 0.213}, {\"lower\": 1128858, \"upper\": null, \"rate\": 0.218}])"
+      }
+    },
+    "tax_at_flat": {
+      "title": "NL tax at top-bracket flat rate (21.80%)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 30) * 0.218"
+      }
+    },
+    "provincial_tax": {
+      "title": "NL provincial trust tax",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('uses_graduated_rates'), line('tax_at_graduated'), line('tax_at_flat'))"
+      }
+    }
+  }
+}

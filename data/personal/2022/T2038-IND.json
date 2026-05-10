@@ -1,0 +1,147 @@
+{
+  "form_code": "T2038-IND",
+  "title": "Investment Tax Credit (Individuals) (T2038-IND)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2022,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 50197.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 50197.0,
+        "upper": 100392.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 100392.0,
+        "upper": 155625.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 155625.0,
+        "upper": 221708.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 221708.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 64900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 61400.0,
+      "rate_employee_employer": 0.057,
+      "max_contribution_employee": 3499.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 60300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 952.74,
+        "max_premium_employer": 1333.84
+      },
+      "quebec": {
+        "max_insurable": 60300.0,
+        "rate": 0.012,
+        "max_premium_employee": 723.6,
+        "max_premium_employer": 1013.04
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "qualifying_expenses": {
+      "title": "Qualifying expenses this year",
+      "type": "money",
+      "section": "t2038",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "itc_rate": {
+      "title": "ITC rate (10% standard, 35% SR&ED)",
+      "type": "pct",
+      "section": "t2038",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('itc_sr_ed_eligible'), 0.35, 0.10)",
+        "formula_resolved": "if_else(filing('itc_sr_ed_eligible'), 0.35, 0.10)"
+      }
+    },
+    "itc_earned": {
+      "title": "ITC earned this year",
+      "type": "money",
+      "section": "t2038",
+      "source": {
+        "kind": "computed",
+        "formula": "line('qualifying_expenses') * line('itc_rate')",
+        "formula_resolved": "line('qualifying_expenses') * line('itc_rate')"
+      }
+    },
+    "41200": {
+      "title": "ITC claimed (T1 line 41200)",
+      "type": "money",
+      "section": "t2038_total",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('itc_earned'), line('T1', 40400) - line('T1', 33800))",
+        "feeds_t1_line": "41200",
+        "comment": "Capped at federal tax payable before ITC.",
+        "formula_resolved": "min(line('itc_earned'), line('T1', 40400) - line('T1', 33800))"
+      },
+      "description": {
+        "summary": "Note: Line 41200 was line 412 before tax year 2019 , and line 45400 was line 454 before tax year 2019 . You may be eligible to claim an investment tax credit (ITC) if any of the following applies: You bought new buildings, machinery, or equipment that is qualified property and used in certain areas of Canada in qualifying activities such as farming, fishing, logging, manufacturing, or processing (see Atlantic investment tax credit ) You have incurred qualified expenditures for scientific research and experimental development (SR&ED) (see Scientific Research and Experimental Development tax inc...",
+        "full_description_path": "docs/extracted/lines/41200.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.127.1",
+        "additional": [],
+        "concept": "Refundable investment tax credit",
+        "ita_heading": "Refundable investment tax credit",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to all Taxpayers"
+        ],
+        "ita_text_excerpt": "Refundable investment tax credit 127.1 (1) Where a taxpayer (other than a person exempt from tax under section 149) files (a) with the taxpayer’s return of income (other than a return of income filed under subsection 70(2) or 104(23), paragraph 128(2)(f) or subsection 150(4)) for a taxation year, or (b) with a prescribed form amending a return referred to in paragraph 127.1(1)(a) a prescribed form"
+      }
+    },
+    "45400": {
+      "title": "Refundable ITC portion (T1 line 45400)",
+      "type": "money",
+      "section": "t2038_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('itc_earned') - line('41200')) * if_else(filing('itc_sr_ed_eligible'), 0.4, 0)",
+        "feeds_t1_line": "45400",
+        "comment": "SR&ED CCPC excess: 40% refundable. Other ITC: not refundable.",
+        "formula_resolved": "non_neg(line('itc_earned') - line('41200')) * if_else(filing('itc_sr_ed_eligible'), 0.4, 0)"
+      },
+      "description": {
+        "summary": "If you are eligible for an investment tax credit ( line 41200 Footnote 1 on your return) based on expenditures you made in the current year, you may be able to claim a refund of your unused investment tax credit. This refund will reduce the amount of credit available to you for other years. You can carry back the credit you earned in the current tax year for up to three years and use it to reduce your federal tax. To do this, fill in Part E of Form T2038(IND) , Investment Tax Credit (Individuals) , and submit the form with your income tax return. You can carry forward credits earned in tax yea...",
+        "full_description_path": "docs/extracted/lines/45400.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.127.1(1)",
+        "additional": [],
+        "concept": "Refundable investment tax credit",
+        "ita_heading": "Refundable investment tax credit",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to all Taxpayers"
+        ],
+        "ita_text_excerpt": "Refundable investment tax credit 127.1 (1) Where a taxpayer (other than a person exempt from tax under section 149) files (a) with the taxpayer’s return of income (other than a return of income filed under subsection 70(2) or 104(23), paragraph 128(2)(f) or subsection 150(4)) for a taxation year, or (b) with a prescribed form amending a return referred to in paragraph 127.1(1)(a) a prescribed form"
+      }
+    }
+  }
+}

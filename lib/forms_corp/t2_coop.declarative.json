@@ -1,0 +1,54 @@
+{
+  "form_code": "T2_COOP",
+  "title": "Cooperative Corporation Special Provisions (s.135)",
+  "form_type": "corp_special",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "is_coop": {
+      "title": "Is a s.135 cooperative?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('is_cooperative_s135')"
+      }
+    },
+    "patronage_to_members": {
+      "title": "Patronage dividends to members",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "patronage_to_non_members": {
+      "title": "Patronage dividends to non-members",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "coop_deduction": {
+      "title": "s.135 deduction (patronage to non-members)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_coop'), line('patronage_to_non_members'), 0)",
+        "comment": "ITA s.135. Patronage dividends to non-members deductible."
+      }
+    }
+  }
+}

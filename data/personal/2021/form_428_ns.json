@@ -1,0 +1,607 @@
+{
+  "form_code": "FORM_428_NS",
+  "title": "Nova Scotia Tax — Form NS428",
+  "form_type": "provincial_tax_form",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 61600.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 58100.0,
+      "rate_employee_employer": 0.0545,
+      "max_contribution_employee": 3166.45
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 56300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 889.54,
+        "max_premium_employer": 1245.36
+      },
+      "quebec": {
+        "max_insurable": 56300.0,
+        "rate": 0.0118,
+        "max_premium_employee": 664.34,
+        "max_premium_employer": 930.08
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "50990": {
+      "title": "Nova Scotia tax on taxable income",
+      "type": "money",
+      "section": "prov_tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line('T1', 26000), @rates.provinces.NS.tax_brackets)",
+        "formula_resolved": "apply_brackets(line('T1', 26000), @rates.provinces.NS.tax_brackets(=[{'lower': 0, 'upper': 29590.0, 'rate': 0.08789999999999999}, {'lower': 29590.0, 'upper': 59180.0, 'rate': 0.1495}, {'lower': 59180.0, 'upper': 93000.0, 'rate': 0.16670000000000001}, {'lower': 93000.0, 'upper': 150000.0, 'rate': 0.175}, {'lower': 150000.0, 'upper': None, 'rate': 0.21}]))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.36 — 36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "36",
+        "provincial_heading": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58040": {
+      "title": "Provincial basic personal amount",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.NS.basic_personal_amount",
+        "resolved": null
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.10 — 10 Basic personal amount ...............................................................................................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "10",
+        "provincial_heading": "10 Basic personal amount ...............................................................................................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58080": {
+      "title": "Provincial age amount",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.NS.age_amount",
+        "resolved": null
+      },
+      "eligibility": {
+        "age_at_least": 65
+      },
+      "section": "prov_credits"
+    },
+    "58120": {
+      "title": "Provincial spouse or common-law partner amount",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.NS.indexed_amounts.spouse_or_partner_amount - filing('spouse_net_income'))",
+        "formula_resolved": "non_neg(rates.provinces.NS.indexed_amounts.spouse_or_partner_amount - filing('spouse_net_income'))"
+      },
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "section": "prov_credits"
+    },
+    "58160": {
+      "title": "Provincial amount for an eligible dependant",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.NS.indexed_amounts.eligible_dependant_amount - filing('eligible_dependant_net_income'))",
+        "formula_resolved": "non_neg(rates.provinces.NS.indexed_amounts.eligible_dependant_amount - filing('eligible_dependant_net_income'))"
+      },
+      "eligibility": {
+        "has_eligible_dependant": true
+      },
+      "section": "prov_credits"
+    },
+    "58185": {
+      "title": "Provincial caregiver amount",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58280": {
+      "title": "Provincial CPP/QPP contributions through employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)",
+        "formula_resolved": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.21 — 21 Deduction for employment out of Canada...............................................................................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "21",
+        "provincial_heading": "21 Deduction for employment out of Canada...............................................................................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58300": {
+      "title": "Provincial CPP/QPP contributions on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.21 — 21 Deduction for employment out of Canada...............................................................................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "21",
+        "provincial_heading": "21 Deduction for employment out of Canada...............................................................................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58305": {
+      "title": "Provincial EI premiums through employment",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "18",
+        "box_info": {
+          "slip_code": "T4",
+          "box": "18",
+          "title": "Employee’s EI premiums",
+          "description_excerpt": "Report the amount of EI premiums you deducted from your employee’s earnings. If you report an amount in box 18, you have to report insurable earnings in box 24. For information about EI rates and maximums, go to EI premium rates and maximums . Do not report any amount in box 18 if you did not deduct..."
+        }
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.21 — 21 Deduction for employment out of Canada...............................................................................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "21",
+        "provincial_heading": "21 Deduction for employment out of Canada...............................................................................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58315": {
+      "title": "Provincial PPIP premiums (Quebec only)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.13 — 13 MARCH 26, 2025 (e) “income for the year” means (i) in the case of an individual resident in Canada during only part o",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "13",
+        "provincial_heading": "13 MARCH 26, 2025 (e) “income for the year” means (i) in the case of an individual resident in Canada during only part o",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58330": {
+      "title": "Provincial volunteer firefighter / search & rescue amount",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.38 — 38 Subdivision ka - V olunteer Firefighter and V olunteer Ground Search and Rescue Worker Tax Credit V olunteer firefigh",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "38",
+        "provincial_heading": "38 Subdivision ka - V olunteer Firefighter and V olunteer Ground Search and Rescue Worker Tax Credit V olunteer firefigh",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58360": {
+      "title": "Provincial Canada employment amount (some provinces)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.21 — 21 Deduction for employment out of Canada...............................................................................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "21",
+        "provincial_heading": "21 Deduction for employment out of Canada...............................................................................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58440": {
+      "title": "Provincial disability amount (self)",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.NS.disability_amount",
+        "resolved": null
+      },
+      "eligibility": {
+        "has_dtc_certificate": true
+      },
+      "section": "prov_credits"
+    },
+    "58480": {
+      "title": "Provincial disability transferred from dependant",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58520": {
+      "title": "Provincial interest paid on student loans",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.16 — 16 Credit for interest on student loan .................................................................................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "16",
+        "provincial_heading": "16 Credit for interest on student loan .................................................................................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58560": {
+      "title": "Provincial tuition + education amounts",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.15 — 15 Unused tuition and education tax credits.............................................................................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "15",
+        "provincial_heading": "15 Unused tuition and education tax credits.............................................................................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58600": {
+      "title": "Provincial tuition transferred from a child",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.9 — 9 Subdivision c - Tax Credits, Rebates and Other Deductions Spousal, age and child deductions ..........................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "9",
+        "provincial_heading": "9 Subdivision c - Tax Credits, Rebates and Other Deductions Spousal, age and child deductions ..........................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58640": {
+      "title": "Provincial spouse amounts transferred",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.77 — 77 MARCH 26, 2025 and, for greater certainty, does not include amounts paid by the corporation to main- tain, modify or ",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "77",
+        "provincial_heading": "77 MARCH 26, 2025 and, for greater certainty, does not include amounts paid by the corporation to main- tain, modify or ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58729": {
+      "title": "Provincial allowable medical expenses",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.11 — 11 Medical expense credit ..............................................................................................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "11",
+        "provincial_heading": "11 Medical expense credit ..............................................................................................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58800": {
+      "title": "Total provincial non-refundable tax credit amounts",
+      "type": "money",
+      "section": "prov_credits_subtotal",
+      "source": {
+        "kind": "computed",
+        "formula": "sum_section('prov_credits')",
+        "formula_resolved": "sum_section('prov_credits')"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.99 — 99 MARCH 26, 2025 seven taxation years immediately preceding or the three taxa - tion years immediately following the ye",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "99",
+        "provincial_heading": "99 MARCH 26, 2025 seven taxation years immediately preceding or the three taxa - tion years immediately following the ye",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58840": {
+      "title": "Provincial donations and gifts",
+      "type": "money",
+      "section": "prov_credits_subtotal",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_9",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "58969": {
+      "title": "Total provincial non-refundable tax credit (value, after rate)",
+      "type": "money",
+      "section": "prov_credits_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line(58800) * rates.provinces.NS.non_refundable_credit_rate",
+        "formula_resolved": "line(58800) * rates.provinces.NS.non_refundable_credit_rate"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.11 — 11 Medical expense credit ..............................................................................................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "11",
+        "provincial_heading": "11 Medical expense credit ..............................................................................................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "52000": {
+      "title": "Nova Scotia tax after non-refundable credits",
+      "type": "money",
+      "section": "prov_tax_after_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(50990) - line(58969) - line(58840))",
+        "formula_resolved": "non_neg(line(50990) - line(58969) - line(58840))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.36 — 36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "36",
+        "provincial_heading": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "ns_affordable_living": {
+      "title": "NS Affordable Living Tax Credit (refundable)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg((if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', 510, 255) + filing('num_dependants_under_18') * 60) - non_neg(line('T1', 23600) + filing('spouse_net_income') - 30000) * 0.05)",
+        "comment": "NS Affordable Living TC. $255/$510 + $60/child, 5% phase-out above $30K.",
+        "formula_resolved": "non_neg((if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', 510, 255) + filing('num_dependants_under_18') * 60) - non_neg(line('T1', 23600) + filing('spouse_net_income') - 30000) * 0.05)"
+      },
+      "legal_basis": {
+        "primary": "Income Tax Act (NS) s.37AA",
+        "provincial": "Income Tax Act s.11 — 11 Medical expense credit ..............................................................................................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "11",
+        "provincial_heading": "11 Medical expense credit ..............................................................................................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)",
+        "concept": "Nova Scotia Affordable Living Tax Credit",
+        "ita_heading": "$255 single / $510 family + $60/dep, 5% phase-out"
+      }
+    },
+    "ns_poverty_reduction": {
+      "title": "NS Poverty Reduction Credit (refundable)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Refundable, $500 max. For income assistance recipients only."
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.11 — 11 Medical expense credit ..............................................................................................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "11",
+        "provincial_heading": "11 Medical expense credit ..............................................................................................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "ns_volunteer_firefighter": {
+      "title": "NS Volunteer Firefighters/Search-and-Rescue tax credit (refundable, NS479 line 62400)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('is_volunteer_firefighter'), 500, 0)",
+        "comment": "NS Income Tax Act s.39. $500 flat if 200+ hours of qualifying service.",
+        "formula_resolved": "if_else(filing('is_volunteer_firefighter'), 500, 0)"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.38 — 38 Subdivision ka - V olunteer Firefighter and V olunteer Ground Search and Rescue Worker Tax Credit V olunteer firefigh",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "38",
+        "provincial_heading": "38 Subdivision ka - V olunteer Firefighter and V olunteer Ground Search and Rescue Worker Tax Credit V olunteer firefigh",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "ns_children_sports_arts_expenses": {
+      "title": "NS — children's sports/arts expenses (NS479 line 62410 input)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Total eligible expenses for kids' sports/arts/recreation, max $500/child. User enters total (after cap)."
+      }
+    },
+    "ns_children_sports_arts": {
+      "title": "NS Children's Sports & Arts Tax Credit (refundable)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "line('ns_children_sports_arts_expenses') * 0.0879",
+        "comment": "NS Income Tax Act s.40. Expenses (capped at $500/child) × NS lowest bracket rate.",
+        "formula_resolved": "line('ns_children_sports_arts_expenses') * 0.0879"
+      }
+    },
+    "ns_naturopath_legacy": {
+      "title": "NS Naturopath Tax Credit (REPEALED 2014+; legacy years only)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "REPEALED for 2014+ tax years. NS Income Tax Act s.12 (repealed). Available for legacy filings only."
+      }
+    },
+    "ns_graduate_legacy": {
+      "title": "NS Graduate Tax Credit (REPEALED 2014+; legacy years only)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "REPEALED for 2014+ tax years. NS Income Tax Act s.17 (repealed). Was up to $2,500 for new graduates; replaced by federal mobility/student programs."
+      }
+    },
+    "prov_reduction": {
+      "title": "Nova Scotia low-income tax reduction",
+      "type": "money",
+      "section": "prov_reduction_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line(52000) + line('prov_surtax'), max(0, (300 + 300 * filing('has_eligible_spouse_or_dependant_for_credit') + 165 * filing('num_dependants_under_18')) - 0.05 * non_neg(line('T1', 23600) - 30000)))",
+        "comment": "NS reduction 2025: $300 personal + $300 spouse/eligible dependant + $165 per child, phased out 5% above family net income $30,000.",
+        "formula_resolved": "min(line(52000) + line('prov_surtax'), max(0, (300 + 300 * filing('has_eligible_spouse_or_dependant_for_credit') + 165 * filing('num_dependants_under_18')) - 0.05 * non_neg(line('T1', 23600) - 30000)))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.34 — 34 Subdivision i - Low Income Tax Reduction Low income deduction .......................................................",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "34",
+        "provincial_heading": "34 Subdivision i - Low Income Tax Reduction Low income deduction .......................................................",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "62120": {
+      "title": "Nova Scotia dividend tax credit",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T5', 25) + slip_sum('T3', 50)) * 0.0885 + (slip_sum('T5', 11) + slip_sum('T3', 32)) * 0.0299",
+        "formula_resolved": "(slip_sum('T5', 25) + slip_sum('T3', 50)) * 0.0885 + (slip_sum('T5', 11) + slip_sum('T3', 32)) * 0.0299"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.36 — 36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "36",
+        "provincial_heading": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "42800": {
+      "title": "Nova Scotia tax (feeds T1 line 42800)",
+      "type": "money",
+      "section": "prov_tax_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(52000) + line('prov_surtax') - line('prov_reduction') + line('prov_special_credits'))",
+        "feeds_t1_line": "42800",
+        "formula_resolved": "non_neg(line(52000) + line('prov_surtax') - line('prov_reduction') + line('prov_special_credits'))"
+      },
+      "description": {
+        "summary": "Complete Form 428 for your province or territory of residence to calculate your provincial or territorial tax . Completing your tax return If you were not a resident of Quebec on December 31, 2025 Use Form 428 to calculate your provincial or territorial tax if one of the following applies: You were a resident of a province or territory in Canada (other than Quebec) at the end of the year You were a non-resident of Canada in 2025 and any of the following applies: You earned income from employment only in a province or territory in Canada (other than Quebec ) You received income from a business ...",
+        "full_description_path": "docs/extracted/lines/42800.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "Provincial Tax Acts",
+        "additional": [
+          "ITA s.120(1)"
+        ],
+        "concept": "Provincial / territorial tax (per province's own act)",
+        "provincial": "Income Tax Act s.36 — 36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "36",
+        "provincial_heading": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "prov_surtax": {
+      "title": "Nova Scotia surtax (computed in subclass)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.36 — 36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "36",
+        "provincial_heading": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "prov_special_credits": {
+      "title": "Nova Scotia special credits / adjustments",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.36 — 36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "36",
+        "provincial_heading": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    }
+  }
+}

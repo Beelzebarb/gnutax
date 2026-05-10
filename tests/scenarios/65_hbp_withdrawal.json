@@ -1,0 +1,47 @@
+{
+  "name": "Home Buyers' Plan (HBP) RRSP withdrawal",
+  "description": "ON, age 30, single, $65,000 T4 + $35,000 HBP withdrawal from RRSP for home purchase. T4RSP box 27 (HBP withdrawals) — non-taxable but creates a 15-year repayment obligation starting year 2 after withdrawal.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 30
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 65000,
+        "16": 3868,
+        "18": 1077,
+        "22": 9000
+      }
+    },
+    {
+      "type": "T4RSP",
+      "boxes": {
+        "16": 0,
+        "27": 35000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 65000,
+      "12900": 0,
+      "15000": 65000,
+      "23600": 64350,
+      "26000": 64350,
+      "43700": 9000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "T4RSP box 27 = HBP withdrawal — NOT taxable income (per ITA s.146.01).",
+    "Up to $60,000 since April 2024 (was $35,000 prior).",
+    "Repayment: 1/15 of withdrawal each year for 15 years, starting in year 2 after withdrawal.",
+    "If repayment isn't made, that year's required amount is included in income on line 12900.",
+    "Tests that HBP box 27 does NOT increase taxable income."
+  ]
+}

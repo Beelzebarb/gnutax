@@ -1,0 +1,59 @@
+{
+  "form_code": "T2_SCHEDULE_38",
+  "title": "Schedule 38 — Part VI Tax on Capital of Financial Institutions",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "feeds_lines": [
+    "725"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "is_financial_institution": {
+      "title": "Is a financial institution under s.190?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('is_financial_institution')"
+      }
+    },
+    "taxable_capital_employed_canada": {
+      "title": "Taxable capital employed in Canada",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_deduction": {
+      "title": "Capital deduction (typically $1B)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "1000000000",
+        "comment": "$1B capital deduction per s.190.15."
+      }
+    },
+    "part_vi_tax": {
+      "title": "Part VI tax (1.25% × excess capital)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_financial_institution'), non_neg(line('taxable_capital_employed_canada') - line('capital_deduction')) * 0.0125, 0)",
+        "comment": "ITA s.190.1(1). 1.25% on capital > $1B for FIs."
+      }
+    }
+  }
+}

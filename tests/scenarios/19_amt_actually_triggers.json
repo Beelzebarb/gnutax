@@ -1,0 +1,40 @@
+{
+  "name": "AMT actually triggers: $5k employment + $1M capital gain",
+  "description": "Extreme case where AMT > regular tax. ON, age 50, single. Tiny employment income + massive capital gain. Regular tax has high credits-to-income ratio relative to AMT add-back, so AMT > regular and line 41700 takes the AMT amount.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 50
+  },
+  "slips": [
+    {"type": "T4", "boxes": {"14": 5000, "16": 0, "18": 0, "22": 0}},
+    {"type": "T5008", "boxes": {"21": 1000000}}
+  ],
+  "manual": {
+    "Schedule_3": {"19700": 1000000}
+  },
+  "expected": {
+    "T1": {
+      "10100": 5000,
+      "12700": 500000,
+      "15000": 505000
+    },
+    "T691": {
+      "amt_taxable_income": 1005000,
+      "amt_exemption": 177882,
+      "amt_rate": 0.205
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Capital gain $1M, taxable @ 50% = $500,000.",
+    "T1 income = 5000 + 500000 = 505000. T1.26000 = 505000.",
+    "Regular federal tax: progressive on 505,000 hits all brackets — large.",
+    "AMTI = 505,000 + 500,000 (add-back the other 50%) = 1,005,000.",
+    "AMT pre-credit = (1,005,000 - 177,882) × 20.5% = 169,559.20.",
+    "AMT credits ≈ $14,538 (BPA partial) × 20.5% ≈ $2,980.",
+    "AMT ≈ $166,579. Regular net fed tax ≈ similar magnitude — engine picks the larger.",
+    "Asserts AMTI structure; line 41700 will be max of regular and AMT."
+  ]
+}

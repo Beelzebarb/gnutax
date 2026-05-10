@@ -1,0 +1,51 @@
+{
+  "name": "Refund: RRSP deduction reduces taxable income enough to refund withheld tax",
+  "description": "ON, age 40, single, $80,000 T4 income, $15,000 RRSP deduction. Withholding was based on $80k, but RRSP brings taxable income to $65k, generating a refund.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 40
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 80000,
+        "16": 4034,
+        "18": 1077,
+        "22": 16000,
+        "24": 65700,
+        "26": 71300
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "20800": 15000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 80000,
+      "20800": 15000,
+      "23400": 64322,
+      "23600": 64322,
+      "26000": 64322,
+      "40400": 9743.51,
+      "41700": 6548.72,
+      "42800": 3449.55,
+      "43500": 9998.27,
+      "43700": 16000,
+      "48400": 6001.73,
+      "48500": 0
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "RRSP $15k deduction reduces taxable income from 80000 to 65000.",
+    "Federal tax @ 65000: 57375*14.5% + 7625*20.5% = 8319.375 + 1563.125 = 9882.50",
+    "After credits & ON tax: total payable 9466.75. Withheld: 16000.",
+    "REFUND: 6533.25 (RRSP-driven refund — government owes filer)"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "form_code": "T3_SCHEDULE_12",
+  "title": "T3 Schedule 12 — Minimum Tax (AMT)",
+  "form_type": "trust_schedule",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "amt_taxable_income": {
+      "title": "AMT-adjusted taxable income",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 30) + line('T3', '01')",
+        "comment": "Add back 50% non-taxable cap gains as preference."
+      }
+    },
+    "amt_exemption": {
+      "title": "AMT exemption ($173,205 for 2025+)",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "173205"
+      }
+    },
+    "amt_calculated": {
+      "title": "AMT (20.5% × excess over exemption)",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg((line('amt_taxable_income') - line('amt_exemption')) * 0.205)"
+      }
+    },
+    "regular_tax": {
+      "title": "Regular trust tax (T3.47)",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 47)"
+      }
+    },
+    "amt_excess_over_regular": {
+      "title": "AMT excess (eligible for CF)",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('amt_calculated') - line('regular_tax'))"
+      }
+    },
+    "amt_cf_open": {
+      "title": "Opening AMT carryforward",
+      "type": "money",
+      "section": "carryforward",
+      "source": {
+        "kind": "computed",
+        "formula": "state('trust_amt_cf')"
+      }
+    },
+    "amt_recovery": {
+      "title": "AMT recovery this year (lesser of CF or regular - AMT)",
+      "type": "money",
+      "section": "carryforward",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('amt_cf_open'), non_neg(line('regular_tax') - line('amt_calculated')))",
+        "comment": "ITA s.120.2 parallel for trusts. Recovery only when regular tax exceeds AMT."
+      }
+    },
+    "close_amt_cf": {
+      "title": "Closing AMT CF",
+      "type": "money",
+      "section": "carryforward",
+      "state_out_key": "trust_amt_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('amt_cf_open') + line('amt_excess_over_regular') - line('amt_recovery'))"
+      }
+    }
+  }
+}

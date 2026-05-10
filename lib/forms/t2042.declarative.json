@@ -1,0 +1,48 @@
+{
+  "form_code": "T2042",
+  "title": "Statement of Farming Activities (T2042)",
+  "form_type": "supplementary_t1",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "14100"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "gross_revenue": {
+      "title": "Gross farming revenue",
+      "type": "money",
+      "section": "t2042",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "expenses": {
+      "title": "Total farming expenses",
+      "type": "money",
+      "section": "t2042",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "9946": {
+      "title": "Net farming income (T1 line 14100)",
+      "type": "money",
+      "section": "t2042_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('gross_revenue') - line('expenses')",
+        "feeds_t1_line": "14100"
+      }
+    }
+  }
+}

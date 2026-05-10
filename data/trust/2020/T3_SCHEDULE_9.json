@@ -1,0 +1,81 @@
+{
+  "form_code": "T3_SCHEDULE_9",
+  "title": "T3 Schedule 9 — Income Allocations and Designations to Beneficiaries",
+  "form_type": "trust_schedule",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "allocated_capital_gains": {
+      "title": "Allocated taxable capital gains",
+      "type": "money",
+      "section": "allocations",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "allocated_dividends": {
+      "title": "Allocated taxable Cdn dividends",
+      "type": "money",
+      "section": "allocations",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "allocated_pension": {
+      "title": "Allocated pension/annuity income",
+      "type": "money",
+      "section": "allocations",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "allocated_other": {
+      "title": "Allocated other income (interest, business, etc.)",
+      "type": "money",
+      "section": "allocations",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_allocations": {
+      "title": "Total allocations to beneficiaries (T3 line 23)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('allocated_capital_gains') + line('allocated_dividends') + line('allocated_pension') + line('allocated_other')"
+      }
+    }
+  }
+}

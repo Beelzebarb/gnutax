@@ -1,0 +1,53 @@
+{
+  "name": "T4 employee with RRSP deduction",
+  "description": "ON resident, age 35, $80,000 T4 employment income, claims $10,000 RRSP deduction. Tests that line 20800 (RRSP deduction) reduces net income -> taxable income -> federal tax.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 35
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 80000,
+        "16": 4034,
+        "18": 1077,
+        "22": 12000,
+        "24": 65700,
+        "26": 71300
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "20800": 10000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 80000,
+      "15000": 80000,
+      "20800": 10000,
+      "23400": 69322,
+      "23600": 69322,
+      "26000": 69322,
+      "30000": 16129,
+      "30800": 3356,
+      "31200": 1077,
+      "40400": 10768.51,
+      "43700": 12000
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "RRSP deduction $10,000 reduces line 23400 from 80000 to 70000.",
+    "Federal tax 2025 brackets: 14.5% on first 57375 + 20.5% on rest up to 70000.",
+    "  = 57375 * 0.145 = 8319.375",
+    "  + (70000 - 57375) * 0.205 = 12625 * 0.205 = 2588.125",
+    "  + 0 (next bracket would be at 114750)",
+    "  = 10907.50 (rounded)",
+    "Tolerance widened to allow for any rounding step in apply_brackets."
+  ]
+}

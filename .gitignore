@@ -1,0 +1,76 @@
+# =============================================================
+# GNUTax .gitignore
+# =============================================================
+# Note: gitignore comments must be on their own line (starting with #).
+# Inline trailing comments like `pattern  # comment` would treat the
+# whole string as the pattern — not a comment.
+
+# -- Python --
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# -- Virtual environments --
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# -- Editor / OS --
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -- Build outputs (regeneratable from source) --
+build/
+dist-bin/
+*.spec
+*.dist/
+*.build/
+*.onefile-build/
+# auto-generated entry shim by build.py write_entry_shim()
+gnutax_main.py
+
+# -- Local agent / tooling state --
+# Claude Code local config (hardcoded paths to the dev's home dir, not portable)
+.claude/
+*.lock
+*.log
+
+# -- Dev-time corpus (huge, not needed at runtime) --
+# docs/ holds CRA PDFs, crawled HTML guides, and the JSON extraction
+# corpus that built lib/. Runtime reads data/ only.
+docs/
+
+# -- User data (never commit a real saved return) --
+*.gnutax
+*.gnutax.bak
+returns/
+sample-returns/
+
+# -- Temporary / scratch --
+*.tmp
+*.bak
+*.orig
+*.rej
+.~lock.*
+
+# -- WIP backups of source files --
+*.OLD.py
+*.OLD.py.bak

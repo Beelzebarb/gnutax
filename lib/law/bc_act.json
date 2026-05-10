@@ -1,0 +1,2209 @@
+{
+  "province": "BC",
+  "name": "British Columbia",
+  "act_title": "Income Tax Act",
+  "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96215_01",
+  "sections": [
+    {
+      "kind": "Section",
+      "section_number": "215",
+      "heading": null,
+      "marginal_note": "215 Definitions and interpretation 1 (1) In this Act: \"agreeing province\" means a province that has entered into an agreement with the government of Canada under which the government of Canada will co",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this Act: \"agreeing province\" means a province that has entered into an agreem"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "The expression \"last day of the taxation year\", in the case of an individual who"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "The tax payable by a taxpayer under this Act or under Part I of the federal Act m"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of this Act, unless they are at variance with the definitions in"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "In any case of doubt, the provisions of this Act must be applied and interpreted"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "Section 248"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "If a provision, in this subsection referred to as \"that section\", of the federal"
+        }
+      ],
+      "text_excerpt": "215 Definitions and interpretation 1 (1) In this Act: \"agreeing province\" means a province that has entered into an agreement with the government of Canada under which the government of Canada will collect taxes payable under that province's income tax statute and will make payments to that province in respect of the taxes so collected; \"amount\" has the same meaning as in the federal Act; \"assessment\" has the same meaning as in the federal Act; \"balance-due day\" has the same meaning as in the federal Act; \"British Columbia\" means the Province of British Columbia; \"business\" has the same meanin",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "1",
+      "heading": null,
+      "marginal_note": "1 Column 2 Her Majesty Her Majesty in Right of the Province of British Columbia Canada British Columbia Receiver General finance minister Commissioner of Revenue deputy head Deputy Attorney General of",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(8)",
+          "marginal_note": null,
+          "text_excerpt": "In applying any of the following provisions of the federal Act for the purposes o"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(10)",
+          "marginal_note": null,
+          "text_excerpt": "In this Act or a regulation made under this Act, if a reference to a provision of"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "An income tax must be paid as required in this Act for each taxation year by ever"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "An income tax must be paid as required in this Act for each taxation year by ever"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this Division: \"appropriate percentage\" for a taxation year means the lowest p"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to subsections"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to subsections"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "Subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to section 4"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to section 4"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of applying subsections"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "The amounts that, in computing an individual's tax, may be deducted under section"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "The amounts that, in computing an individual's tax, may be deducted under section"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "The amounts that, in computing an individual's tax, may be deducted under section"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Section 118"
+        }
+      ],
+      "text_excerpt": "1 Column 2 Her Majesty Her Majesty in Right of the Province of British Columbia Canada British Columbia Receiver General finance minister Commissioner of Revenue deputy head Deputy Attorney General of Canada Deputy Attorney General of British Columbia Tax Court of Canada Supreme Court of British Columbia Tax Court of Canada Act Supreme Court Act Federal Court of Canada Supreme Court of British Columbia Federal Court Act Supreme Court Act Registrar of the Tax Court of Canada Registrar of the Supreme Court of British Columbia Registry of the Federal Court Registry of the Supreme Court of British",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.301",
+      "heading": null,
+      "marginal_note": "4.301 For the purpose of computing the tax payable under this Act for a taxation year by an individual, there may be deducted the amount determined by the formula A − B where A is $436, and B is 3.56%",
+      "subsections": [],
+      "text_excerpt": "4.301 For the purpose of computing the tax payable under this Act for a taxation year by an individual, there may be deducted the amount determined by the formula A − B where A is $436, and B is 3.56% of the amount, if any, by which the individual's income for the year exceeds $19 400. Age credit",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.31",
+      "heading": null,
+      "marginal_note": "4.31 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to a deduction under section 118 (2) of the federal Act for the year, there may be",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        }
+      ],
+      "text_excerpt": "4.31 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to a deduction under section 118 (2) of the federal Act for the year, there may be deducted the amount determined by the formula A × ($3 531 − B) where A is the appropriate percentage for the year, and B is 15% of the amount, if any, by which the individual's income for the year would exceed $26 284 if no amount were included in respect of a gain from a disposition of property to which section 79 of the federal Act applies in computing that income. Pension credit 4.32 (1) For t",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.33",
+      "heading": null,
+      "marginal_note": "4.33 For the purpose of computing the tax payable under this Act for a taxation year by an individual who was resident in British Columbia on the last day of the taxation year and who is entitled to a",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section: \"coaching activity\" means coaching or supervising students who a"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "An individual is eligible for a deduction under this section for a taxation year"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year e"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "Without limiting section 48"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "In making regulations under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "Regulations made under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "If an amount is not included in computing the individual's income for a taxation"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section, \"total gifts\" , in relation to an individual for a taxation year"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "The same 24 or 12 month period that is used in the formula in section 118"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "In this section, \"dependant\" , in respect of the dependant of an individual for a"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "Section 118"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section, \"relevant provision\" means the following:"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to subsections"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "In subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable by an individual for the 2001 taxati"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "If an amount to which subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "If the amount determined by applying the formula in subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "In this section, the Consumer Price Index for British Columbia for any 12 month p"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(8)",
+          "marginal_note": null,
+          "text_excerpt": "The adjustment under this section of an amount expressed in dollars in section 4"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to subsections"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of determining the amount that may be deducted under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of determining the amount that may be deducted under subsection"
+        }
+      ],
+      "text_excerpt": "4.33 For the purpose of computing the tax payable under this Act for a taxation year by an individual who was resident in British Columbia on the last day of the taxation year and who is entitled to a deduction under section 118.01 of the federal Act for the year, there may be deducted the amount determined by the formula A × B C where A is the amount deducted by the individual under section 118.01 of the federal Act for the year, B is the appropriate percentage for the year, and C is the appropriate percentage for the year as defined in section 248 (1) of the federal Act. Repealed 4.34- 4.341",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.63",
+      "heading": null,
+      "marginal_note": "4.63 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to a deduction under section 118.62 of the federal Act for the year, there may be ",
+      "subsections": [],
+      "text_excerpt": "4.63 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to a deduction under section 118.62 of the federal Act for the year, there may be deducted an amount determined by the formula A × B where A is the appropriate percentage for the year, and B is the amount used in the formula in section 118.62 of the federal Act in computing the individual's deduction under that section for the year. Credit for EI premium and CPP contribution 4.64 Section 118.7 of the federal Act applies for the purposes of this Act except that a reference in th",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.65",
+      "heading": null,
+      "marginal_note": "4.65 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to a deduction under section 118.8 of the federal Act for the year, there may be d",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "This section applies if"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "In the circumstances described in subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "No deduction may be made under this section in computing the tax payable by a par"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of subsection"
+        }
+      ],
+      "text_excerpt": "4.65 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to a deduction under section 118.8 of the federal Act for the year, there may be deducted an amount determined by the formula A + B − C where A is the tuition tax credit transferred for the year by the individual's spouse or common-law partner to the individual, B is the total of all amounts each of which is deductible under section 4.31 [age credit] , 4.32 [pension credit] or 4.51 [credit for mental or physical impairment] in computing the tax payable by the spouse or common-l",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.69",
+      "heading": null,
+      "marginal_note": "4.69 For the purpose of computing the tax payable under this Act for a taxation year by an individual who was resident in British Columbia on the last day of the taxation year, there may be deducted t",
+      "subsections": [],
+      "text_excerpt": "4.69 For the purpose of computing the tax payable under this Act for a taxation year by an individual who was resident in British Columbia on the last day of the taxation year, there may be deducted the total of the following: (a) 15% of any amount that is required by section 82 (1) (b) (i) of the federal Act to be included in computing the individual's income for the year under that Act; (b) 43 11/19% of any amount that is required by section 82 (1) (b) (ii) of the federal Act to be included in computing the individual's income for the year under that Act. Overseas employment tax credit",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.7",
+      "heading": null,
+      "marginal_note": "4.7 For the purpose of computing the tax payable under this Act for a taxation year by an individual who was resident in British Columbia on the last day of the taxation year and who is entitled to a ",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "The amount deductible under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Under this section, the non-business-income tax paid by a taxpayer to the governm"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of this section,"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "In this section, \"qualifying incomes\" , \"qualifying losses\" and \"tax-exempt incom"
+        }
+      ],
+      "text_excerpt": "4.7 For the purpose of computing the tax payable under this Act for a taxation year by an individual who was resident in British Columbia on the last day of the taxation year and who is entitled to a deduction under section 122.3 of the federal Act for the year, there may be deducted the amount determined by the formula A × B C where A is the amount deducted by the individual under section 122.3 of the federal Act for the year, B is the amount that, but for this section 4.7 and sections 4.68 [minimum tax credit] , 4.71 [foreign tax credit] , 4.721 [BC mining flow-through share tax credit] , 4.",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.72",
+      "heading": null,
+      "marginal_note": "4.72 For the purpose of computing the tax payable under this Act for the 2000 taxation year by an individual who is resident in British Columbia on the last day of that taxation year, there may be ded",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section: \"BC flow-through mining expenditure\" , in relation to an individ"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to subsections"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "The BC mining flow-through share tax credit of an individual at the end of a taxa"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "An individual who wishes to claim a tax credit under this section for a taxation"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "In computing a tax credit under this section, an individual is not entitled to in"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section: \"candidate\" means an individual who is a candidate within the me"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to this section, there may be deducted from the tax otherwise payable by"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "To make a deduction under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Sections 58 and 59 apply to a financial agent as if that person were carrying on"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "Without limiting authority under any other enactment, the Commissioner of Income"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "Without limiting authority under any other enactment, the Chief Electoral Officer"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(8)",
+          "marginal_note": null,
+          "text_excerpt": "The Lieutenant Governor in Council may make regulations for the purposes of this"
+        }
+      ],
+      "text_excerpt": "4.72 For the purpose of computing the tax payable under this Act for the 2000 taxation year by an individual who is resident in British Columbia on the last day of that taxation year, there may be deducted the amount determined by the formula A × B where A is the appropriate percentage for the year, and B is (a) $600, if the individual deducts an amount in respect of a dependent spouse or other dependant under section 118 (1) (a) or (b) of the federal Act, or (b) $300, in any other case. BC mining flow-through share tax credit 4.721 (1) In this section: \"BC flow-through mining expenditure\" , i",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.73",
+      "heading": null,
+      "marginal_note": "4.73 No deduction may be made under section 4.3 [personal credits] , 4.301 [BC tax reduction credit] , 4.31 [age credit] , 4.32 [pension credit] or 4.72 [supplementary credit for 2000 taxation year] i",
+      "subsections": [],
+      "text_excerpt": "4.73 No deduction may be made under section 4.3 [personal credits] , 4.301 [BC tax reduction credit] , 4.31 [age credit] , 4.32 [pension credit] or 4.72 [supplementary credit for 2000 taxation year] in computing the tax payable by a trust for a taxation year. Restrictions on credits: year of bankruptcy",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.74",
+      "heading": null,
+      "marginal_note": "4.74 Despite sections 4.3 to 4.65 and 4.67, for the purpose of computing an individual's tax payable under this Act for a taxation year that ends in a calendar year in which the individual becomes ban",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Despite sections 4"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Despite sections 4"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Despite sections 4"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "The amount deductible for the year under each provision referred to in subsection"
+        }
+      ],
+      "text_excerpt": "4.74 Despite sections 4.3 to 4.65 and 4.67, for the purpose of computing an individual's tax payable under this Act for a taxation year that ends in a calendar year in which the individual becomes bankrupt, the individual is allowed only (a) the deductions the individual is entitled to under sections 4.32 [pension credit] , 4.33 [adoption expense credit] , 4.36 [BC education coaching tax credit] , 4.37 [tax credit for volunteer firefighters and search and rescue volunteers] , 4.4 [charitable and other gifts] , 4.5 [medical expense credit] , 4.6 [tuition credit] , 4.63 [credit for interest on s",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.77",
+      "heading": null,
+      "marginal_note": "4.77 The following provisions of this Act do not apply for the purpose of computing the tax payable under this Act for a taxation year by an individual who at no time in the taxation year is resident ",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "This section applies if"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act by an individual in a"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "The total of all deductions claimed under sections 4"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of section 4"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of section 4"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of section 4"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to section 4"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of subsection"
+        }
+      ],
+      "text_excerpt": "4.77 The following provisions of this Act do not apply for the purpose of computing the tax payable under this Act for a taxation year by an individual who at no time in the taxation year is resident in Canada unless all or substantially all of the individual's income for the year is included in computing the individual's taxable income earned in Canada for the year: (a) section 4.3 [personal credits] ; (a.1) section 4.301 [BC tax reduction credit] ; (b) section 4.31 [age credit] ; (c) [Repealed 2004-28-14.] (d) section 4.5 [medical expense credit] ; (e) section 4.51 (2), (4) and (6) [credit f",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.81",
+      "heading": null,
+      "marginal_note": "4.81 Subject to section 4.85 [apportionment of additional taxes] , there must be added in computing an individual's tax payable under this Act for a taxation year 49.5% of the amount, if any, added un",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to section 4"
+        }
+      ],
+      "text_excerpt": "4.81 Subject to section 4.85 [apportionment of additional taxes] , there must be added in computing an individual's tax payable under this Act for a taxation year 49.5% of the amount, if any, added under section 120.3 of the federal Act in computing the individual's tax payable under that Act for the year. Qualifying retroactive lump sum pension payments 4.82 (1) [Repealed 2003-23-22.] (2) Subject to section 4.85 [apportionment of additional taxes] , there must be added in computing an individual's tax payable under this Act for a taxation year 49.5% of the amount, if any, added under section",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.83",
+      "heading": null,
+      "marginal_note": "4.83 Subject to section 4.85 [apportionment of additional taxes] , there must be added in computing an individual's tax payable under this Act for a taxation year 49.5% of the amount, if any, of the t",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to section 4"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "Section 120"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In the case of an individual who was resident in British Columbia on the last day"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "In the case of an individual who was not resident in British Columbia on the last"
+        }
+      ],
+      "text_excerpt": "4.83 Subject to section 4.85 [apportionment of additional taxes] , there must be added in computing an individual's tax payable under this Act for a taxation year 49.5% of the amount, if any, of the tax payable under section 40 of the Income Tax Application Rules (Canada) by the individual for the year. Tax on split income 4.84 (1) [Repealed 2001-3-14.] (2) Subject to section 4.85 [apportionment of additional taxes] , there must be added to a specified individual's tax payable under this Act for a taxation year an amount that is determined by multiplying the individual's split income for the y",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4.87",
+      "heading": null,
+      "marginal_note": "4.87 Section 128 (2) of the federal Act applies for the purposes of this Act except that, in addition to any other necessary modifications required for this Act, that section is to be read as if, in a",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section: \"adjusted income\" , in relation to an eligible individual for a"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "An eligible individual is entitled to a sales tax credit for a taxation year if t"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "The sales tax credit amount for a taxation year is the total of the following, le"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "The amount determined under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of claiming the sales tax credit, an eligible individual who is e"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "If an individual is a qualified relation of another individual for a taxation yea"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "In applying this section to an eligible individual who is a bankrupt at any time"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section, \"eligible individual\" , in relation to a month specified for a t"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "The following provisions of section 122"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "If, in relation to a month specified for a taxation year before the 2024 taxation"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "In applying section 122"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Despite section 122"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "Despite section 122"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "In applying section 122"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(8)",
+          "marginal_note": null,
+          "text_excerpt": "Without limiting section 48"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(9)",
+          "marginal_note": null,
+          "text_excerpt": "A regulation made under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section, \"eligible individual\" , in relation to a month specified for a t"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "If, in relation to a month specified for a taxation year, an eligible individual"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "In applying section 122"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Despite section 122"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "Despite section 122"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "In applying section 122"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(8)",
+          "marginal_note": null,
+          "text_excerpt": "Without limiting section 48"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section: \"adjusted income\" , in relation to an eligible individual for a"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Despite the definition of \"eligible tenant\" in subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "Section 122"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "An individual is deemed to have paid an amount determined under subsections"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "The amount that an individual is deemed to have paid under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "The amount determined under subsection"
+        }
+      ],
+      "text_excerpt": "4.87 Section 128 (2) of the federal Act applies for the purposes of this Act except that, in addition to any other necessary modifications required for this Act, that section is to be read as if, in addition to the deductions referred to in clauses (A) to (C) of paragraph (e) (iii), that paragraph included a reference to the deductions under sections 4.301 [BC tax reduction credit] and 4.72 [supplementary credit for 2000 taxation year] of this Act. Repealed 5-7 [Repealed 2000-15-6.] Repealed 7.1 [Repealed RS1996-215-7.1 (8).] Refundable sales tax credit 8 (1) In this section: \"adjusted income\"",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "13.01",
+      "heading": null,
+      "marginal_note": "13.01 In this section and sections 13.02 to 13.06: \"cohabiting spouse or common-law partner\" has the same meaning as in section 122.6 of the federal Act; \"eligible individual\" , in respect of a qualif",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "An individual is deemed to have made an overpayment on account of the individual'"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "The amount that an individual is deemed to have overpaid under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "Despite subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Despite sections 34 and 40"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Despite section 40"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "Subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "Despite sections 41 and 42, no objection or appeal lies in respect of the determi"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Without limiting any provision of this Act or the federal Act, for the purpose of"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "If an individual receives a refund of an overpayment to which the individual is n"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Despite any other provision of this Act or the federal Act, as it applies for the"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "The date prescribed for the purposes of subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Without limiting section 48"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "In making regulations under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "In making regulations under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "An overpayment on account of an individual's liability under this Act for a taxat"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "The amount of the overpayment deemed by subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "Despite subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "If an amount determined by applying the formula in subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Section 122"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of this section, if an individual was resident in Canada for onl"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of this section, if an individual becomes bankrupt in a taxation"
+        }
+      ],
+      "text_excerpt": "13.01 In this section and sections 13.02 to 13.06: \"cohabiting spouse or common-law partner\" has the same meaning as in section 122.6 of the federal Act; \"eligible individual\" , in respect of a qualified dependant, means a person who, on January 1, 2008, (a) resides with the qualified dependant, (b) is the parent of the qualified dependant who primarily fulfills the responsibility for the care and upbringing of the qualified dependant, and (c) is not described in section 149 (1) (a) or (b) of the federal Act, and for the purpose of this definition, (d) if a qualified dependant resides with the",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "13.09",
+      "heading": null,
+      "marginal_note": "13.09 Without limiting section 48 (1) and (2), the Lieutenant Governor in Council may make regulations for the purposes of sections 13.07 to 13.081, including prescribing Acts for the purposes of sect",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "An overpayment on account of an individual's liability under this Act for a taxat"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to subsections"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "Despite subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "If an amount determined by applying a formula in subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Section 122"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of this section, if an individual was resident in Canada for onl"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of this section, if an individual becomes bankrupt in a taxation"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(8)",
+          "marginal_note": null,
+          "text_excerpt": "The amounts expressed in dollars in the descriptions of \"EAI\" in subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(9)",
+          "marginal_note": null,
+          "text_excerpt": "If an amount referred to in subsection"
+        }
+      ],
+      "text_excerpt": "13.09 Without limiting section 48 (1) and (2), the Lieutenant Governor in Council may make regulations for the purposes of sections 13.07 to 13.081, including prescribing Acts for the purposes of section 13.081 (b). Application of federal provisions — interpretation for BC family benefit 13.091 Section 122.6 of the federal Act applies, with any necessary modifications, for the purposes of this section and sections 13.092 to 13.095 of this Act. BC family benefit 13.092 (1) An overpayment on account of an individual's liability under this Act for a taxation year, which overpayment is known as th",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "13.095",
+      "heading": null,
+      "marginal_note": "13.095 Without limiting section 48 (1) and (2), the Lieutenant Governor in Council may make regulations for the purposes of sections 13.091 to 13.094, including prescribing Acts for the purposes of se",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section: \"net employee investment tax credit\" means, in relation to an in"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "There may be deducted from the tax payable by an individual under this Act in res"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "An individual who is entitled to a deduction under this section must file, with t"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "An individual is not entitled to a deduction under this section unless the indivi"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Without limiting any provision of this or any other enactment, the Provincial min"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "A mutual fund trust that is entitled to a refund under section 132 of the federal"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "If a mutual fund trust is entitled to a capital gains refund under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "The minister must notify the mutual fund trust of an amount applied under subsect"
+        }
+      ],
+      "text_excerpt": "13.095 Without limiting section 48 (1) and (2), the Lieutenant Governor in Council may make regulations for the purposes of sections 13.091 to 13.094, including prescribing Acts for the purposes of section 13.094 (b). Net employee investment tax credit 13.1 (1) In this section: \"net employee investment tax credit\" means, in relation to an individual's taxation year, the aggregate of the tax credit amounts shown on all tax credit certificates issued to an individual for share purchases made during the taxation year or within 60 days after the end of the taxation year, minus the portion of that",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "13.3",
+      "heading": null,
+      "marginal_note": "13.3 In this Division: \"foreign investment income\" means income described in section 126 (1) (b) (i) of the federal Act from sources in a country other than Canada; \"taxable income earned in the year ",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "The tax payable by a corporation under this Act is 12% of the corporation's taxab"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "A corporation may deduct from the tax otherwise payable under this Act for the ta"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "For the purposes of this section,"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "If an amount is to be refunded to a corporation in respect of a taxation year, un"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "To calculate the capital gains refund under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(8)",
+          "marginal_note": null,
+          "text_excerpt": "Instead of making a refund that might otherwise be made under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section, \"tax calculation change\" means,"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "If, during the taxation year of a corporation, there are one or more tax calculat"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Despite section 14"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Despite section 14"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "Despite section 14"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "In subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "A corporation to which this section and section 125"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "A corporation to which this section applies that assigns under section 125"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "If eligible under this section, a corporation for which taxes are payable under s"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Interest or penalties on tax payable under section 16"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "In order to be eligible for a deduction under this section, a corporation must me"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "A corporation is not eligible for a deduction under this section if one or more o"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "The Lieutenant Governor in Council may, by regulation, prescribe classes of corpo"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "A corporation that would be eligible but for subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "The Commissioner of Income Tax may issue a certificate of eligibility for a corpo"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(8)",
+          "marginal_note": null,
+          "text_excerpt": "A separate certificate of eligibility must be obtained for each taxation year for"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(9)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of determining whether a corporation is eligible under this secti"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(10)",
+          "marginal_note": null,
+          "text_excerpt": "If the Commissioner of Income Tax refuses to issue a certificate of eligibility f"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(11)",
+          "marginal_note": null,
+          "text_excerpt": "If, after issuing a certificate of eligibility and before the end of the period a"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(12)",
+          "marginal_note": null,
+          "text_excerpt": "If the Commissioner of Income Tax rescinds a certificate of eligibility, the Comm"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(13)",
+          "marginal_note": null,
+          "text_excerpt": "If a certificate of eligibility has been rescinded and the corporation has claime"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(14)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of recovering a debt under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(15)",
+          "marginal_note": null,
+          "text_excerpt": "A certificate filed under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(16)",
+          "marginal_note": null,
+          "text_excerpt": "A corporation that knowingly applies for a certificate of eligibility for a taxat"
+        }
+      ],
+      "text_excerpt": "13.3 In this Division: \"foreign investment income\" means income described in section 126 (1) (b) (i) of the federal Act from sources in a country other than Canada; \"taxable income earned in the year in British Columbia\" means the taxable income earned in the year in British Columbia by a corporation as determined in accordance with regulations made under section 124 (4) of the federal Act. Corporation income tax 14 (1) [Repealed 2002-19-14.] (1.1) In this section, \"tax-exempt income\" has the same meaning as in section 126 (7) of the federal Act. (2) The tax payable by a corporation under this",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "18.1",
+      "heading": null,
+      "marginal_note": "18.1 In computing a corporation's tax payable under this Act, the following provisions must be applied in the following order: (a) section 14 (3) [foreign tax deduction] ; (b) section 19.1 [logging ta",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section, \"logging tax\" means the tax imposed in respect of income derived"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "There must be deducted from the tax payable by a taxpayer under this Act for a ta"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section: \"agricultural products\" means agricultural products as defined b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "A gift is a qualifying gift of an eligible taxpayer for a taxation year if the fo"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Act for a taxation year b"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "Without limiting section 48"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Regulations made under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section: \"convertible right\" has the same meaning as in the Small Busines"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "If, in respect of a taxation year, a taxpayer who is an individual has been issue"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "If the amount of tax otherwise payable under this Act for a taxation year by a ta"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "If, in any of the subsequent 4 taxation years, a taxpayer who is an individual ha"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "If, in any year referred to in subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "If an individual who has been issued a venture capital tax credit certificate die"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(7)",
+          "marginal_note": null,
+          "text_excerpt": "The maximum aggregate of all amounts that may be deducted by the taxpayer or paid"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(8)",
+          "marginal_note": null,
+          "text_excerpt": "If, in respect of a taxation year, a taxpayer that is a corporation has been issu"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(9)",
+          "marginal_note": null,
+          "text_excerpt": "If, in any of the 4 subsequent taxation years, a taxpayer that is a corporation h"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(10)",
+          "marginal_note": null,
+          "text_excerpt": "Deductions and payments under this section in respect of venture capital tax cred"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(11)",
+          "marginal_note": null,
+          "text_excerpt": "A taxpayer who is entitled to a deduction or payment under this section must,"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(12)",
+          "marginal_note": null,
+          "text_excerpt": "A taxpayer is not entitled to a deduction or payment under this section unless th"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(13)",
+          "marginal_note": null,
+          "text_excerpt": "If, under a collection agreement made under section 69, the government of Canada"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(14)",
+          "marginal_note": null,
+          "text_excerpt": "If a taxpayer is permitted to make deductions or receive a payment in accordance"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(15)",
+          "marginal_note": null,
+          "text_excerpt": "Without limiting any provision of this or any other enactment, the Provincial min"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(16)",
+          "marginal_note": null,
+          "text_excerpt": "An individual taxpayer may make, and file with the minister, an election, in the"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(17)",
+          "marginal_note": null,
+          "text_excerpt": "A venture capital tax credit certificate that is revoked by the administrator und"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section, \"qualifying environmental trust\" means a qualifying environmenta"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "For each taxation year, a qualifying environmental trust must pay tax equal to 12"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "A taxpayer who is a beneficiary of a qualifying environmental trust may claim for"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "A taxpayer that has claimed and is eligible for a tax credit under subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section: \"assistance\" in relation to a taxpayer means an amount, other th"
+        }
+      ],
+      "text_excerpt": "18.1 In computing a corporation's tax payable under this Act, the following provisions must be applied in the following order: (a) section 14 (3) [foreign tax deduction] ; (b) section 19.1 [logging tax deduction] ; (c) and (d) [Repealed 2007-2-21.] (e) [Repealed 2020-18-17.] (e.1) section 20.1 [farmers' food donation tax credit] ; (f) section 21 [small business venture capital tax credit] ; (g) [Repealed 2001-3-19.] (h) section 105 [manufacturing and processing tax credit] ; (i) section 99 [scientific research and experimental development tax credit] . Division 4 — Individual and Corporate Inc",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "34",
+      "heading": null,
+      "marginal_note": "34 Sections 70 (2), 104 (2), 156.1 (4), 158 to 160, 160.1 (1), (1.1), (2), (2.1) and (3), 160.2 to 160.5, 161 (1) to (7), (9) and (11), 161.1 and 161.2 of the federal Act apply for the purposes of thi",
+      "subsections": [],
+      "text_excerpt": "34 Sections 70 (2), 104 (2), 156.1 (4), 158 to 160, 160.1 (1), (1.1), (2), (2.1) and (3), 160.2 to 160.5, 161 (1) to (7), (9) and (11), 161.1 and 161.2 of the federal Act apply for the purposes of this Act. Refund for tax credits",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "35",
+      "heading": null,
+      "marginal_note": "35 In applying section 160.1 (1) of the federal Act for the purposes of this Act, \"refund\" includes a refund that arises by reason of a provision of this Act (a) that allows a taxpayer to deduct an am",
+      "subsections": [],
+      "text_excerpt": "35 In applying section 160.1 (1) of the federal Act for the purposes of this Act, \"refund\" includes a refund that arises by reason of a provision of this Act (a) that allows a taxpayer to deduct an amount from the tax payable under this Act, or (b) that deems an amount to have been paid by a taxpayer as, or on account of, the tax payable under this Act by the taxpayer. Amount on which instalment calculated",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "36",
+      "heading": null,
+      "marginal_note": "36 Despite section 161 (4) or (4.01) of the federal Act, as it applies for the purposes of this Act, if a collection agreement is in effect and a taxpayer is deemed under section 161 (4) or (4.01) of ",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Sections 162"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "If a collection agreement is in effect, the federal minister may refrain from lev"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Section 163"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "If a collection agreement is in effect, the federal minister may refrain from lev"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Section 163"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "If a collection agreement is in effect, the federal minister may refrain from lev"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "If the return of a taxpayer's income for a taxation year has been made within 3 y"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "If a collection agreement is in effect and by reason of a decision referred to in"
+        }
+      ],
+      "text_excerpt": "36 Despite section 161 (4) or (4.01) of the federal Act, as it applies for the purposes of this Act, if a collection agreement is in effect and a taxpayer is deemed under section 161 (4) or (4.01) of the federal Act to be liable to pay, in respect of the taxpayer's tax payable under Part I of the federal Act for a particular taxation year, a part or instalment calculated by reference to an amount described in section 161 (4) or (4.01) of the federal Act, the taxpayer is deemed for the purposes of section 161 (2) of the federal Act, as it applies for the purposes of this Act, to be liable to pa",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "41",
+      "heading": null,
+      "marginal_note": "41 Sections 165, 166.1 and 166.2 of the federal Act apply for the purposes of this Act",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Section 169 of the federal Act applies for the purposes of this Act"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Subject to subsection"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "An appeal to the court must be instituted by"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "A notice of appeal must be served on the minister by sending it by registered mai"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "The taxpayer appealing must set out in the notice of appeal a statement of the al"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(6)",
+          "marginal_note": null,
+          "text_excerpt": "The taxpayer appealing must pay the court registry the prescribed fee on filing t"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "The minister must, within 60 days from the day the notice of appeal is received,"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "The court may, in its discretion, strike out a notice of appeal or any part of it"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "The court may, in its discretion,"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "If a notice of appeal is struck out for failure to comply with section 42"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "If a reply is not filed as required by this section or is struck out under this s"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "On the filing of the material referred to in sections 42 and 43, the matter is de"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Any fact or statutory provision not set out in the notice of appeal or reply may"
+        }
+      ],
+      "text_excerpt": "41 Sections 165, 166.1 and 166.2 of the federal Act apply for the purposes of this Act. Appeal by taxpayer 42 (1) Section 169 of the federal Act applies for the purposes of this Act. (2) Subject to subsection (2.1), an appeal from an assessment under this Act may be taken in respect of any question relating, (a) in the case of an individual, to the determination of (i) the individual's residency for the purposes of section 2, 13.071, 13.092 or any other provision of this Act, (ii) [Repealed 2018-12-13.] (ii.1) the amount that, under section 8.1 (3), the individual is deemed to have paid on acc",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "45",
+      "heading": null,
+      "marginal_note": "45 Sections 166, 167 and 179 of the federal Act apply for the purposes of this Act",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Except as provided in the regulations, the practice and procedure of the court ap"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "A judgment or order made in the action may be enforced as a judgment or order mad"
+        }
+      ],
+      "text_excerpt": "45 Sections 166, 167 and 179 of the federal Act apply for the purposes of this Act. Court practice 46 (1) Except as provided in the regulations, the practice and procedure of the court apply to each matter deemed to be an action under section 44. (2) A judgment or order made in the action may be enforced as a judgment or order made in an action in the court. Contents | Part 1 | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 | Part 7 | Part 8 | Part 9 | Part 10 | Part 11 | Part 12 | Part 13 | Part 14 | Part 15 | Part",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "16",
+      "heading": null,
+      "marginal_note": "16 Copyright © King's Printer, Victoria, British Columbia, Canada",
+      "subsections": [],
+      "text_excerpt": "16 Copyright © King's Printer, Victoria, British Columbia, Canada",
+      "part_path": []
+    }
+  ],
+  "heading_tree": [
+    {
+      "level": 2,
+      "title": "Income Tax Act"
+    },
+    {
+      "level": 3,
+      "title": "[RSBC 1996] CHAPTER 215"
+    },
+    {
+      "level": 4,
+      "title": "Definitions and interpretation"
+    },
+    {
+      "level": 4,
+      "title": "Liability for tax"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Definitions"
+    },
+    {
+      "level": 4,
+      "title": "Amount of tax payable"
+    },
+    {
+      "level": 4,
+      "title": "Deductions"
+    },
+    {
+      "level": 4,
+      "title": "Personal credits"
+    },
+    {
+      "level": 4,
+      "title": "BC tax reduction credit"
+    },
+    {
+      "level": 4,
+      "title": "Age credit"
+    },
+    {
+      "level": 4,
+      "title": "Pension credit"
+    },
+    {
+      "level": 4,
+      "title": "Adoption expense credit"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "BC education coaching tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Tax credit for volunteer firefighters and search and rescue volunteers"
+    },
+    {
+      "level": 4,
+      "title": "Charitable and other gifts"
+    },
+    {
+      "level": 4,
+      "title": "Medical expense credit"
+    },
+    {
+      "level": 4,
+      "title": "Credit for mental or physical impairment"
+    },
+    {
+      "level": 4,
+      "title": "Indexing"
+    },
+    {
+      "level": 4,
+      "title": "Tuition credit"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Unused tuition and education tax credits"
+    },
+    {
+      "level": 4,
+      "title": "Credit for interest on student loan"
+    },
+    {
+      "level": 4,
+      "title": "Credit for EI premium and CPP contribution"
+    },
+    {
+      "level": 4,
+      "title": "Transfer of unused credits to spouse or common-law partner"
+    },
+    {
+      "level": 4,
+      "title": "Tuition tax credit transferred"
+    },
+    {
+      "level": 4,
+      "title": "Transfer of unused credits to parent or grandparent"
+    },
+    {
+      "level": 4,
+      "title": "Minimum tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Dividend tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Overseas employment tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Foreign tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Supplementary credit for 2000 taxation year"
+    },
+    {
+      "level": 4,
+      "title": "BC mining flow-through share tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Political contributions"
+    },
+    {
+      "level": 4,
+      "title": "Restrictions on credits: trusts"
+    },
+    {
+      "level": 4,
+      "title": "Restrictions on credits: year of bankruptcy"
+    },
+    {
+      "level": 4,
+      "title": "Restrictions on credits: income earned outside BC"
+    },
+    {
+      "level": 4,
+      "title": "Restrictions on credits: part-year residents"
+    },
+    {
+      "level": 4,
+      "title": "Restrictions on credits: non-residents"
+    },
+    {
+      "level": 4,
+      "title": "Credits in separate returns"
+    },
+    {
+      "level": 4,
+      "title": "Order of making deductions"
+    },
+    {
+      "level": 4,
+      "title": "Minimum tax"
+    },
+    {
+      "level": 4,
+      "title": "CPP/QPP disability benefits for previous years"
+    },
+    {
+      "level": 4,
+      "title": "Qualifying retroactive lump sum pension payments"
+    },
+    {
+      "level": 4,
+      "title": "Lump sum pension payment"
+    },
+    {
+      "level": 4,
+      "title": "Tax on split income"
+    },
+    {
+      "level": 4,
+      "title": "Apportionment of additional taxes"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Bankrupt individuals"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Refundable sales tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Climate action tax credit"
+    },
+    {
+      "level": 4,
+      "title": "BC harmonized sales tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Renter's tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Definitions for climate action dividend"
+    },
+    {
+      "level": 4,
+      "title": "Climate action dividend"
+    },
+    {
+      "level": 4,
+      "title": "Climate action dividend cannot be attached or assigned"
+    },
+    {
+      "level": 4,
+      "title": "Climate action dividend — general"
+    },
+    {
+      "level": 4,
+      "title": "Climate action dividend — no further assessments, determinations or decisions"
+    },
+    {
+      "level": 4,
+      "title": "Climate action dividend regulations"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions — interpretation for BC early childhood tax benefit"
+    },
+    {
+      "level": 4,
+      "title": "BC early childhood tax benefit"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions to BC early childhood tax benefit — rules about eligible individuals and their spouses or common-law partners"
+    },
+    {
+      "level": 4,
+      "title": "BC early childhood tax benefit cannot be attached or assigned"
+    },
+    {
+      "level": 4,
+      "title": "BC early childhood tax benefit regulations"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions — interpretation for BC family benefit"
+    },
+    {
+      "level": 4,
+      "title": "BC family benefit"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions to BC family benefit — special rules"
+    },
+    {
+      "level": 4,
+      "title": "BC family benefit cannot be attached or assigned"
+    },
+    {
+      "level": 4,
+      "title": "BC family benefit regulations"
+    },
+    {
+      "level": 4,
+      "title": "Net employee investment tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Refunds to mutual fund trusts"
+    },
+    {
+      "level": 4,
+      "title": "Definitions"
+    },
+    {
+      "level": 4,
+      "title": "Corporation income tax"
+    },
+    {
+      "level": 4,
+      "title": "Corporate straddle provision"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Small business rate"
+    },
+    {
+      "level": 4,
+      "title": "Two-year tax holiday for new small businesses"
+    },
+    {
+      "level": 4,
+      "title": "Appeal of refusal or rescission of certificate of eligibility"
+    },
+    {
+      "level": 4,
+      "title": "Order of making deductions"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Logging tax deduction"
+    },
+    {
+      "level": 4,
+      "title": "Renumbered"
+    },
+    {
+      "level": 4,
+      "title": "Farmers' food donation tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Small business venture capital tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Qualifying environmental trusts: tax and tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Mining exploration tax credit"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Exemptions"
+    },
+    {
+      "level": 4,
+      "title": "Repealed"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions — returns of income and assessments of tax"
+    },
+    {
+      "level": 4,
+      "title": "Reassessment and amended return"
+    },
+    {
+      "level": 4,
+      "title": "Instalment payments: farmers and fishers"
+    },
+    {
+      "level": 4,
+      "title": "Instalment payments: other individuals"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provision — payments by corporations"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions — returns, payments and interest"
+    },
+    {
+      "level": 4,
+      "title": "Refund for tax credits"
+    },
+    {
+      "level": 4,
+      "title": "Amount on which instalment calculated"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions — failure to file return or corporate return and failure to provide information"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions — failure to report income, false statement or omission and burden of proof on appeal"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions — penalty for late or deficient instalments"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions — misrepresentation of tax matter by third party"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions — refunds"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions — objections to assessments and extension of time"
+    },
+    {
+      "level": 4,
+      "title": "Appeal by taxpayer"
+    },
+    {
+      "level": 4,
+      "title": "Reply"
+    },
+    {
+      "level": 4,
+      "title": "Procedure"
+    },
+    {
+      "level": 4,
+      "title": "Application of federal provisions — irregularities, extension of time and private hearings"
+    },
+    {
+      "level": 4,
+      "title": "Court practice"
+    }
+  ]
+}

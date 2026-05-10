@@ -1,0 +1,125 @@
+{
+  "slip_code": "NR4",
+  "title": "Statement of Amounts Paid or Credited to Non-Residents of Canada",
+  "tax_year": 2015,
+  "source": "html-guide",
+  "source_guides": [
+    "T4061"
+  ],
+  "boxes": {
+    "15": {
+      "title": "Currency code",
+      "description": "or 25 – Currency code All income and withholding tax should be reported in Canadian funds. Enter currency code CAD. If you cannot report the amounts in Canadian funds, enter the three-letter code of the currency for the amounts reported as gross income (box 16 or 26) and non-resident tax withheld (box 17 or 27). See Appendix D for a list of the currency codes. Note If you cannot convert gross income and tax withheld, the CRA will convert both amounts to Canadian funds, based on the currency code and the average annual exchange rate as published by the Bank of Canada on December 31 of each year. Report the amounts of gross income and tax withheld in the same currency as stated by the currency code. Box 16 or 26 – Gross income Enter in Canadian funds the gross income you paid or credited to non-residents of Canada if one of the following applies: the amount paid or credited, or deemed paid or credited under Part I or Part XIII of the Income Tax Act is $50 or more any amount of Part XIII tax has been withheld In addition, payers of rental income have to enter the gross rental income, and film industry payers have to enter the gross income for acting services, even if no tax was withheld on some or all of the income. See the Note under Box 15 or 25 – Currency code . Box 17 or 27 – Non-resident tax withheld Enter in Canadian funds the amount of non-resident tax you withheld. If you cannot convert foreign funds to Canadian currency, fill in box 15 or 25 (currency code), in order to clearly show on the NR4 slip the currency of the tax you withheld. This will help the CRA and the non-resident. See the Note under Box 15 or 25 – Currency code . Note For box 16 or 26 (Gross income), and box 17 or 27 (Non-resident tax withheld), individuals and corporations report income based on the calendar year and estates and trusts report income based on the fiscal year-end. Box 18 or 28 – Exemption code Enter the exemption code that applies from the list in Appendix C . This code identifies the section of the Income Tax Act or a bilateral tax treaty that gives the authority to exempt the amount from Part XIII withholding tax, or to apply a reduced withholding rate, as a result of certain elections. If no tax is withheld, the correct exemption code must be included. Exemption codes are only valid if they are used with the correct income type as shown in Appendix C. Non-resident recipient's name and address If you are preparing the NR4 slip for an individual, enter their last name, followed by the first name and initial. Otherwise, enter the name of the corporation, organization, association, trust, or institution. If applicable, enter the second recipient's name. If this is not a joint account or there is only one recipient, leave this line blank. Note Do not enter the name of the secretary-treasurer or any other individual who has signing authority. Enter the recipient's full mailing address as follows: Lines 1 and 2 – Enter the street address (civic number, street name, and post office box number or rural route number). Line 3 – For Canadian addresses, enter the city, two-letter provincial or territorial code (as found in Appendix E ), and the postal code For U.S. addresses, enter the city, two-letter state, territory or possession code (as found in Appendix E), and the zip code For addresses outside Canada and the United States , enter the postal code and then the city name Line 4 – Enter the full country name (if Canada, leave blank but enter CAN in the country code box). Country code – Enter the three-letter country code from Appendix A that corresponds to the country you entered on line 4. This country code is for mailing purposes only. Name and address of payer or agent Enter your full name and address using the same format as the non-resident’s address described above. Non-resident account number Enter the account number under which you remit your non-resident tax deductions to the CRA. This number has to match the account number shown on the remittance part of Form NR76 , Non-Resident Tax – Statement of Account.",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "25": {
+      "title": "Currency code",
+      "description": "Box 15 or 25 – Currency code All income and withholding tax should be reported in Canadian funds. Enter currency code CAD. If you cannot report the amounts in Canadian funds, enter the three-letter code of the currency for the amounts reported as gross income (box 16 or 26) and non-resident tax withheld (box 17 or 27). See Appendix D for a list of the currency codes. Note If you cannot convert gross income and tax withheld, the CRA will convert both amounts to Canadian funds, based on the currency code and the average annual exchange rate as published by the Bank of Canada on December 31 of each year. Report the amounts of gross income and tax withheld in the same currency as stated by the currency code. Box 16 or 26 – Gross income Enter in Canadian funds the gross income you paid or credited to non-residents of Canada if one of the following applies: the amount paid or credited, or deemed paid or credited under Part I or Part XIII of the Income Tax Act is $50 or more any amount of Part XIII tax has been withheld In addition, payers of rental income have to enter the gross rental income, and film industry payers have to enter the gross income for acting services, even if no tax was withheld on some or all of the income. See the Note under Box 15 or 25 – Currency code . Box 17 or 27 – Non-resident tax withheld Enter in Canadian funds the amount of non-resident tax you withheld. If you cannot convert foreign funds to Canadian currency, fill in box 15 or 25 (currency code), in order to clearly show on the NR4 slip the currency of the tax you withheld. This will help the CRA and the non-resident. See the Note under Box 15 or 25 – Currency code . Note For box 16 or 26 (Gross income), and box 17 or 27 (Non-resident tax withheld), individuals and corporations report income based on the calendar year and estates and trusts report income based on the fiscal year-end. Box 18 or 28 – Exemption code Enter the exemption code that applies from the list in Appendix C . This code identifies the section of the Income Tax Act or a bilateral tax treaty that gives the authority to exempt the amount from Part XIII withholding tax, or to apply a reduced withholding rate, as a result of certain elections. If no tax is withheld, the correct exemption code must be included. Exemption codes are only valid if they are used with the correct income type as shown in Appendix C. Non-resident recipient's name and address If you are preparing the NR4 slip for an individual, enter their last name, followed by the first name and initial. Otherwise, enter the name of the corporation, organization, association, trust, or institution. If applicable, enter the second recipient's name. If this is not a joint account or there is only one recipient, leave this line blank. Note Do not enter the name of the secretary-treasurer or any other individual who has signing authority. Enter the recipient's full mailing address as follows: Lines 1 and 2 – Enter the street address (civic number, street name, and post office box number or rural route number). Line 3 – For Canadian addresses, enter the city, two-letter provincial or territorial code (as found in Appendix E ), and the postal code For U.S. addresses, enter the city, two-letter state, territory or possession code (as found in Appendix E), and the zip code For addresses outside Canada and the United States , enter the postal code and then the city name Line 4 – Enter the full country name (if Canada, leave blank but enter CAN in the country code box). Country code – Enter the three-letter country code from Appendix A that corresponds to the country you entered on line 4. This country code is for mailing purposes only. Name and address of payer or agent Enter your full name and address using the same format as the non-resident’s address described above. Non-resident account number Enter the account number under which you remit your non-resident tax deductions to the CRA. This number has to match the account number shown on the remittance part of Form NR76 , Non-Resident Tax – Statement of Account.",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "10": {
+      "title": "Year",
+      "description": "Enter the four digits of the calendar year in which you made the payment to the recipient. For estates and trusts, enter the four digits of the tax year-end in which they made the payment to the recipient.",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "11": {
+      "title": "Recipient code",
+      "description": "Enter the appropriate code from the list of non-resident recipient types: Recipient codes and related types of recipient Recipient code Type of recipient 1 individual 2 joint account 3 corporation 4 other (for example, association, trust, including fiduciary-trustee, nominee, estate, or partnership) 5 government, government enterprise, or international organizations and agencies prescribed by regulation Note The prescribed international organizations and agencies are: Bank for International Settlements European Fund International Bank for Reconstruction and Development International Development Association International Finance Corporation International Monetary Fund European Bank for Reconstruction and Development",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "12": {
+      "title": "Country code for tax purposes",
+      "description": "From the list in Appendix A , enter the three-letter code for the country in which the recipient is a resident for tax purposes. Only use the codes listed in Appendix A . Generally, the recipient's country for tax and mailing purposes will be the same. If they are different, you must always enter the country of residency for tax purposes in Box 12 . For more information about residency and tax treaty benefits, see the procedures listed under Beneficial ownership and tax treaty benefits .",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "13": {
+      "title": "Canadian tax identification number",
+      "description": "Enter the Canadian identification number assigned to the non-resident for tax purposes such as: a social insurance number (SIN), an individual tax number (ITN), a temporary tax number (TTN) or a payroll program account number (15 characters). If a non-resident does not give you a Canadian identification number, ask if an identification number is available from their country of residence. If no number is available, leave the area blank.",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "14": {
+      "title": "Income code",
+      "description": "Enter the appropriate numeric income code from the list in Appendix B . For example, enter income code \"31\" to identify a lump-sum payment from a deferred profit sharing plan. Use the proper two-digit code. For example, copyright royalties should be reported using \"05\" not \"5.\"",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "24": {
+      "title": "Income code",
+      "description": "Enter the appropriate numeric income code from the list in Appendix B . For example, enter income code \"31\" to identify a lump-sum payment from a deferred profit sharing plan. Use the proper two-digit code. For example, copyright royalties should be reported using \"05\" not \"5.\"",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "16": {
+      "title": "Gross income",
+      "description": "Enter in Canadian funds the gross income you paid or credited to non-residents of Canada if one of the following applies: the amount paid or credited, or deemed paid or credited under Part I or Part XIII of the Income Tax Act is $50 or more any amount of Part XIII tax has been withheld In addition, payers of rental income have to enter the gross rental income, and film industry payers have to enter the gross income for acting services, even if no tax was withheld on some or all of the income. See the Note under Box 15 or 25 – Currency code .",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "26": {
+      "title": "Gross income",
+      "description": "Enter in Canadian funds the gross income you paid or credited to non-residents of Canada if one of the following applies: the amount paid or credited, or deemed paid or credited under Part I or Part XIII of the Income Tax Act is $50 or more any amount of Part XIII tax has been withheld In addition, payers of rental income have to enter the gross rental income, and film industry payers have to enter the gross income for acting services, even if no tax was withheld on some or all of the income. See the Note under Box 15 or 25 – Currency code .",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "17": {
+      "title": "Non-resident tax withheld",
+      "description": "Enter in Canadian funds the amount of non-resident tax you withheld. If you cannot convert foreign funds to Canadian currency, fill in box 15 or 25 (currency code), in order to clearly show on the NR4 slip the currency of the tax you withheld. This will help the CRA and the non-resident. See the Note under Box 15 or 25 – Currency code . Note For box 16 or 26 (Gross income), and box 17 or 27 (Non-resident tax withheld), individuals and corporations report income based on the calendar year and estates and trusts report income based on the fiscal year-end.",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "27": {
+      "title": "Non-resident tax withheld",
+      "description": "Enter in Canadian funds the amount of non-resident tax you withheld. If you cannot convert foreign funds to Canadian currency, fill in box 15 or 25 (currency code), in order to clearly show on the NR4 slip the currency of the tax you withheld. This will help the CRA and the non-resident. See the Note under Box 15 or 25 – Currency code . Note For box 16 or 26 (Gross income), and box 17 or 27 (Non-resident tax withheld), individuals and corporations report income based on the calendar year and estates and trusts report income based on the fiscal year-end.",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "18": {
+      "title": "Exemption code",
+      "description": "Enter the exemption code that applies from the list in Appendix C . This code identifies the section of the Income Tax Act or a bilateral tax treaty that gives the authority to exempt the amount from Part XIII withholding tax, or to apply a reduced withholding rate, as a result of certain elections. If no tax is withheld, the correct exemption code must be included. Exemption codes are only valid if they are used with the correct income type as shown in Appendix C.",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    },
+    "28": {
+      "title": "Exemption code",
+      "description": "Enter the exemption code that applies from the list in Appendix C . This code identifies the section of the Income Tax Act or a bilateral tax treaty that gives the authority to exempt the amount from Part XIII withholding tax, or to apply a reduced withholding rate, as a result of certain elections. If no tax is withheld, the correct exemption code must be included. Exemption codes are only valid if they are used with the correct income type as shown in Appendix C.",
+      "destination_t1_lines": [],
+      "from_guide": "T4061",
+      "description_ref": "docs/extracted/slips/nr4.json"
+    }
+  },
+  "codes": {},
+  "summary_lines": [
+    "1",
+    "88",
+    "18",
+    "22",
+    "26",
+    "28",
+    "30",
+    "32",
+    "82",
+    "84",
+    "86",
+    "76",
+    "78"
+  ]
+}

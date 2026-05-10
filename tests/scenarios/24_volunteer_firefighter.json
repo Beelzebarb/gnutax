@@ -1,0 +1,40 @@
+{
+  "name": "Volunteer firefighter / search-and-rescue volunteer credit",
+  "description": "ON, age 35, single, $50,000 T4 employment. Volunteers as a firefighter for 200+ hours → eligible for $6,000 amount on line 31220 (volunteer firefighters' amount).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 35
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 50000,
+        "16": 2975,
+        "18": 830,
+        "22": 5000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "31220": 6000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 50000,
+      "31220": 6000,
+      "26000": 49500,
+      "43700": 5000
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Line 31220 = $6,000 volunteer firefighter amount (or $3,000 search-and-rescue per ITA s.118.06/118.07).",
+    "Manual entry — user claims after meeting 200-hour eligibility.",
+    "Adds 6000 * 14.5% = $870 in federal tax credit reduction."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "form_code": "CO17_ANNEXE_T",
+  "title": "CO-17 Annexe T — Tax Holiday for New Corporations",
+  "form_type": "co17_schedule",
+  "feeds_form": "CO17",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "is_qualifying_new_corp": {
+      "title": "Qualifying new corp (first 5 years)?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('qc_qualifying_new_corp')"
+      }
+    },
+    "year_of_operation": {
+      "title": "Year of operation (1-5)",
+      "type": "int",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('qc_year_of_operation')"
+      }
+    },
+    "sbd_income_exempted": {
+      "title": "SBD income exempted",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_qualifying_new_corp') and line('year_of_operation') <= 5, line('CO17', 'qc_abi') * 0.0325, 0)",
+        "comment": "Exempts QC SBD tax for 5 years on qualifying new corps."
+      }
+    }
+  }
+}

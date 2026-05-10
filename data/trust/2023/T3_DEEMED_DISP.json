@@ -1,0 +1,126 @@
+{
+  "form_code": "T3_DEEMED_DISP",
+  "title": "T3 — 21-Year Deemed Disposition (s.104(4))",
+  "form_type": "trust_special",
+  "tax_year": 2023,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 53359.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 53359.0,
+        "upper": 106717.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 106717.0,
+        "upper": 165430.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 165430.0,
+        "upper": 235675.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 235675.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "is_21_year_anniversary": {
+      "title": "21st anniversary of trust creation?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('is_21_year_anniversary')"
+      }
+    },
+    "fmv_capital_property": {
+      "title": "FMV of capital property at deemed disposition",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "acb_capital_property_open": {
+      "title": "ACB of capital property (opening)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "state('trust_capital_property_acb')",
+        "comment": "From prior year's roll-forward (or initial)."
+      }
+    },
+    "acb_initial_override": {
+      "title": "ACB initial override (only used if state empty)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Only set this on first run; otherwise state carries forward."
+      }
+    },
+    "acb_capital_property": {
+      "title": "ACB used (state if present, else override)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('acb_capital_property_open') > 0, line('acb_capital_property_open'), line('acb_initial_override'))"
+      }
+    },
+    "deemed_capital_gain": {
+      "title": "Deemed capital gain on 21-year anniversary",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_21_year_anniversary'), non_neg(line('fmv_capital_property') - line('acb_capital_property')), 0)"
+      }
+    },
+    "deemed_taxable_gain": {
+      "title": "Taxable portion (50%)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('deemed_capital_gain') * 0.5",
+        "comment": "ITA s.104(4). 50% inclusion of deemed gain."
+      }
+    },
+    "acb_capital_property_close": {
+      "title": "Closing ACB (rolls FMV forward post-disposition)",
+      "type": "money",
+      "section": "carryover",
+      "state_out_key": "trust_capital_property_acb",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_21_year_anniversary'), line('fmv_capital_property'), line('acb_capital_property'))",
+        "comment": "After deemed disposition, ACB resets to FMV. Otherwise carries opening ACB forward."
+      }
+    },
+    "next_21_year_anniversary": {
+      "title": "Next 21-year anniversary year",
+      "type": "int",
+      "section": "carryover",
+      "state_out_key": "trust_next_21_year_anniversary",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_21_year_anniversary'), 2025 + 21, state('trust_next_21_year_anniversary'))",
+        "comment": "Resets clock 21 years from this disposition."
+      }
+    }
+  }
+}

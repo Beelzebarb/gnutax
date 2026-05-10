@@ -1,0 +1,56 @@
+{
+  "name": "Refund driven by Canada Workers Benefit (CWB) for low-income filer",
+  "description": "ON, age 28, single, $20,000 T4 employment, modest withholding. Tests refundable CWB credit (line 45300) topping up refund. CWB is a refundable benefit - it's paid even if no tax owing.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 28
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 20000,
+        "16": 980,
+        "18": 332,
+        "22": 1500,
+        "24": 20000,
+        "26": 20000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "45300": 1633
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 20000,
+      "26000": 19835,
+      "30000": 16129,
+      "33500": 18747,
+      "33800": 2718.36,
+      "40400": 2876,
+      "41700": 157.76,
+      "42800": 0.0,
+      "43500": 157.76,
+      "43700": 1500,
+      "45300": 1633,
+      "48200": 3133,
+      "48400": 2975.24,
+      "48500": 0
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "CWB max for single 2025: $1,633.",
+    "Federal tax: 20000 * 14.5% = 2900. Credits: 16129+980+332+1471 = 18912 * 14.5% = 2742.24",
+    "Net federal: 157.76.",
+    "ON tax before reduction: 300.02. ON low-income reduction: 2*$290 - 300.02 = $279.98 reduction.",
+    "ON tax after reduction: 20.04. Total payable: 157.76 + 20.04 = 177.80.",
+    "Total credits (tax withheld + refundable CWB): 1500 + 1633 = 3133.",
+    "REFUND: 3133 - 177.80 = 2955.20 (substantial refund — CWB + ON low-income reduction together top up over withholding)"
+  ]
+}

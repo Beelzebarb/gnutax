@@ -1,0 +1,53 @@
+{
+  "form_code": "GST370",
+  "title": "Employee and Partner GST/HST Rebate (GST370)",
+  "form_type": "supplementary_t1",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "45700"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "Excise Tax Act s.253. Employees who deducted GST/HST-inclusive employment expenses (T777) can recover the embedded tax. Rebate rate = applicable rate ÷ (100 + applicable rate). e.g., 13/113 in Ontario, 5/105 in Alberta.",
+  "lines": {
+    "expense_subject_to_gst": {
+      "title": "Employment expenses subject to GST/HST",
+      "type": "money",
+      "section": "gst370",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('gst370_eligible_expenses')"
+      }
+    },
+    "rebate_rate": {
+      "title": "Effective rebate rate",
+      "type": "pct",
+      "section": "gst370",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('province') == 'ON' or filing('province') == 'NB' or filing('province') == 'NL' or filing('province') == 'NS' or filing('province') == 'PE', 13.0/113.0, if_else(filing('province') == 'QC', 9.975/109.975, 5.0/105.0))",
+        "comment": "13% HST provinces / Quebec QST 9.975 / GST-only 5%."
+      }
+    },
+    "45700": {
+      "title": "GST/HST rebate (T1 line 45700)",
+      "type": "money",
+      "section": "gst370_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('expense_subject_to_gst') * line('rebate_rate')",
+        "feeds_t1_line": "45700",
+        "comment": "Refundable. Goes into income next year (line 10400) as a recovered amount."
+      }
+    }
+  }
+}

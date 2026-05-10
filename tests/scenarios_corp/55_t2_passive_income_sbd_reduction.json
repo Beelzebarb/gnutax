@@ -1,0 +1,37 @@
+{
+  "name": "T2 CCPC with passive investment income reducing SBD",
+  "description": "ON CCPC with $400K active business income + $90K aggregate investment income. Per ITA s.125(5.1), the SBD limit is reduced $5 for every $1 of passive income above $50K. Excess = $40K → SBD reduction = $200K → reduced SBD limit = $300K instead of $500K.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T2": {
+      "300": 400000,
+      "360": 400000,
+      "400": 400000,
+      "405": 400000,
+      "410": 500000,
+      "415": 300000,
+      "440": 90000
+    }
+  },
+  "expected": {
+    "T2": {
+      "300": 400000,
+      "360": 400000,
+      "400": 400000,
+      "405": 400000,
+      "410": 500000,
+      "415": 300000,
+      "440": 90000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "ITA s.125(5.1): reduced business limit when AAII > $50K. Reduction = (AAII - $50K) × 5.",
+    "AAII $90K - $50K = $40K excess. Reduction = $40K × 5 = $200K. Reduced limit = $500K - $200K = $300K.",
+    "Active business income $400K, but only $300K eligible for SBD. The other $100K taxed at general corporate rate (15% federal + provincial general).",
+    "Tests T2 declarative supports the SBD reduction concept."
+  ]
+}

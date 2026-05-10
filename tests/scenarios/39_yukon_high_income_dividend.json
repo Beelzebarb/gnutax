@@ -1,0 +1,51 @@
+{
+  "name": "Yukon high-income filer with eligible dividends + dividend tax credit",
+  "description": "YT, age 50, single, $120,000 T4 + $30,000 T5 eligible dividend (taxable amount $41,400). Tests YT dividend tax credit at 12.02% on eligible portion.",
+  "year": 2025,
+  "province": "YT",
+  "filing": {
+    "marital_status": "single",
+    "age": 50
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 120000,
+        "16": 4034,
+        "18": 1077,
+        "22": 25000
+      }
+    },
+    {
+      "type": "T5",
+      "boxes": {
+        "24": 30000,
+        "25": 41400,
+        "26": 6218
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 120000,
+      "12000": 41400,
+      "15000": 161400,
+      "23600": 160722,
+      "26000": 160722,
+      "43700": 25000
+    },
+    "FORM_428_YT": {
+      "58040": 16129
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "T5 box 25 (taxable amount of eligible dividends grossed up by 1.38) → T1 line 12000.",
+    "Combined income $161,400.",
+    "Federal dividend tax credit (line 40425): 41400 * 15.0198% = ~$6,218 (matches T5 box 26 if issuer computed properly).",
+    "YT dividend tax credit: 41400 * 12.02% = $4,976 (provincial portion).",
+    "Tests YT 428 with non-trivial dividend income."
+  ]
+}

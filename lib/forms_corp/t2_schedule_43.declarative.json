@@ -1,0 +1,80 @@
+{
+  "form_code": "T2_SCHEDULE_43",
+  "title": "Schedule 43 — Thin Capitalization",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "specified_non_resident_debt_avg": {
+      "title": "Avg outstanding debt to specified non-residents",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "equity_avg": {
+      "title": "Avg equity (retained earnings + contributed surplus + paid-up capital)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "interest_paid_to_non_residents": {
+      "title": "Interest paid to specified non-residents",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "permitted_debt": {
+      "title": "Permitted debt = 1.5 × equity",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('equity_avg') * 1.5"
+      }
+    },
+    "excess_debt": {
+      "title": "Excess debt over 1.5x equity",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('specified_non_resident_debt_avg') - line('permitted_debt'))"
+      }
+    },
+    "denied_interest_ratio": {
+      "title": "Denied interest ratio (excess / total debt)",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('specified_non_resident_debt_avg') > 0, line('excess_debt') / line('specified_non_resident_debt_avg'), 0)"
+      }
+    },
+    "denied_interest": {
+      "title": "Denied interest deduction (s.18(4))",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('interest_paid_to_non_residents') * line('denied_interest_ratio')",
+        "comment": "ITA s.18(4). Added back to T2.300 via Sch 1."
+      }
+    }
+  }
+}

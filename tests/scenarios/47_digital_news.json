@@ -1,0 +1,41 @@
+{
+  "name": "Digital news subscription credit (line 31350) — applies 2020-2024",
+  "description": "ON, age 45, $80,000 T4 in tax year 2024. Paid $400 to Globe and Mail digital subscription. Note: credit sunset for 2025.",
+  "year": 2024,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 45
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 80000,
+        "16": 3754,
+        "18": 1049,
+        "22": 12000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "31350": 400
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 80000,
+      "31350": 400,
+      "26000": 79369,
+      "43700": 12000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "ITA s.118.02: digital news subscription credit at 15% on up to $500 of qualifying digital subscriptions. Max credit = $75.",
+    "Available 2020-2024 inclusive (sunsets after 2024).",
+    "Filer enters $400 on line 31350. Federal credit = 400 × 14.5% (or 15% pre-2025) = $60 (2024 rate).",
+    "Tests year-2024 dist file works (rates indexed for that year)."
+  ]
+}

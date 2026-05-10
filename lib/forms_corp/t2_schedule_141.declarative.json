@@ -1,0 +1,58 @@
+{
+  "form_code": "T2_SCHEDULE_141",
+  "title": "Schedule 141 — Notes Checklist (GIFI)",
+  "form_type": "corp_schedule",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "auditor_review_status": {
+      "title": "Auditor / Reviewer status",
+      "type": "string",
+      "section": "notes",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "no_compilation_engagement": {
+      "title": "No compilation engagement?",
+      "type": "boolean",
+      "section": "notes",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "audited_by": {
+      "title": "Audited by (firm)",
+      "type": "string",
+      "section": "notes",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "qualifications": {
+      "title": "Audit qualifications",
+      "type": "string",
+      "section": "notes",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "notes_to_fs_count": {
+      "title": "Number of notes to F/S",
+      "type": "int",
+      "section": "notes",
+      "source": {
+        "kind": "manual_entry"
+      }
+    }
+  }
+}

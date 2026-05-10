@@ -1,0 +1,46 @@
+{
+  "form_code": "YT_CORP_CREDITS",
+  "title": "YT Corporate Tax Credits",
+  "form_type": "provincial_corp_credit",
+  "feeds_form": "FORM_T2_CORP_YT",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "yt_rd_qualifying": {
+      "title": "YT R&D qualifying expenditures",
+      "type": "money",
+      "section": "rd_credit",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('yt_rd_expenditures')"
+      }
+    },
+    "yt_rd_credit": {
+      "title": "YT R&D Tax Credit (25%)",
+      "type": "money",
+      "section": "rd_credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('yt_rd_qualifying') * 0.25"
+      }
+    },
+    "total_refundable": {
+      "title": "Total YT refundable corp credits",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('yt_rd_credit')"
+      }
+    }
+  }
+}

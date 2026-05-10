@@ -1,0 +1,1905 @@
+{
+  "form_code": "T2",
+  "title": "T2 Corporation Income Tax Return",
+  "form_type": "corporate_return",
+  "tax_year": 2024,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 55867.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 55867.0,
+        "upper": 111733.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 111733.0,
+        "upper": 173205.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 173205.0,
+        "upper": 246752.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 246752.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 68500.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 65000.0,
+      "rate_employee_employer": 0.059500000000000004,
+      "max_contribution_employee": 3867.5
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 63200.0,
+        "rate": 0.0166,
+        "max_premium_employee": 1049.12,
+        "max_premium_employer": 1468.77
+      },
+      "quebec": {
+        "max_insurable": 63200.0,
+        "rate": 0.0132,
+        "max_premium_employee": 834.24,
+        "max_premium_employer": 1167.94
+      }
+    },
+    "indexed_amounts_keys": [
+      "indexation_increase_per_year__indexation_increase",
+      "tax_bracket_thresholds__taxable_income_above_which_the_20_5_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_26_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_29_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_33_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__maximum_enhanced_amount_of_the_basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_less_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_children_under_age_18_a_dependant_spouse_or_common_law_partner_an_eligible_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__canada_employment_amount_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_other_infirm_dependants_age_18_or_older_maximum_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_canada_caregiver_amount",
+      "amounts_relating_to_non_refundable_tax_credits__disability_amount",
+      "amounts_relating_to_non_refundable_tax_credits__supplement_for_children_with_disabilities_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__threshold_relating_to_allowable_child_care_and_attendant_care_expenses",
+      "amounts_relating_to_non_refundable_tax_credits__adoption_expenses_maximum_per_adoption",
+      "amounts_relating_to_non_refundable_tax_credits__medical_expense_tax_credit_3_of_net_income_ceiling",
+      "old_age_security_repayment__old_age_security_repayment_threshold",
+      "certain_board_and_lodging_allowances_paid_to_players_on_sports_teams_or_members_of_recreation_programs__income_exclusion_maximum_per_month",
+      "tradesperson_s_tools_deduction__threshold_amount_relating_to_cost_of_eligible_tools",
+      "canada_training_credit_ctc__minimum_working_income_threshold",
+      "canada_training_credit_ctc__maximum_net_income",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__adult_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__child_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__phase_in_threshold_for_the_single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__family_net_income_at_which_credit_begins_to_phase_out",
+      "tax_free_savings_account_tfsa__annual_tfsa_dollar_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_before_june_25_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_after_june_24_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_exemption_amount_for_qualified_farm_or_fishing_property",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_deduction_amount_for_qualified_farm_or_fishing_property_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_before_june_25_2024_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_after_june_24_2024_since_of_the_capital_gain_is_taxable",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_under_age_6",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_aged_6_to_17",
+      "canada_child_benefit_ccb__adjusted_family_net_income_at_which_phase_out_begins",
+      "canada_child_benefit_ccb__second_phase_out_threshold",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_one_eligible_child",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_two_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_three_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_four_or_more_eligible_children",
+      "child_disability_benefit_cdb__maximum_benefit",
+      "child_disability_benefit_cdb__family_net_income_threshold_for_phase_out",
+      "federal_canada_workers_benefit_cwb__minimum_working_income_threshold",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_families",
+      "federal_canada_workers_benefit_cwb__adjusted_net_income_at_which_the_benefit_begins_to_phase_out_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__adjusted_family_net_income_at_which_the_benefit_begins_to_phase_out_for_families",
+      "federal_canada_workers_benefit_cwb__secondary_earner_exemption",
+      "cwb_disability_supplement__minimum_working_income_threshold",
+      "cwb_disability_supplement__maximum_supplement",
+      "cwb_disability_supplement__adjusted_net_income_at_which_the_supplement_begins_to_phase_out_for_single_individuals_with_no_children",
+      "cwb_disability_supplement__adjusted_family_net_income_at_which_the_supplement_begins_to_phase_out_for_families",
+      "rrsp_dollar_limit"
+    ]
+  },
+  "structure": {
+    "steps": [
+      {
+        "step": 1,
+        "title": "Identification",
+        "section": "identification"
+      },
+      {
+        "step": 2,
+        "title": "Attachments / additional information",
+        "section": "attachments"
+      },
+      {
+        "step": 3,
+        "title": "Net income or loss for income tax purposes",
+        "section": "income"
+      },
+      {
+        "step": 4,
+        "title": "Taxable income",
+        "section": "taxable_income"
+      },
+      {
+        "step": 5,
+        "title": "Small business deduction",
+        "section": "small_business"
+      },
+      {
+        "step": 6,
+        "title": "General tax reduction",
+        "section": "general_reduction"
+      },
+      {
+        "step": 7,
+        "title": "Refundable portion of Part I tax",
+        "section": "refundable_taxes"
+      },
+      {
+        "step": 8,
+        "title": "Federal credits + tax",
+        "section": "federal_tax"
+      },
+      {
+        "step": 9,
+        "title": "Provincial / territorial tax",
+        "section": "provincial_tax"
+      },
+      {
+        "step": 10,
+        "title": "Summary of tax + refund / balance owing",
+        "section": "balance"
+      }
+    ]
+  },
+  "lines": {
+    "1": {
+      "title": "Business number (BN)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "The BN is a 15-character number composed of three parts. The first nine characters identify your business. The \"RC\" identifies the corporation income tax program. The last four characters identify the particular program account. On line 001 , enter your BN for income tax purposes. Enter \"0001\" as the program account identifier unless the CRA has advised you to use a different one. You will find the corporation's BN on previous notices of assessment, account statements, or remittance forms. For more information, go to Business number . Note If you are a non-resident corporation that needs a BN ...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "2": {
+      "title": "Corporation's name",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Enter the full name of the corporation. Do not use abbreviations, and make sure the punctuation is correct.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "10": {
+      "title": "Address of head office",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Line 010 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 011 to 018. Lines 011 to 018 Enter the new head office address of the corporation, including the street number, street, city, province/territory/state, and postal code or zip code in the appropriate area. Complete line 017, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "11": {
+      "title": "Address of head office",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Line 010 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 011 to 018. Lines 011 to 018 Enter the new head office address of the corporation, including the street number, street, city, province/territory/state, and postal code or zip code in the appropriate area. Complete line 017, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "12": {
+      "title": "Address of head office",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Line 010 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 011 to 018. Lines 011 to 018 Enter the new head office address of the corporation, including the street number, street, city, province/territory/state, and postal code or zip code in the appropriate area. Complete line 017, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "13": {
+      "title": "Address of head office",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Line 010 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 011 to 018. Lines 011 to 018 Enter the new head office address of the corporation, including the street number, street, city, province/territory/state, and postal code or zip code in the appropriate area. Complete line 017, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "14": {
+      "title": "Address of head office",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Line 010 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 011 to 018. Lines 011 to 018 Enter the new head office address of the corporation, including the street number, street, city, province/territory/state, and postal code or zip code in the appropriate area. Complete line 017, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "15": {
+      "title": "Address of head office",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Line 010 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 011 to 018. Lines 011 to 018 Enter the new head office address of the corporation, including the street number, street, city, province/territory/state, and postal code or zip code in the appropriate area. Complete line 017, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "16": {
+      "title": "Address of head office",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Line 010 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 011 to 018. Lines 011 to 018 Enter the new head office address of the corporation, including the street number, street, city, province/territory/state, and postal code or zip code in the appropriate area. Complete line 017, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "17": {
+      "title": "Address of head office",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Line 010 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 011 to 018. Lines 011 to 018 Enter the new head office address of the corporation, including the street number, street, city, province/territory/state, and postal code or zip code in the appropriate area. Complete line 017, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html",
+      "description": {
+        "summary": "Enter the amount from line 17 on line 32300 of your Income Tax and Benefit Return.",
+        "full_description_path": "docs/extracted/lines/17.json",
+        "source_url": null
+      }
+    },
+    "18": {
+      "title": "Address of head office",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Line 010 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 011 to 018. Lines 011 to 018 Enter the new head office address of the corporation, including the street number, street, city, province/territory/state, and postal code or zip code in the appropriate area. Complete line 017, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html",
+      "description": {
+        "summary": "If you have unused current-year amounts and you are transferring an amount to another individual, complete lines 18 to 25 . If you have unused current-year amounts and you are not transferring an amount to another individual, complete lines 18, 19, 20, and 25 only.",
+        "full_description_path": "docs/extracted/lines/18.json",
+        "source_url": null
+      }
+    },
+    "20": {
+      "title": "Mailing address",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's mailing address is different from its head office address. Line 020 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 021 to 028. Lines 021 to 028 Enter the new mailing address of the corporation by completing lines 021 to 028. Complete line 027, if it applies. If the corporation's mailing address changes, you can change this address: online through My Business Account or through Represent a Client by writing to your tax centre as soon as possible",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html",
+      "description": {
+        "summary": "If you have unused current-year amounts and you are transferring an amount to another individual, complete lines 18 to 25 . If you have unused current-year amounts and you are not transferring an amount to another individual, complete lines 18, 19, 20, and 25 only.",
+        "full_description_path": "docs/extracted/lines/20.json",
+        "source_url": null
+      }
+    },
+    "21": {
+      "title": "Mailing address",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's mailing address is different from its head office address. Line 020 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 021 to 028. Lines 021 to 028 Enter the new mailing address of the corporation by completing lines 021 to 028. Complete line 027, if it applies. If the corporation's mailing address changes, you can change this address: online through My Business Account or through Represent a Client by writing to your tax centre as soon as possible",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html",
+      "description": {
+        "summary": "If you have unused current-year amounts and you are transferring an amount to another individual, complete lines 18 to 25 . If you have unused current-year amounts and you are not transferring an amount to another individual, complete lines 18, 19, 20, and 25 only.",
+        "full_description_path": "docs/extracted/lines/21.json",
+        "source_url": null
+      }
+    },
+    "22": {
+      "title": "Mailing address",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's mailing address is different from its head office address. Line 020 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 021 to 028. Lines 021 to 028 Enter the new mailing address of the corporation by completing lines 021 to 028. Complete line 027, if it applies. If the corporation's mailing address changes, you can change this address: online through My Business Account or through Represent a Client by writing to your tax centre as soon as possible",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html",
+      "description": {
+        "summary": "If you have unused current-year amounts and you are transferring an amount to another individual, complete lines 18 to 25 . If you have unused current-year amounts and you are not transferring an amount to another individual, complete lines 18, 19, 20, and 25 only.",
+        "full_description_path": "docs/extracted/lines/22.json",
+        "source_url": null
+      }
+    },
+    "23": {
+      "title": "Mailing address",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's mailing address is different from its head office address. Line 020 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 021 to 028. Lines 021 to 028 Enter the new mailing address of the corporation by completing lines 021 to 028. Complete line 027, if it applies. If the corporation's mailing address changes, you can change this address: online through My Business Account or through Represent a Client by writing to your tax centre as soon as possible",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html",
+      "description": {
+        "summary": "If you have unused current-year amounts and you are transferring an amount to another individual, complete lines 18 to 25 . If you have unused current-year amounts and you are not transferring an amount to another individual, complete lines 18, 19, 20, and 25 only.",
+        "full_description_path": "docs/extracted/lines/23.json",
+        "source_url": null
+      }
+    },
+    "24": {
+      "title": "Mailing address",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's mailing address is different from its head office address. Line 020 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 021 to 028. Lines 021 to 028 Enter the new mailing address of the corporation by completing lines 021 to 028. Complete line 027, if it applies. If the corporation's mailing address changes, you can change this address: online through My Business Account or through Represent a Client by writing to your tax centre as soon as possible",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html",
+      "description": {
+        "summary": "If you have unused current-year amounts and you are transferring an amount to another individual, complete lines 18 to 25 . If you have unused current-year amounts and you are not transferring an amount to another individual, complete lines 18, 19, 20, and 25 only.",
+        "full_description_path": "docs/extracted/lines/24.json",
+        "source_url": null
+      }
+    },
+    "25": {
+      "title": "Mailing address",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's mailing address is different from its head office address. Line 020 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 021 to 028. Lines 021 to 028 Enter the new mailing address of the corporation by completing lines 021 to 028. Complete line 027, if it applies. If the corporation's mailing address changes, you can change this address: online through My Business Account or through Represent a Client by writing to your tax centre as soon as possible",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html",
+      "description": {
+        "summary": "If you have unused current-year amounts and you are transferring an amount to another individual, complete lines 18 to 25 . If you have unused current-year amounts and you are not transferring an amount to another individual, complete lines 18, 19, 20, and 25 only.",
+        "full_description_path": "docs/extracted/lines/25.json",
+        "source_url": null
+      }
+    },
+    "26": {
+      "title": "Mailing address",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's mailing address is different from its head office address. Line 020 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 021 to 028. Lines 021 to 028 Enter the new mailing address of the corporation by completing lines 021 to 028. Complete line 027, if it applies. If the corporation's mailing address changes, you can change this address: online through My Business Account or through Represent a Client by writing to your tax centre as soon as possible",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "27": {
+      "title": "Mailing address",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's mailing address is different from its head office address. Line 020 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 021 to 028. Lines 021 to 028 Enter the new mailing address of the corporation by completing lines 021 to 028. Complete line 027, if it applies. If the corporation's mailing address changes, you can change this address: online through My Business Account or through Represent a Client by writing to your tax centre as soon as possible",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "28": {
+      "title": "Mailing address",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's mailing address is different from its head office address. Line 020 – Has this address changed since the last time the CRA was notified? If you answer no , do not complete lines 021 to 028. Lines 021 to 028 Enter the new mailing address of the corporation by completing lines 021 to 028. Complete line 027, if it applies. If the corporation's mailing address changes, you can change this address: online through My Business Account or through Represent a Client by writing to your tax centre as soon as possible",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "30": {
+      "title": "Location of books and records",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's books and records address is different from its head office address. Line 030 – Has the location of books and records changed since the last time the CRA was notified? If you answer no , do not complete lines 031 to 038. If this is your first year of filing after incorporation or amalgamation, you must tick yes and complete lines 031 to 038. Lines 031 to 038 Enter the address of the location where the corporation keeps its books and records by completing lines 031 to 038. Complete line 037, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "31": {
+      "title": "Location of books and records",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's books and records address is different from its head office address. Line 030 – Has the location of books and records changed since the last time the CRA was notified? If you answer no , do not complete lines 031 to 038. If this is your first year of filing after incorporation or amalgamation, you must tick yes and complete lines 031 to 038. Lines 031 to 038 Enter the address of the location where the corporation keeps its books and records by completing lines 031 to 038. Complete line 037, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "32": {
+      "title": "Location of books and records",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's books and records address is different from its head office address. Line 030 – Has the location of books and records changed since the last time the CRA was notified? If you answer no , do not complete lines 031 to 038. If this is your first year of filing after incorporation or amalgamation, you must tick yes and complete lines 031 to 038. Lines 031 to 038 Enter the address of the location where the corporation keeps its books and records by completing lines 031 to 038. Complete line 037, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "33": {
+      "title": "Location of books and records",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's books and records address is different from its head office address. Line 030 – Has the location of books and records changed since the last time the CRA was notified? If you answer no , do not complete lines 031 to 038. If this is your first year of filing after incorporation or amalgamation, you must tick yes and complete lines 031 to 038. Lines 031 to 038 Enter the address of the location where the corporation keeps its books and records by completing lines 031 to 038. Complete line 037, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "34": {
+      "title": "Location of books and records",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's books and records address is different from its head office address. Line 030 – Has the location of books and records changed since the last time the CRA was notified? If you answer no , do not complete lines 031 to 038. If this is your first year of filing after incorporation or amalgamation, you must tick yes and complete lines 031 to 038. Lines 031 to 038 Enter the address of the location where the corporation keeps its books and records by completing lines 031 to 038. Complete line 037, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "35": {
+      "title": "Location of books and records",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's books and records address is different from its head office address. Line 030 – Has the location of books and records changed since the last time the CRA was notified? If you answer no , do not complete lines 031 to 038. If this is your first year of filing after incorporation or amalgamation, you must tick yes and complete lines 031 to 038. Lines 031 to 038 Enter the address of the location where the corporation keeps its books and records by completing lines 031 to 038. Complete line 037, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "36": {
+      "title": "Location of books and records",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's books and records address is different from its head office address. Line 030 – Has the location of books and records changed since the last time the CRA was notified? If you answer no , do not complete lines 031 to 038. If this is your first year of filing after incorporation or amalgamation, you must tick yes and complete lines 031 to 038. Lines 031 to 038 Enter the address of the location where the corporation keeps its books and records by completing lines 031 to 038. Complete line 037, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "37": {
+      "title": "Location of books and records",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's books and records address is different from its head office address. Line 030 – Has the location of books and records changed since the last time the CRA was notified? If you answer no , do not complete lines 031 to 038. If this is your first year of filing after incorporation or amalgamation, you must tick yes and complete lines 031 to 038. Lines 031 to 038 Enter the address of the location where the corporation keeps its books and records by completing lines 031 to 038. Complete line 037, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "38": {
+      "title": "Location of books and records",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete this area if the corporation's books and records address is different from its head office address. Line 030 – Has the location of books and records changed since the last time the CRA was notified? If you answer no , do not complete lines 031 to 038. If this is your first year of filing after incorporation or amalgamation, you must tick yes and complete lines 031 to 038. Lines 031 to 038 Enter the address of the location where the corporation keeps its books and records by completing lines 031 to 038. Complete line 037, if it applies.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "40": {
+      "title": "Type of corporation at the end of the tax year",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Line 040 Tick the box that describes the corporation type at the end of the tax year . The corporation type determines whether or not the corporation is entitled to certain rates and deductions. See the following for details. Reference IT-391, Status of Corporations Box 1 – Canadian-controlled private corporation (CCPC) The corporation is a CCPC if it meets all of the following requirements at the end of the tax year: it is a private corporation it is a corporation that was resident in Canada and was either incorporated in Canada or resident in Canada from June 18, 1971, to the end of the tax ...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "43": {
+      "title": "Type of corporation at the end of the tax year",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Line 040 Tick the box that describes the corporation type at the end of the tax year . The corporation type determines whether or not the corporation is entitled to certain rates and deductions. See the following for details. Reference IT-391, Status of Corporations Box 1 – Canadian-controlled private corporation (CCPC) The corporation is a CCPC if it meets all of the following requirements at the end of the tax year: it is a private corporation it is a corporation that was resident in Canada and was either incorporated in Canada or resident in Canada from June 18, 1971, to the end of the tax ...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "60": {
+      "title": "Tax year start and tax year-end",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "The corporation's tax year is its fiscal period. A fiscal period cannot be longer than 53 weeks (371 days). In the spaces provided, enter the first and last days of the tax year. If the particular time of day applies, enter the hours and minutes to specify the time. The first day of this tax year has to be the day after the last day of the previous tax year. You have to file a return for every calendar year. A new corporation may choose any tax year-end as long as its first tax year does not exceed 53 weeks from the date it was either incorporated or formed as a result of an amalgamation. Make...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "61": {
+      "title": "Tax year start and tax year-end",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "The corporation's tax year is its fiscal period. A fiscal period cannot be longer than 53 weeks (371 days). In the spaces provided, enter the first and last days of the tax year. If the particular time of day applies, enter the hours and minutes to specify the time. The first day of this tax year has to be the day after the last day of the previous tax year. You have to file a return for every calendar year. A new corporation may choose any tax year-end as long as its first tax year does not exceed 53 weeks from the date it was either incorporated or formed as a result of an amalgamation. Make...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "63": {
+      "title": "Has there been an acquisition of control resulting in the application of subsection 249(4) since the tax year start on line 060 ?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you answer yes , enter on line 065 the date the control was acquired. There is an acquisition of control when, during the tax year, a person or group of persons acquired control of the corporation. When control is acquired, subsection 249(4) provides that the tax year of the corporation ends immediately before that control is acquired. You do not need approval for the changed tax year. File a return for the tax year that ends immediately before control is acquired. The next tax year starts at the time control is acquired, and the corporation can choose any tax year-end within the next 53 we...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "65": {
+      "title": "Has there been an acquisition of control resulting in the application of subsection 249(4) since the tax year start on line 060 ?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you answer yes , enter on line 065 the date the control was acquired. There is an acquisition of control when, during the tax year, a person or group of persons acquired control of the corporation. When control is acquired, subsection 249(4) provides that the tax year of the corporation ends immediately before that control is acquired. You do not need approval for the changed tax year. File a return for the tax year that ends immediately before control is acquired. The next tax year starts at the time control is acquired, and the corporation can choose any tax year-end within the next 53 we...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "66": {
+      "title": "Is the date on line 061 a deemed tax year-end according to subsection 249(3.1) ?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If at any time a corporation becomes or stops being a Canadian-controlled private corporation (CCPC) for any reason other than an acquisition of control, subsection 249(3.1) provides that the tax year of the corporation is deemed to end immediately before that change. You do not need the minister's approval for the changed tax year. File a return for the tax year that ends immediately before the change. The next tax year is deemed to start on the date that the corporation type changed, and the corporation can choose any tax year-end within the next 53 weeks. If the change occurs up to seven da...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "67": {
+      "title": "Is the corporation a professional corporation that is a member of a partnership?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "A professional corporation is a corporation that carries on the professional practice of an accountant, dentist, lawyer (including a notary in the province of Quebec), medical doctor, veterinarian, or chiropractor. Billed-basis accounting for professional corporations For tax years that begin after March 21, 2017 , professional corporations are not allowed to use billed-basis accounting anymore. That is, they are no longer permitted to elect to exclude the value of work in progress at the end of a tax year from business income for that year. As a transitional measure, where a corporation has e...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "70": {
+      "title": "Is this the first year of filing after incorporation?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you answer yes , you have to file Schedule 24, First Time Filer After Incorporation, Amalgamation, or Winding-up of a Subsidiary into a Parent , with your return. If you do not file Schedule 24, the processing of your return may be delayed. See chapters 2 and 3 for other schedules you may have to attach to your return. Note The tax year of a new corporation cannot be longer than 53 weeks from the date it was incorporated. If this is your first year of filing after incorporation, you must tick yes at line 030 and complete lines 031 to 038.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "71": {
+      "title": "Is this the first year of filing after amalgamation?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you answer yes , you have to file Schedule 24, First Time Filer After Incorporation, Amalgamation, or Winding-up of a Subsidiary into a Parent , with your return. If you do not file Schedule 24, the processing of your return may be delayed. Note The tax year of a new corporation cannot be longer than 53 weeks from the date it was amalgamated. If this is your first year of filing after amalgamation, you must tick yes at line 030 and complete lines 031 to 038.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "72": {
+      "title": "Has there been a wind-up of a subsidiary under section 88 during the current tax year?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you answer yes , you have to file Schedule 24, First Time Filer After Incorporation, Amalgamation, or Winding-up of a Subsidiary into a Parent , with your return. If you do not file Schedule 24, the processing of your return may be delayed. Reference IT-126, Meaning of \"Winding-up\"",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "76": {
+      "title": "Is this the final tax year before amalgamation?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Predecessor corporations filing their last returns have to answer yes to this question on their final returns. When two or more corporations amalgamate, each of the predecessor corporations has to file a return for the period ending immediately before the effective date of amalgamation. The effective date of amalgamation is governed by corporate law. Generally, the effective date is on the certificate of amalgamation or the letters patent of amalgamation. Note The CRA cannot accept returns filed for the period ending just before a date that is not the effective date of amalgamation. Reference ...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "78": {
+      "title": "Is this the final return up to dissolution?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "You have to answer yes if you have already permanently dissolved your corporation with the incorporating authority and you are filing your final return for a tax year ending on the date of dissolution. You will find the date of dissolution on the articles of dissolution. The responsible representative has to get a clearance certificate from the tax services office before distributing any of the corporation's property under his or her control. By getting the certificate, the responsible representative will avoid being personally liable for the unpaid taxes, interest, and penalties. Include Sche...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "79": {
+      "title": "If an election was made under section 261",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If the return is not reported in Canadian currency, indicate the functional currency used. Corporations resident in Canada throughout the tax year can elect to report in a functional currency, except for: investment corporations mortgage investment corporations mutual fund corporations A functional currency is a currency of a country other than Canada that is both: a qualifying currency (currently, the British pound, the euro, the Australian dollar, the U.S. dollar, and the Japanese yen) the primary currency in which the taxpayer keeps its records and books of account for financial reporting p...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "80": {
+      "title": "Is the corporation a resident of Canada?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you answer no , enter the country of residence on line 081 and file Schedule 97, Additional Information on Non-resident Corporations in Canada . Non-resident corporations have to mail their returns to the Sudbury Tax Centre. See Non-resident corporations for the address and telephone and fax numbers. Note Certain non-resident corporations can file electronically through Corporation Internet Filing and do not have to mail their returns to the Sudbury Tax Centre. Line 082 – Is the non-resident corporation claiming an exemption under an income tax treaty? If you answer yes , file Schedule 91, ...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "81": {
+      "title": "Is the corporation a resident of Canada?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you answer no , enter the country of residence on line 081 and file Schedule 97, Additional Information on Non-resident Corporations in Canada . Non-resident corporations have to mail their returns to the Sudbury Tax Centre. See Non-resident corporations for the address and telephone and fax numbers. Note Certain non-resident corporations can file electronically through Corporation Internet Filing and do not have to mail their returns to the Sudbury Tax Centre. Line 082 – Is the non-resident corporation claiming an exemption under an income tax treaty? If you answer yes , file Schedule 91, ...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "82": {
+      "title": "Is the corporation a resident of Canada?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you answer no , enter the country of residence on line 081 and file Schedule 97, Additional Information on Non-resident Corporations in Canada . Non-resident corporations have to mail their returns to the Sudbury Tax Centre. See Non-resident corporations for the address and telephone and fax numbers. Note Certain non-resident corporations can file electronically through Corporation Internet Filing and do not have to mail their returns to the Sudbury Tax Centre. Line 082 – Is the non-resident corporation claiming an exemption under an income tax treaty? If you answer yes , file Schedule 91, ...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "85": {
+      "title": "If the corporation is exempt from tax under section 149",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If the corporation is exempt from tax under section 149, tick one of the boxes following this line. These corporations, which include non-profit organizations, do not usually have to pay any corporation income tax because they are exempted by one of the following paragraphs: Box 1 – Exempt under paragraph 149(1)(e) or (l) Tick this box if one of the two following paragraphs applies: Paragraph 149(1)(e) exempts the following types of organizations, as long as no part of the income of these organizations was payable or otherwise available for the personal benefit of proprietors, members, or shar...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-1-page-1-t2-return.html"
+    },
+    "001": {
+      "title": "Business number",
+      "type": "code",
+      "step": 1,
+      "source": {
+        "kind": "scaffold"
+      }
+    },
+    "002": {
+      "title": "Corporation name",
+      "type": "text",
+      "step": 1,
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "010": {
+      "title": "Operating name (if different)",
+      "type": "text",
+      "step": 1,
+      "source": {
+        "kind": "scaffold"
+      }
+    },
+    "020": {
+      "title": "Mailing address",
+      "type": "text",
+      "step": 1,
+      "source": {
+        "kind": "scaffold"
+      }
+    },
+    "060": {
+      "title": "Tax year start",
+      "type": "date",
+      "step": 1,
+      "source": {
+        "kind": "scaffold"
+      }
+    },
+    "061": {
+      "title": "Tax year end",
+      "type": "date",
+      "step": 1,
+      "source": {
+        "kind": "scaffold"
+      }
+    },
+    "063": {
+      "title": "First year of filing after incorporation",
+      "type": "boolean",
+      "step": 1,
+      "source": {
+        "kind": "scaffold"
+      }
+    },
+    "080": {
+      "title": "Date of incorporation",
+      "type": "date",
+      "step": 1,
+      "source": {
+        "kind": "scaffold"
+      }
+    },
+    "082": {
+      "title": "Type of corporation",
+      "type": "code",
+      "step": 1,
+      "source": {
+        "kind": "scaffold"
+      }
+    },
+    "085": {
+      "title": "Province / territory of jurisdiction",
+      "type": "code",
+      "step": 1,
+      "source": {
+        "kind": "scaffold"
+      }
+    },
+    "100": {
+      "title": "Total assets per balance sheet (Schedule 100)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_100",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "101": {
+      "title": "Is the corporation electing under Regulation 1101(5q)?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Tick the yes or no box. This election allows you to include certain property usually included in classes 8 and 43 in a separate class. You have to have acquired each property at a capital cost of at least $1,000 . The types of properties that qualify for this election include manufacturing and processing property, photocopiers, and electronic communications equipment, such as facsimile transmission devices or telephone equipment. You can elect to classify a property in a separate class or several properties in one or more than one separate class. This election can allow you to claim a terminal...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "125": {
+      "title": "Net income per financial statements (Schedule 125)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_125",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description": {
+        "summary": "If you have received income from an RDSP in 2025, enter the amount shown in box 131 of your T4A slips. For more information, see What is a registered disability savings plan (RDSP) . Note The RDSP income you report will not be included in the calculation of your GST/HST credit, your Canada child benefit (CCB) payments, the social benefits repayment ( line 23500 ) , the refundable medical expense supplement ( line 45200 ) , or the Canada workers benefit (CWB) ( li ne 45300 ). Completing your tax return On line 12500 , enter the amount shown in box 131 of your T4A slips . Forms and publications ...",
+        "full_description_path": "docs/extracted/lines/125.json",
+        "source_url": null
+      }
+    },
+    "141": {
+      "title": "GIFI cost of goods sold totals",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_125",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "172": {
+      "title": "Has the corporation made payments to, or received amounts from, a retirement compensation arrangement in the year?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "To answer this question, tick the yes or no box. No schedule or form is required.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-2-page-2-t2-return.html"
+    },
+    "199": {
+      "title": "Total Schedule 1 additions",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_1",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "270": {
+      "title": "Net income (loss) per financial statements (Schedule 125)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_125",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "If the corporation used the IFRS to prepare its financial statements, answer yes to this question. The IFRS is mandatory for all publicly accountable enterprises. This includes corporations that have calculated their financial statements in accordance with the IFRS but have not complied with all aspects of the IFRS . A corporation that has issued, or is in a process of issuing, publicly-traded debt or equity instruments or who holds assets in a fiduciary capacity for a broad group of outsiders is generally considered to be a publicly accountable enterprise. For the first year when IFRS is adop...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "280": {
+      "title": "Is the corporation inactive?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Even if a corporation is inactive, which means it has not operated during the tax year, it has to file a return. Note Corporations that are inactive throughout the tax year and that do not have balance sheet or income statement information to report do not have to attach schedules 100 , 125 , and 141 to their T2 return. However, they will be accepted if filed.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "284": {
+      "title": "Specify the principal products mined, manufactured, sold, constructed, or services provided, giving the approximate percentage of the total revenue that each product or service represents",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you file electronically, enter the proper North American Industry Classification System (NAICS) code before completing lines 284 to 289. If you do not select the business activity, you will have problems and errors when you prepare the T2 return to be transmitted electronically or printed in bar-code format. Break down the business activity into the following categories: the principal products mined, manufactured, sold, or constructed the services provided Also, give the approximate percentage of the corporation's total revenue that each product or service represents.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "285": {
+      "title": "Specify the principal products mined, manufactured, sold, constructed, or services provided, giving the approximate percentage of the total revenue that each product or service represents",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you file electronically, enter the proper North American Industry Classification System (NAICS) code before completing lines 284 to 289. If you do not select the business activity, you will have problems and errors when you prepare the T2 return to be transmitted electronically or printed in bar-code format. Break down the business activity into the following categories: the principal products mined, manufactured, sold, or constructed the services provided Also, give the approximate percentage of the corporation's total revenue that each product or service represents.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "286": {
+      "title": "Specify the principal products mined, manufactured, sold, constructed, or services provided, giving the approximate percentage of the total revenue that each product or service represents",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you file electronically, enter the proper North American Industry Classification System (NAICS) code before completing lines 284 to 289. If you do not select the business activity, you will have problems and errors when you prepare the T2 return to be transmitted electronically or printed in bar-code format. Break down the business activity into the following categories: the principal products mined, manufactured, sold, or constructed the services provided Also, give the approximate percentage of the corporation's total revenue that each product or service represents.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "287": {
+      "title": "Specify the principal products mined, manufactured, sold, constructed, or services provided, giving the approximate percentage of the total revenue that each product or service represents",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you file electronically, enter the proper North American Industry Classification System (NAICS) code before completing lines 284 to 289. If you do not select the business activity, you will have problems and errors when you prepare the T2 return to be transmitted electronically or printed in bar-code format. Break down the business activity into the following categories: the principal products mined, manufactured, sold, or constructed the services provided Also, give the approximate percentage of the corporation's total revenue that each product or service represents.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "288": {
+      "title": "Specify the principal products mined, manufactured, sold, constructed, or services provided, giving the approximate percentage of the total revenue that each product or service represents",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you file electronically, enter the proper North American Industry Classification System (NAICS) code before completing lines 284 to 289. If you do not select the business activity, you will have problems and errors when you prepare the T2 return to be transmitted electronically or printed in bar-code format. Break down the business activity into the following categories: the principal products mined, manufactured, sold, or constructed the services provided Also, give the approximate percentage of the corporation's total revenue that each product or service represents.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "289": {
+      "title": "Specify the principal products mined, manufactured, sold, constructed, or services provided, giving the approximate percentage of the total revenue that each product or service represents",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If you file electronically, enter the proper North American Industry Classification System (NAICS) code before completing lines 284 to 289. If you do not select the business activity, you will have problems and errors when you prepare the T2 return to be transmitted electronically or printed in bar-code format. Break down the business activity into the following categories: the principal products mined, manufactured, sold, or constructed the services provided Also, give the approximate percentage of the corporation's total revenue that each product or service represents.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "290": {
+      "title": "Did the corporation meet the definition of substantive CCPC under subsection 248(1) at any time in the tax year?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Substantive CCPC – Deferral of tax using foreign entities A private corporation that is a Canadian-controlled private corporation (CCPC) is subject to refundable Part I tax, such that in certain circumstances, it may be advantageous for a private corporation to cease to be a CCPC . Tax planning strategies have developed that rely on a loss of CCPC status before the realization of investment income. The concept of substantive CCPC eliminates this potential advantage by taxing passive income earned by a substantive CCPC in the same way as if the corporation was a CCPC . A substantive CCPC is a p...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "291": {
+      "title": "Net loss per Schedule 125 (negative if loss)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_125",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "Tick the yes or no box.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "292": {
+      "title": "Did the corporation emigrate from Canada during the tax year?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Tick the yes or no box.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "293": {
+      "title": "Do you want to be considered as a quarterly instalment remitter, if you are eligible?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "A small- CCPC is eligible to make quarterly instalment payments if it meets certain conditions. To determine if you are eligible, see Guide T7B-Corp, Corporation Instalment Guide .",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "294": {
+      "title": "If the corporation was eligible to remit instalments on a quarterly basis for part of the tax year, provide the date the corporation ceased to be eligible",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Indicate the date that the corporation ceased to be eligible to remit instalments on a quarterly basis.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "295": {
+      "title": "If the corporation's major business activity is construction, did you have any subcontractors during the tax year?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Tick the yes or no box. Major business activity All individuals, partnerships, and corporations whose principal business activity is construction have to report payments made to subcontractors. For these purposes, construction is defined as erecting, installing, altering, modifying, repairing, improving, demolishing, dismantling, or removing any structure or part, including but not limited to buildings, roads, and bridges. Who is a subcontractor? A subcontractor is an individual, partnership, or corporation that provides construction services. For more information, go to T5018 slip – Statement...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "299": {
+      "title": "Total Schedule 1 deductions",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_1",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "300": {
+      "title": "Net income / loss for income tax purposes",
+      "type": "money",
+      "step": 3,
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_1",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "On line 300, enter the net income or loss for income tax purposes , as you calculated on Schedule 1. If you did not have to make any adjustments to the net income or loss from the financial statements or the General Index of Financial Information (GIFI), enter on line 300 the net income or loss from the income statement. Show the amount of any loss in brackets. Note On Schedule 1, do not deduct charitable donations, taxable dividends, net capital losses, non-capital losses, farm losses, or restricted farm losses from other years. You have to deduct these items from net income for income tax pu...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.9",
+        "concept": "Corporate net income for tax purposes",
+        "ita_heading": "Income",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Income or Loss from a Business or Property",
+          "Basic Rules"
+        ],
+        "ita_text_excerpt": "Income 9 (1) Subject to this Part, a taxpayer’s income for a taxation year from a business or property is the taxpayer’s profit from that business or property for the year. Loss (2) Subject to section 31, a taxpayer’s loss for a taxation year from a business or property is the amount of the taxpayer’s loss, if any, for the taxation year from that source computed by applying the provisions of this "
+      }
+    },
+    "311": {
+      "title": "Charitable donations (Schedule 2)",
+      "type": "money",
+      "step": 3,
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_2",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "Complete Schedule 2, Charitable Donations and Gifts , if, during the tax year, you made charitable donations, or unused charitable donations were transferred from a predecessor corporation after amalgamation or from a subsidiary corporation after wind-up. You can claim a deduction from net income for charitable donations made to any of the following qualified donees: registered charities (including registered national arts service organizations) registered journalism organizations registered Canadian amateur athletic associations registered housing corporations resident in Canada set up only t...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "313": {
+      "title": "Cultural gifts",
+      "type": "money",
+      "step": 3,
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_2",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "Complete Part 3 of Schedule 2 if, during the tax year, one of the following occurred: you donated cultural gifts the cultural gifts were transferred from a predecessor corporation after amalgamation or from a subsidiary corporation after wind-up You can claim a deduction from net income for a gift of certified cultural property that you made to a designated institution or public authority. The most you can deduct is the total eligible amount of the gifts donated in the current tax year and any undeducted amounts from the five previous years. If the eligible amount of cultural gifts is more tha...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "314": {
+      "title": "Ecological gifts",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete Part 4 of Schedule 2 if, during the tax year, one of the following occurred: you made certified ecological gifts the ecological gifts were transferred from a predecessor corporation after amalgamation, or from a subsidiary corporation after wind-up You can claim a deduction from net income for certified ecological gifts made to: Canada, a province, or a territory an approved Canadian municipality or municipal or public body performing a function of government in Canada an approved registered charity (other than a private foundation) An ecological gift is a gift of land (including a co...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "315": {
+      "title": "Investments / loss carryback",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "320": {
+      "title": "Taxable dividends deductible under section 112 or 113",
+      "type": "money",
+      "step": 3,
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_3",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "Complete Schedule 3, Dividends Received, Taxable Dividends Paid, and Part IV Tax Calculation , if you either received or paid dividends. For details on how to complete Schedule 3, see Parts 3 and 4 of Schedule 3 and Line 712 – Part IV tax payable . Section 112 and subsection 138(6) of the Act allow corporations that receive intercorporate dividends to claim a deduction equal to the amount of dividends received. The dividend received deduction under subsections 112(1) , 112(2), and 138(6) will be denied for any dividends received or deemed received (if the shares were held by the financial inst...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.112",
+        "additional": [
+          "ITA s.113"
+        ],
+        "concept": "Inter-corporate dividend deduction",
+        "ita_heading": "Deduction of taxable dividends received by corporation resident in Canada",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Taxable Income",
+          "Lump-sum Payments"
+        ],
+        "ita_text_excerpt": "Deduction of taxable dividends received by corporation resident in Canada 112 (1) Where a corporation in a taxation year has received a taxable dividend from (a) a taxable Canadian corporation, or (b) a corporation resident in Canada (other than a non-resident-owned investment corporation or a corporation exempt from tax under this Part) and controlled by it, an amount equal to the dividend may be"
+      }
+    },
+    "323": {
+      "title": "Inter-corporate dividend deduction (s.112)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_3",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "325": {
+      "title": "Part VI.1 dividends paid",
+      "type": "money",
+      "step": 3,
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "A corporation that pays Part VI.1 tax on dividends it paid on taxable preferred shares and short-term preferred shares can deduct 3.5 times the Part VI.1 tax the corporation has to pay. For details on how to calculate Part VI.1 tax, see Line 724 – Part VI.1 tax payable . On line 325, enter the Part VI.1 tax times 3.5. Reference Paragraph 110(1)(k)",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "330": {
+      "title": "Pre-1972 capital surplus on hand",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "331": {
+      "title": "Non-capital losses of prior years (Schedule 4)",
+      "type": "money",
+      "step": 3,
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_4",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "On line 331, enter any non-capital losses carried forward from previous years to reduce taxable income from line 130 of Schedule 4. On line 330 of Schedule 3, enter the amount of current-year non-capital losses, and on line 335, enter the non-capital losses from previous years to be used to reduce dividends subject to Part IV tax. The total of those two amounts has to be entered as an applied amount on line 135 of Schedule 4. For details, see Part 1 – Non-capital losses . References Paragraphs 111(1)(a), 186(1)(c), and 186(1)(d)",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.111(1)(a)",
+        "concept": "Non-capital loss carry-over",
+        "ita_heading": "Losses deductible",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Taxable Income",
+          "Lump-sum Payments"
+        ],
+        "ita_text_excerpt": "Losses deductible 111 (1) For the purpose of computing the taxable income of a taxpayer for a taxation year, there may be deducted such portion as the taxpayer may claim of the taxpayer’s Non-capital losses (a) non-capital losses for the 20 taxation years immediately preceding and the 3 taxation years immediately following the year; Restricted interest and financing expenses (a.1) restricted inter"
+      }
+    },
+    "332": {
+      "title": "Net capital losses of prior years (Schedule 4)",
+      "type": "money",
+      "step": 3,
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_4",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "On line 332, enter the amount of net capital losses from previous years that you applied against taxable capital gain incurred in the year. This amount is the capital loss entered on line 225 of Schedule 4 that you multiply by 50%. See Part 2 – Capital losses for details. Note A net capital loss can create a non-capital loss in the year you apply it, because the net capital loss is not limited to reducing the taxable income, but to reducing the taxable capital gain in that year. References Section 38 Subsections 111(1.1) and 111(8) Paragraph 111(1)(b)",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.111(1)(b)",
+        "concept": "Net capital loss carry-over",
+        "ita_heading": "Losses deductible",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Taxable Income",
+          "Lump-sum Payments"
+        ],
+        "ita_text_excerpt": "Losses deductible 111 (1) For the purpose of computing the taxable income of a taxpayer for a taxation year, there may be deducted such portion as the taxpayer may claim of the taxpayer’s Non-capital losses (a) non-capital losses for the 20 taxation years immediately preceding and the 3 taxation years immediately following the year; Restricted interest and financing expenses (a.1) restricted inter"
+      }
+    },
+    "333": {
+      "title": "Restricted farm losses of previous tax years",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "On line 333, enter the amount you want to apply to reduce the current-year farm income. On line 430 of Schedule 4, enter the amount of restricted farm loss used. For details, see Part 4 – Restricted farm losses . Reference Paragraph 111(1)(c)",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "334": {
+      "title": "Farm losses of previous tax years",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "On line 334, enter the farm losses you are carrying forward from previous years to reduce taxable income from line 330 of Schedule 4. On line 340 of Schedule 3, enter the amount of the current-year farm loss, and on line 345, enter the previous years' farm losses that you are using to reduce dividends subject to Part IV tax. The total of those two amounts has to be entered on line 335 of Schedule 4 as the amount applied. For details, see Part 3 – Farm losses . References Paragraphs 111(1)(d), 186(1)(c), and 186(1)(d)",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "335": {
+      "title": "Limited partnership losses of prior years (Schedule 4)",
+      "type": "money",
+      "step": 3,
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_4",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "On line 335, enter the deductible amount of limited partnership losses from previous years that were applied against other incomes in the current year from Part 7 of Schedule 4 . Reference Paragraph 111(1)(e)",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "340": {
+      "title": "Restricted farm losses of prior years (Schedule 4)",
+      "type": "money",
+      "step": 3,
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_4",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "If a central credit union has made an election under subsection 137(5.1), amounts allocated to a member credit union as taxable dividends or net non-taxable capital gains may be claimed by that member as a deduction from taxable income under paragraph 137(5.2)(c). Enter these amounts on line 340.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "350": {
+      "title": "Farm losses of prior years (Schedule 4)",
+      "type": "money",
+      "step": 3,
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_4",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "You can deduct ½ of the value of any shares received from a corporation in exchange for the disposition of an interest in a mining property, except if the amount is exempt under a tax treaty. Upon the disposition or exchange of those shares, you can deduct ½ of the lesser of the fair market value of the shares at the time of disposition of the mining property or at the time of the disposition or exchange of the shares. Reference Paragraph 110(1)(d.2)",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "352": {
+      "title": "Add: section 110.5 / 115(1)(c) increase",
+      "type": "money",
+      "step": 3,
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Canada's tax treatment of employee stock options granted after June 30, 2021, will apply a $200,000 annual limit (on a calendar year basis) on employee stock option grants that can receive preferred tax treatment. Generally, employee stock option benefits will remain uncapped for Canadian-controlled private corporations (CCPCs) and non-CCPCs employers with annual gross revenue of $500 million or less (taking into account the gross revenue of a corporate group that prepared a consolidated financial statement, when the employer is member of such a group). If a security is deemed to be a non-qual...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "355": {
+      "title": "Section 110.5 additions or subparagraph 115(1)(a)(vii) additions",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "You can use foreign tax deductions to reduce Part I tax that you would otherwise have to pay. Under section 110.5 and subparagraph 115(1)(a)(vii), a corporation that cannot deduct its foreign income tax deductions (for example, if it has no Part I tax payable for the year) can choose to add an amount to its taxable income. In this way, the corporation can use these otherwise non-deductible foreign tax deductions. The amount you add to income for this purpose forms part of the non-capital loss. See Non-capital losses for details. However, you cannot add an amount under section 110.5 if that add...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html"
+    },
+    "360": {
+      "title": "Taxable income",
+      "type": "money",
+      "step": 4,
+      "source": {
+        "kind": "computed",
+        "formula": "max(0, line_300 - line_311 - line_313 - line_320 - line_325 - line_331 - line_332 - line_335 - line_340 - line_350 + line_352)",
+        "formula_resolved": "max(0, line_300 - line_311 - line_313 - line_320 - line_325 - line_331 - line_332 - line_335 - line_340 - line_350 + line_352)"
+      },
+      "description_excerpt": "To calculate this amount, subtract all the deductions you entered on lines 311 to 352 from the net income for income tax purposes on line 300. Add, if it applies, section 110.5 or subparagraph 115(1)(a)(vii) additions (line 355). Enter the taxable income on line 360. If the result is a loss, enter \"0\" on line 360. Note If you want to carry back a current year loss to a previous tax year, see How to complete Schedule 4 for details. Previous page Table of contents Next page",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.2(2)",
+        "concept": "Corporate taxable income",
+        "ita_heading": "Tax payable by persons resident in Canada",
+        "ita_part_path": [
+          "Income Tax",
+          "Liability for Tax"
+        ],
+        "ita_text_excerpt": "Tax payable by persons resident in Canada 2 (1) An income tax shall be paid, as required by this Act, on the taxable income for each taxation year of every person resident in Canada at any time in the year. Taxable income (2) The taxable income of a taxpayer for a taxation year is the taxpayer’s income for the year plus the additions and minus the deductions permitted by Division C. Tax payable by"
+      }
+    },
+    "390": {
+      "title": "Provincial / foreign business income allocation",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_5",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "400": {
+      "title": "Income from active business carried on in Canada",
+      "type": "money",
+      "step": 5,
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete Schedule 7, Aggregate Investment Income and Income Eligible for the Small Business Deduction , to determine the following amounts: the aggregate investment income and foreign investment income for determining the refundable portion of Part I tax (see Refundable portion of Part I tax, Lines 440, 445, and 450 for details) the specified partnership income for members (or designated members) of a partnership the income from an active business carried on in Canada for the SBD CCPCs may now assign all or part of their business limit under subsection 125(3.2) or specified partnership busines...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-4-page-4-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.125",
+        "concept": "Active business carried on in Canada",
+        "ita_heading": "Small business deduction",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Corporations",
+          "Additional Tax on Banks and Life Insurers"
+        ],
+        "ita_text_excerpt": "Small business deduction 125 (1) There may be deducted from the tax otherwise payable under this Part for a taxation year by a corporation that was, throughout the taxation year, a Canadian-controlled private corporation, an amount equal to the corporation’s small business deduction rate for the taxation year multiplied by the least of (a) the amount, if any, by which the total of (i) the total of"
+      }
+    },
+    "405": {
+      "title": "Taxable income for small business deduction",
+      "type": "money",
+      "step": 5,
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "The taxable income you use to calculate the SBD is usually the amount entered on line 360. However, if you have claimed a foreign non-business income tax credit, a foreign business income tax credit, or both, you have to reduce the taxable income by both of the following: 100/28 of the amount that would be deductible as a federal foreign non-business income tax credit on line 632 , if that credit was determined without the refundable tax on the CCPC 's investment income ( line 604 ) and without reference to the corporate tax reduction under section 123.4 four times the amount that would be ded...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-4-page-4-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.125(1)",
+        "concept": "Taxable income for SBD",
+        "ita_heading": "Small business deduction",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Corporations",
+          "Additional Tax on Banks and Life Insurers"
+        ],
+        "ita_text_excerpt": "Small business deduction 125 (1) There may be deducted from the tax otherwise payable under this Part for a taxation year by a corporation that was, throughout the taxation year, a Canadian-controlled private corporation, an amount equal to the corporation’s small business deduction rate for the taxation year multiplied by the least of (a) the amount, if any, by which the total of (i) the total of"
+      }
+    },
+    "410": {
+      "title": "Business limit",
+      "type": "money",
+      "step": 5,
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.t2_corporate.federal.sbd_limit",
+        "resolved": {
+          "value": 500000,
+          "resolved_via": "t2_corporate.federal.sbd_limit"
+        }
+      },
+      "description_excerpt": "The maximum allowable business limit for a corporation that is not associated with any other corporation is $500,000. CCPCs that are associated with one or more corporations during the tax year have to file Schedule 23, Agreement Among Associated Canadian-Controlled Private Corporations to Allocate the Business Limit . On this schedule, a percentage of the business limit is allocated to each corporation, and the total of all percentages cannot be more than 100%. For details about this schedule, see Schedule 23 . On line 410, enter the business limit for the year. If applicable, enter the amoun...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-4-page-4-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.125(2)",
+        "concept": "Business limit for small business deduction",
+        "ita_heading": "Small business deduction",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Corporations",
+          "Additional Tax on Banks and Life Insurers"
+        ],
+        "ita_text_excerpt": "Small business deduction 125 (1) There may be deducted from the tax otherwise payable under this Part for a taxation year by a corporation that was, throughout the taxation year, a Canadian-controlled private corporation, an amount equal to the corporation’s small business deduction rate for the taxation year multiplied by the least of (a) the amount, if any, by which the total of (i) the total of"
+      }
+    },
+    "415": {
+      "title": "Reduced business limit",
+      "type": "money",
+      "step": 5,
+      "source": {
+        "kind": "scaffold"
+      },
+      "legal_basis": {
+        "primary": "ITA s.125(5.1)",
+        "concept": "Reduced business limit (large CCPC phase-out)",
+        "ita_heading": "Small business deduction",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Corporations",
+          "Additional Tax on Banks and Life Insurers"
+        ],
+        "ita_text_excerpt": "Small business deduction 125 (1) There may be deducted from the tax otherwise payable under this Part for a taxation year by a corporation that was, throughout the taxation year, a Canadian-controlled private corporation, an amount equal to the corporation’s small business deduction rate for the taxation year multiplied by the least of (a) the amount, if any, by which the total of (i) the total of"
+      }
+    },
+    "417": {
+      "title": "Reduction for taxable capital >$10M (large CCPC phase-out)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "uses Schedule_23 / 24 to determine reduction",
+        "formula_resolved": "uses Schedule_23 / 24 to determine reduction"
+      }
+    },
+    "425": {
+      "title": "Aggregate investment income reduction (passive income test)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "uses Schedule_7 to compute",
+        "formula_resolved": "uses Schedule_7 to compute"
+      }
+    },
+    "426": {
+      "title": "Reduced business limit",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "The reduction in a CCPC 's business limit is the greater of its taxable capital business limit reduction and its passive income business limit reduction for the year. Taxable capital business limit reduction Large CCPCs that have taxable capital employed in Canada of $50 million or more do not qualify for the SBD . The business limit is reduced on a straight-line basis for CCPCs that have taxable capital employed in Canada of between $10 million and $50 million in the previous year. For tax years starting before April 7, 2022, the range is $10 million to $15 million . Similar restrictions appl...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-4-page-4-t2-return.html"
+    },
+    "430": {
+      "title": "Small business deduction",
+      "type": "money",
+      "step": 5,
+      "source": {
+        "kind": "computed",
+        "formula": "min(line_400, line_405, line_415) * @rates.t2_corporate.federal.sbd_net_after_general",
+        "formula_resolved": "min(line_400, line_405, line_415) * @rates.t2_corporate.federal.sbd_net_after_general(=0.09)"
+      },
+      "description_excerpt": "Multiply the least of lines 400 , 405, 410, and 428 by 19% . Enter the result on line 430 and at amount L on page 8 of the return. Previous page Table of contents Next page",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-4-page-4-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.125",
+        "concept": "Small business deduction",
+        "ita_heading": "Small business deduction",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Corporations",
+          "Additional Tax on Banks and Life Insurers"
+        ],
+        "ita_text_excerpt": "Small business deduction 125 (1) There may be deducted from the tax otherwise payable under this Part for a taxation year by a corporation that was, throughout the taxation year, a Canadian-controlled private corporation, an amount equal to the corporation’s small business deduction rate for the taxation year multiplied by the least of (a) the amount, if any, by which the total of (i) the total of"
+      }
+    },
+    "440": {
+      "title": "Aggregate investment income",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_7",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "445": {
+      "title": "Refundable Part I tax — additional refundable",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(line_440 * 0.10666) - related",
+        "formula_resolved": "(line_440 * 0.10666) - related"
+      }
+    },
+    "450": {
+      "title": "Refundable dividend tax on hand (RDTOH) calculations",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_3",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "550": {
+      "title": "Base amount of Part I tax",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "The basic rate of Part I tax is 38% of taxable income. To determine the base amount of Part I tax, calculate 38% of the taxable income from line 360 of page 3 . On line 550, enter this base amount. Reference Section 123",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "555": {
+      "title": "Full-rate taxable income (excludes SBD income, M&P income, etc.)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_360 - line_405 - other_rate_protected_income",
+        "formula_resolved": "line_360 - line_405 - other_rate_protected_income"
+      }
+    },
+    "560": {
+      "title": "Additional tax on personal services business income",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "(section 123.5) A corporation must add to its Part I tax payable for a year an amount equal to 5% of the corporation's taxable income for the year from a personal services business. Reference Section 123.5",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "565": {
+      "title": "Additional tax on banks and life insurers",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "For tax years that end after April 7, 2022, an additional tax of 1.5% of the taxable income is introduced for members of bank and life insurer groups. The tax applies to any member in the group that is a bank, life insurer or other related financial institution. A $100 million taxable income exemption could be allocated by agreement amongst group members. For a tax year that includes April 7, 2022, the additional tax would be prorated based on the number of days after April 7, 2022. To allocate the exemption and calculate the additional tax, complete Schedule 68, Additional Tax on Banks and Li...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "580": {
+      "title": "Total labour requirements addition to tax",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "For clean economy ITCs other than the clean technology manufacturing ITC , there are consequences for not complying with the labour requirements – prevailing wage requirements and apprenticeship requirements – if you have attested and elected to meet the labour requirements and claimed the credit at the regular rate. Addition to tax for prevailing wages not paid You will be liable to pay a dollar amount per day for each day in the installation tax year, for each covered worker who was not paid the prevailing wage, except when gross negligence applies. The dollar amount will be $20 in 2023 and ...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "602": {
+      "title": "Recapture of investment tax credit (ITC)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Scientific research and experimental development A corporation that disposed of a property used in scientific research and experimental development (SR&ED), or converted it to commercial use, should report a recapture in its income tax return for the year in which the disposition or conversion occurred. If you disposed of a property on which you earned SR&ED ITC , the recapture will be whichever is less: the ITC earned for the property the amount determined by applying the percentage you used in calculating the ITC earned on the property to: the proceeds of disposition of the property if you d...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "604": {
+      "title": "Refundable tax on CCPC's investment income",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "An additional refundable tax of 10 2/3% is levied on the investment income (other than deductible dividends) of a corporation that is a CCPC throughout a tax year and, for tax years starting after April 6, 2022, that is a substantive CCPC at any time in the tax year. The additional tax may be part of the refundable portion of Part I tax on line 450 and would be added to the non‑eligible refundable dividend tax on hand (NERDTOH) pool. Amounts added to the NERDTOH pool will be refunded when taxable dividends (other than eligible dividends) are paid to shareholders (at a rate of 38 1/3% of such d...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "608": {
+      "title": "Federal tax abatement",
+      "type": "money",
+      "step": 8,
+      "source": {
+        "kind": "computed",
+        "formula": "line_360 * 10%",
+        "formula_resolved": "line_360 * 10%"
+      },
+      "description_excerpt": "The federal tax abatement is equal to 10% of taxable income earned in the year in a Canadian province or territory . The federal tax abatement reduces Part I tax payable. Income earned outside Canada is not eligible for the federal tax abatement. On line 608, enter the amount of federal tax abatement. Reference Section 124",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.124(1)",
+        "concept": "Federal abatement (10%)",
+        "ita_heading": "Deduction from corporation tax",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Corporations",
+          "Additional Tax on Banks and Life Insurers"
+        ],
+        "ita_text_excerpt": "Deduction from corporation tax 124 (1) There may be deducted from the tax otherwise payable by a corporation under this Part for a taxation year an amount equal to 10% of the corporation’s taxable income earned in the year in a province. Crown agents (3) Notwithstanding subsection 124(1), no deduction may be made under this section from the tax otherwise payable under this Part for a taxation year"
+      }
+    },
+    "616": {
+      "title": "Manufacturing and processing profits deduction and zero-emission technology manufacturing deduction",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Corporations that derive at least 10% of their gross revenue for the year from manufacturing or processing goods in Canada for sale or lease can claim the manufacturing and processing profits deduction (MPPD). The MPPD reduces Pa rt I tax otherwise payable. The MPPD applies to the part of taxable income that represents Canadian manufacturing and processing profits. Calculate the MPPD at the rate of 13% on income that is not eligible for the small business deduction (SBD). A temporary measure reduces the corporate tax rates for manufacturers of qualified zero-emission technology for tax years s...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "620": {
+      "title": "Investment corporation deduction",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "A Canadian public corporation that is an investment corporation , as defined in subsection 130(3), can claim a deduction from Part I tax that the corporation would otherwise have to pay. This deduction is equal to 20% of the taxable income for the year that is more than the taxed capital gains for the year. On line 624, enter the investment corporation's taxed capital gains. On line 620, enter the amount of the deduction you are claiming. Reference Section 130",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "624": {
+      "title": "Investment corporation deduction",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "A Canadian public corporation that is an investment corporation , as defined in subsection 130(3), can claim a deduction from Part I tax that the corporation would otherwise have to pay. This deduction is equal to 20% of the taxable income for the year that is more than the taxed capital gains for the year. On line 624, enter the investment corporation's taxed capital gains. On line 620, enter the amount of the deduction you are claiming. Reference Section 130",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "632": {
+      "title": "Federal foreign non-business income tax credit",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Use Schedule 21, Federal and Provincial or Territorial Foreign Income Tax Credits and Federal Logging Tax Credit , to calculate this credit. A federal foreign non-business income tax credit is available to Canadian residents to prevent double taxation of any no n-bu siness income earned in a foreign country that was taxed by that foreign country. The credit is also available to authorized foreign banks on their Canadian banking business from sources in a foreign country. This credit reduces Part I tax that the corporation would otherwise have to pay. Foreign non-business income includes divide...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "636": {
+      "title": "Federal foreign business income tax credit",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Use Schedule 21, Federal and Provincial or Territorial Foreign Income Tax Credits and Federal Logging Tax Credit , to calculate this credit. To prevent double taxation, a corporation that pays foreign tax on income or profits it earned from operating a business in a foreign country can claim a federal foreign business income tax credit. This credit reduces the Part I tax that the corporation would otherwise have to pay. Unlike foreign non-business income tax, you cannot deduct excess foreign business income tax paid as a provincial or territorial foreign tax credit. However, under section 110....",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "638": {
+      "title": "Investment tax credit (Schedule 31)",
+      "type": "money",
+      "step": 8,
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_31",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "Calculate this reduction on page 5. If you were a CCPC throughout the tax year, enter the amount on line 638. If you were a corporation other than a CCPC , an investment corporation, a mortgage investment corporation, a mutual fund corporation, or a corporation that has income that is not subject to the corporation tax rate of 38% enter the amount on line 639. See General tax reduction for details.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.127.1",
+        "concept": "Investment tax credit",
+        "ita_heading": "Refundable investment tax credit",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to all Taxpayers"
+        ],
+        "ita_text_excerpt": "Refundable investment tax credit 127.1 (1) Where a taxpayer (other than a person exempt from tax under section 149) files (a) with the taxpayer’s return of income (other than a return of income filed under subsection 70(2) or 104(23), paragraph 128(2)(f) or subsection 150(4)) for a taxation year, or (b) with a prescribed form amending a return referred to in paragraph 127.1(1)(a) a prescribed form"
+      }
+    },
+    "639": {
+      "title": "Federal logging tax credit",
+      "type": "money",
+      "step": 8,
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Calculate this reduction on page 5. If you were a CCPC throughout the tax year, enter the amount on line 638. If you were a corporation other than a CCPC , an investment corporation, a mortgage investment corporation, a mutual fund corporation, or a corporation that has income that is not subject to the corporation tax rate of 38% enter the amount on line 639. See General tax reduction for details.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "640": {
+      "title": "Federal logging tax credit",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Corporations that have income from logging operations and have paid logging tax to the province of Quebec or British Columbia can claim this credit. Complete Part 5 of Schedule 21, Federal and Provincial or Territorial Foreign Income Tax Credits and Federal Logging Tax Credit , to calculate this credit. On line 640, enter the credit you calculated on line 580 of Schedule 21 or a lesser amount. References Subsection 127(1) Regulation 700",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "641": {
+      "title": "Eligible Canadian bank deduction under section 125.21",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "A Canadian parent bank can claim a deduction for certain amounts of non resident withholding tax paid for interest arising from amounts that the parent bank owes to its non resident affiliate. The deduction must be net of any of this non resident withholding tax amount that is available to the eligible bank affiliate, or any other person or partnership, as a credit, reduction, or deduction against an amount payable to the government of a country other than Canada, or a political subdivision of that country, under its laws and tax treaties, and any other agreements entered into by it. Reference...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "643": {
+      "title": "Federal logging tax credit",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_507",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "648": {
+      "title": "Federal qualifying environmental trust tax credit",
+      "type": "money",
+      "step": 8,
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "A corporation that is the beneficiary under a qualifying environmental trust can claim a tax credit equal to Part XII.4 tax payable by the trust on that income. A QET is a trust: whose trustees only include: the federal or provincial Crown, or a corporation resident in Canada and licensed or authorized under Canadian federal or provincial laws to carry on the business of providing services as trustee to the public in Canada that is maintained only to fund the reclamation of a site in Canada that is, or has been used primarily for, or for any combination of the following: the operation of a min...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "652": {
+      "title": "Investment tax credit",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "A corporation can claim an investment tax credit (ITC) to reduce Part I tax that it would otherwise have to pay, or in some cases this credit may be fully or partially refundable. Use Schedule 31, Investment Tax Credit – Corporations , to calculate the ITC . A corporation earns ITCs by applying a specified percentage to the cost of acquiring certain property (investments) or on certain expenditures. However, you first have to reduce the capital cost of the property or the expenditure by any government or non-government assistance you received or will receive for that property or the expenditur...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+    },
+    "700": {
+      "title": "Net amount of Part I tax payable",
+      "type": "money",
+      "step": 10,
+      "source": {
+        "kind": "computed",
+        "formula": "line_360 * @rates.t2_corporate.federal.general_net - line_430 - line_608 - line_638 - line_639 - line_648",
+        "formula_resolved": "line_360 * @rates.t2_corporate.federal.general_net(=0.15) - line_430 - line_608 - line_638 - line_639 - line_648"
+      },
+      "description_excerpt": "On line 700, enter the amount of Part I tax payable that you determined at amount N of page 7.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.123",
+        "concept": "Part I tax payable by corporation",
+        "ita_heading": "Rate for corporations",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Corporations"
+        ],
+        "ita_text_excerpt": "Rate for corporations 123 (1) The tax payable under this Part for a taxation year by a corporation on its taxable income or taxable income earned in Canada, as the case may be, (in this section referred to as its “amount taxable”) for the year is, except where otherwise provided, (a) 38% of its amount taxable for the year. [NOTE: Application provisions are not included in the consolidated text; se"
+      }
+    },
+    "705": {
+      "title": "Part II.2 tax payable",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "For transactions that occur after 2023, a 2% tax on repurchases of equity applies (subject to certain exceptions) on the net value of all equity repurchases during the year by: a corporation resident in Canada (other than a mutual fund corporation) whose shares are listed on a designated stock exchange at any time in the tax year a trust whose units are listed on a designated stock exchange at any time in the tax year and that is one of the following: a real estate investment trust a specified investment flow-through (SIFT) trust a partnership where the partnership unit is listed on a designat...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "710": {
+      "title": "Part III.1 tax payable",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "A corporation that designates dividends as eligible dividends that exceed its capacity to pay such dividends is subject to Part III.1 tax. The tax is equal to 20% of the excessive eligible dividend designation. Use Schedule 55, Part III.1 Tax on Excessive Eligible Dividend Designations , to calculate any Part III.1 tax payable and file it with your T2 return. Note Every corporation resident in Canada that pays a taxable dividend in the year, other than a capital gains dividend, must file this schedule. In the case where an excessive eligible dividend designation is determined to be part of a t...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "712": {
+      "title": "Part IV tax payable",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Use Parts 1 and 2 of Schedule 3, Dividends Received, Taxable Dividends Paid, and Part IV Tax Calculation , to calculate Pa rt IV tax payable on taxable dividends you received. Dividends subject to Part IV tax The following types of dividends are subject to Part IV tax: taxable dividends from corporations that are deductible under section 112 when you calculate taxable income taxable dividends from foreign affiliates that are deductible under paragraphs 113(1)(a), (a.1), (b), or (d) , or subsection 11 3(2) when you calculate taxable income",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "716": {
+      "title": "Part IV.1 tax payable",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete Schedule 43, Calculation of Parts IV.1 and VI.1 Taxes , to calculate Part IV.1 tax payable. Part 4 of Schedule 43 – Calculation of Part IV.1 tax payable Part 4 gives details on how to calculate Part IV.1 tax. Public corporations and certain other corporations may be subject to the 10% Part IV.1 tax on dividends they receive on taxable preferred shares. A restricted financial institution is also subject to tax on dividends received on taxable restricted financial institution shares (see subsection 248(1) for definitions of these terms). The issuer of taxable preferred shares can elect ...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "720": {
+      "title": "Provincial / territorial tax payable",
+      "type": "money",
+      "step": 9,
+      "source": {
+        "kind": "from_form",
+        "form": "Form_428_corp",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      },
+      "description_excerpt": "You have to complete Schedule 38, Part VI Tax on Capital of Financial Institutions , to calculate Part VI tax. Part VI levies a tax on a financial institution's taxable capital employed in Canada. Part VI tax is 1.25% of the taxable capital employed in Canada that is more than the $1 billion capital deduction for the year. If the corporation is a member of a related group, you have to allocate the capital deduction among the members. Use Schedule 39, Agreement Among Related Financial Institutions – Part VI Tax , to allocate the capital deduction. File this agreement with your return. Note Only...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "724": {
+      "title": "Part VI.1 tax payable",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Complete the following schedules if required: Schedule 43, Calculation of Parts IV.1 and VI.1 Taxes Schedule 45, Agreement Respecting Liability for Part VI.1 Tax See the following headings for more details. Part 1 of Schedule 43 – Calculation of dividend allowance Calculate the dividend allowance on Part 1 of Schedule 43. Generally, the first $500,000 of dividends paid in the year on taxable preferred shares is exempt from Part VI.1 tax liability. This basic annual exemption is called the dividend allowance . However, the $500,000 dividend allowance is reduced if you paid more than $1 million ...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "725": {
+      "title": "Part VI.2 tax payable",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Under new Part VI.2 of the Income Tax Act, a Canada recovery dividend (CRD) is introduced in the form of a one-time 15% tax on bank and life insurer groups. The one time tax will apply to the 2020 and 2021 average taxable income (before any deductions for non capital losses or net capital losses) of any member in the group that is a bank, life insurer or other related financial institution at any time during its 2021 tax year. A proration rule would be provided for short tax years. A $1 billion taxable income exemption could be allocated by agreement amongst group members. The CRD tax would be...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "727": {
+      "title": "Part XIII.1 tax payable",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Every authorized foreign bank is subject to Part XIII.1 tax equal to 25% of its taxable interest expense for the year. You have to show your calculations on a separate schedule. Identify these calculations as Schedule 92, Part XIII.1 Tax – Additional Tax on Authorized Foreign Banks, since the CRA does not publish this schedule. For more information, see Part XIII.1 tax in the Income Tax Act . On line 727 of the return, enter the amount of Part XIII.1 tax payable.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "728": {
+      "title": "Part XIV tax payable",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Every corporation that is non-resident in a tax year is subject to Part XIV tax. Part XIV tax is 25%, but a tax treaty can reduce this percentage. In addition, a tax treaty may restrict the Part XIV tax to corporations that carry on business in Canada through a permanent establishment in Canada. You have to complete Schedule 20, Part XIV – Additional Tax on Non-Resident Corporations , to calculate Part XIV tax. On line 728 of the return, enter the amount of Part XIV tax payable you calculated on Schedule 20. Note Corporations that are subject to Part XIV tax should file their return with the S...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "750": {
+      "title": "Total federal tax payable",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_700 + Part_IV_tax + Part_X.X_taxes",
+        "formula_resolved": "line_700 + Part_IV_tax + Part_X.X_taxes"
+      },
+      "description_excerpt": "On line 750, give the name of the province or territory where you earned your income. Usually, this is where the corporation has its permanent establishment. If you earned income in more than one province or territory, write \"multiple\" on line 750 and file Schedule 5, Tax Calculation Supplementary – Corporations , with your return. See instructions on how to complete Schedule 5 . Note The Newfoundland and Labrador offshore area and the Nova Scotia offshore area are considered provinces. By completing line 750, you ensure that the income taxes go to the correct province or territory. Complete t...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "760": {
+      "title": "Net provincial and territorial tax payable",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If your provincial or territorial jurisdiction is not Quebec or Alberta, and you do not need to complete Schedule 5, enter your provincial or territorial tax payable on line 760. If you do need to complete Schedule 5, enter the net amount of provincial or territorial tax on line 255 of the schedule. If this amount is positive enter it on line 760 of the return. If this amount is negative, enter it on line 812 of the return. The following section explains when and how to complete Schedule 5 .",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "770": {
+      "title": "Total tax payable",
+      "type": "money",
+      "step": 10,
+      "source": {
+        "kind": "computed",
+        "formula": "line_700 + line_720 + other_part_taxes",
+        "formula_resolved": "line_700 + line_720 + other_part_taxes"
+      },
+      "legal_basis": {
+        "primary": "ITA s.123",
+        "concept": "Total tax payable",
+        "ita_heading": "Rate for corporations",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Corporations"
+        ],
+        "ita_text_excerpt": "Rate for corporations 123 (1) The tax payable under this Part for a taxation year by a corporation on its taxable income or taxable income earned in Canada, as the case may be, (in this section referred to as its “amount taxable”) for the year is, except where otherwise provided, (a) 38% of its amount taxable for the year. [NOTE: Application provisions are not included in the consolidated text; se"
+      }
+    },
+    "780": {
+      "title": "Total payments and credits",
+      "type": "money",
+      "step": 10,
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description_excerpt": "On line 780, enter the amount of the investment tax credit refund, including the clean economy ITCs and the refundable part of the SR&ED ITC . See page 90 for details on the SR&ED ITC . Clean economy investment tax credits Investment tax credit for carbon capture, utilization, and storage (CCUS ITC) CCUS is a suite of technologies that capture carbon dioxide (CO2) emissions from fuel combustion, industrial processes, or directly from the air, to either store the CO2 or use it in industry. Businesses that incur qualified CCUS expenditures after 2021 and before 2041 can claim the new refundable ...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "784": {
+      "title": "Refund",
+      "type": "money",
+      "step": 10,
+      "source": {
+        "kind": "computed",
+        "formula": "max(0, line_780 - line_770)",
+        "formula_resolved": "max(0, line_780 - line_770)"
+      },
+      "description_excerpt": "On line 784, enter the amount of the dividend refund, which you calculated in the \"Dividend refund\" area on page 7 of your return. See Dividend refund for details.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.164",
+        "concept": "Tax refund",
+        "ita_heading": "Refunds",
+        "ita_part_path": [
+          "Income Tax",
+          "Returns, Assessments, Payment and Appeals",
+          "Refunds"
+        ],
+        "ita_text_excerpt": "Refunds 164 (1) If the return of a taxpayer’s income for a taxation year has been made within 3 years from the end of the year, the Minister (a) may, (i) before sending the notice of assessment for the year, where the taxpayer is, for any purpose of the definition refundable investment tax credit (as defined in subsection 127.1(2)), a qualifying corporation (as defined in that subsection) and clai"
+      }
+    },
+    "788": {
+      "title": "Balance owing",
+      "type": "money",
+      "step": 10,
+      "source": {
+        "kind": "computed",
+        "formula": "max(0, line_770 - line_780)",
+        "formula_resolved": "max(0, line_770 - line_780)"
+      },
+      "description_excerpt": "Under proposed changes, for tax years starting after 2024, a corporation would not qualify as a mutual fund corporation if: specified persons together own more than 10% of its shares by value, and it is controlled by or for the benefit of a corporate group This new rule would not apply to mutual fund corporations incorporated within the two previous years and where specified persons hold shares with a value of $5 million or less. The corporate group could consist of any combination of corporations, individuals, trusts, and partnerships that do not deal with each other at arm’s length. Exceptio...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html",
+      "legal_basis": {
+        "primary": "ITA s.164",
+        "concept": "Balance owing",
+        "ita_heading": "Refunds",
+        "ita_part_path": [
+          "Income Tax",
+          "Returns, Assessments, Payment and Appeals",
+          "Refunds"
+        ],
+        "ita_text_excerpt": "Refunds 164 (1) If the return of a taxpayer’s income for a taxation year has been made within 3 years from the end of the year, the Minister (a) may, (i) before sending the notice of assessment for the year, where the taxpayer is, for any purpose of the definition refundable investment tax credit (as defined in subsection 127.1(2)), a qualifying corporation (as defined in that subsection) and clai"
+      }
+    },
+    "790": {
+      "title": "Tax instalments paid",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "792": {
+      "title": "Federal qualifying environmental trust tax credit refund",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "On line 792, enter the amount of federal qualifying environmental trust tax credit refund that was not used in the Part I tax calculation. See line 648 for more information.",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "795": {
+      "title": "Return of fuel charge proceeds to farmers tax credit",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "This refundable tax credit is a way to return fuel charge proceeds under the federal carbon pollution pricing system directly to corporations that operate farming businesses. A corporation has to incur gross eligible farming expenses of at least $25,000 (subject to exclusions). All or a portion of those expenses must be attributable to the following designated provinces: Ontario, Manitoba, Saskatchewan, or Alberta, and additionally for 2023, Newfoundland and Labrador, Prince Edward Island, Nova Scotia, or New Brunswick. The credit is equal to eligible farming expenses attributable to a designa...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "796": {
+      "title": "Canadian film or video production tax credit",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "A fully refundable tax credit is available to qualified corporations that produce an eligible production certified by the minister of Canadian Heritage to be a Canadian film or video production. The credit is equal to 25% of qualified labour expenditures for the year for the production. The qualified labour expenditure cannot be more than 60% of the total cost of a production. The tax credit is therefore limited to 15% of the total cost of a production, less any assistance. Labour expenditures in respect of non-residents of Canada (other than Canadian citizens) will not be eligible for the cre...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "797": {
+      "title": "Film or video production services tax credit",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "A fully refundable tax credit is available to eligible production corporations for a film or video production certified by the minister of Canadian Heritage to be an accredited production. Eligible production corporations do not include those that, at any time in the year, are tax-exempt, are controlled by one or more tax-exempt entities, or are prescribed labour-sponsored venture capital corporations. The credit is equal to 16% of qualified Canadian labour expenditures for the year. Note Qualified Canadian labour expenditure is net of any assistance. For more information, see Guide RC4385, Fi...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "798": {
+      "title": "Canadian journalism labour tax credit",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "The Canadian journalism labour tax credit is a refundable tax credit available to qualifying journalism organizations (QJO). The amount of the credit is set at 25% of qualifying labour expenditures for a tax year, for an eligible newsroom employee. The maximum credit available is $13,750 for each eligible newsroom employee per year. The credit amount is reduced by the amount received from the Aid to Publishers component of the Canada Periodical Fund. Note As a temporary measure for four years, the cap on labour expenditures per eligible newsroom employee is increased from $55,000 to $85,000. A...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "800": {
+      "title": "Tax withheld at source",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "This is the amount shown as \"income tax deducted\" on any information slips, such as NR4, T4A, or T4A-NR, you may have received. On line 800, enter the total amount of income tax deducted from all your information slips. On line 801, enter the total payments on which tax has been withheld. Reference IC75-6, Required Withholding From Amounts Paid to Non-Residents Providing Services in Canada",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "801": {
+      "title": "Tax withheld at source",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "This is the amount shown as \"income tax deducted\" on any information slips, such as NR4, T4A, or T4A-NR, you may have received. On line 800, enter the total amount of income tax deducted from all your information slips. On line 801, enter the total payments on which tax has been withheld. Reference IC75-6, Required Withholding From Amounts Paid to Non-Residents Providing Services in Canada",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "808": {
+      "title": "Provincial and territorial capital gains refund",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Investment public corporations and mutual fund corporations have to file Schedule 18, Federal and Provincial or Territorial Capital Gains Refund , with their return, complete with information mentioned in Line 788 – Federal capital gains refund . These corporations have to calculate the provincial and territorial capital gains refund according to provincial and territorial income tax acts. Complete the appropriate lines of Schedule 18 , and enter the provincial and territorial capital gains refund on line 808. References Sections 130 and 131",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "812": {
+      "title": "Provincial and territorial refundable tax credits",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "On line 812, enter the amount of provincial and territorial refundable tax credits calculated on line 255 of Schedule 5 (negative amount).",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "840": {
+      "title": "Tax instalments paid",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "On line 840, report all instalment payments you made for the tax year. You can view your interim balance; and if needed, you can transfer payments within a program account and between program accounts of the same nine-digit business number and immediately view updated balances, by using the \"View and pay account balance\" service through: My Business Account , if you are the business owner Represent a Client , if you are an authorized representative or employee If there is a discrepancy between the amount you report on the return and the interim balance in your business account, the CRA will us...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "894": {
+      "title": "Refund code",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "If entitled to a refund, enter one of the following codes on line 894: enter \" 1 \" or leave this line blank if you want the CRA to send you the refund enter \" 2 \" if you want the CRA to transfer the refund to next year's instalment account enter \" 3 \" if you want the CRA to apply the refund to another liability (such as an expected debit from a reassessment) or to a different account. Attach a letter to your return giving instructions and the CRA will review your request The CRA will apply the refund to any outstanding liabilities the corporation owes on the same or related business number acc...",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "896": {
+      "title": "If the corporation is a Canadian-controlled private corporation throughout the tax year, does it qualify for the one-month extension of the date the balance of tax is due?",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "description_excerpt": "Tick the yes or no box. See Balance-due day .",
+      "source_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html"
+    },
+    "002a": {
+      "title": "Operating name",
+      "type": "text",
+      "step": 1,
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "8050": {
+      "title": "Total CCA claimed (from all schedules)",
+      "type": "money",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_8",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    }
+  }
+}

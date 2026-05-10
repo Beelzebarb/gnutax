@@ -1,0 +1,68 @@
+{
+  "form_code": "RC381",
+  "title": "Inter-provincial Calculation for CPP/QPP Contributions and Overpayments",
+  "form_type": "supporting_form",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "22215",
+    "30800",
+    "31000",
+    "42100",
+    "44800"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "Used when a person worked in both Quebec (QPP) and another province (CPP) in the year. Replaces Schedule 8 in those cases.",
+  "lines": {
+    "30800": {
+      "title": "Combined CPP+QPP base contributions through employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "30800"
+      }
+    },
+    "31000": {
+      "title": "Combined CPP+QPP contributions on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "31000"
+      }
+    },
+    "22215": {
+      "title": "Deduction for enhanced contributions on employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "22215"
+      }
+    },
+    "44800": {
+      "title": "CPP/QPP overpayment (refundable)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "44800"
+      }
+    },
+    "42100": {
+      "title": "CPP contributions payable on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_31000",
+        "feeds_t1_line": "42100"
+      }
+    }
+  }
+}

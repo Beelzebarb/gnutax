@@ -1,0 +1,82 @@
+{
+  "form_code": "T3_SCHEDULE_1",
+  "title": "T3 Schedule 1 — Capital Gains",
+  "form_type": "trust_schedule",
+  "tax_year": 2023,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 53359.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 53359.0,
+        "upper": 106717.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 106717.0,
+        "upper": 165430.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 165430.0,
+        "upper": 235675.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 235675.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "proceeds_disposition": {
+      "title": "Proceeds of disposition",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "acb": {
+      "title": "Adjusted cost base",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "expenses": {
+      "title": "Outlays + expenses of disposition",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "net_capital_gain_loss": {
+      "title": "Net capital gain (loss)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('proceeds_disposition') - line('acb') - line('expenses')"
+      }
+    },
+    "taxable_capital_gains": {
+      "title": "Taxable capital gains (50% inclusion)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('net_capital_gain_loss')) * 0.5"
+      }
+    }
+  }
+}

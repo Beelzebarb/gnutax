@@ -1,0 +1,37 @@
+{
+  "name": "Deceased taxpayer — final T1 return",
+  "description": "ON, was age 74, died May 15, 2025. Final T1 covers Jan 1 - May 15. Income before death: $20,000 OAS + $30,000 RRIF + $5,000 from terminal RRSP collapse (deemed disposition).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single", "age": 74,
+    "is_deceased": true,
+    "date_of_death": "2025-05-15"
+  },
+  "slips": [
+    {"type": "T4A(OAS)", "boxes": {"18": 20000, "22": 0}},
+    {"type": "T4RIF",    "boxes": {"16": 30000, "28": 5000}},
+    {"type": "T4RSP",    "boxes": {"22": 5000, "28": 0}}
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "11300": 20000,
+      "11500": 30000,
+      "12900": 5000,
+      "15000": 55000,
+      "23600": 55000,
+      "26000": 55000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Final return for deceased: due Apr 30 of year after death (or 6 months after death, whichever is later).",
+    "All RRSP/RRIF balance deemed received at death (s.146(8.8)/s.146.3(6)) unless rolled to surviving spouse.",
+    "T4A(OAS) box 18 → line 11300 ($20k OAS).",
+    "T4RIF box 16 → line 11500 (RRIF income $30k).",
+    "T4RSP box 22 → line 12900 (RRSP withdrawal $5k). Box 16 (annuity) goes to 11500 instead.",
+    "T4RIF box 28 (other income) doesn't auto-flow in current slip stub — would go to line 13000.",
+    "Special rules at death: BPA NOT prorated; donation limit raised to 100% of net income."
+  ]
+}

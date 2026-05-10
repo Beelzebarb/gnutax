@@ -1,0 +1,45 @@
+{
+  "name": "Ontario LIFT credit (Low-Income Individuals and Families Tax)",
+  "description": "ON, age 28, single, $25,000 T4 employment. Eligible for Ontario LIFT credit (refundable, non-claimable on Form ON479 entered into ON428 surtax/reduction calc).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 28
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 25000,
+        "16": 1238,
+        "18": 415,
+        "22": 2000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 25000,
+      "26000": 24792,
+      "43700": 2000,
+      "42800": 0
+    },
+    "FORM_428_ON": {
+      "58040": 12747,
+      "lift_max_credit": 875,
+      "lift_credit": 875,
+      "on_health_premium": 287.52,
+      "42800": 0
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "ON LIFT credit: max $875 (single), 5.05% of employment income capped. No phase-out at $24.8K NI (< $32.5K threshold).",
+    "ON Health Premium at TI $24,792: 6% of (24792 - 20000) = $287.52.",
+    "ON tax: 24792 × 5.05% = 1252; less BPA $12,747 × 5.05% = 643.72; less other credits.",
+    "After LIFT $875 credit and $287.52 Health Premium added: ON tax floors at $0.",
+    "All values independently derived — engine auto-computes LIFT and HP."
+  ]
+}

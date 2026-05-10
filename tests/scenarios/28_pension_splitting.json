@@ -1,0 +1,44 @@
+{
+  "name": "Pension splitting via T1032 (one spouse only)",
+  "description": "ON, age 68, single (modeling the receiving-spouse side of a T1032 pension split). Receives a $20,000 pension-splitting amount on T1 line 11600, plus own $30,000 RRIF income.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "married",
+    "age": 68,
+    "spouse_net_income": 80000,
+    "pension_split_role": "receiving"
+  },
+  "slips": [
+    {
+      "type": "T4RIF",
+      "boxes": {
+        "16": 30000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {},
+    "T1032": {
+      "elected_split_amount": 20000
+    }
+  },
+  "expected": {
+    "T1": {
+      "11500": 30000,
+      "11600": 20000,
+      "15000": 50000,
+      "23600": 50000,
+      "26000": 50000,
+      "30100": 8356.3,
+      "31400": 2000
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Line 11600 = elected split-pension amount (received by transferee). Manual override.",
+    "Line 31400 = pension income amount. Min(11500 + 11600, $2,000) = min(50000, 2000) = $2,000.",
+    "Spouse (transferring) would deduct same amount on their line 21000 — separate filing.",
+    "Tests pension-income-amount line 31400 with both pension types."
+  ]
+}

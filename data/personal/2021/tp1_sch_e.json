@@ -1,0 +1,103 @@
+{
+  "form_code": "TP1_SCH_E",
+  "title": "TP-1 Schedule E — Alternative Minimum Tax",
+  "form_type": "schedule",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 61600.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 58100.0,
+      "rate_employee_employer": 0.0545,
+      "max_contribution_employee": 3166.45
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 56300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 889.54,
+        "max_premium_employer": 1245.36
+      },
+      "quebec": {
+        "max_insurable": 56300.0,
+        "rate": 0.0118,
+        "max_premium_employee": 664.34,
+        "max_premium_employer": 930.08
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "amt_taxable_income": {
+      "title": "AMT-adjusted taxable income",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('TP1', 299) + line('TP1_SCH_G', 'net_capital_gains') * 0.5)",
+        "comment": "Add back the 50% non-taxable portion of capital gains (preference item).",
+        "formula_resolved": "non_neg(line('TP1', 299) + line('TP1_SCH_G', 'net_capital_gains') * 0.5)"
+      }
+    },
+    "amt_exemption": {
+      "title": "AMT exemption ($40,000)",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "40000",
+        "formula_resolved": "40000"
+      }
+    },
+    "amt_calculated": {
+      "title": "AMT amount (19% × excess over exemption)",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg((line('amt_taxable_income') - line('amt_exemption')) * 0.19 - line('TP1', 399))",
+        "comment": "AMT = 19% × (adjusted income - $40K) - non-refundable credits.",
+        "formula_resolved": "non_neg((line('amt_taxable_income') - line('amt_exemption')) * 0.19 - line('TP1', 399))"
+      }
+    },
+    "amt_excess_over_regular": {
+      "title": "AMT excess (paid this year, recoverable in next 7 years)",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('amt_calculated') - line('TP1', 401))",
+        "formula_resolved": "non_neg(line('amt_calculated') - line('TP1', 401))"
+      }
+    }
+  }
+}

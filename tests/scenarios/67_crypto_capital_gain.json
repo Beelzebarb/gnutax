@@ -1,0 +1,49 @@
+{
+  "name": "Cryptocurrency capital gain",
+  "description": "ON, age 30, single, $50,000 T4 + sold Bitcoin for $80,000 (purchased for $30,000 in 2021). Capital gain $50,000 (50% taxable = $25,000 to T1 line 12700 via Schedule 3).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 30
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 50000,
+        "16": 2975,
+        "18": 830,
+        "22": 7000
+      }
+    }
+  ],
+  "manual": {
+    "Schedule_3": {
+      "15500": 50000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 50000,
+      "12700": 25000,
+      "15000": 75000,
+      "23600": 74500,
+      "26000": 74500,
+      "43700": 7000
+    },
+    "SCHEDULE_3": {
+      "15500": 50000,
+      "19700": 50000,
+      "19900": 25000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Crypto treated as capital property if held as investment, OR as inventory/business income if frequent trading.",
+    "This filer treated $50K gain as capital → 50% inclusion = $25,000 to line 12700.",
+    "Schedule_3 line 15500 = total cap gains from bonds/crypto/etc category.",
+    "If treated as business income (active trader), would go to line 13500 instead.",
+    "Tests Schedule_3 → T1.12700 chain with explicit Sch3 manual override."
+  ]
+}

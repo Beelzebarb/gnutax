@@ -1,0 +1,46 @@
+{
+  "form_code": "PE_CORP_CREDITS",
+  "title": "PE Corporate Tax Credits",
+  "form_type": "provincial_corp_credit",
+  "feeds_form": "FORM_T2_CORP_PE",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "pe_rd_qualifying": {
+      "title": "PE R&D qualifying expenditures",
+      "type": "money",
+      "section": "rd_credit",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('pe_rd_expenditures')"
+      }
+    },
+    "pe_rd_credit": {
+      "title": "PE R&D Tax Credit (10%)",
+      "type": "money",
+      "section": "rd_credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('pe_rd_qualifying') * 0.1"
+      }
+    },
+    "total_refundable": {
+      "title": "Total PE refundable corp credits",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('pe_rd_credit')"
+      }
+    }
+  }
+}

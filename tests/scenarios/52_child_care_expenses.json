@@ -1,0 +1,45 @@
+{
+  "name": "Child care expenses (line 21400) — T778",
+  "description": "ON, age 35, single parent. 2 kids in daycare $16,000. T778 auto-computes: min($16K paid, 2×$8K limit, 2/3 × $80K = $53K cap) = $16K deductible.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 35,
+    "has_eligible_dependant": true,
+    "num_dependants_under_18": 2,
+    "child_care_expenses_total": 16000,
+    "child_care_under_7_count": 2,
+    "child_care_7_to_16_count": 0,
+    "child_care_disabled_count": 0
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 80000,
+        "16": 4034,
+        "18": 1077,
+        "22": 12000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 80000,
+      "21400": 16000,
+      "23400": 63322,
+      "23600": 63322,
+      "26000": 63322,
+      "43700": 12000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "ITA s.63: child care deduction. Limits: $8,000/child under 7, $5,000/child 7-16, $11,000/disabled child.",
+    "2 kids × $8,000 = $16,000 max claim assuming both under 7.",
+    "Lower-income spouse claims unless certain conditions met.",
+    "Form T778 details. Tests reduction of taxable income via line 21400."
+  ]
+}

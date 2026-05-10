@@ -1,0 +1,235 @@
+{
+  "form_code": "T2_SCHEDULE_100",
+  "title": "Schedule 100 — Balance Sheet Information (GIFI)",
+  "form_type": "corp_schedule",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "cash": {
+      "title": "Cash and equivalents (GIFI 1000-1059)",
+      "type": "money",
+      "section": "current_assets",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "accounts_receivable": {
+      "title": "Accounts receivable (GIFI 1060-1066)",
+      "type": "money",
+      "section": "current_assets",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "inventory": {
+      "title": "Inventory (GIFI 1120-1133)",
+      "type": "money",
+      "section": "current_assets",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "other_current_assets": {
+      "title": "Other current assets",
+      "type": "money",
+      "section": "current_assets",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_current_assets": {
+      "title": "Total current assets",
+      "type": "money",
+      "section": "current_assets",
+      "source": {
+        "kind": "computed",
+        "formula": "line('cash') + line('accounts_receivable') + line('inventory') + line('other_current_assets')"
+      }
+    },
+    "fixed_assets_gross": {
+      "title": "Fixed assets at cost (GIFI 1600-1929)",
+      "type": "money",
+      "section": "long_term_assets",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "accumulated_depreciation": {
+      "title": "Accumulated depreciation",
+      "type": "money",
+      "section": "long_term_assets",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "fixed_assets_net": {
+      "title": "Fixed assets net of depreciation",
+      "type": "money",
+      "section": "long_term_assets",
+      "source": {
+        "kind": "computed",
+        "formula": "line('fixed_assets_gross') - line('accumulated_depreciation')"
+      }
+    },
+    "intangibles": {
+      "title": "Intangible assets (GIFI 1930-1939)",
+      "type": "money",
+      "section": "long_term_assets",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "investments_long_term": {
+      "title": "Long-term investments (GIFI 2000-2099)",
+      "type": "money",
+      "section": "long_term_assets",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_long_term_assets": {
+      "title": "Total long-term assets",
+      "type": "money",
+      "section": "long_term_assets",
+      "source": {
+        "kind": "computed",
+        "formula": "line('fixed_assets_net') + line('intangibles') + line('investments_long_term')"
+      }
+    },
+    "total_assets": {
+      "title": "Total assets (GIFI 2599)",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('total_current_assets') + line('total_long_term_assets')"
+      }
+    },
+    "accounts_payable": {
+      "title": "Accounts payable (GIFI 2600-2629)",
+      "type": "money",
+      "section": "current_liabilities",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "current_taxes_payable": {
+      "title": "Income taxes payable (GIFI 2680-2685)",
+      "type": "money",
+      "section": "current_liabilities",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "short_term_debt": {
+      "title": "Short-term debt",
+      "type": "money",
+      "section": "current_liabilities",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "other_current_liabilities": {
+      "title": "Other current liabilities",
+      "type": "money",
+      "section": "current_liabilities",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_current_liabilities": {
+      "title": "Total current liabilities",
+      "type": "money",
+      "section": "current_liabilities",
+      "source": {
+        "kind": "computed",
+        "formula": "line('accounts_payable') + line('current_taxes_payable') + line('short_term_debt') + line('other_current_liabilities')"
+      }
+    },
+    "long_term_debt": {
+      "title": "Long-term debt (GIFI 2920-2949)",
+      "type": "money",
+      "section": "long_term_liabilities",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "deferred_taxes": {
+      "title": "Deferred income taxes",
+      "type": "money",
+      "section": "long_term_liabilities",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_long_term_liabilities": {
+      "title": "Total long-term liabilities",
+      "type": "money",
+      "section": "long_term_liabilities",
+      "source": {
+        "kind": "computed",
+        "formula": "line('long_term_debt') + line('deferred_taxes')"
+      }
+    },
+    "total_liabilities": {
+      "title": "Total liabilities (GIFI 3499)",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('total_current_liabilities') + line('total_long_term_liabilities')"
+      }
+    },
+    "common_shares": {
+      "title": "Common shares (GIFI 3500-3580)",
+      "type": "money",
+      "section": "equity",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "retained_earnings": {
+      "title": "Retained earnings (GIFI 3660)",
+      "type": "money",
+      "section": "equity",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "other_equity": {
+      "title": "Other equity",
+      "type": "money",
+      "section": "equity",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_equity": {
+      "title": "Total equity (GIFI 3620)",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('common_shares') + line('retained_earnings') + line('other_equity')"
+      }
+    },
+    "balance_check": {
+      "title": "Balance sheet check (assets - liab - equity, should = 0)",
+      "type": "money",
+      "section": "info",
+      "source": {
+        "kind": "computed",
+        "formula": "line('total_assets') - line('total_liabilities') - line('total_equity')"
+      }
+    }
+  }
+}

@@ -1,0 +1,478 @@
+{
+  "form_code": "T2209",
+  "title": "Federal Foreign Tax Credits (T2209)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2025,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 57375.0,
+        "rate": 0.145
+      },
+      {
+        "lower": 57375.0,
+        "upper": 114750.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 114750.0,
+        "upper": 177882.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 177882.0,
+        "upper": 253414.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 253414.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.145,
+    "cpp": {
+      "max_pensionable": 71300.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 67800.0,
+      "rate_employee_employer": 0.059500000000000004,
+      "max_contribution_employee": 4034.1
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 65700.0,
+        "rate": 0.016399999999999998,
+        "max_premium_employee": 1077.48,
+        "max_premium_employer": 1508.47
+      },
+      "quebec": {
+        "max_insurable": 65700.0,
+        "rate": 0.0131,
+        "max_premium_employee": 860.67,
+        "max_premium_employer": 1204.94
+      }
+    },
+    "indexed_amounts_keys": [
+      "indexation_increase_per_year__indexation_increase",
+      "tax_bracket_thresholds__taxable_income_above_which_the_20_5_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_26_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_29_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_33_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__maximum_enhanced_amount_of_the_basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_less_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_children_under_age_18_a_dependant_spouse_or_common_law_partner_an_eligible_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__canada_employment_amount_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_other_infirm_dependants_age_18_or_older_maximum_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_canada_caregiver_amount",
+      "amounts_relating_to_non_refundable_tax_credits__disability_amount",
+      "amounts_relating_to_non_refundable_tax_credits__supplement_for_children_with_disabilities_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__threshold_relating_to_allowable_child_care_and_attendant_care_expenses",
+      "amounts_relating_to_non_refundable_tax_credits__adoption_expenses_maximum_per_adoption",
+      "amounts_relating_to_non_refundable_tax_credits__medical_expense_tax_credit_3_of_net_income_ceiling",
+      "old_age_security_repayment__old_age_security_repayment_threshold",
+      "certain_board_and_lodging_allowances_paid_to_players_on_sports_teams_or_members_of_recreation_programs__income_exclusion_maximum_per_month",
+      "tradesperson_s_tools_deduction__threshold_amount_relating_to_cost_of_eligible_tools",
+      "canada_training_credit_ctc__minimum_working_income_threshold",
+      "canada_training_credit_ctc__maximum_net_income",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__adult_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__child_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__phase_in_threshold_for_the_single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__family_net_income_at_which_credit_begins_to_phase_out",
+      "tax_free_savings_account_tfsa__annual_tfsa_dollar_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_before_june_25_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_after_june_24_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_exemption_amount_for_qualified_farm_or_fishing_property",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_deduction_amount_for_qualified_farm_or_fishing_property_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_before_june_25_2024_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_after_june_24_2024_since_of_the_capital_gain_is_taxable",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_under_age_6",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_aged_6_to_17",
+      "canada_child_benefit_ccb__adjusted_family_net_income_at_which_phase_out_begins",
+      "canada_child_benefit_ccb__second_phase_out_threshold",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_one_eligible_child",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_two_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_three_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_four_or_more_eligible_children",
+      "child_disability_benefit_cdb__maximum_benefit",
+      "child_disability_benefit_cdb__family_net_income_threshold_for_phase_out",
+      "federal_canada_workers_benefit_cwb__minimum_working_income_threshold",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_families",
+      "federal_canada_workers_benefit_cwb__adjusted_net_income_at_which_the_benefit_begins_to_phase_out_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__adjusted_family_net_income_at_which_the_benefit_begins_to_phase_out_for_families",
+      "federal_canada_workers_benefit_cwb__secondary_earner_exemption",
+      "cwb_disability_supplement__minimum_working_income_threshold",
+      "cwb_disability_supplement__maximum_supplement",
+      "cwb_disability_supplement__adjusted_net_income_at_which_the_supplement_begins_to_phase_out_for_single_individuals_with_no_children",
+      "cwb_disability_supplement__adjusted_family_net_income_at_which_the_supplement_begins_to_phase_out_for_families",
+      "rrsp_dollar_limit"
+    ]
+  },
+  "structure": null,
+  "lines": {
+    "country_1_foreign_income": {
+      "title": "Country 1 — Foreign income",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_income_country_1')",
+        "comment": "Country 1 non-business OR business foreign income.",
+        "formula_resolved": "filing('foreign_income_country_1')"
+      }
+    },
+    "country_1_foreign_tax": {
+      "title": "Country 1 — Foreign tax paid",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_tax_country_1')",
+        "comment": "Foreign income tax actually paid to country 1.",
+        "formula_resolved": "filing('foreign_tax_country_1')"
+      }
+    },
+    "country_1_canadian_proportional": {
+      "title": "Country 1 — Canadian tax on this income (proportional)",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_1_foreign_income') / max(1, line('T1', 23600)) * line('T1', 40400)",
+        "comment": "ITA s.126(1)/(2) cap: foreign income / net income × Canadian basic federal tax.",
+        "formula_resolved": "line('country_1_foreign_income') / max(1, line('T1', 23600)) * line('T1', 40400)"
+      }
+    },
+    "country_1_ftc": {
+      "title": "Country 1 — FTC available",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_1_foreign_tax'), line('country_1_canadian_proportional'))",
+        "comment": "FTC = lesser of foreign tax paid or Canadian tax cap.",
+        "formula_resolved": "min(line('country_1_foreign_tax'), line('country_1_canadian_proportional'))"
+      }
+    },
+    "country_1_is_business": {
+      "title": "Country 1 — Is business income? (for carryforward eligibility)",
+      "type": "boolean",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_business_country_1')",
+        "comment": "Business: 3yr back / 10yr forward CF. Non-business: no CF.",
+        "formula_resolved": "filing('foreign_business_country_1')"
+      }
+    },
+    "country_1_business_excess": {
+      "title": "Country 1 — Business excess (for CF)",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('country_1_is_business'), non_neg(line('country_1_foreign_tax') - line('country_1_ftc')), 0)",
+        "formula_resolved": "if_else(line('country_1_is_business'), non_neg(line('country_1_foreign_tax') - line('country_1_ftc')), 0)"
+      }
+    },
+    "country_2_foreign_income": {
+      "title": "Country 2 — Foreign income",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_income_country_2')",
+        "comment": "Country 2 non-business OR business foreign income.",
+        "formula_resolved": "filing('foreign_income_country_2')"
+      }
+    },
+    "country_2_foreign_tax": {
+      "title": "Country 2 — Foreign tax paid",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_tax_country_2')",
+        "comment": "Foreign income tax actually paid to country 2.",
+        "formula_resolved": "filing('foreign_tax_country_2')"
+      }
+    },
+    "country_2_canadian_proportional": {
+      "title": "Country 2 — Canadian tax on this income (proportional)",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_2_foreign_income') / max(1, line('T1', 23600)) * line('T1', 40400)",
+        "comment": "ITA s.126(1)/(2) cap: foreign income / net income × Canadian basic federal tax.",
+        "formula_resolved": "line('country_2_foreign_income') / max(1, line('T1', 23600)) * line('T1', 40400)"
+      }
+    },
+    "country_2_ftc": {
+      "title": "Country 2 — FTC available",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_2_foreign_tax'), line('country_2_canadian_proportional'))",
+        "comment": "FTC = lesser of foreign tax paid or Canadian tax cap.",
+        "formula_resolved": "min(line('country_2_foreign_tax'), line('country_2_canadian_proportional'))"
+      }
+    },
+    "country_2_is_business": {
+      "title": "Country 2 — Is business income? (for carryforward eligibility)",
+      "type": "boolean",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_business_country_2')",
+        "comment": "Business: 3yr back / 10yr forward CF. Non-business: no CF.",
+        "formula_resolved": "filing('foreign_business_country_2')"
+      }
+    },
+    "country_2_business_excess": {
+      "title": "Country 2 — Business excess (for CF)",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('country_2_is_business'), non_neg(line('country_2_foreign_tax') - line('country_2_ftc')), 0)",
+        "formula_resolved": "if_else(line('country_2_is_business'), non_neg(line('country_2_foreign_tax') - line('country_2_ftc')), 0)"
+      }
+    },
+    "country_3_foreign_income": {
+      "title": "Country 3 — Foreign income",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_income_country_3')",
+        "comment": "Country 3 non-business OR business foreign income.",
+        "formula_resolved": "filing('foreign_income_country_3')"
+      }
+    },
+    "country_3_foreign_tax": {
+      "title": "Country 3 — Foreign tax paid",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_tax_country_3')",
+        "comment": "Foreign income tax actually paid to country 3.",
+        "formula_resolved": "filing('foreign_tax_country_3')"
+      }
+    },
+    "country_3_canadian_proportional": {
+      "title": "Country 3 — Canadian tax on this income (proportional)",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_3_foreign_income') / max(1, line('T1', 23600)) * line('T1', 40400)",
+        "comment": "ITA s.126(1)/(2) cap: foreign income / net income × Canadian basic federal tax.",
+        "formula_resolved": "line('country_3_foreign_income') / max(1, line('T1', 23600)) * line('T1', 40400)"
+      }
+    },
+    "country_3_ftc": {
+      "title": "Country 3 — FTC available",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_3_foreign_tax'), line('country_3_canadian_proportional'))",
+        "comment": "FTC = lesser of foreign tax paid or Canadian tax cap.",
+        "formula_resolved": "min(line('country_3_foreign_tax'), line('country_3_canadian_proportional'))"
+      }
+    },
+    "country_3_is_business": {
+      "title": "Country 3 — Is business income? (for carryforward eligibility)",
+      "type": "boolean",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_business_country_3')",
+        "comment": "Business: 3yr back / 10yr forward CF. Non-business: no CF.",
+        "formula_resolved": "filing('foreign_business_country_3')"
+      }
+    },
+    "country_3_business_excess": {
+      "title": "Country 3 — Business excess (for CF)",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('country_3_is_business'), non_neg(line('country_3_foreign_tax') - line('country_3_ftc')), 0)",
+        "formula_resolved": "if_else(line('country_3_is_business'), non_neg(line('country_3_foreign_tax') - line('country_3_ftc')), 0)"
+      }
+    },
+    "country_4_foreign_income": {
+      "title": "Country 4 — Foreign income",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_income_country_4')",
+        "comment": "Country 4 non-business OR business foreign income.",
+        "formula_resolved": "filing('foreign_income_country_4')"
+      }
+    },
+    "country_4_foreign_tax": {
+      "title": "Country 4 — Foreign tax paid",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_tax_country_4')",
+        "comment": "Foreign income tax actually paid to country 4.",
+        "formula_resolved": "filing('foreign_tax_country_4')"
+      }
+    },
+    "country_4_canadian_proportional": {
+      "title": "Country 4 — Canadian tax on this income (proportional)",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_4_foreign_income') / max(1, line('T1', 23600)) * line('T1', 40400)",
+        "comment": "ITA s.126(1)/(2) cap: foreign income / net income × Canadian basic federal tax.",
+        "formula_resolved": "line('country_4_foreign_income') / max(1, line('T1', 23600)) * line('T1', 40400)"
+      }
+    },
+    "country_4_ftc": {
+      "title": "Country 4 — FTC available",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_4_foreign_tax'), line('country_4_canadian_proportional'))",
+        "comment": "FTC = lesser of foreign tax paid or Canadian tax cap.",
+        "formula_resolved": "min(line('country_4_foreign_tax'), line('country_4_canadian_proportional'))"
+      }
+    },
+    "country_4_is_business": {
+      "title": "Country 4 — Is business income? (for carryforward eligibility)",
+      "type": "boolean",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_business_country_4')",
+        "comment": "Business: 3yr back / 10yr forward CF. Non-business: no CF.",
+        "formula_resolved": "filing('foreign_business_country_4')"
+      }
+    },
+    "country_4_business_excess": {
+      "title": "Country 4 — Business excess (for CF)",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('country_4_is_business'), non_neg(line('country_4_foreign_tax') - line('country_4_ftc')), 0)",
+        "formula_resolved": "if_else(line('country_4_is_business'), non_neg(line('country_4_foreign_tax') - line('country_4_ftc')), 0)"
+      }
+    },
+    "country_5_foreign_income": {
+      "title": "Country 5 — Foreign income",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_income_country_5')",
+        "comment": "Country 5 non-business OR business foreign income.",
+        "formula_resolved": "filing('foreign_income_country_5')"
+      }
+    },
+    "country_5_foreign_tax": {
+      "title": "Country 5 — Foreign tax paid",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_tax_country_5')",
+        "comment": "Foreign income tax actually paid to country 5.",
+        "formula_resolved": "filing('foreign_tax_country_5')"
+      }
+    },
+    "country_5_canadian_proportional": {
+      "title": "Country 5 — Canadian tax on this income (proportional)",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_5_foreign_income') / max(1, line('T1', 23600)) * line('T1', 40400)",
+        "comment": "ITA s.126(1)/(2) cap: foreign income / net income × Canadian basic federal tax.",
+        "formula_resolved": "line('country_5_foreign_income') / max(1, line('T1', 23600)) * line('T1', 40400)"
+      }
+    },
+    "country_5_ftc": {
+      "title": "Country 5 — FTC available",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_5_foreign_tax'), line('country_5_canadian_proportional'))",
+        "comment": "FTC = lesser of foreign tax paid or Canadian tax cap.",
+        "formula_resolved": "min(line('country_5_foreign_tax'), line('country_5_canadian_proportional'))"
+      }
+    },
+    "country_5_is_business": {
+      "title": "Country 5 — Is business income? (for carryforward eligibility)",
+      "type": "boolean",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('foreign_business_country_5')",
+        "comment": "Business: 3yr back / 10yr forward CF. Non-business: no CF.",
+        "formula_resolved": "filing('foreign_business_country_5')"
+      }
+    },
+    "country_5_business_excess": {
+      "title": "Country 5 — Business excess (for CF)",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('country_5_is_business'), non_neg(line('country_5_foreign_tax') - line('country_5_ftc')), 0)",
+        "formula_resolved": "if_else(line('country_5_is_business'), non_neg(line('country_5_foreign_tax') - line('country_5_ftc')), 0)"
+      }
+    },
+    "total_ftc": {
+      "title": "Total federal foreign tax credit (T1.40500)",
+      "type": "money",
+      "section": "total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_1_ftc') + line('country_2_ftc') + line('country_3_ftc') + line('country_4_ftc') + line('country_5_ftc')",
+        "feeds_t1_line": "40500",
+        "comment": "Sum of FTCs across all countries.",
+        "formula_resolved": "line('country_1_ftc') + line('country_2_ftc') + line('country_3_ftc') + line('country_4_ftc') + line('country_5_ftc')"
+      }
+    },
+    "total_business_excess": {
+      "title": "Total business FTC excess (carryforward)",
+      "type": "money",
+      "section": "total",
+      "state_out_key": "ftc_business_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_1_business_excess') + line('country_2_business_excess') + line('country_3_business_excess') + line('country_4_business_excess') + line('country_5_business_excess')",
+        "comment": "ITA s.126(2.21). Carries 10 yrs forward, 3 yrs back via T1 reassessment.",
+        "formula_resolved": "line('country_1_business_excess') + line('country_2_business_excess') + line('country_3_business_excess') + line('country_4_business_excess') + line('country_5_business_excess')"
+      }
+    }
+  }
+}

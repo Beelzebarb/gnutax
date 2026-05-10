@@ -1,0 +1,42 @@
+{
+  "name": "NL low-income couple",
+  "description": "NL, age 30, married, spouse net income $0, $30,000 T4. Tests NL reduction = $755 + $419 (spouse) = $1,174 phased out at 16%.",
+  "year": 2025,
+  "province": "NL",
+  "filing": {
+    "marital_status": "married",
+    "age": 30,
+    "spouse_net_income": 0,
+    "has_eligible_spouse_or_dependant_for_credit": true
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 30000,
+        "16": 1500,
+        "18": 498,
+        "22": 3000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 30000,
+      "26000": 29748,
+      "30300": 16129,
+      "43700": 3000
+    },
+    "FORM_428_NL": {
+      "58040": 11067
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "NL BPA $11,067 in 2025.",
+    "NL reduction: max(0, (755 + 419) - 0.16 * (30000 - 22773)) = max(0, 1174 - 1156) = $18.",
+    "Spouse amount auto-computed via Schedule_5: 16129 (federal). Provincial 58120 uses NL rates.",
+    "Tests NL-specific reduction phase-out."
+  ]
+}

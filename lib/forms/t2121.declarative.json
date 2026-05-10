@@ -1,0 +1,48 @@
+{
+  "form_code": "T2121",
+  "title": "Statement of Fishing Activities (T2121)",
+  "form_type": "supplementary_t1",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "14300"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "gross_revenue": {
+      "title": "Gross fishing revenue",
+      "type": "money",
+      "section": "t2121",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "expenses": {
+      "title": "Total fishing expenses",
+      "type": "money",
+      "section": "t2121",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "9946": {
+      "title": "Net fishing income (T1 line 14300)",
+      "type": "money",
+      "section": "t2121_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('gross_revenue') - line('expenses')",
+        "feeds_t1_line": "14300"
+      }
+    }
+  }
+}

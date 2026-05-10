@@ -1,0 +1,60 @@
+{
+  "form_code": "T3_SCHEDULE_9",
+  "title": "T3 Schedule 9 — Income Allocations and Designations to Beneficiaries",
+  "form_type": "trust_schedule",
+  "feeds_form": "T3",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "allocated_capital_gains": {
+      "title": "Allocated taxable capital gains",
+      "type": "money",
+      "section": "allocations",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "allocated_dividends": {
+      "title": "Allocated taxable Cdn dividends",
+      "type": "money",
+      "section": "allocations",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "allocated_pension": {
+      "title": "Allocated pension/annuity income",
+      "type": "money",
+      "section": "allocations",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "allocated_other": {
+      "title": "Allocated other income (interest, business, etc.)",
+      "type": "money",
+      "section": "allocations",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_allocations": {
+      "title": "Total allocations to beneficiaries (T3 line 23)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('allocated_capital_gains') + line('allocated_dividends') + line('allocated_pension') + line('allocated_other')"
+      }
+    }
+  }
+}

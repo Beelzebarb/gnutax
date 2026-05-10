@@ -1,0 +1,60 @@
+{
+  "name": "Multi-employer CPP overpayment refund",
+  "description": "AB resident, age 35, 3 jobs each withholding maximum CPP, leading to overpayment refundable on line 44800.",
+  "year": 2025,
+  "province": "AB",
+  "filing": {
+    "marital_status": "single",
+    "age": 35
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 30000,
+        "16": 1500,
+        "18": 498,
+        "22": 3000
+      }
+    },
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 30000,
+        "16": 1500,
+        "18": 498,
+        "22": 3000
+      }
+    },
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 30000,
+        "16": 1500,
+        "18": 498,
+        "22": 3000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "44800": 466
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 90000,
+      "26000": 89244,
+      "30800": 3744,
+      "44800": 466,
+      "43700": 9000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Three T4s: each $30k income, each ~$1,500 CPP. Total CPP withheld = $4,500.",
+    "2025 CPP max contribution = $4,034.10. Overpayment ≈ $4,500 - $4,034 = $466.",
+    "Manual override sets line 44800 since Schedule 8 wiring for inter-employer CPP recovery is Phase 4.7 work.",
+    "44800 is REFUNDABLE — adds to total credits, increases refund."
+  ]
+}

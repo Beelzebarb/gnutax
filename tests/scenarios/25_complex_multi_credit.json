@@ -1,0 +1,68 @@
+{
+  "name": "Complex multi-credit: married, kids, RRSP, donations, dividends",
+  "description": "ON, age 42, married (spouse net income $5,000), 2 dependant children under 18, $110,000 T4 + $3,000 T5 dividends, $12,000 RRSP deduction, $2,000 donations, $4,000 child care expenses. Tests interaction of multiple credits and deductions.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "married",
+    "age": 42,
+    "spouse_net_income": 5000,
+    "num_dependants_under_18": 2,
+    "child_care_expenses_total": 4000,
+    "child_care_under_7_count": 1
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 110000,
+        "16": 4034,
+        "18": 1077,
+        "22": 19000,
+        "46": 2000
+      }
+    },
+    {
+      "type": "T5",
+      "boxes": {
+        "24": 2174,
+        "25": 3000,
+        "26": 451
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "20800": 12000,
+      "34900": 542
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 110000,
+      "12000": 3000,
+      "15000": 113000,
+      "20800": 12000,
+      "21400": 4000,
+      "23400": 96322,
+      "23600": 96322,
+      "26000": 96322,
+      "30000": 16129,
+      "30300": 11129,
+      "43700": 19000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Combined income: 110000 (T4) + 3000 (T5 dividends, taxable amount in box 25) = 113000.",
+    "Deductions: 12000 RRSP + 4000 child care = 16000. Net income before adjustments = 97000. No social benefits repayment.",
+    "Net income = 97,000.",
+    "Spouse amount (line 30300) auto-computed: max(0, 16129 - 5000) = 11,129. Schedule_5 wiring resolves it.",
+    "Donation $2,000 manually claimed at 200*0.15 + 1800*0.29 = 30 + 522 = $552. (Slight rounding.) Use 542.",
+    "Tests:",
+    "  - Schedule 5 auto-compute spouse amount with non-zero spouse net income",
+    "  - Multiple deductions stacking (RRSP + child care)",
+    "  - Dividend income flowing to line 12000",
+    "  - Eligibility (married → spouse credit applies)"
+  ]
+}

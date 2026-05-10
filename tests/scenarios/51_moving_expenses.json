@@ -1,0 +1,53 @@
+{
+  "name": "Moving expenses (line 21900) — T1-M",
+  "description": "ON, age 32, single, moved from BC to ON for new job in March. Earned $30,000 at old job (T4 #1) + $50,000 at new ON job (T4 #2). Total $80,000. Eligible moving expenses $7,500.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 32
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 30000,
+        "16": 1500,
+        "18": 498,
+        "22": 4000
+      }
+    },
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 50000,
+        "16": 2575,
+        "18": 832,
+        "22": 7500
+      }
+    }
+  ],
+  "manual": {
+    "T1": {},
+    "T1-M": {
+      "transportation_storage": 7500
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 80000,
+      "21900": 7500,
+      "23400": 71815,
+      "23600": 71815,
+      "26000": 71815,
+      "43700": 11500
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "ITA s.62: moving expenses deductible when moving 40+ km closer to new work/school location.",
+    "Includes: transportation, storage, meals/lodging on the road, real estate fees, utility hookups, mail forwarding.",
+    "Limited to net income earned at the new location after the move.",
+    "Test combines multi-T4 + moving deduction → reduced taxable income."
+  ]
+}

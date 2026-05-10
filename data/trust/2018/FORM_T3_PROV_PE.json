@@ -1,0 +1,76 @@
+{
+  "form_code": "FORM_T3_PROV_PE",
+  "title": "Provincial Trust Tax — PE",
+  "form_type": "provincial_trust",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "uses_graduated_rates": {
+      "title": "Trust uses graduated rates?",
+      "type": "boolean",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 'uses_graduated_rates_proxy')"
+      }
+    },
+    "tax_at_graduated": {
+      "title": "PE tax at graduated brackets",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line('T3', 30), [{\"lower\": 0, \"upper\": 33328, \"rate\": 0.095}, {\"lower\": 33328, \"upper\": 64656, \"rate\": 0.1347}, {\"lower\": 64656, \"upper\": 105000, \"rate\": 0.166}, {\"lower\": 105000, \"upper\": 140000, \"rate\": 0.1762}, {\"lower\": 140000, \"upper\": null, \"rate\": 0.1875}])"
+      }
+    },
+    "tax_at_flat": {
+      "title": "PE tax at top-bracket flat rate (18.75%)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 30) * 0.1875"
+      }
+    },
+    "provincial_tax": {
+      "title": "PE provincial trust tax",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('uses_graduated_rates'), line('tax_at_graduated'), line('tax_at_flat'))"
+      }
+    }
+  }
+}

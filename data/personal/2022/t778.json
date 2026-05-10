@@ -1,0 +1,133 @@
+{
+  "form_code": "T778",
+  "title": "Child Care Expenses Deduction (T778)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2022,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 50197.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 50197.0,
+        "upper": 100392.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 100392.0,
+        "upper": 155625.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 155625.0,
+        "upper": 221708.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 221708.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 64900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 61400.0,
+      "rate_employee_employer": 0.057,
+      "max_contribution_employee": 3499.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 60300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 952.74,
+        "max_premium_employer": 1333.84
+      },
+      "quebec": {
+        "max_insurable": 60300.0,
+        "rate": 0.012,
+        "max_premium_employee": 723.6,
+        "max_premium_employer": 1013.04
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "expenses_paid": {
+      "title": "Total child care expenses paid (receipts)",
+      "type": "money",
+      "section": "t778",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('child_care_expenses_total')",
+        "comment": "Sum of all paid receipts.",
+        "formula_resolved": "filing('child_care_expenses_total')"
+      }
+    },
+    "annual_limit": {
+      "title": "Annual limit by # children + ages",
+      "type": "money",
+      "section": "t778",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('child_care_under_7_count') * 8000 + filing('child_care_7_to_16_count') * 5000 + filing('child_care_disabled_count') * 11000",
+        "comment": "$8K under 7, $5K 7-16, $11K disabled. Filer enters counts.",
+        "formula_resolved": "filing('child_care_under_7_count') * 8000 + filing('child_care_7_to_16_count') * 5000 + filing('child_care_disabled_count') * 11000"
+      }
+    },
+    "earned_income": {
+      "title": "Lower-earner's earned income",
+      "type": "money",
+      "section": "t778",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('spouse_earned_income') > 0, min(line('T1', 10100) + line('T1', 13500), filing('spouse_earned_income')), line('T1', 10100) + line('T1', 13500))",
+        "comment": "Lesser of filer's or spouse's earned income. If single parent (no spouse income), use filer's only.",
+        "formula_resolved": "if_else(filing('spouse_earned_income') > 0, min(line('T1', 10100) + line('T1', 13500), filing('spouse_earned_income')), line('T1', 10100) + line('T1', 13500))"
+      }
+    },
+    "income_cap": {
+      "title": "2/3 of earned income cap",
+      "type": "money",
+      "section": "t778",
+      "source": {
+        "kind": "computed",
+        "formula": "line('earned_income') * (2/3)",
+        "formula_resolved": "line('earned_income') * (2/3)"
+      }
+    },
+    "21400": {
+      "title": "Child care expenses deductible (T1 line 21400)",
+      "type": "money",
+      "section": "t778_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(min(line('expenses_paid'), line('annual_limit'), line('income_cap')))",
+        "feeds_t1_line": "21400",
+        "comment": "Lesser of: paid, annual limit, or 2/3 of lower-earner's earned income. Floored at 0 (income cap can't make this negative).",
+        "formula_resolved": "non_neg(min(line('expenses_paid'), line('annual_limit'), line('income_cap')))"
+      },
+      "description": {
+        "summary": "Tax year: 2025 Return type: Personal income tax and benefit return Child care expenses are amounts you or another person paid to have someone else look after an eligible child so you could earn income, go to school, or carry on research under a grant. If eligible, you can claim certain child care expenses as a deduction on your personal income tax return. Sections Who is eligible Review the eligibility requirements for claiming child care expenses Expenses you can claim Find out which type of expenses can and cannot be claimed Determine who can claim the deduction Who should claim the deductio...",
+        "full_description_path": "docs/extracted/lines/21400.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.63",
+        "additional": [],
+        "concept": "Child care expenses",
+        "ita_heading": "Child care expenses",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Deductions in Computing Income"
+        ],
+        "ita_text_excerpt": "Child care expenses 63 (1) Subject to subsection 63(2), where a prescribed form containing prescribed information is filed with a taxpayer’s return of income (other than a return filed under subsection 70(2) or 104(23), paragraph 128(2)(e) or subsection 150(4)) under this Part for a taxation year, there may be deducted in computing the taxpayer’s income for the year such amount as the taxpayer cla"
+      }
+    }
+  }
+}

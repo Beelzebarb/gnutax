@@ -1,0 +1,55 @@
+{
+  "name": "Partnership allocation via T5013 (limited partner)",
+  "description": "ON, age 50, married, $60,000 T4 + T5013 partnership allocation showing $5,000 business income (box 104) and $2,000 dividend (box 132).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "married",
+    "age": 50,
+    "spouse_net_income": 0
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 60000,
+        "16": 3570,
+        "18": 996,
+        "22": 8500
+      }
+    },
+    {
+      "type": "T5013",
+      "boxes": {
+        "104": 5000,
+        "132": 2000,
+        "151": 1000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "12200": 5000,
+      "12000": 2000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 60000,
+      "12000": 2000,
+      "12200": 5000,
+      "12700": 500,
+      "15000": 67500,
+      "23600": 66900,
+      "26000": 66900,
+      "43700": 8500
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "T5013 box 104 → limited partner business income (T1 line 12200).",
+    "T5013 box 132 → eligible dividends from Canadian corps (T1 line 12000).",
+    "T5013 box 151 → capital gains (Schedule 3 → line 12700, half taxable).",
+    "Tests partnership-level income flowing through to a partner's T1."
+  ]
+}

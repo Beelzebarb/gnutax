@@ -1,0 +1,46 @@
+{
+  "form_code": "AT1_SCHEDULE_1",
+  "title": "AT1 Schedule 1 — Alberta Small Business Deduction",
+  "form_type": "at1_schedule",
+  "feeds_form": "AT1",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "ab_abi": {
+      "title": "AB active business income",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('AT1', 'ab_abi'), 500000)"
+      }
+    },
+    "ab_business_limit": {
+      "title": "AB business limit",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('has_associated_corps'), 500000 * filing('ab_sbd_allocation_pct'), 500000)"
+      }
+    },
+    "ab_sbd_amount": {
+      "title": "AB SBD amount (min(ABI, limit) × 2%)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('ab_abi'), line('ab_business_limit')) * 0.02"
+      }
+    }
+  }
+}

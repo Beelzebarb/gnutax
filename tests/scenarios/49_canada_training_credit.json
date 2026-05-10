@@ -1,0 +1,61 @@
+{
+  "name": "Canada Training Credit (line 45350) — refundable, claimed against tuition",
+  "description": "ON, age 30, single, $50,000 T4 + $4,000 tuition (T2202). Has accumulated $1,000 CTC balance (built up since 2019, $250/year). Claims line 45350 = min(50% × $4,000, $1,000) = $1,000.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 30,
+    "ctc_balance": 1000
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 50000,
+        "16": 2975,
+        "18": 830,
+        "22": 5000
+      }
+    },
+    {
+      "type": "T2202",
+      "boxes": {
+        "A": 4000,
+        "B": 4,
+        "C": 4
+      }
+    },
+    {
+      "type": "T2202",
+      "boxes": {
+        "A": 3000,
+        "B": 4
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "45350": 1000
+    },
+    "Schedule_11": {
+      "32300": 3000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 50000,
+      "32300": 3000,
+      "45350": 1000,
+      "26000": 49500,
+      "43700": 5000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "ITA s.122.91: refundable credit. Claim against tuition reduces line 32300 dollar-for-dollar.",
+    "Tuition $4,000 on T2202. CTC claimed $1,000 → tuition for line 32300 = $4,000 - $1,000 = $3,000.",
+    "Refundable line 45350 = $1,000 (paid out as part of refund).",
+    "Effectively converts $1,000 of tuition credit (which would only save 14.5%) into a $1,000 refund (full value)."
+  ]
+}

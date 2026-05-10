@@ -1,0 +1,777 @@
+{
+  "province": "SK",
+  "name": "Saskatchewan",
+  "act_title": "Income Tax Act, 2000",
+  "source_url": "user-supplied PDF (official provincial legislative source)",
+  "acts": [
+    {
+      "title": "Income Tax Act, 2000",
+      "kind": "act",
+      "key_prefix": "SK",
+      "source_file": "docs/law/sk/income_tax_act_2000.pdf",
+      "sections": [
+        {
+          "kind": "Section",
+          "section_number": "01",
+          "heading": null,
+          "marginal_note": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+          "subsections": [],
+          "text_excerpt": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+          "part_path": [],
+          "key": "SK s.01"
+        },
+        {
+          "kind": "Section",
+          "section_number": "1",
+          "heading": null,
+          "marginal_note": ".1 Refundable research and development tax credit 63",
+          "subsections": [],
+          "text_excerpt": ".1 Refundable research and development tax credit 63",
+          "part_path": [],
+          "key": "SK s.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "2",
+          "heading": null,
+          "marginal_note": ".2 Refundable and non‑refundable research and development tax credits 63",
+          "subsections": [],
+          "text_excerpt": ".2 Refundable and non‑refundable research and development tax credits 63",
+          "part_path": [],
+          "key": "SK s.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "3",
+          "heading": null,
+          "marginal_note": ".3 Non‑refundable research and development tax credits 63",
+          "subsections": [],
+          "text_excerpt": ".3 Non‑refundable research and development tax credits 63",
+          "part_path": [],
+          "key": "SK s.3"
+        },
+        {
+          "kind": "Section",
+          "section_number": "4",
+          "heading": null,
+          "marginal_note": ".4 Refundable and non‑refundable targeted research and development tax credits 64 Repealed 64",
+          "subsections": [],
+          "text_excerpt": ".4 Refundable and non‑refundable targeted research and development tax credits 64 Repealed 64",
+          "part_path": [],
+          "key": "SK s.4"
+        },
+        {
+          "kind": "Section",
+          "section_number": "5",
+          "heading": null,
+          "marginal_note": ".5 Primary steel production rebate 64",
+          "subsections": [],
+          "text_excerpt": ".5 Primary steel production rebate 64",
+          "part_path": [],
+          "key": "SK s.5"
+        },
+        {
+          "kind": "Section",
+          "section_number": "6",
+          "heading": null,
+          "marginal_note": ".6 Saskatchewan Commercial Innovation Incentive 64",
+          "subsections": [],
+          "text_excerpt": ".6 Saskatchewan Commercial Innovation Incentive 64",
+          "part_path": [],
+          "key": "SK s.6"
+        },
+        {
+          "kind": "Section",
+          "section_number": "7",
+          "heading": null,
+          "marginal_note": ".7 Saskatchewan Value‑added Agriculture Incentive 64",
+          "subsections": [],
+          "text_excerpt": ".7 Saskatchewan Value‑added Agriculture Incentive 64",
+          "part_path": [],
+          "key": "SK s.7"
+        },
+        {
+          "kind": "Section",
+          "section_number": "8",
+          "heading": null,
+          "marginal_note": ".8 Saskatchewan Chemical Fertilizer Incentive PART IV Provisions Applicable to all Taxpayers 65 Certain dispositions of",
+          "subsections": [],
+          "text_excerpt": ".8 Saskatchewan Chemical Fertilizer Incentive PART IV Provisions Applicable to all Taxpayers 65 Certain dispositions of property 66 Repealed 67 Mining reclamation trust tax credit 67",
+          "part_path": [],
+          "key": "SK s.8"
+        },
+        {
+          "kind": "Section",
+          "section_number": "139.2",
+          "heading": null,
+          "marginal_note": "139.2 Confidentiality PART VIII Transitional Provisions, Consequential Amendments, Coming into Force 140 Transitional pr",
+          "subsections": [],
+          "text_excerpt": "139.2 Confidentiality PART VIII Transitional Provisions, Consequential Amendments, Coming into Force 140 Transitional provisions 141 RSS 1978, c A‑35 amended 142 RSS 1978, c C‑29, section 9 amended 143 SS 1998, c F‑13.11 amended 144 SS 1986, c L‑0.2 amended",
+          "part_path": [],
+          "key": "SK s.139.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "145",
+          "heading": null,
+          "marginal_note": "145 RSS 1978, c P‑18, section 45 amended 146 RSS 1978, c P‑27, section 3 amended 147 Coming into force 4 c I-2",
+          "subsections": [],
+          "text_excerpt": "145 RSS 1978, c P‑18, section 45 amended 146 RSS 1978, c P‑27, section 3 amended 147 Coming into force 4 c I-2",
+          "part_path": [],
+          "key": "SK s.145"
+        },
+        {
+          "kind": "Section",
+          "section_number": "16.2",
+          "heading": null,
+          "marginal_note": "16.2 Notwithstanding subsection 10(2), for the 2017 taxation year and subsequent taxation years: (a) if an individual is entitled to a deduct a spousal credit pursuant to section 12 or an equivalent‑t",
+          "subsections": [],
+          "text_excerpt": "16.2 Notwithstanding subsection 10(2), for the 2017 taxation year and subsequent taxation years: (a) if an individual is entitled to a deduct a spousal credit pursuant to section 12 or an equivalent‑to‑spouse credit pursuant to section 13 for a taxation year with respect to any person, no infirm dependant credit may be deducted pursuant to section 15 by any individual for the taxation year with respect to the person; (b) if an individual is entitled to deduct an in‑home care of relative credit pursuant to section 14 for a taxation year with respect to any person, the person is deemed not to be",
+          "part_path": [],
+          "key": "SK s.16.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "28",
+          "heading": null,
+          "marginal_note": "28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be deducted a credit with respect to premiums pursuant to the Employment Insurance ",
+          "subsections": [],
+          "text_excerpt": "28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be deducted a credit with respect to premiums pursuant to the Employment Insurance Act (Canada) and contributions pursuant to the Canada Pension Plan in an amount determined in accordance with section 118.7 of the federal Act. 2000, c I‑2.01, s 28. 42 c I-2",
+          "part_path": [],
+          "key": "SK s.28"
+        },
+        {
+          "kind": "Section",
+          "section_number": "31",
+          "heading": null,
+          "marginal_note": "31 There may be deducted from the tax otherwise payable pursuant to this Act for a taxation year by an individual who is resident in Saskatchewan on the last day of the taxation year a farm and small ",
+          "subsections": [],
+          "text_excerpt": "31 There may be deducted from the tax otherwise payable pursuant to this Act for a taxation year by an individual who is resident in Saskatchewan on the last day of the taxation year a farm and small business capital gains credit determined in accordance with any regulations that may be made pursuant to clause 124(1)(e). 2000, c I‑2.01, s 31. Dividend credit",
+          "part_path": [],
+          "key": "SK s.31"
+        },
+        {
+          "kind": "Section",
+          "section_number": "32",
+          "heading": null,
+          "marginal_note": "32 There may be deducted from the tax otherwise payable pursuant to this Act for a taxation year by an individual reside",
+          "subsections": [],
+          "text_excerpt": "32 There may be deducted from the tax otherwise payable pursuant to this Act for a taxation year by an individual resident in Saskatchewan on the last day of the taxation year a dividend credit equal to: (a) for the 2017 taxation year, the total of: (i) 23.173% of any amount required by subparagraph 82(1)(b)(i) of the federal Act to be included in computing the individual’s income for the year; and 44 c I-2",
+          "part_path": [],
+          "key": "SK s.32"
+        },
+        {
+          "kind": "Section",
+          "section_number": "33",
+          "heading": null,
+          "marginal_note": "33 There may be deducted from the tax otherwise payable pursuant to this Act for a taxation year by an individual resident in Saskatchewan on the last day of the taxation year an overseas employment c",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "There may be deducted from the tax otherwise payable for a taxation year pursuant"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The minister may set any procedures that the minister considers appropriate with"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Subject to subsections"
+            }
+          ],
+          "text_excerpt": "33 There may be deducted from the tax otherwise payable pursuant to this Act for a taxation year by an individual resident in Saskatchewan on the last day of the taxation year an overseas employment credit equal to 50% of the amount that the individual may deduct pursuant to section 122.3 of the federal Act for that taxation year. 2000, c I‑2.01, s 33; 2004, c 39, s 8. Labour-sponsored venture capital corporations tax credit 34(1) There may be deducted from the tax otherwise payable for a taxation year pursuant to this Act by an individual resident in Saskatchewan on the last day of a taxation",
+          "part_path": [],
+          "key": "SK s.33"
+        },
+        {
+          "kind": "Section",
+          "section_number": "34.2",
+          "heading": null,
+          "marginal_note": "34.2 There may be deducted from tax otherwise payable pursuant to this Act for a taxation year by an individual who is resident in Saskatchewan on the last day of the taxation year an employee’s tools",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section:"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "An individual who was resident in Saskatchewan on the last day of a taxation year"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "The amount A is the amount, if any, by which any non‑business‑income tax paid by"
+            }
+          ],
+          "text_excerpt": "34.2 There may be deducted from tax otherwise payable pursuant to this Act for a taxation year by an individual who is resident in Saskatchewan on the last day of the taxation year an employee’s tools credit determined in accordance with any regulations that may be made pursuant to clause 124(1)(g.1). 2006, c 21, s 4. Foreign tax credit 35(1) In this section: (a) “non-business-income tax” means non-business-income tax as defined in subsection 126(7) of the federal Act; (b) “tax otherwise payable” means the amount that, but for section 127.4 of the federal Act, would be the tax otherwise payabl",
+          "part_path": [],
+          "key": "SK s.34.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "37",
+          "heading": null,
+          "marginal_note": "37 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be deducted a minimum tax carry over credit equal to 50% of the amount that the ind",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section, “graduate tuition tax credit” means the total of an individual’s"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subject to subsections"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "The amount of the graduate tuition tax credit is required to be deducted in the t"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "No amount may be deducted as a graduate tuition tax credit on a separate return o"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "The minister may set any procedures that the minister considers appropriate with"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section, “graduate tuition tax credit” means an individual’s graduate tui"
+            }
+          ],
+          "text_excerpt": "37 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be deducted a minimum tax carry over credit equal to 50% of the amount that the individual may deduct pursuant to section 120.2 of the federal Act for that taxation year. 2001, c 17, s 18. Non-refundable graduate tuition tax credit 37.1(1) In this section, “graduate tuition tax credit” means the total of an individual’s graduate tuition tax credits for a taxation year determined in accordance with clause 39.1(9)(b). (2) Subject to subsections (3), (4) and (5), for the 2012, 2013",
+          "part_path": [],
+          "key": "SK s.37"
+        },
+        {
+          "kind": "Section",
+          "section_number": "50",
+          "heading": null,
+          "marginal_note": "50 Where a separate return of income with respect to an individual is filed pursuant to subsection 70(2), 104(23) or 150(4) of the federal Act for a particular period and another return of income purs",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Where an amount set out in any provision of this Act is to be adjusted in accorda"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 117"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "For amounts that are to be adjusted in accordance with this subsection, the adjus"
+            }
+          ],
+          "text_excerpt": "50 Where a separate return of income with respect to an individual is filed pursuant to subsection 70(2), 104(23) or 150(4) of the federal Act for a particular period and another return of income pursuant to this Act with respect to the individual is filed for a period ending in the calendar year in which the particular period ends, for the purpose of computing the tax payable pursuant to this Act by the individual in those returns, the total of all deductions claimed in all those returns pursuant to any of sections 18, 19.11, 19.12, 19.2, 19.3, 19.4, 19.5, 21 to 28, subsection 29(3) and secti",
+          "part_path": [],
+          "key": "SK s.50"
+        },
+        {
+          "kind": "Section",
+          "section_number": "52",
+          "heading": null,
+          "marginal_note": "52 Where an individual has become a bankrupt, the rules set out in subsection 128(2) of the federal Act apply for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "52 Where an individual has become a bankrupt, the rules set out in subsection 128(2) of the federal Act apply for the purposes of this Act. 2000, c I‑2.01, s 52. 71 c I-2",
+          "part_path": [],
+          "key": "SK s.52"
+        },
+        {
+          "kind": "Section",
+          "section_number": "56.1",
+          "heading": null,
+          "marginal_note": "56.1 Except as otherwise provided in sections 56.2 to 56.4, the tax payable by a corporation pursuant to this Act for a taxation year is the total of all amounts T calculated in accordance with the fo",
+          "subsections": [],
+          "text_excerpt": "56.1 Except as otherwise provided in sections 56.2 to 56.4, the tax payable by a corporation pursuant to this Act for a taxation year is the total of all amounts T calculated in accordance with the following formula with respect to each period in the taxation year to which a different rate of tax set out in subsection 56(1) applies: T = (GR x A) x DP DY where: GR is the rate of tax set out in subsection 56(1) that applies to the period in the taxation year; A is the amount of the corporation’s taxable income earned in the taxation year in Saskatchewan; DP is the number of days in the period in",
+          "part_path": [],
+          "key": "SK s.56.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "56.2",
+          "heading": null,
+          "marginal_note": "56.2 Where a corporation other than a credit union to which section 56.3 applies is eligible for a deduction pursuant to",
+          "subsections": [],
+          "text_excerpt": "56.2 Where a corporation other than a credit union to which section 56.3 applies is eligible for a deduction pursuant to section 125 of the federal Act for a taxation year, the tax payable by the corporation pursuant to this Act for a taxation year is the total of all amounts T calculated in accordance with the following formula with respect to each period in the taxation year to which a different rate of tax set out in subsection 56(1) or (2) applies or to which a different amount set out in section 56.5 or 56.6, as the case may be, applies: T = SR x x C + GR x A ‑ D x DP DY{[ ( A B )] [ ( )",
+          "part_path": [],
+          "key": "SK s.56.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "56.4",
+          "heading": null,
+          "marginal_note": "56.4 The tax payable for a taxation year pursuant to this Act by a corporation to which subsection 137.1(9) of the federal Act applies is the total of all amounts T calculated in accordance with the f",
+          "subsections": [],
+          "text_excerpt": "56.4 The tax payable for a taxation year pursuant to this Act by a corporation to which subsection 137.1(9) of the federal Act applies is the total of all amounts T calculated in accordance with the following formula with respect to each period in the taxation year to which a different rate of tax set out in subsection 56(2) applies: T = (SR x A) x DP DY where: SR is the rate of tax set out in subsection 56(2) that applies to the period in the taxation year; A is the amount of the corporation’s taxable income earned in the taxation year in Saskatchewan; DP is the number of days in the period i",
+          "part_path": [],
+          "key": "SK s.56.4"
+        },
+        {
+          "kind": "Section",
+          "section_number": "67.1",
+          "heading": null,
+          "marginal_note": "67.1 There may be deducted from the tax otherwise payable pursuant to this Act for a taxation year by a taxpayer a political contributions credit in an amount equal to the tax credits allowed for the ",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section:"
+            }
+          ],
+          "text_excerpt": "67.1 There may be deducted from the tax otherwise payable pursuant to this Act for a taxation year by a taxpayer a political contributions credit in an amount equal to the tax credits allowed for the taxation year by section 4 of The Political Contributions Tax Credit Act. 2001, c P‑15.2, s 22. Saskatchewan Technology Start-up Incentive 67.2(1) In this section: (a) “amalgamation” means an amalgamation as defined in subsection 87(1) of the federal Act; (b) “eligible taxpayer” means a person that has been issued an STSI tax credit certificate pursuant to subsection 10(1) of The Saskatchewan Tech",
+          "part_path": [],
+          "key": "SK s.67.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "70",
+          "heading": null,
+          "marginal_note": "70 Where a collection agreement is in effect and an amount is remitted to the federal minister or the Receiver General pursuant to subsection 153(1) of the federal Act as it applies for the purposes o",
+          "subsections": [],
+          "text_excerpt": "70 Where a collection agreement is in effect and an amount is remitted to the federal minister or the Receiver General pursuant to subsection 153(1) of the federal Act as it applies for the purposes of this Act on account of the tax of an individual who is resident on the last day of the taxation year in an agreeing province: (a) no action lies for recovery of that amount by that individual; and (b) the amount may not be applied in discharge of any liability of that individual pursuant to this Act. 2000, c I‑2.01, s 70. 149 c I-2",
+          "part_path": [],
+          "key": "SK s.70"
+        },
+        {
+          "kind": "Section",
+          "section_number": "75",
+          "heading": null,
+          "marginal_note": "75 Paragraph 70(7)(a) and sections 150, 150.1 and 151 of the federal Act apply for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "75 Paragraph 70(7)(a) and sections 150, 150.1 and 151 of the federal Act apply for the purposes of this Act. 2000, c I‑2.01, s 75. Assessment",
+          "part_path": [],
+          "key": "SK s.75"
+        },
+        {
+          "kind": "Section",
+          "section_number": "76",
+          "heading": null,
+          "marginal_note": "76 The amount of tax, if any, payable pursuant to this Act by a taxpayer for a taxation year shall be assessed in accordance with section 152 of the federal Act, not including subsections 152(3.2) to ",
+          "subsections": [],
+          "text_excerpt": "76 The amount of tax, if any, payable pursuant to this Act by a taxpayer for a taxation year shall be assessed in accordance with section 152 of the federal Act, not including subsections 152(3.2) to (3.5). 2000, c I‑2.01, s 76. Withholding",
+          "part_path": [],
+          "key": "SK s.76"
+        },
+        {
+          "kind": "Section",
+          "section_number": "77",
+          "heading": null,
+          "marginal_note": "77 Every person who is required pursuant to subsection 153(1) of the federal Act to deduct or withhold an amount and remit that amount to the Receiver General for the purposes of the federal Act shall",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is in effect and notwithstanding that the normal rea"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Notwithstanding that the normal reassessment period for a taxpayer with respect t"
+            }
+          ],
+          "text_excerpt": "77 Every person who is required pursuant to subsection 153(1) of the federal Act to deduct or withhold an amount and remit that amount to the Receiver General for the purposes of the federal Act shall deduct or withhold and remit an amount to the Receiver General for the purposes of this Act, and subsections 153(1), (1.01) and (1.1) to (3) of the federal Act apply for the purposes of this Act. 2000, c I‑2.01, s 77; 2021, c 14, s 8. Reassessment 78(1) Where a collection agreement is in effect and notwithstanding that the normal reassessment period for a taxpayer with respect to a taxation year",
+          "part_path": [],
+          "key": "SK s.77"
+        },
+        {
+          "kind": "Section",
+          "section_number": "81",
+          "heading": null,
+          "marginal_note": "81 Where no federal instalments are required pursuant to section 156.1 of the federal Act for a taxation year, an individual: (a) is not required to pay instalments pursuant to section 79 or 80 of thi",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Every corporation that is liable to pay tax pursuant to this Act for a taxation y"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is in effect, a corporation that is required to make"
+            }
+          ],
+          "text_excerpt": "81 Where no federal instalments are required pursuant to section 156.1 of the federal Act for a taxation year, an individual: (a) is not required to pay instalments pursuant to section 79 or 80 of this Act for the taxation year; and (b) on or before the individual’s balance‑due day for the taxation year, shall pay to the minister the individual’s tax as estimated pursuant to section 151 of the federal Act, as it applies for the purposes of this Act, for the taxation year. 2000, c I‑2.01, s 81. 82 Repealed. 2021, c 14, s 9. Payment by corporations 83(1) Every corporation that is liable to pay t",
+          "part_path": [],
+          "key": "SK s.81"
+        },
+        {
+          "kind": "Section",
+          "section_number": "84",
+          "heading": null,
+          "marginal_note": "84 Section 158 of the federal Act applies for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "84 Section 158 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 84. Person acting for another",
+          "part_path": [],
+          "key": "SK s.84"
+        },
+        {
+          "kind": "Section",
+          "section_number": "85",
+          "heading": null,
+          "marginal_note": "85 Section 159 of the federal Act applies for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "85 Section 159 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 85. Tax liability re property transferred not at arm’s length",
+          "part_path": [],
+          "key": "SK s.85"
+        },
+        {
+          "kind": "Section",
+          "section_number": "86",
+          "heading": null,
+          "marginal_note": "86 Section 160 of the federal Act applies for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "86 Section 160 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 86. 154 c I-2",
+          "part_path": [],
+          "key": "SK s.86"
+        },
+        {
+          "kind": "Section",
+          "section_number": "89",
+          "heading": null,
+          "marginal_note": "89 Subject to sections 90 and 91, subsections 161(1) to (6.1), (7), (9) and (11) of the federal Act apply to the payment of tax pursuant to this Act",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "This section applies where:"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Notwithstanding subsection 161"
+            }
+          ],
+          "text_excerpt": "89 Subject to sections 90 and 91, subsections 161(1) to (6.1), (7), (9) and (11) of the federal Act apply to the payment of tax pursuant to this Act. 2000, c I‑2.01, s 89. Interest on instalments – farmers and fishers 90(1) This section applies where: (a) a collection agreement is in effect; and (b) an individual is deemed pursuant to subsection 161(4) of the federal Act to be liable to pay, with respect to the tax payable pursuant to Part I of the federal Act for a taxation year by the individual, a part or instalment computed by reference to an amount described in paragraph 161(4)(a), (b) or",
+          "part_path": [],
+          "key": "SK s.89"
+        },
+        {
+          "kind": "Section",
+          "section_number": "97",
+          "heading": null,
+          "marginal_note": "97 Sections 165, 166.1 and 166.2 of the federal Act apply for the purposes of this Act",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Section 169 of the federal Act applies for the purposes of this Act"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "In the case of an individual, an appeal from an assessment may be taken with resp"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "In the case of a corporation, an appeal from an assessment may be taken with resp"
+            }
+          ],
+          "text_excerpt": "97 Sections 165, 166.1 and 166.2 of the federal Act apply for the purposes of this Act. 2000, c I‑2.01, s 97. Right of appeal 98(1) Section 169 of the federal Act applies for the purposes of this Act. (2) In the case of an individual, an appeal from an assessment may be taken with respect to any question relating to the determination of the following: (a) the individual’s residence for the purposes of this Act; (b) the individual’s income earned in the taxation year in Saskatchewan as defined in clause 5(1)(b); (c) the amount that, pursuant to subsection 122.62(5) or (6) of the federal Act as",
+          "part_path": [],
+          "key": "SK s.97"
+        },
+        {
+          "kind": "Section",
+          "section_number": "103",
+          "heading": null,
+          "marginal_note": "103 Sections 166 and 171 of the federal Act apply for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "103 Sections 166 and 171 of the federal Act apply for the purposes of this Act. 2000, c I‑2.01, s 103. Enforcement of judgments or orders 104 A judgment given or order made in any matter deemed pursuant to subsection 102(1) to be an action in the court may be enforced in the same manner and by the same process as a judgment given or order made in an action commenced in the court. 2000, c I‑2.01, s 104. 160 c I-2",
+          "part_path": [],
+          "key": "SK s.103"
+        },
+        {
+          "kind": "Section",
+          "section_number": "106",
+          "heading": null,
+          "marginal_note": "106 Section 220 of the federal Act applies for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "106 Section 220 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 106. Application of interest 107 Section 221.1 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 107. Garnishment",
+          "part_path": [],
+          "key": "SK s.106"
+        },
+        {
+          "kind": "Section",
+          "section_number": "108",
+          "heading": null,
+          "marginal_note": "108 Section 224 of the federal Act applies for the purposes of this Act",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is in effect, the federal minister may grant a remis"
+            }
+          ],
+          "text_excerpt": "108 Section 224 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 108. Collection restrictions 109 Section 225.1 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 109. Authorization to collect assessed amount 110 Section 225.2 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 110. Remission orders 111(1) Where a collection agreement is in effect, the federal minister may grant a remission, not exceeding $5,000, of any tax, interest or penalty that is imposed on an individual pursuant to this Act, where: (a) pursuant to",
+          "part_path": [],
+          "key": "SK s.108"
+        },
+        {
+          "kind": "Section",
+          "section_number": "112",
+          "heading": null,
+          "marginal_note": "112 Section 222 of the federal Act applies for the purposes of this Act",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 223"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is in effect, subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "The minister may issue a warrant directed to any sheriff for the amount of the ta"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "A warrant issued pursuant to subsection"
+            }
+          ],
+          "text_excerpt": "112 Section 222 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 112. Certificates 113(1) Subsections 223(2) to (4) of the federal Act apply for the purposes of this Act. (2) Where a collection agreement is in effect, subsection (1) does not apply, but the minister may proceed pursuant to section 223 of the federal Act for the purposes of collecting any amount payable pursuant to this Act by a taxpayer. 2000, c I‑2.01, s 113. Warrant to sheriff for amount payable 114(1) The minister may issue a warrant directed to any sheriff for the amount of the tax, interest and pe",
+          "part_path": [],
+          "key": "SK s.112"
+        },
+        {
+          "kind": "Section",
+          "section_number": "116",
+          "heading": null,
+          "marginal_note": "116 Section 225 of the federal Act applies for the purposes of this Act",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Section 226 of the federal Act applies for the purposes of this Act"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Notwithstanding clause 3"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 227"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The minister may assess any person for any amount that:"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where the minister sends a notice of assessment to a person pursuant to subsectio"
+            }
+          ],
+          "text_excerpt": "116 Section 225 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 116. Taxpayer leaving Canada 117(1) Section 226 of the federal Act applies for the purposes of this Act. (2) Notwithstanding clause 3(14)(a), in applying section 226 of the federal Act for the purposes of this Act, the reference to Canada is not to be read as a reference to Saskatchewan. 2000, c I‑2.01, s 117. Withholding 118(1) Subsections 227(1) to (5.2), (8), (8.2) to (9), (9.2), (9.4), (9.5), (10), (10.1), (10.2) and (11) to (13) of the federal Act apply for the purposes of this Act. (2) The minister",
+          "part_path": [],
+          "key": "SK s.116"
+        },
+        {
+          "kind": "Section",
+          "section_number": "121",
+          "heading": null,
+          "marginal_note": "121 Sections 231, 231.1, 231.2, 231.3, 231.4, 231.5, 231.7 and 231.8 of the federal Act apply for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "121 Sections 231, 231.1, 231.2, 231.3, 231.4, 231.5, 231.7 and 231.8 of the federal Act apply for the purposes of this Act. 2022, c 11, s 8.. Solicitor-client privilege",
+          "part_path": [],
+          "key": "SK s.121"
+        },
+        {
+          "kind": "Section",
+          "section_number": "122",
+          "heading": null,
+          "marginal_note": "122 Section 232 of the federal Act applies for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "122 Section 232 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 122. Information returns",
+          "part_path": [],
+          "key": "SK s.122"
+        },
+        {
+          "kind": "Section",
+          "section_number": "123",
+          "heading": null,
+          "marginal_note": "123 Section 233 of the federal Act applies for the purposes of this Act",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "The Lieutenant Governor in Council may make regulations:"
+            }
+          ],
+          "text_excerpt": "123 Section 233 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 123. Regulations 124(1) The Lieutenant Governor in Council may make regulations: (a) defining, enlarging or restricting the meaning of any word or expression used in this Act but not defined in this Act; 164 c I-2",
+          "part_path": [],
+          "key": "SK s.123"
+        },
+        {
+          "kind": "Section",
+          "section_number": "126",
+          "heading": null,
+          "marginal_note": "126 Every person who fails to comply with a regulation made pursuant to section 124 or a federal regulation adopted for the purposes of this Act pursuant to section 125 is liable to a penalty of $10 p",
+          "subsections": [],
+          "text_excerpt": "126 Every person who fails to comply with a regulation made pursuant to section 124 or a federal regulation adopted for the purposes of this Act pursuant to section 125 is liable to a penalty of $10 per day for each day of default to a maximum of $2,500. 2000, c I‑2.01, s 126. 166 c I-2",
+          "part_path": [],
+          "key": "SK s.126"
+        },
+        {
+          "kind": "Section",
+          "section_number": "129",
+          "heading": null,
+          "marginal_note": "129 Subsections 239(1) and (1.1) of the federal Act apply for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "129 Subsections 239(1) and (1.1) of the federal Act apply for the purposes of this Act. 2000, c I‑2.01, s 129. 167 c I-2",
+          "part_path": [],
+          "key": "SK s.129"
+        },
+        {
+          "kind": "Section",
+          "section_number": "131.1",
+          "heading": null,
+          "marginal_note": "131.1 The federal minister may provide any information obtained by or on behalf of the minister for the purposes of this Act to an official of the Department of Finance (Canada) solely for the purpose",
+          "subsections": [],
+          "text_excerpt": "131.1 The federal minister may provide any information obtained by or on behalf of the minister for the purposes of this Act to an official of the Department of Finance (Canada) solely for the purposes of the formulation or evaluation of fiscal policy. 2020, c 25, s 31. 168 c I-2",
+          "part_path": [],
+          "key": "SK s.131.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "133",
+          "heading": null,
+          "marginal_note": "133 Section 243 of the federal Act applies for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "133 Section 243 of the federal Act applies for the purposes of this Act. 2000, c I‑2.01, s 133. Information or complaint",
+          "part_path": [],
+          "key": "SK s.133"
+        },
+        {
+          "kind": "Section",
+          "section_number": "134",
+          "heading": null,
+          "marginal_note": "134 Subsections 244(1) to (11) and (13) to (22) and subsection 248(7) of the federal Act apply for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "134 Subsections 244(1) to (11) and (13) to (22) and subsection 248(7) of the federal Act apply for the purposes of this Act. 2000, c I‑2.01, s 134; 2020, c 25, s 32; 2022, c 11, s 9. Judicial notice",
+          "part_path": [],
+          "key": "SK s.134"
+        },
+        {
+          "kind": "Section",
+          "section_number": "135",
+          "heading": null,
+          "marginal_note": "135 Judicial notice shall be taken of the following without being specially pleaded or proven: (a) any order made pursuant to this Act; (b) any collection agreement; (c) any agreement for the collecti",
+          "subsections": [],
+          "text_excerpt": "135 Judicial notice shall be taken of the following without being specially pleaded or proven: (a) any order made pursuant to this Act; (b) any collection agreement; (c) any agreement for the collection by the Government of Canada of the tax imposed pursuant to the income tax statute of an agreeing province. 2000, c I‑2.01, s 135. Proof of contents of collection agreements 136 A document purporting to be a collection agreement or an agreement with the Government of Canada for the collection of tax imposed pursuant to the income tax statute of an agreeing province shall be received as proof, in",
+          "part_path": [],
+          "key": "SK s.135"
+        },
+        {
+          "kind": "Section",
+          "section_number": "139",
+          "heading": null,
+          "marginal_note": "139 Sections 245 and 246 of the federal Act apply for the purposes of this Act",
+          "subsections": [],
+          "text_excerpt": "139 Sections 245 and 246 of the federal Act apply for the purposes of this Act. 2000, c I‑2.01, s 139. Immunity",
+          "part_path": [],
+          "key": "SK s.139"
+        },
+        {
+          "kind": "Section",
+          "section_number": "139.1",
+          "heading": null,
+          "marginal_note": "139.1 No action or proceeding lies or shall be commenced against the Crown in right of Saskatchewan, the minister, the ministry or any officer or employee or administrator or agent of the minister if ",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Except as provided in this section and sections 131 and 131"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "If, in the opinion of the minister, there is evidence of the commission of an off"
+            }
+          ],
+          "text_excerpt": "139.1 No action or proceeding lies or shall be commenced against the Crown in right of Saskatchewan, the minister, the ministry or any officer or employee or administrator or agent of the minister if that person is acting pursuant to the authority of this Act or the regulations, for anything in good faith done, caused or permitted or authorized to be done, attempted to be done or omitted to be done by that person or by any of those persons pursuant to or in the exercise or supposed exercise of any power conferred by this Act or the regulations or in the carrying out or supposed carrying out of",
+          "part_path": [],
+          "key": "SK s.139.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "147",
+          "heading": null,
+          "marginal_note": "147 This Act comes into force on January 1, 2001",
+          "subsections": [],
+          "text_excerpt": "147 This Act comes into force on January 1, 2001. 2000, c I‑2.01, s 147. REGINA, SASKATCHEWAN Printed by the authority of THE KING’S PRINTER Copyright©2026",
+          "part_path": [],
+          "key": "SK s.147"
+        }
+      ]
+    }
+  ],
+  "section_count_by_act": {
+    "Income Tax Act, 2000": 51
+  }
+}

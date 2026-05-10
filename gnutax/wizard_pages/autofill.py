@@ -1,0 +1,99 @@
+"""Wizard page 9: Auto-fill the cached PDFs with engine values."""
+from __future__ import annotations
+
+from pathlib import Path
+
+from PySide6.QtCore import Qt
+from PySide6.QtWidgets import (QHBoxLayout, QLabel, QListWidget, QProgressBar,
+                                QPushButton, QVBoxLayout, QWizardPage)
+
+from ..core.paths import forms_cache_dir, returns_dir
+from ..core.pdf_fill import bulk_fill_for_return
+
+
+class AutofillPage(QWizardPage):
+    def __init__(self, doc):
+        super().__init__()
+        self.doc = doc
+        self._output_dir: Path | None = None
+        self._results = []
+
+        self.setTitle("Fill your forms")
+        self.setSubTitle("We'll write your data into the official CRA fillable PDFs.")
+
+        layout = QVBoxLayout(self)
+
+        self.intro = QLabel(
+            "<p>Click <b>Fill all forms</b> to populate the downloaded PDFs with the "
+            "values computed by GNUTax. Each form is saved separately to your "
+            "<b>filled-returns</b> folder.</p>"
+            "<p style='color:#8b919e;'>The PDFs stay editable in Adobe Reader, Foxit, "
+            "or any AcroForm-compatible viewer — review or tweak any line before you "
+            "submit. Upload via <b>CRA My Account → Submit documents</b> or print and "
+            "mail.</p>"
+        )
+        self.intro.setWordWrap(True)
+        layout.addWidget(self.intro)
+
+        self.list = QListWidget()
+        layout.addWidget(self.list, 1)
+
+        self.progress = QProgressBar()
+        self.progress.setVisible(False)
+        layout.addWidget(self.progress)
+
+        button_row = QHBoxLayout()
+        self.fill_btn = QPushButton("Fill all forms")
+        self.fill_btn.clicked.connect(self._do_fill)
+        button_row.addWidget(self.fill_btn)
+        self.open_btn = QPushButton("Open output folder")
+        self.open_btn.setProperty("secondary", "true")
+        self.open_btn.setEnabled(False)
+        self.open_btn.clicked.connect(self._open_folder)
+        button_row.addWidget(self.open_btn)
+        button_row.addStretch(1)
+        layout.addLayout(button_row)
+
+    # ------------------ fill ------------------
+    def _do_fill(self):
+        year = self.doc.state.year
+        source = forms_cache_dir() / str(year)
+        # Output: returns/{name-or-default}-{year}-filled/
+        stem = (self.doc.state.filing.get("last_name") or "return").lower().replace(" ", "-")
+        output = returns_dir() / f"{stem}-{year}-filled"
+        self._output_dir = output
+
+        self.list.clear()
+        self.fill_btn.setEnabled(False)
+        results = bulk_fill_for_return(self.doc, source, output, year=year)
+        self._results = results
+
+        ok_count = 0
+        for r in results:
+            if r.warnings:
+                self.list.addItem(f"⚠  {r.dest_path.name}  —  {len(r.warnings)} warning(s)")
+            else:
+                ok_count += 1
+                self.list.addItem(
+                    f"✓  {r.dest_path.name}  —  {r.filled_count}/{r.line_field_count} fields filled"
+                )
+        self.list.addItem("")
+        self.list.addItem(f"Output folder: {output}")
+
+        self.open_btn.setEnabled(True)
+        self.fill_btn.setEnabled(True)
+
+    def _open_folder(self):
+        if self._output_dir is None:
+            return
+        import os, sys
+        path = str(self._output_dir)
+        try:
+            if sys.platform.startswith("win"):
+                os.startfile(path)
+            elif sys.platform == "darwin":
+                os.system(f'open "{path}"')
+            else:
+                os.system(f'xdg-open "{path}"')
+        except Exception:
+            pass

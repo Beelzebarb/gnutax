@@ -1,0 +1,42 @@
+{
+  "name": "Schedule 2 — federal amounts transferred from spouse",
+  "description": "Married, spouse has unused age + pension + tuition transfers totalling $7,500 ($2,000 age + $2,000 pension + $3,500 tuition). All flow through Schedule 2 to T1 line 32600.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "married",
+    "age": 67,
+    "spouse_net_income": 8000,
+    "spouse_age_amount_transfer": 2000,
+    "spouse_pension_amount_transfer": 2000,
+    "spouse_disability_amount_transfer": 0,
+    "spouse_tuition_transfer": 3500,
+    "spouse_caregiver_infirm_transfer": 0
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {"14": 60000, "16": 3000, "18": 800, "22": 5000}
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "Schedule_2": {
+      "35200": 2000,
+      "35300": 2000,
+      "35500": 0,
+      "35700": 0,
+      "36000": 3500,
+      "36100": 7500
+    },
+    "T1": {
+      "32600": 7500
+    }
+  },
+  "tolerance_cents": 100,
+  "notes": [
+    "Each of the 5 transfer-line filing flags maps to its Schedule 2 line.",
+    "Tuition transfer is min(amount, 5000) per ITA s.118.81.",
+    "Schedule 2 line 36100 = sum of all 5, feeds T1 line 32600."
+  ]
+}

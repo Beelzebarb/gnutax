@@ -1,0 +1,80 @@
+{
+  "form_code": "T2_SCHEDULE_32",
+  "title": "Schedule 32 — Detailed SR&ED Expenditures",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "salary_sr_ed": {
+      "title": "Section A — Salary and wages directly engaged in SR&ED",
+      "type": "money",
+      "section": "section_a",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "materials_sr_ed": {
+      "title": "Section A — Cost of materials consumed/transformed",
+      "type": "money",
+      "section": "section_a",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "third_party_payments": {
+      "title": "Section A — Third-party SR&ED payments",
+      "type": "money",
+      "section": "section_a",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "lease_costs": {
+      "title": "Section A — Lease costs of SR&ED equipment",
+      "type": "money",
+      "section": "section_a",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_sr_ed_legacy": {
+      "title": "Section B — Capital expenditures (pre-2014, legacy)",
+      "type": "money",
+      "section": "section_b",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Capital SR&ED no longer qualifying post-2014."
+      }
+    },
+    "pmd_labour_gross_up": {
+      "title": "Section C — PMD labour gross-up (65% × salary, s.37(1.4))",
+      "type": "money",
+      "section": "section_c",
+      "source": {
+        "kind": "computed",
+        "formula": "line('salary_sr_ed') * 0.65",
+        "comment": "Prescribed Method of Determining: replaces specific capital tracking with 65% of salary."
+      }
+    },
+    "total_qualifying_expenditures": {
+      "title": "Total qualifying SR&ED expenditures (feeds Sch 31)",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('salary_sr_ed') + line('materials_sr_ed') + line('third_party_payments') + line('lease_costs') + line('pmd_labour_gross_up')",
+        "comment": "ITA s.37(1) qualifying SR&ED. Feeds Sch 31 ITC calc + provincial SR&ED."
+      }
+    }
+  }
+}

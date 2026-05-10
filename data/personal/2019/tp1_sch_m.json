@@ -1,0 +1,137 @@
+{
+  "form_code": "TP1_SCH_M",
+  "title": "TP-1 Schedule M — Tax Credits for Tuition, Examination Fees, and Student Loan Interest",
+  "form_type": "schedule",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 57400.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 53900.0,
+      "rate_employee_employer": 0.051,
+      "max_contribution_employee": 2748.9
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 53100.0,
+        "rate": 0.016200000000000003,
+        "max_premium_employee": 860.22,
+        "max_premium_employer": 1204.31
+      },
+      "quebec": {
+        "max_insurable": 53100.0,
+        "rate": 0.0125,
+        "max_premium_employee": 663.75,
+        "max_premium_employer": 929.25
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "current_year_tuition": {
+      "title": "Tuition and examination fees this year (T2202 box A)",
+      "type": "money",
+      "section": "tuition",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T2202', 'A') + filing('qc_tuition_outside_t2202')",
+        "comment": "Includes Quebec institutions and out-of-province if eligible.",
+        "formula_resolved": "slip_sum('T2202', 'A') + filing('qc_tuition_outside_t2202')"
+      }
+    },
+    "tuition_carryforward_qc": {
+      "title": "QC tuition carryforward from prior years",
+      "type": "money",
+      "section": "tuition",
+      "source": {
+        "kind": "computed",
+        "formula": "state('tuition_cf_qc')",
+        "comment": "QC has its own tuition carryforward separate from federal.",
+        "formula_resolved": "state('tuition_cf_qc')"
+      }
+    },
+    "total_tuition_available": {
+      "title": "Total tuition available",
+      "type": "money",
+      "section": "tuition",
+      "source": {
+        "kind": "computed",
+        "formula": "line('current_year_tuition') + line('tuition_carryforward_qc')",
+        "formula_resolved": "line('current_year_tuition') + line('tuition_carryforward_qc')"
+      }
+    },
+    "tuition_credit_at_8pct": {
+      "title": "Tuition credit at 8% (feeds TP1 line 381)",
+      "type": "money",
+      "section": "credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('total_tuition_available') * 0.08",
+        "feeds_t1_line": "381",
+        "comment": "QC tuition credit rate 8% (vs federal 14%).",
+        "formula_resolved": "line('total_tuition_available') * 0.08"
+      }
+    },
+    "student_loan_interest": {
+      "title": "Student loan interest paid",
+      "type": "money",
+      "section": "loan_interest",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('student_loan_interest')",
+        "comment": "QC matches federal: full amount eligible. Credit at 14%.",
+        "formula_resolved": "filing('student_loan_interest')"
+      }
+    },
+    "loan_interest_credit": {
+      "title": "Student loan interest credit at 14%",
+      "type": "money",
+      "section": "credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('student_loan_interest') * 0.14",
+        "formula_resolved": "line('student_loan_interest') * 0.14"
+      }
+    },
+    "close_tuition_cf_qc": {
+      "title": "Closing QC tuition CF",
+      "type": "money",
+      "section": "tuition",
+      "state_out_key": "tuition_cf_qc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('total_tuition_available') - filing('qc_tuition_used_this_year'))",
+        "formula_resolved": "non_neg(line('total_tuition_available') - filing('qc_tuition_used_this_year'))"
+      }
+    }
+  }
+}

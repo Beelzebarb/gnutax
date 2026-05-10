@@ -1,0 +1,1964 @@
+{
+  "meta": {
+    "purpose": "Citation index: each provincial Form 428 line → its statutory authority.",
+    "method": "Keyword overlap between form-line title and provincial-act marginal-notes (≥2 keyword overlap).",
+    "verify": "These are auto-suggested matches. Manual review recommended for high-stakes lines."
+  },
+  "by_province": {
+    "ON": {
+      "50990": {
+        "title": "Ontario tax on taxable income",
+        "cited_section": "5",
+        "cited_heading": "Tax Calculation Personal income tax calculation",
+        "source": "Taxation Act, 2007"
+      },
+      "58040": {
+        "title": "Provincial basic personal amount",
+        "cited_section": "6",
+        "cited_heading": "Basic personal income tax",
+        "source": "Taxation Act, 2007"
+      },
+      "58120": {
+        "title": "Provincial spouse or common-law partner amount",
+        "cited_section": "40",
+        "cited_heading": "Partnerships Allocation of partnership’s tax credit to corporate partner",
+        "source": "Taxation Act, 2007"
+      },
+      "58160": {
+        "title": "Provincial amount for an eligible dependant",
+        "cited_section": "41",
+        "cited_heading": "Reduction of eligible expenditures, receipt of assistance",
+        "source": "Taxation Act, 2007"
+      },
+      "58280": {
+        "title": "Provincial CPP/QPP contributions through employment",
+        "cited_section": "53.1",
+        "cited_heading": "Political Contributions Tax Credit Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      "58300": {
+        "title": "Provincial CPP/QPP contributions on self-employment",
+        "cited_section": "53.1",
+        "cited_heading": "Political Contributions Tax Credit Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      "58305": {
+        "title": "Provincial EI premiums through employment",
+        "cited_section": "103",
+        "cited_heading": "Ontario focused flow-through share tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      "58360": {
+        "title": "Provincial Canada employment amount (some provinces)",
+        "cited_section": "68",
+        "cited_heading": "Financial institution resident in Canada Paid-up capital",
+        "source": "Taxation Act, 2007"
+      },
+      "58480": {
+        "title": "Provincial disability transferred from dependant",
+        "cited_section": "103.5",
+        "cited_heading": "Qualified dependant For Ontario sales tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      "58520": {
+        "title": "Provincial interest paid on student loans",
+        "cited_section": "68",
+        "cited_heading": "Financial institution resident in Canada Paid-up capital",
+        "source": "Taxation Act, 2007"
+      },
+      "58560": {
+        "title": "Provincial tuition + education amounts",
+        "cited_section": "88",
+        "cited_heading": "Co-operative education tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      "58600": {
+        "title": "Provincial tuition transferred from a child",
+        "cited_section": "104",
+        "cited_heading": "PART V ONTARIO CHILD BENEFIT Ontario child benefit Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      "58640": {
+        "title": "Provincial spouse amounts transferred",
+        "cited_section": "103.15",
+        "cited_heading": "Repayment of amounts",
+        "source": "Taxation Act, 2007"
+      },
+      "58729": {
+        "title": "Provincial allowable medical expenses",
+        "cited_section": "103.0.2",
+        "cited_heading": "Ontario childcare access and relief from expenses tax credit Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      "58800": {
+        "title": "Total provincial non-refundable tax credit amounts",
+        "cited_section": "103.1.2",
+        "cited_heading": "NON-REFUNDABLE TAX CREDITS Community food program donation tax credit for farmers",
+        "source": "Taxation Act, 2007"
+      },
+      "58969": {
+        "title": "Total provincial non-refundable tax credit (value, after rate)",
+        "cited_section": "103.1.2",
+        "cited_heading": "NON-REFUNDABLE TAX CREDITS Community food program donation tax credit for farmers",
+        "source": "Taxation Act, 2007"
+      },
+      "52000": {
+        "title": "Ontario tax after non-refundable credits",
+        "cited_section": "20",
+        "cited_heading": "Additional Tax Credits after Surtax Ontario tax reduction",
+        "source": "Taxation Act, 2007"
+      },
+      "on_ben_oeptc": {
+        "title": "Ontario Energy and Property Tax Credit (OEPTC)",
+        "cited_section": "101.0.1",
+        "cited_heading": "Ontario Energy and Property Tax Credit for 2010 Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      "on_ben_noec": {
+        "title": "Northern Ontario Energy Credit (NOEC)",
+        "cited_section": "103.12",
+        "cited_heading": "Calculation of Northern Ontario energy credit",
+        "source": "Taxation Act, 2007"
+      },
+      "on_ben_ostc": {
+        "title": "Ontario Sales Tax Credit (OSTC)",
+        "cited_section": "103.5",
+        "cited_heading": "Qualified dependant For Ontario sales tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      "on_care_credit": {
+        "title": "Ontario CARE childcare access tax credit",
+        "cited_section": "103.0.2",
+        "cited_heading": "Ontario childcare access and relief from expenses tax credit Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      "on_senior_homeowners_grant": {
+        "title": "Ontario Senior Homeowners' Property Tax Grant",
+        "cited_section": "104.1",
+        "cited_heading": "HOMEOWNERS’ PROPERTY TAX GRANT Senior homeowners’ property tax grant Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      "prov_surtax": {
+        "title": "Ontario surtax (2 tiers)",
+        "cited_section": "16",
+        "cited_heading": "Ontario Surtax Ontario surtax",
+        "source": "Taxation Act, 2007"
+      },
+      "prov_reduction": {
+        "title": "Ontario low-income tax reduction",
+        "cited_section": "20",
+        "cited_heading": "Additional Tax Credits after Surtax Ontario tax reduction",
+        "source": "Taxation Act, 2007"
+      },
+      "61460": {
+        "title": "Ontario foreign tax credit",
+        "cited_section": "21",
+        "cited_heading": "Foreign tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      "62120": {
+        "title": "Ontario dividend tax credit",
+        "cited_section": "13",
+        "cited_heading": "Additional Tax Credits before Surtax Dividend tax credit before 2014",
+        "source": "Taxation Act, 2007"
+      },
+      "on_health_premium": {
+        "title": "Ontario Health Premium (Form ON428 line 89)",
+        "cited_section": "16",
+        "cited_heading": "Ontario Surtax Ontario surtax",
+        "source": "Taxation Act, 2007"
+      },
+      "lift_max_credit": {
+        "title": "LIFT — max credit (line 5 of Sch ON428-A)",
+        "cited_section": "13",
+        "cited_heading": "Additional Tax Credits before Surtax Dividend tax credit before 2014",
+        "source": "Taxation Act, 2007"
+      },
+      "lift_adj_net_income": {
+        "title": "LIFT — adjusted net income (line 13 of Sch ON428-A)",
+        "cited_section": "57",
+        "cited_heading": "Adjusted net income",
+        "source": "Taxation Act, 2007"
+      },
+      "lift_individual_excess": {
+        "title": "LIFT — individual excess over $32,500 (line 17)",
+        "cited_section": "99",
+        "cited_heading": "Property and sales tax credits, individual other than a senior",
+        "source": "Taxation Act, 2007"
+      },
+      "lift_credit": {
+        "title": "LIFT — Low-Income Individuals & Families Tax credit (line 62140)",
+        "cited_section": "21.1",
+        "cited_heading": "Low-income individuals and families tax credit, eligibility",
+        "source": "Taxation Act, 2007"
+      },
+      "prov_special_credits": {
+        "title": "Ontario tax adjustments (Health Premium minus LIFT)",
+        "cited_section": "16",
+        "cited_heading": "Ontario Surtax Ontario surtax",
+        "source": "Taxation Act, 2007"
+      },
+      "on_care_family_adjusted_income": {
+        "title": "CARE — family adjusted income (Sch ON479-A line 5)",
+        "cited_section": "57",
+        "cited_heading": "Adjusted net income",
+        "source": "Taxation Act, 2007"
+      },
+      "on_care_rate": {
+        "title": "CARE — tax credit rate (Sch ON479-A line 7)",
+        "cited_section": "103.0.6",
+        "cited_heading": "Ontario seniors care at home tax credit Entitlement to tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      "on_care_credit_v2": {
+        "title": "CARE credit value (Sch ON479-A line 8 → ON479 63050)",
+        "cited_section": "103.0.6",
+        "cited_heading": "Ontario seniors care at home tax credit Entitlement to tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      "42800": {
+        "title": "Ontario tax (feeds T1 line 42800)",
+        "cited_section": "16",
+        "cited_heading": "Ontario Surtax Ontario surtax",
+        "source": "Taxation Act, 2007"
+      }
+    },
+    "BC": {
+      "50990": {
+        "title": "British Columbia tax on taxable income",
+        "cited_section": "1",
+        "cited_heading": "1 Column 2 Her Majesty Her Majesty in Right of the Province of British Columbia Canada British Columbia Receiver General",
+        "source": "Income Tax Act"
+      },
+      "58040": {
+        "title": "Provincial basic personal amount",
+        "cited_section": "4.73",
+        "cited_heading": "4.73 No deduction may be made under section 4.3 [personal credits] , 4.301 [BC tax reduction credit] , 4.31 [age credit]",
+        "source": "Income Tax Act"
+      },
+      "58120": {
+        "title": "Provincial spouse or common-law partner amount",
+        "cited_section": "13.01",
+        "cited_heading": "13.01 In this section and sections 13.02 to 13.06: \"cohabiting spouse or common-law partner\" has the same meaning as in ",
+        "source": "Income Tax Act"
+      },
+      "58160": {
+        "title": "Provincial amount for an eligible dependant",
+        "cited_section": "13.01",
+        "cited_heading": "13.01 In this section and sections 13.02 to 13.06: \"cohabiting spouse or common-law partner\" has the same meaning as in ",
+        "source": "Income Tax Act"
+      },
+      "58360": {
+        "title": "Provincial Canada employment amount (some provinces)",
+        "cited_section": "215",
+        "cited_heading": "215 Definitions and interpretation 1 (1) In this Act: \"agreeing province\" means a province that has entered into an agre",
+        "source": "Income Tax Act"
+      },
+      "58640": {
+        "title": "Provincial spouse amounts transferred",
+        "cited_section": "13.01",
+        "cited_heading": "13.01 In this section and sections 13.02 to 13.06: \"cohabiting spouse or common-law partner\" has the same meaning as in ",
+        "source": "Income Tax Act"
+      },
+      "58800": {
+        "title": "Total provincial non-refundable tax credit amounts",
+        "cited_section": "4.73",
+        "cited_heading": "4.73 No deduction may be made under section 4.3 [personal credits] , 4.301 [BC tax reduction credit] , 4.31 [age credit]",
+        "source": "Income Tax Act"
+      },
+      "58969": {
+        "title": "Total provincial non-refundable tax credit (value, after rate)",
+        "cited_section": "4.73",
+        "cited_heading": "4.73 No deduction may be made under section 4.3 [personal credits] , 4.301 [BC tax reduction credit] , 4.31 [age credit]",
+        "source": "Income Tax Act"
+      },
+      "52000": {
+        "title": "British Columbia tax after non-refundable credits",
+        "cited_section": "1",
+        "cited_heading": "1 Column 2 Her Majesty Her Majesty in Right of the Province of British Columbia Canada British Columbia Receiver General",
+        "source": "Income Tax Act"
+      },
+      "bc_sales_tax_credit": {
+        "title": "BC Sales Tax Credit (refundable)",
+        "cited_section": "4.73",
+        "cited_heading": "4.73 No deduction may be made under section 4.3 [personal credits] , 4.301 [BC tax reduction credit] , 4.31 [age credit]",
+        "source": "Income Tax Act"
+      },
+      "bc_renter_tax_credit": {
+        "title": "BC Renter's Tax Credit (refundable, NEW 2023+)",
+        "cited_section": "4.73",
+        "cited_heading": "4.73 No deduction may be made under section 4.3 [personal credits] , 4.301 [BC tax reduction credit] , 4.31 [age credit]",
+        "source": "Income Tax Act"
+      },
+      "bc_climate_action": {
+        "title": "BC Climate Action Tax Credit (refundable, paid quarterly)",
+        "cited_section": "4.73",
+        "cited_heading": "4.73 No deduction may be made under section 4.3 [personal credits] , 4.301 [BC tax reduction credit] , 4.31 [age credit]",
+        "source": "Income Tax Act"
+      },
+      "bc_seniors_home_reno": {
+        "title": "BC Home Renovation Tax Credit for Seniors and Persons with Disabilities",
+        "cited_section": "4.73",
+        "cited_heading": "4.73 No deduction may be made under section 4.3 [personal credits] , 4.301 [BC tax reduction credit] , 4.31 [age credit]",
+        "source": "Income Tax Act"
+      },
+      "prov_reduction": {
+        "title": "BC tax reduction (low-income)",
+        "cited_section": "4.73",
+        "cited_heading": "4.73 No deduction may be made under section 4.3 [personal credits] , 4.301 [BC tax reduction credit] , 4.31 [age credit]",
+        "source": "Income Tax Act"
+      },
+      "62120": {
+        "title": "BC dividend tax credit",
+        "cited_section": "4.73",
+        "cited_heading": "4.73 No deduction may be made under section 4.3 [personal credits] , 4.301 [BC tax reduction credit] , 4.31 [age credit]",
+        "source": "Income Tax Act"
+      },
+      "42800": {
+        "title": "British Columbia tax (feeds T1 line 42800)",
+        "cited_section": "1",
+        "cited_heading": "1 Column 2 Her Majesty Her Majesty in Right of the Province of British Columbia Canada British Columbia Receiver General",
+        "source": "Income Tax Act"
+      },
+      "prov_surtax": {
+        "title": "British Columbia surtax (computed in subclass)",
+        "cited_section": "1",
+        "cited_heading": "1 Column 2 Her Majesty Her Majesty in Right of the Province of British Columbia Canada British Columbia Receiver General",
+        "source": "Income Tax Act"
+      },
+      "prov_special_credits": {
+        "title": "British Columbia special credits / adjustments",
+        "cited_section": "1",
+        "cited_heading": "1 Column 2 Her Majesty Her Majesty in Right of the Province of British Columbia Canada British Columbia Receiver General",
+        "source": "Income Tax Act"
+      }
+    },
+    "AB": {
+      "50990": {
+        "title": "Alberta tax on taxable income",
+        "cited_section": "5",
+        "cited_heading": "Taxable income 6.1 Amount of tax payable for 2015 and subsequent taxation years",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58040": {
+        "title": "Provincial basic personal amount",
+        "cited_section": "79",
+        "cited_heading": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 79 form, obtained by or on behalf of the Provincial Minister under or for t",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58080": {
+        "title": "Provincial age amount",
+        "cited_section": "72",
+        "cited_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58120": {
+        "title": "Provincial spouse or common-law partner amount",
+        "cited_section": "1",
+        "cited_heading": "In this Regulation, (a) “Act” means the Alberta Personal Income Tax Act; (b) “cohabiting spouse or common-law partner” h",
+        "source": "Alberta Affordability Program Regulation"
+      },
+      "58160": {
+        "title": "Provincial amount for an eligible dependant",
+        "cited_section": "14",
+        "cited_heading": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 28 adoption period in respect of an eligible child of the individual, there",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58185": {
+        "title": "Provincial caregiver amount",
+        "cited_section": "72",
+        "cited_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58280": {
+        "title": "Provincial CPP/QPP contributions through employment",
+        "cited_section": "72",
+        "cited_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58300": {
+        "title": "Provincial CPP/QPP contributions on self-employment",
+        "cited_section": "72",
+        "cited_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58305": {
+        "title": "Provincial EI premiums through employment",
+        "cited_section": "72",
+        "cited_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58315": {
+        "title": "Provincial PPIP premiums (Quebec only)",
+        "cited_section": "72",
+        "cited_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58330": {
+        "title": "Provincial volunteer firefighter / search & rescue amount",
+        "cited_section": "72",
+        "cited_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58360": {
+        "title": "Provincial Canada employment amount (some provinces)",
+        "cited_section": "3.1",
+        "cited_heading": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 10 (c) who, not being resident in Canada on the last day of a calendar year",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58440": {
+        "title": "Provincial disability amount (self)",
+        "cited_section": "72",
+        "cited_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58480": {
+        "title": "Provincial disability transferred from dependant",
+        "cited_section": "72",
+        "cited_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58520": {
+        "title": "Provincial interest paid on student loans",
+        "cited_section": "8",
+        "cited_heading": "Interest on student loan credit 1",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58560": {
+        "title": "Provincial tuition + education amounts",
+        "cited_section": "72",
+        "cited_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58600": {
+        "title": "Provincial tuition transferred from a child",
+        "cited_section": "27",
+        "cited_heading": "Child adoption credit 13.1",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58640": {
+        "title": "Provincial spouse amounts transferred",
+        "cited_section": "72",
+        "cited_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58729": {
+        "title": "Provincial allowable medical expenses",
+        "cited_section": "72",
+        "cited_heading": "The Provincial Minister may issue a warrant directed to a civil enforcement agency for the amount of the tax, interest, ",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58800": {
+        "title": "Total provincial non-refundable tax credit amounts",
+        "cited_section": "36.1",
+        "cited_heading": "Restriction on credit amounts for part-year residents 3",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58840": {
+        "title": "Provincial donations and gifts",
+        "cited_section": "12",
+        "cited_heading": "Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 23 C is the amount of the individual’s total gifts for the year u sed to cl",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "58969": {
+        "title": "Total provincial non-refundable tax credit (value, after rate)",
+        "cited_section": "9",
+        "cited_heading": "Age credit 1",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "52000": {
+        "title": "Alberta tax after non-refundable credits",
+        "cited_section": "35.01",
+        "cited_heading": "Investor tax credits Division 4.02 Alberta Affordability Program",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "62120": {
+        "title": "Alberta dividend tax credit",
+        "cited_section": "9",
+        "cited_heading": "Age credit 1",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "42800": {
+        "title": "Alberta tax (feeds T1 line 42800)",
+        "cited_section": "35.01",
+        "cited_heading": "Investor tax credits Division 4.02 Alberta Affordability Program",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "prov_surtax": {
+        "title": "Alberta surtax (computed in subclass)",
+        "cited_section": "35.01",
+        "cited_heading": "Investor tax credits Division 4.02 Alberta Affordability Program",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "prov_reduction": {
+        "title": "Alberta tax reduction (low-income)",
+        "cited_section": "35.08",
+        "cited_heading": "Protection for refund 35.09 Regulations RSA 2000 Chapter A-30 ALBERTA PERSONAL INCOME TAX ACT 3 Division",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      "prov_special_credits": {
+        "title": "Alberta special credits / adjustments",
+        "cited_section": "35.01",
+        "cited_heading": "Investor tax credits Division 4.02 Alberta Affordability Program",
+        "source": "Alberta Personal Income Tax Act"
+      }
+    },
+    "MB": {
+      "50990": {
+        "title": "Manitoba tax on taxable income",
+        "cited_section": "4",
+        "cited_heading": "4 Tax on split income 4.",
+        "source": "Income Tax Act"
+      },
+      "58160": {
+        "title": "Provincial amount for an eligible dependant",
+        "cited_section": "7.5",
+        "cited_heading": "7.5 Limitations re eligible salaries 7.",
+        "source": "Income Tax Act"
+      },
+      "58185": {
+        "title": "Provincial caregiver amount",
+        "cited_section": "5.11",
+        "cited_heading": "5.11 Primary caregiver tax credit 5.",
+        "source": "Income Tax Act"
+      },
+      "58280": {
+        "title": "Provincial CPP/QPP contributions through employment",
+        "cited_section": "8",
+        "cited_heading": "8 Overseas employment tax credit 4.",
+        "source": "Income Tax Act"
+      },
+      "58300": {
+        "title": "Provincial CPP/QPP contributions on self-employment",
+        "cited_section": "8",
+        "cited_heading": "8 Overseas employment tax credit 4.",
+        "source": "Income Tax Act"
+      },
+      "58305": {
+        "title": "Provincial EI premiums through employment",
+        "cited_section": "8",
+        "cited_heading": "8 Overseas employment tax credit 4.",
+        "source": "Income Tax Act"
+      },
+      "58315": {
+        "title": "Provincial PPIP premiums (Quebec only)",
+        "cited_section": "108",
+        "cited_heading": "108 In this formula, A is the other person's disability amount for the year under subsection (11); B is the amount that ",
+        "source": "Income Tax Act"
+      },
+      "58360": {
+        "title": "Provincial Canada employment amount (some provinces)",
+        "cited_section": "8",
+        "cited_heading": "8 Overseas employment tax credit 4.",
+        "source": "Income Tax Act"
+      },
+      "58440": {
+        "title": "Provincial disability amount (self)",
+        "cited_section": "108",
+        "cited_heading": "108 In this formula, A is the other person's disability amount for the year under subsection (11); B is the amount that ",
+        "source": "Income Tax Act"
+      },
+      "58480": {
+        "title": "Provincial disability transferred from dependant",
+        "cited_section": "108",
+        "cited_heading": "108 In this formula, A is the other person's disability amount for the year under subsection (11); B is the amount that ",
+        "source": "Income Tax Act"
+      },
+      "58520": {
+        "title": "Provincial interest paid on student loans",
+        "cited_section": "36.1",
+        "cited_heading": "36.1 Where, under the Financial Administration Act (Canada), remission is granted of any tax, interest or penalty paid u",
+        "source": "Income Tax Act"
+      },
+      "58560": {
+        "title": "Provincial tuition + education amounts",
+        "cited_section": "9.1",
+        "cited_heading": "9.1 Graduate's tuition fee income tax rebate 4.10 Repealed",
+        "source": "Income Tax Act"
+      },
+      "58600": {
+        "title": "Provincial tuition transferred from a child",
+        "cited_section": "9.1",
+        "cited_heading": "9.1 Graduate's tuition fee income tax rebate 4.10 Repealed",
+        "source": "Income Tax Act"
+      },
+      "58640": {
+        "title": "Provincial spouse amounts transferred",
+        "cited_section": "11.10",
+        "cited_heading": "11.10 An eligible investment may not be transferred except as permitted by the regulations",
+        "source": "Income Tax Act"
+      },
+      "58800": {
+        "title": "Total provincial non-refundable tax credit amounts",
+        "cited_section": "6",
+        "cited_heading": "6 Non-refundable tax credits 4.",
+        "source": "Income Tax Act"
+      },
+      "58969": {
+        "title": "Total provincial non-refundable tax credit (value, after rate)",
+        "cited_section": "5.13",
+        "cited_heading": "5.13 For a taxation year ending after 2023, an individual's fertility treatment tax credit is the least of the following",
+        "source": "Income Tax Act"
+      },
+      "52000": {
+        "title": "Manitoba tax after non-refundable credits",
+        "cited_section": "6",
+        "cited_heading": "6 Non-refundable tax credits 4.",
+        "source": "Income Tax Act"
+      },
+      "62120": {
+        "title": "Manitoba dividend tax credit",
+        "cited_section": "4.8",
+        "cited_heading": "4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of t",
+        "source": "Income Tax Act"
+      },
+      "65000": {
+        "title": "Manitoba personal tax credit (refundable, family income tested)",
+        "cited_section": "4.8",
+        "cited_heading": "4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of t",
+        "source": "Income Tax Act"
+      },
+      "mb_education_property": {
+        "title": "MB Education Property Tax Credit",
+        "cited_section": "8",
+        "cited_heading": "8 Overseas employment tax credit 4.",
+        "source": "Income Tax Act"
+      },
+      "mb_renter_credit": {
+        "title": "MB Renter's Tax Credit (replaces 2022 Education Property Tax Credit Advance)",
+        "cited_section": "5.12",
+        "cited_heading": "5.12 For the 2017 taxation year, an individual's advance tuition fee tax credit is (a) nil, if the individual claims an",
+        "source": "Income Tax Act"
+      },
+      "mb_ftb_dep_kids": {
+        "title": "MB FTB — dependent kids born 2007+ ($2,752 each)",
+        "cited_section": "11.22",
+        "cited_heading": "11.22 For each year in which an issuer has a registered ESOP, the issuer must, within 60 days after the end of the year,",
+        "source": "Income Tax Act"
+      },
+      "mb_ftb_reduction": {
+        "title": "MB FTB — reduction (9% of net income)",
+        "cited_section": "4",
+        "cited_heading": "4 Tax on split income 4.",
+        "source": "Income Tax Act"
+      },
+      "mb_family_tax_benefit": {
+        "title": "MB Family Tax Benefit (auto-computed; line 61470)",
+        "cited_section": "1.1",
+        "cited_heading": "1.1 Conferral of benefit 53.",
+        "source": "Income Tax Act"
+      },
+      "mb_caregiver_credit": {
+        "title": "MB Primary Caregiver Tax Credit",
+        "cited_section": "5.11",
+        "cited_heading": "5.11 Primary caregiver tax credit 5.",
+        "source": "Income Tax Act"
+      },
+      "42800": {
+        "title": "Manitoba tax (feeds T1 line 42800)",
+        "cited_section": "4.8",
+        "cited_heading": "4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of t",
+        "source": "Income Tax Act"
+      },
+      "prov_surtax": {
+        "title": "Manitoba surtax (computed in subclass)",
+        "cited_section": "4.8",
+        "cited_heading": "4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of t",
+        "source": "Income Tax Act"
+      },
+      "prov_reduction": {
+        "title": "Manitoba tax reduction (low-income)",
+        "cited_section": "4",
+        "cited_heading": "4 Tax on split income 4.",
+        "source": "Income Tax Act"
+      },
+      "prov_special_credits": {
+        "title": "Manitoba special credits / adjustments",
+        "cited_section": "6",
+        "cited_heading": "6 Non-refundable tax credits 4.",
+        "source": "Income Tax Act"
+      }
+    },
+    "SK": {
+      "50990": {
+        "title": "Saskatchewan tax on taxable income",
+        "cited_section": "01",
+        "cited_heading": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "source": "Income Tax Act, 2000"
+      },
+      "58160": {
+        "title": "Provincial amount for an eligible dependant",
+        "cited_section": "56.2",
+        "cited_heading": "56.2 Where a corporation other than a credit union to which section 56.3 applies is eligible for a deduction pursuant to",
+        "source": "Income Tax Act, 2000"
+      },
+      "58280": {
+        "title": "Provincial CPP/QPP contributions through employment",
+        "cited_section": "28",
+        "cited_heading": "28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "source": "Income Tax Act, 2000"
+      },
+      "58300": {
+        "title": "Provincial CPP/QPP contributions on self-employment",
+        "cited_section": "28",
+        "cited_heading": "28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "source": "Income Tax Act, 2000"
+      },
+      "58305": {
+        "title": "Provincial EI premiums through employment",
+        "cited_section": "28",
+        "cited_heading": "28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "source": "Income Tax Act, 2000"
+      },
+      "58315": {
+        "title": "Provincial PPIP premiums (Quebec only)",
+        "cited_section": "28",
+        "cited_heading": "28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "source": "Income Tax Act, 2000"
+      },
+      "58360": {
+        "title": "Provincial Canada employment amount (some provinces)",
+        "cited_section": "28",
+        "cited_heading": "28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "source": "Income Tax Act, 2000"
+      },
+      "58560": {
+        "title": "Provincial tuition + education amounts",
+        "cited_section": "56.1",
+        "cited_heading": "56.1 Except as otherwise provided in sections 56.2 to 56.4, the tax payable by a corporation pursuant to this Act for a ",
+        "source": "Income Tax Act, 2000"
+      },
+      "58640": {
+        "title": "Provincial spouse amounts transferred",
+        "cited_section": "56.1",
+        "cited_heading": "56.1 Except as otherwise provided in sections 56.2 to 56.4, the tax payable by a corporation pursuant to this Act for a ",
+        "source": "Income Tax Act, 2000"
+      },
+      "58800": {
+        "title": "Total provincial non-refundable tax credit amounts",
+        "cited_section": "1",
+        "cited_heading": ".1 Refundable research and development tax credit 63",
+        "source": "Income Tax Act, 2000"
+      },
+      "58969": {
+        "title": "Total provincial non-refundable tax credit (value, after rate)",
+        "cited_section": "1",
+        "cited_heading": ".1 Refundable research and development tax credit 63",
+        "source": "Income Tax Act, 2000"
+      },
+      "52000": {
+        "title": "Saskatchewan tax after non-refundable credits",
+        "cited_section": "2",
+        "cited_heading": ".2 Refundable and non‑refundable research and development tax credits 63",
+        "source": "Income Tax Act, 2000"
+      },
+      "62120": {
+        "title": "Saskatchewan dividend tax credit",
+        "cited_section": "01",
+        "cited_heading": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "source": "Income Tax Act, 2000"
+      },
+      "65000": {
+        "title": "Saskatchewan low-income tax credit (refundable)",
+        "cited_section": "01",
+        "cited_heading": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "source": "Income Tax Act, 2000"
+      },
+      "sk_active_families": {
+        "title": "Saskatchewan Active Families Benefit",
+        "cited_section": "6",
+        "cited_heading": ".6 Saskatchewan Commercial Innovation Incentive 64",
+        "source": "Income Tax Act, 2000"
+      },
+      "sk_home_reno": {
+        "title": "Saskatchewan Home Renovation Tax Credit",
+        "cited_section": "01",
+        "cited_heading": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "source": "Income Tax Act, 2000"
+      },
+      "sk_first_time_buyer": {
+        "title": "SK First-Time Home Buyers' Tax Credit",
+        "cited_section": "01",
+        "cited_heading": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "source": "Income Tax Act, 2000"
+      },
+      "42800": {
+        "title": "Saskatchewan tax (feeds T1 line 42800)",
+        "cited_section": "6",
+        "cited_heading": ".6 Saskatchewan Commercial Innovation Incentive 64",
+        "source": "Income Tax Act, 2000"
+      },
+      "prov_surtax": {
+        "title": "Saskatchewan surtax (computed in subclass)",
+        "cited_section": "6",
+        "cited_heading": ".6 Saskatchewan Commercial Innovation Incentive 64",
+        "source": "Income Tax Act, 2000"
+      },
+      "prov_reduction": {
+        "title": "Saskatchewan tax reduction (low-income)",
+        "cited_section": "01",
+        "cited_heading": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "source": "Income Tax Act, 2000"
+      },
+      "prov_special_credits": {
+        "title": "Saskatchewan special credits / adjustments",
+        "cited_section": "2",
+        "cited_heading": ".2 Refundable and non‑refundable research and development tax credits 63",
+        "source": "Income Tax Act, 2000"
+      }
+    },
+    "NS": {
+      "50990": {
+        "title": "Nova Scotia tax on taxable income",
+        "cited_section": "36",
+        "cited_heading": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "source": "Income Tax Act"
+      },
+      "58040": {
+        "title": "Provincial basic personal amount",
+        "cited_section": "10",
+        "cited_heading": "10 Basic personal amount ...............................................................................................",
+        "source": "Income Tax Act"
+      },
+      "58280": {
+        "title": "Provincial CPP/QPP contributions through employment",
+        "cited_section": "21",
+        "cited_heading": "21 Deduction for employment out of Canada...............................................................................",
+        "source": "Income Tax Act"
+      },
+      "58300": {
+        "title": "Provincial CPP/QPP contributions on self-employment",
+        "cited_section": "21",
+        "cited_heading": "21 Deduction for employment out of Canada...............................................................................",
+        "source": "Income Tax Act"
+      },
+      "58305": {
+        "title": "Provincial EI premiums through employment",
+        "cited_section": "21",
+        "cited_heading": "21 Deduction for employment out of Canada...............................................................................",
+        "source": "Income Tax Act"
+      },
+      "58315": {
+        "title": "Provincial PPIP premiums (Quebec only)",
+        "cited_section": "13",
+        "cited_heading": "13 MARCH 26, 2025 (e) “income for the year” means (i) in the case of an individual resident in Canada during only part o",
+        "source": "Income Tax Act"
+      },
+      "58330": {
+        "title": "Provincial volunteer firefighter / search & rescue amount",
+        "cited_section": "38",
+        "cited_heading": "38 Subdivision ka - V olunteer Firefighter and V olunteer Ground Search and Rescue Worker Tax Credit V olunteer firefigh",
+        "source": "Income Tax Act"
+      },
+      "58360": {
+        "title": "Provincial Canada employment amount (some provinces)",
+        "cited_section": "21",
+        "cited_heading": "21 Deduction for employment out of Canada...............................................................................",
+        "source": "Income Tax Act"
+      },
+      "58520": {
+        "title": "Provincial interest paid on student loans",
+        "cited_section": "16",
+        "cited_heading": "16 Credit for interest on student loan .................................................................................",
+        "source": "Income Tax Act"
+      },
+      "58560": {
+        "title": "Provincial tuition + education amounts",
+        "cited_section": "15",
+        "cited_heading": "15 Unused tuition and education tax credits.............................................................................",
+        "source": "Income Tax Act"
+      },
+      "58600": {
+        "title": "Provincial tuition transferred from a child",
+        "cited_section": "9",
+        "cited_heading": "9 Subdivision c - Tax Credits, Rebates and Other Deductions Spousal, age and child deductions ..........................",
+        "source": "Income Tax Act"
+      },
+      "58640": {
+        "title": "Provincial spouse amounts transferred",
+        "cited_section": "77",
+        "cited_heading": "77 MARCH 26, 2025 and, for greater certainty, does not include amounts paid by the corporation to main- tain, modify or ",
+        "source": "Income Tax Act"
+      },
+      "58729": {
+        "title": "Provincial allowable medical expenses",
+        "cited_section": "11",
+        "cited_heading": "11 Medical expense credit ..............................................................................................",
+        "source": "Income Tax Act"
+      },
+      "58800": {
+        "title": "Total provincial non-refundable tax credit amounts",
+        "cited_section": "99",
+        "cited_heading": "99 MARCH 26, 2025 seven taxation years immediately preceding or the three taxa - tion years immediately following the ye",
+        "source": "Income Tax Act"
+      },
+      "58969": {
+        "title": "Total provincial non-refundable tax credit (value, after rate)",
+        "cited_section": "11",
+        "cited_heading": "11 Medical expense credit ..............................................................................................",
+        "source": "Income Tax Act"
+      },
+      "52000": {
+        "title": "Nova Scotia tax after non-refundable credits",
+        "cited_section": "36",
+        "cited_heading": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "source": "Income Tax Act"
+      },
+      "ns_affordable_living": {
+        "title": "NS Affordable Living Tax Credit (refundable)",
+        "cited_section": "11",
+        "cited_heading": "11 Medical expense credit ..............................................................................................",
+        "source": "Income Tax Act"
+      },
+      "ns_poverty_reduction": {
+        "title": "NS Poverty Reduction Credit (refundable)",
+        "cited_section": "11",
+        "cited_heading": "11 Medical expense credit ..............................................................................................",
+        "source": "Income Tax Act"
+      },
+      "ns_volunteer_firefighter": {
+        "title": "NS Volunteer Firefighters/Search-and-Rescue tax credit",
+        "cited_section": "38",
+        "cited_heading": "38 Subdivision ka - V olunteer Firefighter and V olunteer Ground Search and Rescue Worker Tax Credit V olunteer firefigh",
+        "source": "Income Tax Act"
+      },
+      "prov_reduction": {
+        "title": "Nova Scotia low-income tax reduction",
+        "cited_section": "34",
+        "cited_heading": "34 Subdivision i - Low Income Tax Reduction Low income deduction .......................................................",
+        "source": "Income Tax Act"
+      },
+      "62120": {
+        "title": "Nova Scotia dividend tax credit",
+        "cited_section": "36",
+        "cited_heading": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "source": "Income Tax Act"
+      },
+      "42800": {
+        "title": "Nova Scotia tax (feeds T1 line 42800)",
+        "cited_section": "36",
+        "cited_heading": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "source": "Income Tax Act"
+      },
+      "prov_surtax": {
+        "title": "Nova Scotia surtax (computed in subclass)",
+        "cited_section": "36",
+        "cited_heading": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "source": "Income Tax Act"
+      },
+      "prov_special_credits": {
+        "title": "Nova Scotia special credits / adjustments",
+        "cited_section": "36",
+        "cited_heading": "36 Subdivision ja - Nova Scotia Post-Secondary Graduate Retention Rebate Post-secondary graduate retention rebate ......",
+        "source": "Income Tax Act"
+      }
+    },
+    "NB": {
+      "50990": {
+        "title": "New Brunswick tax on taxable income",
+        "cited_section": "54",
+        "cited_heading": "54 In this Division “taxable income earned in the year in New Brunswick” means the taxable income earned in the year in ",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "58120": {
+        "title": "Provincial spouse or common-law partner amount",
+        "cited_section": "2",
+        "cited_heading": "2 Equivalent to spouse credit (wholly dependent person) 18 (1) This section applies to an individual who does not claim ",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "58280": {
+        "title": "Provincial CPP/QPP contributions through employment",
+        "cited_section": "01",
+        "cited_heading": "01 Political Contributions Tax Credit 2017, c.57, s.",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "58300": {
+        "title": "Provincial CPP/QPP contributions on self-employment",
+        "cited_section": "01",
+        "cited_heading": "01 Political Contributions Tax Credit 2017, c.57, s.",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "58330": {
+        "title": "Provincial volunteer firefighter / search & rescue amount",
+        "cited_section": "14",
+        "cited_heading": "14 Volunteer firefighters and search and rescue volunteers 2024, c.8, s.2",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "58360": {
+        "title": "Provincial Canada employment amount (some provinces)",
+        "cited_section": "174",
+        "cited_heading": "174 Last day of taxation year 2 The expression “last day of the taxation year” shall, in the case of an individual who r",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "58520": {
+        "title": "Provincial interest paid on student loans",
+        "cited_section": "11",
+        "cited_heading": "11 An income tax shall be paid, as required by this Act, for each taxation year by every individual ( a ) who was reside",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "58600": {
+        "title": "Provincial tuition transferred from a child",
+        "cited_section": "101",
+        "cited_heading": "101 Reassessment respecting child tax benefit and working income supplement 72 Notwithstanding that the normal reassessm",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "58640": {
+        "title": "Provincial spouse amounts transferred",
+        "cited_section": "2",
+        "cited_heading": "2 Equivalent to spouse credit (wholly dependent person) 18 (1) This section applies to an individual who does not claim ",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "58800": {
+        "title": "Total provincial non-refundable tax credit amounts",
+        "cited_section": "5",
+        "cited_heading": "5 Chapter Title 2001-11 Registered Labour-sponsored Venture Capital Corporations 2001-12 New Brunswick Film Tax Credit 2",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "58969": {
+        "title": "Total provincial non-refundable tax credit (value, after rate)",
+        "cited_section": "5",
+        "cited_heading": "5 Chapter Title 2001-11 Registered Labour-sponsored Venture Capital Corporations 2001-12 New Brunswick Film Tax Credit 2",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "52000": {
+        "title": "New Brunswick tax after non-refundable credits",
+        "cited_section": "5",
+        "cited_heading": "5 Chapter Title 2001-11 Registered Labour-sponsored Venture Capital Corporations 2001-12 New Brunswick Film Tax Credit 2",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "prov_reduction": {
+        "title": "New Brunswick low-income tax reduction",
+        "cited_section": "001",
+        "cited_heading": "001 New Brunswick Income Tax Act Assented to December 20, 2000 Her Majesty, by and with the advice and consent of the Le",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "62120": {
+        "title": "New Brunswick dividend tax credit",
+        "cited_section": "5",
+        "cited_heading": "5 Chapter Title 2001-11 Registered Labour-sponsored Venture Capital Corporations 2001-12 New Brunswick Film Tax Credit 2",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "42800": {
+        "title": "New Brunswick tax (feeds T1 line 42800)",
+        "cited_section": "5",
+        "cited_heading": "5 Chapter Title 2001-11 Registered Labour-sponsored Venture Capital Corporations 2001-12 New Brunswick Film Tax Credit 2",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "prov_surtax": {
+        "title": "New Brunswick surtax (computed in subclass)",
+        "cited_section": "5",
+        "cited_heading": "5 Chapter Title 2001-11 Registered Labour-sponsored Venture Capital Corporations 2001-12 New Brunswick Film Tax Credit 2",
+        "source": "New Brunswick Income Tax Act"
+      },
+      "prov_special_credits": {
+        "title": "New Brunswick special credits / adjustments",
+        "cited_section": "5",
+        "cited_heading": "5 Chapter Title 2001-11 Registered Labour-sponsored Venture Capital Corporations 2001-12 New Brunswick Film Tax Credit 2",
+        "source": "New Brunswick Income Tax Act"
+      }
+    },
+    "NL": {},
+    "PE": {},
+    "YT": {
+      "50990": {
+        "title": "Yukon tax on taxable income",
+        "cited_section": "80",
+        "cited_heading": "80 Income Tax Act Loi de l’impôt sur le revenu PART 1 PARTIE 1 Section 1 Article 1 c UNOFFICIAL CONSOLIDATION OF THE STA",
+        "source": "Income Tax Act"
+      },
+      "58040": {
+        "title": "Provincial basic personal amount",
+        "cited_section": "7",
+        "cited_heading": "7 Personal carbon price rebate .........................23",
+        "source": "Income Tax Act"
+      },
+      "58280": {
+        "title": "Provincial CPP/QPP contributions through employment",
+        "cited_section": "11",
+        "cited_heading": "11 Political contributions ....................................34",
+        "source": "Income Tax Act"
+      },
+      "58300": {
+        "title": "Provincial CPP/QPP contributions on self-employment",
+        "cited_section": "11",
+        "cited_heading": "11 Political contributions ....................................34",
+        "source": "Income Tax Act"
+      },
+      "58360": {
+        "title": "Provincial Canada employment amount (some provinces)",
+        "cited_section": "48",
+        "cited_heading": "48 Taxpayer leaving Canada or defaulting ........",
+        "source": "Income Tax Act"
+      },
+      "58520": {
+        "title": "Provincial interest paid on student loans",
+        "cited_section": "28",
+        "cited_heading": "28 Application of federal provisions (returns, payments and interest) ................................",
+        "source": "Income Tax Act"
+      },
+      "58560": {
+        "title": "Provincial tuition + education amounts",
+        "cited_section": "42",
+        "cited_heading": "42 Recovery of amounts payable ......................",
+        "source": "Income Tax Act"
+      },
+      "58600": {
+        "title": "Provincial tuition transferred from a child",
+        "cited_section": "9",
+        "cited_heading": "9 Yukon Child Benefit .......................................27",
+        "source": "Income Tax Act"
+      },
+      "58640": {
+        "title": "Provincial spouse amounts transferred",
+        "cited_section": "42",
+        "cited_heading": "42 Recovery of amounts payable ......................",
+        "source": "Income Tax Act"
+      },
+      "58800": {
+        "title": "Total provincial non-refundable tax credit amounts",
+        "cited_section": "7.01",
+        "cited_heading": "7.01 Fertility and Surrogacy Tax Credit .................25 8 [Repealed S.Y",
+        "source": "Income Tax Act"
+      },
+      "58969": {
+        "title": "Total provincial non-refundable tax credit (value, after rate)",
+        "cited_section": "7.01",
+        "cited_heading": "7.01 Fertility and Surrogacy Tax Credit .................25 8 [Repealed S.Y",
+        "source": "Income Tax Act"
+      },
+      "52000": {
+        "title": "Yukon tax after non-refundable credits",
+        "cited_section": "9",
+        "cited_heading": "9 Yukon Child Benefit .......................................27",
+        "source": "Income Tax Act"
+      },
+      "yt_carbon_rebate": {
+        "title": "Yukon Carbon Price Rebate (refundable)",
+        "cited_section": "7",
+        "cited_heading": "7 Personal carbon price rebate .........................23",
+        "source": "Income Tax Act"
+      },
+      "yt_first_nations": {
+        "title": "Yukon First Nations Income Tax Credit",
+        "cited_section": "12",
+        "cited_heading": "12 First Nation Income Tax Credit ......................35",
+        "source": "Income Tax Act"
+      },
+      "yt_childrens_fitness": {
+        "title": "Yukon Children's Fitness Tax Credit",
+        "cited_section": "9.01",
+        "cited_heading": "9.01 Child Fitness Tax Credit .................................30",
+        "source": "Income Tax Act"
+      },
+      "yt_renewable_energy": {
+        "title": "Yukon Renewable Energy & Conservation Credit",
+        "cited_section": "7.01",
+        "cited_heading": "7.01 Fertility and Surrogacy Tax Credit .................25 8 [Repealed S.Y",
+        "source": "Income Tax Act"
+      },
+      "yukon_minimum_tax": {
+        "title": "Yukon minimum tax (parallel to federal AMT)",
+        "cited_section": "2",
+        "cited_heading": "2 Application of federal provisions and amendments ..................................................",
+        "source": "Income Tax Act"
+      },
+      "62120": {
+        "title": "Yukon dividend tax credit",
+        "cited_section": "7.01",
+        "cited_heading": "7.01 Fertility and Surrogacy Tax Credit .................25 8 [Repealed S.Y",
+        "source": "Income Tax Act"
+      },
+      "42800": {
+        "title": "Yukon tax (feeds T1 line 42800)",
+        "cited_section": "9",
+        "cited_heading": "9 Yukon Child Benefit .......................................27",
+        "source": "Income Tax Act"
+      },
+      "prov_surtax": {
+        "title": "Yukon surtax (computed in subclass)",
+        "cited_section": "9",
+        "cited_heading": "9 Yukon Child Benefit .......................................27",
+        "source": "Income Tax Act"
+      },
+      "prov_reduction": {
+        "title": "Yukon tax reduction (low-income)",
+        "cited_section": "80",
+        "cited_heading": "80 Income Tax Act Loi de l’impôt sur le revenu PART 1 PARTIE 1 Section 1 Article 1 c UNOFFICIAL CONSOLIDATION OF THE STA",
+        "source": "Income Tax Act"
+      },
+      "prov_special_credits": {
+        "title": "Yukon special credits / adjustments",
+        "cited_section": "9",
+        "cited_heading": "9 Yukon Child Benefit .......................................27",
+        "source": "Income Tax Act"
+      }
+    },
+    "NT": {},
+    "NU": {
+      "58800": {
+        "title": "Total provincial non-refundable tax credit amounts",
+        "cited_section": "3",
+        "cited_heading": "Where a payment in respect of a bonus is made by an employer to an employee whose total remuneration from the employer (",
+        "source": "Income Tax Regulations"
+      },
+      "58969": {
+        "title": "Total provincial non-refundable tax credit (value, after rate)",
+        "cited_section": "3",
+        "cited_heading": "Where a payment in respect of a bonus is made by an employer to an employee whose total remuneration from the employer (",
+        "source": "Income Tax Regulations"
+      }
+    }
+  },
+  "unwired_law_sections": {
+    "ON": [
+      {
+        "section_number": "9",
+        "marginal_note": "Non-refundable tax credits",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "15",
+        "marginal_note": "Tax credit for minimum tax",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "22",
+        "marginal_note": "Investment corporation tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "29",
+        "marginal_note": "General Corporate Income Tax, Tax Credits and Surtax Basic income tax",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "31",
+        "marginal_note": "Ontario small business deduction",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "32",
+        "marginal_note": "Surtax re Ontario small business deduction",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "34",
+        "marginal_note": "Foreign tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "35",
+        "marginal_note": "Credit union tax reduction",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "36",
+        "marginal_note": "Crown Royalties and Resource Tax Credit Additional tax re crown royalties",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "37",
+        "marginal_note": "Resource tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "38",
+        "marginal_note": "Ontario Research and Development Tax Credit Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "39",
+        "marginal_note": "Ontario research and development tax credit deduction",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "43",
+        "marginal_note": "Waiver of tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "45",
+        "marginal_note": "Recapture of tax credit Definition",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "46",
+        "marginal_note": "Transitional Tax Debits and Credits Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "47",
+        "marginal_note": "Transitional tax debits and credits Liability for additional tax",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "50",
+        "marginal_note": "Amount of tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "53",
+        "marginal_note": "Corporate Minimum Tax Credit Corporate minimum tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "53.3",
+        "marginal_note": "panded Ontario Made Manufacturing Investment Tax Credit Entitlement to tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "54",
+        "marginal_note": "C ORPORATE M INIMUM T AX Interpretation Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "55",
+        "marginal_note": "Corporate minimum tax liability, taxation years ending before July 1, 2010",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "56",
+        "marginal_note": "Calculation of corporate minimum tax",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "62",
+        "marginal_note": "Limitation respecting inclusions and deductions",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "73",
+        "marginal_note": "Small business investment tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "74",
+        "marginal_note": "Small business investment tax credit account",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "83.1",
+        "marginal_note": "Capital tax credit for manufacturers Application",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "84",
+        "marginal_note": "G ENERAL Refundable tax credits, deemed payments on account of tax",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "89",
+        "marginal_note": "Apprenticeship training tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "90",
+        "marginal_note": "C ORPORATIONS Ontario computer animation and special effects tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "91",
+        "marginal_note": "Ontario film and television tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "92",
+        "marginal_note": "Ontario production services tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "93",
+        "marginal_note": "Ontario interactive digital media tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "93.1",
+        "marginal_note": "Qualifying digital game corporation’s tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "93.2",
+        "marginal_note": "Specialized digital game corporation’s credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "94",
+        "marginal_note": "Ontario sound recording tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "95",
+        "marginal_note": "Ontario book publishing tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "96",
+        "marginal_note": "Ontario innovation tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "97",
+        "marginal_note": "Ontario business-research institute tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "97.1",
+        "marginal_note": "Regional opportunities investment tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "97.2",
+        "marginal_note": "Ontario made manufacturing investment tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "97.3",
+        "marginal_note": "Ontario shortline railway investment tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "100",
+        "marginal_note": "Property and sales tax credits, seniors",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "101.1",
+        "marginal_note": "Ontario energy and property tax credit, individual other than a senior",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "101.2",
+        "marginal_note": "Ontario energy and property tax credit, seniors",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "102",
+        "marginal_note": "Other Tax Credits Political contribution tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "103.0.1",
+        "marginal_note": "Ontario seniors’ public transit tax credit Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "103.0.3",
+        "marginal_note": "Seniors’ home safety tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "103.0.4",
+        "marginal_note": "Ontario jobs training tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "103.0.5",
+        "marginal_note": "Ontario staycation tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "103.0.7",
+        "marginal_note": "Ontario fertility treatment tax credit Entitlement to tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "103.1",
+        "marginal_note": "Children’s activity tax credit Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "103.1.1",
+        "marginal_note": "Healthy homes renovation tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "103.8",
+        "marginal_note": "C ALCULATIONS Calculation of Ontario sales tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "103.10",
+        "marginal_note": "Calculation of Ontario energy and property tax credit, seniors",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "103.11",
+        "marginal_note": "Rules relating to the Ontario energy and property tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "104.2",
+        "marginal_note": "IO TAX EXEMPTION FOR COMMERCIALIZATION Definitions and interpretation Definitions",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "104.3",
+        "marginal_note": "Ontario tax exemption for commercialization",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "104.16",
+        "marginal_note": "Small beer manufacturers’ tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "104.20",
+        "marginal_note": "Northern Ontario energy credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "104.21",
+        "marginal_note": "Eligibility for the credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "104.22",
+        "marginal_note": "Amount and payment of credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "104.36",
+        "marginal_note": "Ontario energy and property tax credit after 2010",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "104.37",
+        "marginal_note": "Amount of tax credit, individuals other than seniors",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "104.38",
+        "marginal_note": "Amount of tax credit, seniors",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "104.39",
+        "marginal_note": "Rules relating to the tax credit",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "142",
+        "marginal_note": "Inspections, privilege, information returns and corporate execution",
+        "source": "Taxation Act, 2007"
+      },
+      {
+        "section_number": "162",
+        "marginal_note": "Disclosure of corporate information by the Minister of Government Services",
+        "source": "Taxation Act, 2007"
+      }
+    ],
+    "BC": [
+      {
+        "section_number": "4.31",
+        "marginal_note": "4.31 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "4.63",
+        "marginal_note": "4.63 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "4.65",
+        "marginal_note": "4.65 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "18.1",
+        "marginal_note": "18.1 In computing a corporation's tax payable under this Act, the following provisions must be applied in the following ",
+        "source": "Income Tax Act"
+      }
+    ],
+    "AB": [
+      {
+        "section_number": "6.2",
+        "marginal_note": "Tax payable by qualifying environmental trust Division 3 Tax Credits, Rebates and Other Deductions",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      {
+        "section_number": "7",
+        "marginal_note": "Deductions 8 Personal credits",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      {
+        "section_number": "20.2",
+        "marginal_note": "Supplemental tax credit 2",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      {
+        "section_number": "35.096",
+        "marginal_note": "Regulations Division 4.2 Alberta Climate Leadership Adjustment Rebate",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      {
+        "section_number": "35.4",
+        "marginal_note": "Transitional Division 5 Restrictions on Credits 3 6 Trusts",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      {
+        "section_number": "22",
+        "marginal_note": "Pension credit 10",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      {
+        "section_number": "30",
+        "marginal_note": "Interest on student loan credit 18 Section 118.62 of the federal Act applies for the purposes of this Act, except that r",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      {
+        "section_number": "4.01",
+        "marginal_note": "Investor Tax Credits Investor tax credits 35.01",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      {
+        "section_number": "4.2",
+        "marginal_note": "Alberta Climate Leadership Adjustment Rebate 35.2 and 35.3 Repealed 2019 c20 s9",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      {
+        "section_number": "57",
+        "marginal_note": "Restriction on credit amounts for part-year residents 36.1",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      {
+        "section_number": "59",
+        "marginal_note": "Proration of credits for emigrants from Canada 40",
+        "source": "Alberta Personal Income Tax Act"
+      },
+      {
+        "section_number": "43",
+        "marginal_note": "Where a separate return of income with respect to an individual is filed under subsection 70",
+        "source": "Alberta Personal Income Tax Act"
+      }
+    ],
+    "MB": [
+      {
+        "section_number": "4.11",
+        "marginal_note": "4.11 Political contribution credit 4.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "12",
+        "marginal_note": "12 Foreign tax credit 4.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "4.16",
+        "marginal_note": "4.16 Application of overpayment 5 Refundable tax credits 5.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "5.1",
+        "marginal_note": "5.1 Seniors school tax rebate 5.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "6.1",
+        "marginal_note": "6.1 Renters affordability tax credit 5.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "5.15",
+        "marginal_note": "5.15 Teaching expense tax credit 6 Repealed 6.1 2022 affordability tax credits",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "6.2",
+        "marginal_note": "6.2 Affordability tax credit for families 6.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "6.4",
+        "marginal_note": "6.4 Administration of relief tax credits 6.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "7.2",
+        "marginal_note": "7.2 Manufacturing investment tax credit 7.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "7.16",
+        "marginal_note": "7.16 Regulations \"NEIGHBOURHOODS ALIVE!\" TAX CREDIT 7.17 Definitions",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "7.18",
+        "marginal_note": "7.18 Deduction from tax payable 7.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "19",
+        "marginal_note": "19 Repealed CHILD CARE CENTRE DEVELOPMENT TAX CREDIT 7.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "2.1",
+        "marginal_note": "2.1 Nutrient management tax credit 10.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "4.1",
+        "marginal_note": "4.1 Printing tax credit 10.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "11.1",
+        "marginal_note": "11.1 Labour-sponsored funds tax credit 11.2-11.4 Repealed",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "11.5",
+        "marginal_note": "11.5 Recovery of credit: redemption of share 11.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "11.7",
+        "marginal_note": "11.7 Mineral exploration tax credit 11.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "11",
+        "marginal_note": "11 Recovery of credit on early redemption 11.12 Regulations",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "11.13",
+        "marginal_note": "11.13 Small business venture capital tax credit 11.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "16",
+        "marginal_note": "16 Recovery of credit on early redemption or return of capital 11.17 Regulations",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "11.18",
+        "marginal_note": "11.18 Purpose of employee share purchase tax credit 11.",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "4.9",
+        "marginal_note": "4.9 An individual's minimum tax carry-over credit for a taxation year is an amount equal to 50% of the amount deducted u",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "6.6",
+        "marginal_note": "6.6 If the Minister of Finance for Manitoba determines that a payment in respect of a relief tax credit was paid to a pe",
+        "source": "Income Tax Act"
+      }
+    ],
+    "SK": [
+      {
+        "section_number": "3",
+        "marginal_note": ".3 Non‑refundable research and development tax credits 63",
+        "source": "Income Tax Act, 2000"
+      },
+      {
+        "section_number": "4",
+        "marginal_note": ".4 Refundable and non‑refundable targeted research and development tax credits 64 Repealed 64",
+        "source": "Income Tax Act, 2000"
+      },
+      {
+        "section_number": "5",
+        "marginal_note": ".5 Primary steel production rebate 64",
+        "source": "Income Tax Act, 2000"
+      },
+      {
+        "section_number": "16.2",
+        "marginal_note": "16.2 Notwithstanding subsection 10(2), for the 2017 taxation year and subsequent taxation years: (a) if an individual is",
+        "source": "Income Tax Act, 2000"
+      },
+      {
+        "section_number": "37",
+        "marginal_note": "37 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "source": "Income Tax Act, 2000"
+      },
+      {
+        "section_number": "50",
+        "marginal_note": "50 Where a separate return of income with respect to an individual is filed pursuant to subsection 70(2), 104(23) or 150",
+        "source": "Income Tax Act, 2000"
+      },
+      {
+        "section_number": "67.1",
+        "marginal_note": "67.1 There may be deducted from the tax otherwise payable pursuant to this Act for a taxation year by a taxpayer a polit",
+        "source": "Income Tax Act, 2000"
+      }
+    ],
+    "NS": [
+      {
+        "section_number": "1",
+        "marginal_note": "1 PART I - Interpretation and Exemptions Interpretation.................................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "12",
+        "marginal_note": "12 Naturopath tax credit ...............................................................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "14",
+        "marginal_note": "14 Education credit ....................................................................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "17",
+        "marginal_note": "17 Graduate tax credit..................................................................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "18",
+        "marginal_note": "18 Transfer of credits..................................................................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "20",
+        "marginal_note": "20 Deduction for taxable dividends......................................................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "23",
+        "marginal_note": "23 Ordering of credits..................................................................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "24",
+        "marginal_note": "24 Credits in separate returns .........................................................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "26",
+        "marginal_note": "26 Credits in year of bankruptcy .......................................................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "32",
+        "marginal_note": "32 Restriction on tax credits where out-of-Province income .............................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "3",
+        "marginal_note": "3 MARCH 26, 2025 Subdivision k - Equity Tax Credits Equity tax credit ..................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "37",
+        "marginal_note": "37 Innovation equity tax credit.........................................................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "40",
+        "marginal_note": "40 Subdivision b - Research and Development Tax Credit Research and development tax credit..............................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "41",
+        "marginal_note": "41 Subdivision c - Nova Scotia Corporate Tax Holiday Corporate tax holiday .............................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "42",
+        "marginal_note": "42 Subdivision d - Foreign Tax Deduction Foreign tax deduction..........................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "46",
+        "marginal_note": "46 Subdivision h - Film Industry Tax Credit Film industry tax credit ...................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "47",
+        "marginal_note": "47 Subdivision ha - Computer-assisted Labour Incentives Digital media tax credit .......................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "48",
+        "marginal_note": "48 Subdivision j - Manufacturing and Processing Investment Tax Credit Manufacturing and processing investment tax credit",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "49",
+        "marginal_note": "49 Subdivision k - Capital Investment Tax Credit Capital investment tax credit .........................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "50",
+        "marginal_note": "50 Food Bank Tax Credit for Farmers Food bank tax credit for farmers ...................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "102",
+        "marginal_note": "102 Deductions at Source Restriction on application of tax payment......................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "33",
+        "marginal_note": "33 MARCH 26, 2025 Transfer of credits 19 (1) For the purpose of computing the tax payable under this Part for a taxation",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "75",
+        "marginal_note": "75 MARCH 26, 2025 converted to commercial use, the particular property or another prop- erty that incorporates the parti",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "79",
+        "marginal_note": "79 MARCH 26, 2025 (c) the amount included, in respect of the property, in the research and development tax credit of the",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "107",
+        "marginal_note": "107 MARCH 26, 2025 (5) A trust is not entitled to a tax credit under this Section",
+        "source": "Income Tax Act"
+      }
+    ],
+    "NB": [
+      {
+        "section_number": "67",
+        "marginal_note": "67 Notwithstanding any other provision of this Act, the amount of tax payable under this Part shall not be reduced by an",
+        "source": "New Brunswick Income Tax Act"
+      }
+    ],
+    "NL": [],
+    "PE": [],
+    "YT": [
+      {
+        "section_number": "10.1",
+        "marginal_note": "10.1 Manufacturing and processing deduction ......32",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "13",
+        "marginal_note": "13 Business Investment Tax Credit ....................37 15 R & D tax credit ...........................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "16",
+        "marginal_note": "16 Business carbon price rebate ........................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "49",
+        "marginal_note": "49 DIVISION 3 SPECIAL CASES 17 Exemptions ...................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "70",
+        "marginal_note": "70 SECTION 3 CAC SPÉCIAUX 17 Exemptions .................................................",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "52",
+        "marginal_note": "52 Application of federal provisions (Inspections, Privilege, Information return and corporate execution) ..............",
+        "source": "Income Tax Act"
+      },
+      {
+        "section_number": "3",
+        "marginal_note": "3 SECTION 3 SPECIAL CASES (CA C SPÉCIAUX) SPECIAL CASES CAC SPÉCIAUX 17 Exemptions (Exemptions ) 17 Exemptions 17 Exempt",
+        "source": "Income Tax Act"
+      }
+    ],
+    "NT": [],
+    "NU": []
+  }
+}

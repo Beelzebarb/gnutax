@@ -1,0 +1,16 @@
+{
+  "name": "Single-source: T4A(P) only — line 11400 = box 20",
+  "description": "Pure T4A(P) box 20 = $14,000 CPP retirement benefit.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {"marital_status": "single", "age": 70},
+  "slips": [{"type": "T4A(P)", "boxes": {"20": 14000}}],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "11400": 14000,
+      "15000": 14000
+    }
+  },
+  "tolerance_cents": 100
+}

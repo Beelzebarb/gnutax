@@ -1,0 +1,45 @@
+{
+  "name": "Saskatchewan Active Families Benefit",
+  "description": "SK, age 38, married, 2 kids in hockey + dance. Eligible for SK Active Families Benefit (up to $150 per child for sport/recreation/cultural activities).",
+  "year": 2025,
+  "province": "SK",
+  "filing": {
+    "marital_status": "married",
+    "age": 38,
+    "spouse_net_income": 50000,
+    "num_dependants_under_18": 2
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 65000,
+        "16": 3868,
+        "18": 1077,
+        "22": 9000
+      }
+    }
+  ],
+  "manual": {
+    "FORM_428_SK": {
+      "sk_active_families": 300
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 65000,
+      "26000": 64350,
+      "43700": 9000
+    },
+    "FORM_428_SK": {
+      "58040": 18491,
+      "sk_active_families": 300
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "SK Active Families Benefit: $150 per child × 2 kids = $300 max.",
+    "Means-tested: family income above ~$60K reduces benefit. (For test purposes, scenario claims full $300.)",
+    "Refundable credit on Form SK479."
+  ]
+}

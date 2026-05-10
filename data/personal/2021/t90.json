@@ -1,0 +1,98 @@
+{
+  "form_code": "T90",
+  "title": "Income Exempt from Tax under the Indian Act (Form T90)",
+  "form_type": "supplementary_disclosure",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 61600.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 58100.0,
+      "rate_employee_employer": 0.0545,
+      "max_contribution_employee": 3166.45
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 56300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 889.54,
+        "max_premium_employer": 1245.36
+      },
+      "quebec": {
+        "max_insurable": 56300.0,
+        "rate": 0.0118,
+        "max_premium_employee": 664.34,
+        "max_premium_employer": 930.08
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "exempt_employment_income": {
+      "title": "Exempt employment income (line 1)",
+      "type": "money",
+      "section": "t90_employment",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Employment income earned on reserve (s.81(1)(a) ITA). Must work + employer on reserve, OR specific Connecting Factors test."
+      }
+    },
+    "exempt_self_employment_income": {
+      "title": "Exempt self-employment income (line 2)",
+      "type": "money",
+      "section": "t90_employment",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Self-employment income earned on reserve."
+      }
+    },
+    "exempt_pension_other": {
+      "title": "Exempt pension and other income (line 3)",
+      "type": "money",
+      "section": "t90_other",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "exempt_total": {
+      "title": "Total exempt income (line 4)",
+      "type": "money",
+      "section": "t90_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('exempt_employment_income') + line('exempt_self_employment_income') + line('exempt_pension_other')",
+        "comment": "Sum of all exempt income — used for CWB benefit eligibility and other CRA-administered benefits.",
+        "formula_resolved": "line('exempt_employment_income') + line('exempt_self_employment_income') + line('exempt_pension_other')"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Canada Carbon Rebate (CCR) — quarterly direct deposit, not on T1",
+  "description": "ON, age 40, single, $60,000 T4. NOTE: Canada Carbon Rebate (formerly Climate Action Incentive Payment, CAIP) is paid QUARTERLY by direct deposit since July 2024. It is NOT claimed on T1. To receive it, filer just needs to file a T1 by Apr 30 (or earlier for quarterly schedule alignment). 2025 ON CCR: ~$140/quarter for an adult = ~$560/year.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 40
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 60000,
+        "16": 3570,
+        "18": 996,
+        "22": 8500
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 60000,
+      "26000": 59400,
+      "43700": 8500
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Canada Carbon Rebate is paid via direct deposit quarterly. No T1 claim line.",
+    "Eligibility: be a resident of an applicable province (AB, MB, NB, NL, NS, ON, PE, SK) on first day of payment quarter; filed prior year's T1.",
+    "Rural top-up: 20% additional for residents of small/rural communities.",
+    "This test asserts T1 unchanged — engine doesn't add CCR to taxable income or refund (correct behavior)."
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "form_code": "SCHEDULE_89_T2",
+  "title": "Refundable Dividend Tax on Hand (RDTOH)",
+  "form_type": "schedule",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 58700.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 55200.0,
+      "rate_employee_employer": 0.0525,
+      "max_contribution_employee": 2898.0
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 54200.0,
+        "rate": 0.0158,
+        "max_premium_employee": 856.36,
+        "max_premium_employer": 1198.9
+      },
+      "quebec": {
+        "max_insurable": 54200.0,
+        "rate": 0.012,
+        "max_premium_employee": 650.4,
+        "max_premium_employer": 910.56
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "erdtoh_opening": {
+      "title": "Eligible RDTOH (eRDTOH) opening balance",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "nerdtoh_opening": {
+      "title": "Non-eligible RDTOH (NeRDTOH) opening balance",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "part_iv_eligible": {
+      "title": "Part IV tax on eligible portfolio dividends received",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "additional_refundable_part_i": {
+      "title": "Additional refundable Part I tax (ART) — 10⅔% of AAII",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('Schedule_7_T2', 440) * 0.10666",
+        "formula_resolved": "line('Schedule_7_T2', 440) * 0.10666"
+      }
+    },
+    "dividends_paid_eligible": {
+      "title": "Eligible dividends paid this year",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "dividends_paid_other": {
+      "title": "Other (non-eligible) dividends paid this year",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "erdtoh_closing": {
+      "title": "eRDTOH closing balance",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('erdtoh_opening') + line('part_iv_eligible') - line('dividends_paid_eligible') * 0.3833)",
+        "formula_resolved": "non_neg(line('erdtoh_opening') + line('part_iv_eligible') - line('dividends_paid_eligible') * 0.3833)"
+      }
+    },
+    "nerdtoh_closing": {
+      "title": "NeRDTOH closing balance",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('nerdtoh_opening') + line('additional_refundable_part_i') - line('dividends_paid_other') * 0.3833)",
+        "formula_resolved": "non_neg(line('nerdtoh_opening') + line('additional_refundable_part_i') - line('dividends_paid_other') * 0.3833)"
+      }
+    },
+    "dividend_refund": {
+      "title": "Dividend refund (line 450 on T2)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('erdtoh_opening') + line('part_iv_eligible'), line('dividends_paid_eligible') * 0.3833) + min(line('nerdtoh_opening') + line('additional_refundable_part_i'), line('dividends_paid_other') * 0.3833)",
+        "feeds_t2_line": "450",
+        "formula_resolved": "min(line('erdtoh_opening') + line('part_iv_eligible'), line('dividends_paid_eligible') * 0.3833) + min(line('nerdtoh_opening') + line('additional_refundable_part_i'), line('dividends_paid_other') * 0.3833)"
+      }
+    }
+  }
+}

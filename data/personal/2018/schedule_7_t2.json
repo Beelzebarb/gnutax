@@ -1,0 +1,146 @@
+{
+  "form_code": "SCHEDULE_7_T2",
+  "title": "Aggregate Investment Income and Active Business Income",
+  "form_type": "schedule",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 55900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 52400.0,
+      "rate_employee_employer": 0.0495,
+      "max_contribution_employee": 2593.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 51700.0,
+        "rate": 0.0166,
+        "max_premium_employee": 858.22,
+        "max_premium_employer": 1201.51
+      },
+      "quebec": {
+        "max_insurable": 51700.0,
+        "rate": 0.013000000000000001,
+        "max_premium_employee": 672.1,
+        "max_premium_employer": 940.94
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "investment_income_canadian": {
+      "title": "Investment income from Canadian sources (interest, taxable dividends, rents)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "investment_income_foreign": {
+      "title": "Investment income from foreign sources",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "taxable_capital_gains": {
+      "title": "Taxable capital gains (50% × net realized capital gains)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_investment_income": {
+      "title": "Total investment income (gross)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('investment_income_canadian') + line('investment_income_foreign') + line('taxable_capital_gains')",
+        "formula_resolved": "line('investment_income_canadian') + line('investment_income_foreign') + line('taxable_capital_gains')"
+      }
+    },
+    "less_business_income": {
+      "title": "Less: incidental business income recharacterized",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "440": {
+      "title": "Aggregate investment income (AAII)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('total_investment_income') - line('less_business_income'))",
+        "feeds_t2_line": "440",
+        "formula_resolved": "non_neg(line('total_investment_income') - line('less_business_income'))"
+      }
+    },
+    "400": {
+      "title": "Active business income (ABI) carried on in Canada",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "feeds_t2_line": "400"
+      }
+    },
+    "sbd_reduction_amount": {
+      "title": "SBD reduction from passive income (ITA s.125(5.1))",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(440) - 50000) * 5",
+        "comment": "$5 reduction per $1 of AAII over $50K. Reduces business limit dollar-for-dollar.",
+        "formula_resolved": "non_neg(line(440) - 50000) * 5"
+      }
+    },
+    "415": {
+      "title": "Reduced business limit",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(500000 - line('sbd_reduction_amount'))",
+        "feeds_t2_line": "415",
+        "formula_resolved": "non_neg(500000 - line('sbd_reduction_amount'))"
+      }
+    },
+    "405": {
+      "title": "Taxable income for SBD purposes",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line(400), line(415))",
+        "feeds_t2_line": "405",
+        "formula_resolved": "min(line(400), line(415))"
+      }
+    }
+  }
+}

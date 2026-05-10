@@ -1,0 +1,81 @@
+{
+  "form_code": "BC_CORP_CREDITS",
+  "title": "British Columbia Corporate Tax Credits",
+  "form_type": "provincial_corp_credit",
+  "feeds_form": "FORM_T2_CORP_BC",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "bc_sr_ed_qualifying": {
+      "title": "BC SR&ED qualifying expenditures",
+      "type": "money",
+      "section": "sr_ed",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('bc_sr_ed_expenditures')"
+      }
+    },
+    "bc_sr_ed_credit_refundable": {
+      "title": "BC SR&ED refundable portion (CCPC, 10%)",
+      "type": "money",
+      "section": "sr_ed",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('corporation_type') == 'CCPC', line('bc_sr_ed_qualifying') * 0.10, 0)"
+      }
+    },
+    "bc_sr_ed_credit_nonref": {
+      "title": "BC SR&ED non-refundable (non-CCPC, 10%)",
+      "type": "money",
+      "section": "sr_ed",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('corporation_type') == 'CCPC', 0, line('bc_sr_ed_qualifying') * 0.10)"
+      }
+    },
+    "bc_mining_exploration": {
+      "title": "BC Mining Exploration TC (20% × qualifying expenditures)",
+      "type": "money",
+      "section": "mining",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('bc_mining_exploration_expenditures') * 0.20"
+      }
+    },
+    "bc_film_credit": {
+      "title": "BC Film and Television Tax Credit",
+      "type": "money",
+      "section": "film",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_refundable": {
+      "title": "Total BC refundable corp credits",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('bc_sr_ed_credit_refundable') + line('bc_mining_exploration') + line('bc_film_credit')"
+      }
+    },
+    "total_nonrefundable": {
+      "title": "Total BC non-refundable corp credits",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('bc_sr_ed_credit_nonref')"
+      }
+    }
+  }
+}

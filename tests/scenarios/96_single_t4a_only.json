@@ -1,0 +1,19 @@
+{
+  "name": "Single-source: T4A only — total income must equal box 016 (pension)",
+  "description": "Pure T4A pension of $20,000 (box 016). Total income = $20,000.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {"marital_status": "single", "age": 70},
+  "slips": [{"type": "T4A", "boxes": {"016": 20000}}],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "11500": 20000,
+      "15000": 20000
+    }
+  },
+  "tolerance_cents": 100,
+  "notes": [
+    "Independently derived: T4A box 016 (pension) → line 11500 → line 15000 = $20,000."
+  ]
+}

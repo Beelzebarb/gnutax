@@ -1,0 +1,164 @@
+{
+  "form_code": "SCHEDULE_2",
+  "title": "Federal Amounts Transferred from Your Spouse or Common-Law Partner",
+  "form_type": "schedule",
+  "tax_year": 2022,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 50197.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 50197.0,
+        "upper": 100392.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 100392.0,
+        "upper": 155625.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 155625.0,
+        "upper": 221708.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 221708.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 64900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 61400.0,
+      "rate_employee_employer": 0.057,
+      "max_contribution_employee": 3499.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 60300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 952.74,
+        "max_premium_employer": 1333.84
+      },
+      "quebec": {
+        "max_insurable": 60300.0,
+        "rate": 0.012,
+        "max_premium_employee": 723.6,
+        "max_premium_employer": 1013.04
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "35200": {
+      "title": "Age amount transferred from spouse (line 35200)",
+      "type": "money",
+      "section": "schedule_2_age",
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "filing('spouse_age_amount_transfer')",
+        "comment": "ITA s.118(2). Transferable age amount = unused portion of spouse's age credit. Filer enters spouse's residual.",
+        "formula_resolved": "filing('spouse_age_amount_transfer')"
+      }
+    },
+    "35300": {
+      "title": "Pension income amount transferred from spouse (line 35300)",
+      "type": "money",
+      "section": "schedule_2_pension",
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "filing('spouse_pension_amount_transfer')",
+        "comment": "ITA s.118(3). Up to $2,000 of spouse's pension income amount, less what spouse claimed themselves.",
+        "formula_resolved": "filing('spouse_pension_amount_transfer')"
+      }
+    },
+    "35500": {
+      "title": "Disability amount transferred from spouse (line 35500)",
+      "type": "money",
+      "section": "schedule_2_disability",
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "filing('spouse_disability_amount_transfer')",
+        "comment": "ITA s.118.3. Disability amount unused by spouse (T2201 must be on file with CRA).",
+        "formula_resolved": "filing('spouse_disability_amount_transfer')"
+      }
+    },
+    "35700": {
+      "title": "Canada caregiver amount for infirm spouse (line 35700)",
+      "type": "money",
+      "section": "schedule_2_caregiver",
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "filing('spouse_caregiver_infirm_transfer')",
+        "comment": "ITA s.118(1)(b.1)/(d). Caregiver amount where spouse is dependent due to infirmity.",
+        "formula_resolved": "filing('spouse_caregiver_infirm_transfer')"
+      }
+    },
+    "36000": {
+      "title": "Tuition amount transferred from spouse (line 36000)",
+      "type": "money",
+      "section": "schedule_2_tuition",
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "min(filing('spouse_tuition_transfer'), 5000)",
+        "comment": "ITA s.118.81. Lifetime cap is $5,000 per spouse per year (designation by spouse on their Schedule 11).",
+        "formula_resolved": "min(filing('spouse_tuition_transfer'), 5000)"
+      }
+    },
+    "36100": {
+      "title": "Total amounts transferred from spouse (line 36100 → T1.32600)",
+      "type": "money",
+      "section": "schedule_2_total",
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "line('35200') + line('35300') + line('35500') + line('35700') + line('36000')",
+        "feeds_t1_line": "32600",
+        "comment": "Sum of all transferable amounts. Feeds T1 line 32600 (Amounts transferred from spouse).",
+        "formula_resolved": "line('35200') + line('35300') + line('35500') + line('35700') + line('36000')"
+      }
+    }
+  }
+}

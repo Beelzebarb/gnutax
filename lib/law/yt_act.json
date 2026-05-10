@@ -1,0 +1,751 @@
+{
+  "province": "YT",
+  "name": "Yukon",
+  "act_title": "Income Tax Act",
+  "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0118/2002-0118.pdf",
+  "sections": [
+    {
+      "kind": "Section",
+      "section_number": "33",
+      "heading": null,
+      "marginal_note": "33 PROJET DE LOI Nº 33 SECOND SESSION OF THE DEUXIÈME SESSION DE LA THIRTY-FOURTH L EGISLA TIVE ASSEMBLY TRENTE-QUATRIÈME ASSEMBL ÉE L ÉGISLA TIVE INCOME TAX ACT LOI DE L’IMPÔT SUR LE REVENU TABLE OF ",
+      "subsections": [],
+      "text_excerpt": "33 PROJET DE LOI Nº 33 SECOND SESSION OF THE DEUXIÈME SESSION DE LA THIRTY-FOURTH L EGISLA TIVE ASSEMBLY TRENTE-QUATRIÈME ASSEMBL ÉE L ÉGISLA TIVE INCOME TAX ACT LOI DE L’IMPÔT SUR LE REVENU TABLE OF CONTENTS Section Page 1 Interpretation ................................................ 1",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "2",
+      "heading": null,
+      "marginal_note": "2 Application of federal provisions and amendments ..................................................",
+      "subsections": [],
+      "text_excerpt": "2 Application of federal provisions and amendments ..................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "6",
+      "heading": null,
+      "marginal_note": "6 PART 1 INCOME TAX DIVISION 1 LIABILITY FOR TAX 3 Tax of individuals and corporations ...............",
+      "subsections": [],
+      "text_excerpt": "6 PART 1 INCOME TAX DIVISION 1 LIABILITY FOR TAX 3 Tax of individuals and corporations ................ 8",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "4",
+      "heading": null,
+      "marginal_note": "4 Ordering of provisions applicable to individuals .....................................................................",
+      "subsections": [],
+      "text_excerpt": "4 Ordering of provisions applicable to individuals ...................................................................... 8",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "5",
+      "heading": null,
+      "marginal_note": "5 Ordering of provisions applicable to corporations ...................................................",
+      "subsections": [],
+      "text_excerpt": "5 Ordering of provisions applicable to corporations ...................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "8",
+      "heading": null,
+      "marginal_note": "8 DIVISION 2 COMPUTATION OF TAX 6 Individual income tax ....................................",
+      "subsections": [],
+      "text_excerpt": "8 DIVISION 2 COMPUTATION OF TAX 6 Individual income tax ..................................... 8",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "7",
+      "heading": null,
+      "marginal_note": "7 Personal carbon price rebate .........................23",
+      "subsections": [],
+      "text_excerpt": "7 Personal carbon price rebate .........................23",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "7.01",
+      "heading": null,
+      "marginal_note": "7.01 Fertility and Surrogacy Tax Credit .................25 8 [Repealed S.Y",
+      "subsections": [],
+      "text_excerpt": "7.01 Fertility and Surrogacy Tax Credit .................25 8 [Repealed S.Y. 2015, c.1, s.5] ........................27",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "9",
+      "heading": null,
+      "marginal_note": "9 Yukon Child Benefit .......................................27",
+      "subsections": [],
+      "text_excerpt": "9 Yukon Child Benefit .......................................27",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "9.01",
+      "heading": null,
+      "marginal_note": "9.01 Child Fitness Tax Credit .................................30",
+      "subsections": [],
+      "text_excerpt": "9.01 Child Fitness Tax Credit .................................30",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "10",
+      "heading": null,
+      "marginal_note": "10 Corporation income tax .................................30",
+      "subsections": [],
+      "text_excerpt": "10 Corporation income tax .................................30",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "10.1",
+      "heading": null,
+      "marginal_note": "10.1 Manufacturing and processing deduction ......32",
+      "subsections": [],
+      "text_excerpt": "10.1 Manufacturing and processing deduction ......32",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "11",
+      "heading": null,
+      "marginal_note": "11 Political contributions ....................................34",
+      "subsections": [],
+      "text_excerpt": "11 Political contributions ....................................34",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "12",
+      "heading": null,
+      "marginal_note": "12 First Nation Income Tax Credit ......................35",
+      "subsections": [],
+      "text_excerpt": "12 First Nation Income Tax Credit ......................35",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "13",
+      "heading": null,
+      "marginal_note": "13 Business Investment Tax Credit ....................37 15 R & D tax credit ...........................................",
+      "subsections": [],
+      "text_excerpt": "13 Business Investment Tax Credit ....................37 15 R & D tax credit ............................................47",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "16",
+      "heading": null,
+      "marginal_note": "16 Business carbon price rebate ........................",
+      "subsections": [],
+      "text_excerpt": "16 Business carbon price rebate ........................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "49",
+      "heading": null,
+      "marginal_note": "49 DIVISION 3 SPECIAL CASES 17 Exemptions ...................................................",
+      "subsections": [],
+      "text_excerpt": "49 DIVISION 3 SPECIAL CASES 17 Exemptions ...................................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "56",
+      "heading": null,
+      "marginal_note": "56 TABLE DES MATIÈRES Article Page 1 Définitions et interprétation ...........................",
+      "subsections": [],
+      "text_excerpt": "56 TABLE DES MATIÈRES Article Page 1 Définitions et interprétation ............................ 1",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "15",
+      "heading": null,
+      "marginal_note": "15 Crédit d’impôt pour des activités de recherche et de développement....................................",
+      "subsections": [],
+      "text_excerpt": "15 Crédit d’impôt pour des activités de recherche et de développement..................................... 47",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "19",
+      "heading": null,
+      "marginal_note": "19 Capital gains refund to mutual fund corporations ................................................",
+      "subsections": [],
+      "text_excerpt": "19 Capital gains refund to mutual fund corporations ................................................. 57 20 [Repealed by S.Y. 2010, c. 11, s. 14] .............",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "58",
+      "heading": null,
+      "marginal_note": "58 DIVISION 4 RETURNS, ASSESSMENTS, PAYMENT, AND APPEALS 21 Application of federal provisions (returns, estimate of tax, assessment and withholding) ...................................................",
+      "subsections": [],
+      "text_excerpt": "58 DIVISION 4 RETURNS, ASSESSMENTS, PAYMENT, AND APPEALS 21 Application of federal provisions (returns, estimate of tax, assessment and withholding) .................................................................... 58 22 Reassessment ............................................... 59 23 Determinations ............................................. 59",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "24",
+      "heading": null,
+      "marginal_note": "24 Instalments by farmers and fishers .............",
+      "subsections": [],
+      "text_excerpt": "24 Instalments by farmers and fishers .............. 59",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "25",
+      "heading": null,
+      "marginal_note": "25 Instalments by other individuals ..................",
+      "subsections": [],
+      "text_excerpt": "25 Instalments by other individuals ................... 60",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "26",
+      "heading": null,
+      "marginal_note": "26 Instalments not required .............................",
+      "subsections": [],
+      "text_excerpt": "26 Instalments not required .............................. 60",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "27",
+      "heading": null,
+      "marginal_note": "27 Application of federal provisions (payments by corporations) ...............................................",
+      "subsections": [],
+      "text_excerpt": "27 Application of federal provisions (payments by corporations) ................................................ 61",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "28",
+      "heading": null,
+      "marginal_note": "28 Application of federal provisions (returns, payments and interest) ................................",
+      "subsections": [],
+      "text_excerpt": "28 Application of federal provisions (returns, payments and interest) ................................. 61",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "29",
+      "heading": null,
+      "marginal_note": "29 Computing instalments ................................",
+      "subsections": [],
+      "text_excerpt": "29 Computing instalments ................................. 62",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "30",
+      "heading": null,
+      "marginal_note": "30 Penalties for failure to file ............................",
+      "subsections": [],
+      "text_excerpt": "30 Penalties for failure to file ............................. 62",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "31",
+      "heading": null,
+      "marginal_note": "31 Failure to report income, false statement, or omission and burden of proof on appeal – collection agreement ...................................",
+      "subsections": [],
+      "text_excerpt": "31 Failure to report income, false statement, or omission and burden of proof on appeal – collection agreement .................................... 63",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "32",
+      "heading": null,
+      "marginal_note": "32 Failure to pay instalments ...........................",
+      "subsections": [],
+      "text_excerpt": "32 Failure to pay instalments ............................ 63",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "34",
+      "heading": null,
+      "marginal_note": "34 Objections to assessments ............................",
+      "subsections": [],
+      "text_excerpt": "34 Objections to assessments ............................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "63",
+      "heading": null,
+      "marginal_note": "63 DIVISION 5 APPEALS TO THE SUPREME COURT 35 Right to appeal and procedure for appeal ....",
+      "subsections": [],
+      "text_excerpt": "63 DIVISION 5 APPEALS TO THE SUPREME COURT 35 Right to appeal and procedure for appeal ..... 64",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "36",
+      "heading": null,
+      "marginal_note": "36 Reply to notice of appeal .............................",
+      "subsections": [],
+      "text_excerpt": "36 Reply to notice of appeal .............................. 65",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "37",
+      "heading": null,
+      "marginal_note": "37 Hearing and disposition of appeal ................",
+      "subsections": [],
+      "text_excerpt": "37 Hearing and disposition of appeal ................. 66",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "38",
+      "heading": null,
+      "marginal_note": "38 Irregularities, extension of time, and hearings in private .....................................................",
+      "subsections": [],
+      "text_excerpt": "38 Irregularities, extension of time, and hearings in private ...................................................... 66",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "39",
+      "heading": null,
+      "marginal_note": "39 Appeal practice and procedure .....................",
+      "subsections": [],
+      "text_excerpt": "39 Appeal practice and procedure .....................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "66",
+      "heading": null,
+      "marginal_note": "66 PART 2 ADMINISTRATION AND ENFORCEMENT 40 Application of Federal Act ............................",
+      "subsections": [],
+      "text_excerpt": "66 PART 2 ADMINISTRATION AND ENFORCEMENT 40 Application of Federal Act ............................. 67 41 Regulations................................................... 67",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "42",
+      "heading": null,
+      "marginal_note": "42 Recovery of amounts payable ......................",
+      "subsections": [],
+      "text_excerpt": "42 Recovery of amounts payable ....................... 68",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "43",
+      "heading": null,
+      "marginal_note": "43 Certificates of amount payable ....................",
+      "subsections": [],
+      "text_excerpt": "43 Certificates of amount payable ..................... 68",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "44",
+      "heading": null,
+      "marginal_note": "44 Minister of Finance’s warrant ......................",
+      "subsections": [],
+      "text_excerpt": "44 Minister of Finance’s warrant ....................... 68",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "45",
+      "heading": null,
+      "marginal_note": "45 Acquisition of debtors property ....................",
+      "subsections": [],
+      "text_excerpt": "45 Acquisition of debtors property ..................... 68",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "46",
+      "heading": null,
+      "marginal_note": "46 Money seized in criminal investigations .......",
+      "subsections": [],
+      "text_excerpt": "46 Money seized in criminal investigations ........ 68",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "47",
+      "heading": null,
+      "marginal_note": "47 Seizure of chattels .......................................",
+      "subsections": [],
+      "text_excerpt": "47 Seizure of chattels ........................................ 69",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "48",
+      "heading": null,
+      "marginal_note": "48 Taxpayer leaving Canada or defaulting ........",
+      "subsections": [],
+      "text_excerpt": "48 Taxpayer leaving Canada or defaulting ......... 69",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "50",
+      "heading": null,
+      "marginal_note": "50 Liability of directors ......................................",
+      "subsections": [],
+      "text_excerpt": "50 Liability of directors ......................................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "70",
+      "heading": null,
+      "marginal_note": "70 SECTION 3 CAC SPÉCIAUX 17 Exemptions .................................................",
+      "subsections": [],
+      "text_excerpt": "70 SECTION 3 CAC SPÉCIAUX 17 Exemptions .................................................. 56",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "18",
+      "heading": null,
+      "marginal_note": "18 Fiducies de fonds commun de placement et sociétés de placement à capital variable ......",
+      "subsections": [],
+      "text_excerpt": "18 Fiducies de fonds commun de placement et sociétés de placement à capital variable ....... 56",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "22",
+      "heading": null,
+      "marginal_note": "22 Nouvelles cotisations ...................................",
+      "subsections": [],
+      "text_excerpt": "22 Nouvelles cotisations .................................... 59 23 Déterminations ............................................ 59",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "68",
+      "heading": null,
+      "marginal_note": "68 Income Tax Act Loi de l’impôt sur le revenu TABLE OF CONTENTS TABLE DES MATIÈRES c UNOFFICIAL CONSOLIDATION OF THE ST",
+      "subsections": [],
+      "text_excerpt": "68 Income Tax Act Loi de l’impôt sur le revenu TABLE OF CONTENTS TABLE DES MATIÈRES c UNOFFICIAL CONSOLIDATION OF THE STATUTES OF YUKON CODIFICATION NON OFFICIELLE DES LOIS DU YUKON Page v 51 Requirement to keep records and books ........70",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "52",
+      "heading": null,
+      "marginal_note": "52 Application of federal provisions (Inspections, Privilege, Information return and corporate execution) ..............",
+      "subsections": [],
+      "text_excerpt": "52 Application of federal provisions (Inspections, Privilege, Information return and corporate execution) .....................................................70 53 Penalties .......................................................70",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "54",
+      "heading": null,
+      "marginal_note": "54 Offence and penalty ......................................71 55 Offences ............................................",
+      "subsections": [],
+      "text_excerpt": "54 Offence and penalty ......................................71 55 Offences ........................................................72",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "57",
+      "heading": null,
+      "marginal_note": "57 Communication of information ......................72",
+      "subsections": [],
+      "text_excerpt": "57 Communication of information ......................72",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "59",
+      "heading": null,
+      "marginal_note": "59 Restriction on power of court ........................73",
+      "subsections": [],
+      "text_excerpt": "59 Restriction on power of court ........................73",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "60",
+      "heading": null,
+      "marginal_note": "60 Informations and evidence ............................73",
+      "subsections": [],
+      "text_excerpt": "60 Informations and evidence ............................73",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "61",
+      "heading": null,
+      "marginal_note": "61 General anti-avoidance rule ...........................",
+      "subsections": [],
+      "text_excerpt": "61 General anti-avoidance rule ...........................",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "74",
+      "heading": null,
+      "marginal_note": "74 PART 3 COLLECTION OF TAX 62 Collection agreement .....................................75",
+      "subsections": [],
+      "text_excerpt": "74 PART 3 COLLECTION OF TAX 62 Collection agreement .....................................75",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "64",
+      "heading": null,
+      "marginal_note": "64 Remittance of tax if individual not resident in Yukon............................................................76",
+      "subsections": [],
+      "text_excerpt": "64 Remittance of tax if individual not resident in Yukon............................................................76",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "65",
+      "heading": null,
+      "marginal_note": "65 Liability to remit reduced by tax withheld outside Yukon ...............................................77",
+      "subsections": [],
+      "text_excerpt": "65 Liability to remit reduced by tax withheld outside Yukon ...............................................77",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "67",
+      "heading": null,
+      "marginal_note": "67 Reference to Court of Appeal .........................79",
+      "subsections": [],
+      "text_excerpt": "67 Reference to Court of Appeal .........................79",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "69",
+      "heading": null,
+      "marginal_note": "69 Interested parties .........................................80 70 Appeal ............................................",
+      "subsections": [],
+      "text_excerpt": "69 Interested parties .........................................80 70 Appeal ...........................................................80",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "71",
+      "heading": null,
+      "marginal_note": "71 Enforcement of judgments ............................80",
+      "subsections": [],
+      "text_excerpt": "71 Enforcement of judgments ............................80",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "51",
+      "heading": null,
+      "marginal_note": "51 Livres et registres ........................................",
+      "subsections": [],
+      "text_excerpt": "51 Livres et registres ......................................... 70",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "80",
+      "heading": null,
+      "marginal_note": "80 Income Tax Act Loi de l’impôt sur le revenu PART 1 PARTIE 1 Section 1 Article 1 c UNOFFICIAL CONSOLIDATION OF THE STATUTES OF YUKON CODIFICATION NON OFFICIELLE DES LOIS DU YUKON Page 1 [RSY 2002, C",
+      "subsections": [],
+      "text_excerpt": "80 Income Tax Act Loi de l’impôt sur le revenu PART 1 PARTIE 1 Section 1 Article 1 c UNOFFICIAL CONSOLIDATION OF THE STATUTES OF YUKON CODIFICATION NON OFFICIELLE DES LOIS DU YUKON Page 1 [RSY 2002, C. 118] [LRY 2002, CH. 118] EMPOWERING A CT LOI HABIL ITA NTE INCOME TAX ACT LOI DE L’IMPÔT SUR LE REVENU",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "1",
+      "heading": null,
+      "marginal_note": "1 Interpretation (Définitions et int erprétat ion) 1 Interpretation 1 Définitions et interprétation (1) In this Act, (1) Les définitions qui suivent s’appliquent à la présente loi",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this Act,"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Les définitions qui suivent s’appliquent à la présente loi"
+        }
+      ],
+      "text_excerpt": "1 Interpretation (Définitions et int erprétat ion) 1 Interpretation 1 Définitions et interprétation (1) In this Act, (1) Les définitions qui suivent s’appliquent à la présente loi. “agreeing province ” means a province that has entered into an agreement with the Government of Canada under which the Government of Canada will collect taxes payable under that province’s income tax statute and will make payments to that province in respect of the taxes so collected; « province participante » “amount” has the same meaning as in the federal Act; « montant » “assessment” has the same meaning as in th",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "01",
+      "heading": null,
+      "marginal_note": "01 Crédit d’impôt à la fertilité et à la maternité de substitution (1) In this section (1) Les définitions qui suivent s’appliquent au présent article",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "In this section"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Les définitions qui suivent s’appliquent au présent article"
+        }
+      ],
+      "text_excerpt": "01 Crédit d’impôt à la fertilité et à la maternité de substitution (1) In this section (1) Les définitions qui suivent s’appliquent au présent article. “eligible amount”, of an individual for a taxation year, means the total of the individual’s specified expenses in respect of the individual or in respect of a Yukon - insured individual for the taxation year who is the individual’s spouse or common -law partner or is a dependant of the individual, w ithin the meaning of subsection 118(6) of the federal Act, (a) that are evidenced by receipts filed with the Minister, « frais déterminés » En ce",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "3",
+      "heading": null,
+      "marginal_note": "3 SECTION 3 SPECIAL CASES (CA C SPÉCIAUX) SPECIAL CASES CAC SPÉCIAUX 17 Exemptions (Exemptions ) 17 Exemptions 17 Exemptions Tax is not payable under this Act by a person in respect of any portion of ",
+      "subsections": [],
+      "text_excerpt": "3 SECTION 3 SPECIAL CASES (CA C SPÉCIAUX) SPECIAL CASES CAC SPÉCIAUX 17 Exemptions (Exemptions ) 17 Exemptions 17 Exemptions Tax is not payable under this Act by a person in respect of any portion of the person’s taxable income on which no tax is payable under Part I of the federal Act because of section 149 of that Act. Aucun impôt n’est payable en vertu de la présente loi par une personne sur une portion de son revenu imposable sur lequel aucun impôt n’est payable en vertu de la partie I de la loi fédérale par application de l’article 149 de cette loi. [S.Y. 2010, c. 11, s. 13] [S.Y. 2002, c",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "23",
+      "heading": null,
+      "marginal_note": "23 Determinations (Déterminations ) 23 Determinations 23 Déterminations The Minister shall, with all due dispatch, examine a taxpayer’s return of income for a taxation year and determine each amount, ",
+      "subsections": [],
+      "text_excerpt": "23 Determinations (Déterminations ) 23 Determinations 23 Déterminations The Minister shall, with all due dispatch, examine a taxpayer’s return of income for a taxation year and determine each amount, if any, deemed by subsection 15(2) or 16(5) to have been paid on account of the taxpayer’s tax payable under this Act for the year. Avec toute la diligence possible, le ministre examine la déclaration de revenu d’un contribuable pour une année d’imposition et détermine chaque somme éventuelle qui est réputée en vertu du paragraphe 15(2) ou 16(5), avoir été payée au titre de l’impôt que doit verser",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "41",
+      "heading": null,
+      "marginal_note": "41 Regulations (Règlements ) 41 Regulations 41 Règlements (1) The Commissioner in Executive Council may make regulations (1) Le commissaire en conseil exécutif peut, par règlement : (a) prescribing an",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "The Commissioner in Executive Council may make regulations"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Le commissaire en conseil exécutif peut, par règlement :"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Except to the extent that they are inconsistent with any regulations made under s"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Sauf dans la mesure où ils sont incompatibles avec les règlements pris en vertu d"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "A regulation made under this Act is a regulation to which the Regulations Act app"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "Le règlement pris en vertu de la présente loi est un règlement auquel la Loi sur"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "If a regulation made under the federal Act is applicable, mutatis mutandis , it h"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(4)",
+          "marginal_note": null,
+          "text_excerpt": "Le règlement pris en vertu de la loi fédérale qui est applicable avec les adaptat"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "A regulation made under this Act or made under the federal Act and that is applic"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(5)",
+          "marginal_note": null,
+          "text_excerpt": "Le règlement pris en vertu de la présente loi ou de la loi fédérale et qui devien"
+        }
+      ],
+      "text_excerpt": "41 Regulations (Règlements ) 41 Regulations 41 Règlements (1) The Commissioner in Executive Council may make regulations (1) Le commissaire en conseil exécutif peut, par règlement : (a) prescribing anything that, by this Act, is to be prescribed or is to be determined or regulated by regulation; a) prescrire tout ce qui, en vertu de la présente loi, doit être prescrit, ou doit être décidé ou régi par règlement; (b) providing in any case of doubt the circumstances in which, and extent to which, the federal regulations apply; b) prévoir, en cas de doute, les circonstances dans lesquelles les règ",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "53",
+      "heading": null,
+      "marginal_note": "53 Penalties (Pénalités) 53 Penalties 53 Pénalités (1) Every person who fails to comply with a regulation made under paragraph 221(1)(d) or (e) of the federal Act as it applies because of subsection 4",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Every person who fails to comply with a regulation made under paragraph 221"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "Est passible, dans le cas de chaque omission, d’une amende de 10 $ par jour de ma"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Every person who fails to comply with a regulation made under section 41 or incor"
+        },
+        {
+          "kind": "Subsection",
+          "label": "(2)",
+          "marginal_note": null,
+          "text_excerpt": "Est passible d’une amende de 10 $ par jour de manquement, jusqu’à concurrence de"
+        }
+      ],
+      "text_excerpt": "53 Penalties (Pénalités) 53 Penalties 53 Pénalités (1) Every person who fails to comply with a regulation made under paragraph 221(1)(d) or (e) of the federal Act as it applies because of subsection 41(2) of this Act is liable in respect of each failure to so comply, to a penalty (1) Est passible, dans le cas de chaque omission, d’une amende de 10 $ par jour de manquement, jusqu’à concurrence de 2 500 $, la personne qui omet de se conformer à un règlement pris en vertu de l’alinéa 221(1)d) ou e) de la loi fédérale, tel qu’il Income Tax Act Loi de l’impôt sur le revenu PART 2 PARTIE 2 Section 5",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "55",
+      "heading": null,
+      "marginal_note": "55 Offences (Infractions ) Income Tax Act Loi de l’impôt sur le revenu PART 2 PARTIE 2 Section 55 Article 55 Page 72 UNOFFICIAL CONSOLIDATION OF THE STATUTES OF YUKON CODIFICATION NON OFFICIELLE DES L",
+      "subsections": [],
+      "text_excerpt": "55 Offences (Infractions ) Income Tax Act Loi de l’impôt sur le revenu PART 2 PARTIE 2 Section 55 Article 55 Page 72 UNOFFICIAL CONSOLIDATION OF THE STATUTES OF YUKON CODIFICATION NON OFFICIELLE DES LOIS DU YUKON c 55 Offences 55 Infractions Subsections 239(1) and (1.1) of the federal Act apply for the purposes of this Act. Les paragraphes 239(1) et (1.1) de la loi fédérale s’appliquent aux fins de la présente loi. [S.Y. 2007, c. 9, s. 2] [S.Y. 2002, c. 118, s. 55] [L.Y. 2002, ch. 118, art. 55]",
+      "part_path": []
+    }
+  ],
+  "heading_tree": []
+}

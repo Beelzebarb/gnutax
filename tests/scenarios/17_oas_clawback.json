@@ -1,0 +1,33 @@
+{
+  "name": "OAS clawback (recovery tax) for high-income senior",
+  "description": "ON resident, age 70, single, $80,000 RRIF income + $8,400 OAS. Net income exceeds $93,454 OAS clawback threshold → 15% recovery tax on excess, capped at OAS received.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 70
+  },
+  "slips": [
+    {"type": "T4A(OAS)", "boxes": {"18": 8400, "22": 0}},
+    {"type": "T4RIF",    "boxes": {"16": 90000, "28": 0}}
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "11300": 8400,
+      "11500": 90000,
+      "15000": 98400,
+      "23400": 98400,
+      "23500": 741.90,
+      "23600": 97658.10,
+      "26000": 97658.10
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Income before clawback: 8400 (OAS) + 90000 (RRIF) = 98400.",
+    "OAS clawback per ITA s.180.2: 15% × (98400 - 93454) = 15% × 4946 = 741.90.",
+    "Capped at OAS received ($8,400) — not binding since 741.90 < 8,400.",
+    "Net income after clawback: 98400 - 741.90 = 97,658.10."
+  ]
+}

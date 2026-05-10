@@ -1,0 +1,51 @@
+{
+  "name": "AMT trigger: high capital gains + low employment income",
+  "description": "ON, age 50, single. $40,000 T4 employment + a $400,000 capital gain (T5008). Regular tax includes 50% inclusion ($200k taxable cap gain), but AMT treats it at 100%. With high preference items, AMT typically EXCEEDS regular tax → line 41700 becomes the higher of the two.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 50
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {"14": 40000, "16": 1900, "18": 664, "22": 6000}
+    },
+    {
+      "type": "T5008",
+      "boxes": {"21": 400000}
+    }
+  ],
+  "manual": {
+    "Schedule_3": {"19700": 400000}
+  },
+  "expected": {
+    "T1": {
+      "10100": 40000,
+      "12700": 200000,
+      "15000": 240000,
+      "23600": 239680.67,
+      "26000": 239680.67,
+      "43700": 6000
+    },
+    "T691": {
+      "amt_taxable_income": 439680.67,
+      "amt_exemption": 177882,
+      "amt_rate": 0.205
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Schedule_3.19700 = 400,000 manual override (auto-aggregation across categories not yet wired).",
+    "Schedule_3.19900 = 200,000 (50% inclusion) → T1.12700.",
+    "Regular T1 income = 40,000 + 200,000 = 240,000.",
+    "AMTI = 240,000 (taxable) + 200,000 (cap-gains add-back to bring to 100%) = 440,000.",
+    "AMT exemption (2025) = $177,882. AMT rate = 20.5%.",
+    "AMT before credits = (440,000 - 177,882) × 20.5% = 53,734.19.",
+    "Basic AMT credits = (16129 (BPA, partial phase-out) + 1900 + 664) × 20.5% ≈ 3,832.",
+    "AMT calculated ≈ 49,902.",
+    "Regular net federal tax: progressive on 240,000 ≈ 47,727 - credits ≈ 44,500.",
+    "AMT > regular → line 41700 should be the AMT amount (~49,902)."
+  ]
+}

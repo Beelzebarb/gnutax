@@ -1,0 +1,47 @@
+{
+  "name": "T4 employee with T5 dividend income",
+  "description": "ON resident, age 40, $60,000 T4 employment + T5 with eligible dividends $5,000 (box 24 grossed-up amount, box 25 taxable amount=$6,900). Tests dividend gross-up landing in line 12000.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 40
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 60000,
+        "16": 3570,
+        "18": 996,
+        "22": 8000
+      }
+    },
+    {
+      "type": "T5",
+      "boxes": {
+        "24": 5000,
+        "25": 6900,
+        "26": 1037
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 60000,
+      "12000": 6900,
+      "15000": 66900,
+      "23600": 66300,
+      "26000": 66300,
+      "43700": 8000
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "T5 box 25 = taxable amount of eligible dividends -> line 12000.",
+    "T1 line 12000 in our T1 declarative sums T5 box 25 + T5 box 11 + T3 box 32. Eligible (box 25=6900) included; non-eligible (box 11) is 0.",
+    "Total income = 60000 + 6900 = 66900",
+    "Federal dividend tax credit (line 40425) is roughly 15.0198% of grossed-up eligible dividend = 6900 * 0.150198 = 1036.37 — not asserted here yet."
+  ]
+}

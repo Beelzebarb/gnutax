@@ -1,0 +1,163 @@
+{
+  "form_code": "T691",
+  "title": "Alternative Minimum Tax",
+  "form_type": "supporting_form",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 57400.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 53900.0,
+      "rate_employee_employer": 0.051,
+      "max_contribution_employee": 2748.9
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 53100.0,
+        "rate": 0.016200000000000003,
+        "max_premium_employee": 860.22,
+        "max_premium_employer": 1204.31
+      },
+      "quebec": {
+        "max_insurable": 53100.0,
+        "rate": 0.0125,
+        "max_premium_employee": 663.75,
+        "max_premium_employer": 929.25
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "capital_gains_addback": {
+      "title": "Capital gains add-back (other 50% to make AMT inclusion 100%)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1', 12700)",
+        "comment": "Regular line 12700 already at 50% inclusion; AMT requires 100%, so add back the other 50% (= same value as line 12700).",
+        "formula_resolved": "line('T1', 12700)"
+      }
+    },
+    "amt_taxable_income": {
+      "title": "Adjusted taxable income for AMT (AMTI)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1', 26000) + line('capital_gains_addback')",
+        "formula_resolved": "line('T1', 26000) + line('capital_gains_addback')"
+      }
+    },
+    "amt_exemption": {
+      "title": "AMT basic exemption",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "rates.federal.amt.exemption",
+        "formula_resolved": "rates.federal.amt.exemption"
+      }
+    },
+    "amt_rate": {
+      "title": "AMT rate (2024+: 20.5%, pre-2024: 15%)",
+      "type": "decimal",
+      "source": {
+        "kind": "computed",
+        "formula": "rates.federal.amt.rate",
+        "formula_resolved": "rates.federal.amt.rate"
+      }
+    },
+    "amt_basic_credits": {
+      "title": "Basic AMT non-refundable credits (BPA + CPP + EI at AMT rate)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(line('T1', 30000) + line('T1', 30800) + line('T1', 31200)) * line('amt_rate')",
+        "comment": "Subset of regular non-refundable credits allowed against AMT.",
+        "formula_resolved": "(line('T1', 30000) + line('T1', 30800) + line('T1', 31200)) * line('amt_rate')"
+      }
+    },
+    "amt_calculated": {
+      "title": "AMT amount payable (before comparison with regular tax)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg((line('amt_taxable_income') - line('amt_exemption')) * line('amt_rate') - line('amt_basic_credits'))",
+        "formula_resolved": "non_neg((line('amt_taxable_income') - line('amt_exemption')) * line('amt_rate') - line('amt_basic_credits'))"
+      }
+    },
+    "amt_excess_over_regular": {
+      "title": "AMT excess over regular net federal tax (the AMT addition)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('amt_calculated') - line('regular_net_federal_tax'))",
+        "comment": "If positive, this gets added to line 41700 as the AMT delta. Generates a 7-year carryforward (line 40427).",
+        "formula_resolved": "non_neg(line('amt_calculated') - line('regular_net_federal_tax'))"
+      }
+    },
+    "regular_net_federal_tax": {
+      "title": "Regular net federal tax (T1 line 41700 BEFORE AMT comparison)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('T1', 40400) - line('T1', 33800) - line('T1', 40425) - line('T1', 40500) - line('T1', 41200))",
+        "comment": "Mirrors the T1.41700 formula. Engine evaluates this independently to avoid cycle when T1.41700 references AMT.",
+        "formula_resolved": "non_neg(line('T1', 40400) - line('T1', 33800) - line('T1', 40425) - line('T1', 40500) - line('T1', 41200))"
+      }
+    },
+    "40427": {
+      "title": "Minimum tax carryover from prior years",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "User enters carryforward from prior AMT years (Form T691 line 40427)."
+      },
+      "description": {
+        "summary": "Tax year: 2025 Return type: Personal income tax and benefit return If you paid minimum tax on any of your returns for 2016 to 2024, but you do not have to pay minimum tax for 2025, you may be able to claim credits against your taxes for 2025 for all or part of the minimum tax that you paid in those years. To calculate your claim, complete the parts of Form T691 , Alternative Minimum Tax that apply to you. For more information about minimum tax, see line 41700 . Completing your tax return Complete Form T691 to calculate your claim for minimum tax carryover and enter the result on line 40427 of ...",
+        "full_description_path": "docs/extracted/lines/40427.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.120.2",
+        "additional": [],
+        "concept": "Minimum tax carryover",
+        "ita_heading": "Minimum tax carry-over",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Minimum tax carry-over 120.2 (1) There may be deducted from the amount that, but for this section, section 120 and subsection 120.4(2), would be an individual’s tax payable under this Part for a particular taxation year such amount as the individual claims not exceeding the lesser of (a) the portion of the total of the individual’s additional taxes determined under subsection 120.2(3) for the 7 ta"
+      }
+    }
+  }
+}

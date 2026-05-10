@@ -1,0 +1,50 @@
+{
+  "form_code": "T2_SCHEDULE_55",
+  "title": "Schedule 55 — Part III.1 Tax",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "feeds_lines": [
+    "710"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "excessive_designation": {
+      "title": "Excessive eligible div designation",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2_SCHEDULE_53', 'excess_eligible_designation')"
+      }
+    },
+    "rate": {
+      "title": "Tax rate",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('part_iii_1_election'), 0.30, 0.20)"
+      }
+    },
+    "part_iii_1_tax": {
+      "title": "Part III.1 tax (T2 line 710)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('excessive_designation') * line('rate')",
+        "feeds_t2_line": "710"
+      }
+    }
+  }
+}

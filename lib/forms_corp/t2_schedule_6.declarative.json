@@ -1,0 +1,70 @@
+{
+  "form_code": "T2_SCHEDULE_6",
+  "title": "Schedule 6 — Capital Gains / Losses (corporate)",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "proceeds_disposition": {
+      "title": "Total proceeds of disposition",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "acb_total": {
+      "title": "Total adjusted cost base (ACB)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "expenses_of_disposition": {
+      "title": "Outlays and expenses of disposition",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "net_capital_gain_loss": {
+      "title": "Net capital gain (loss)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('proceeds_disposition') - line('acb_total') - line('expenses_of_disposition')"
+      }
+    },
+    "taxable_capital_gains": {
+      "title": "Taxable capital gains (50% inclusion)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('net_capital_gain_loss')) * rates.t2_corporate.federal.capital_gains_inclusion"
+      }
+    },
+    "allowable_capital_loss": {
+      "title": "Allowable capital loss",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(-line('net_capital_gain_loss')) * rates.t2_corporate.federal.capital_gains_inclusion"
+      }
+    }
+  }
+}

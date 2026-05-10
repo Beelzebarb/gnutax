@@ -1,0 +1,68 @@
+{
+  "form_code": "TP1_SCH_A",
+  "title": "TP-1 Schedule A — Amount for Dependants and Amounts Transferred",
+  "form_type": "schedule",
+  "feeds_form": "TP1",
+  "feeds_lines": [
+    "367"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "spouse_amount": {
+      "title": "Amount transferred from spouse",
+      "type": "money",
+      "section": "spouse",
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.QC.indexed_amounts.spouse_amount - filing('spouse_net_income'))",
+        "comment": "QC spouse amount = BPA, reduced by spouse's net income."
+      }
+    },
+    "dependant_18plus_amount": {
+      "title": "Amount for an eligible dependant 18+",
+      "type": "money",
+      "section": "dependants",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('qc_dependant_18plus_amount')"
+      }
+    },
+    "dependant_under18_studying": {
+      "title": "Amount for child under 18 enrolled post-secondary",
+      "type": "money",
+      "section": "dependants",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('qc_dependant_under18_studying') * 2 * 3322",
+        "comment": "$3,322 per term (2 max), 2025."
+      }
+    },
+    "367": {
+      "title": "Total amounts for dependants & spouse transfers",
+      "type": "money",
+      "section": "total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('spouse_amount') + line('dependant_18plus_amount') + line('dependant_under18_studying')",
+        "feeds_t1_line": "367",
+        "comment": "Feeds TP1 line 367."
+      }
+    }
+  }
+}

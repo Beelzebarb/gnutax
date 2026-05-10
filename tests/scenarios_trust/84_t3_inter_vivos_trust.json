@@ -1,0 +1,33 @@
+{
+  "name": "T3 inter vivos trust — flat 33% federal rate on retained income",
+  "description": "Inter vivos family trust, $50,000 interest income, $0 allocated to beneficiaries. Per ITA s.122(1) inter vivos trusts pay flat top-marginal federal rate (33%) on every dollar of retained income — no graduated bracket benefit.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T3": {
+      "trust_type": 1,
+      "06": 50000,
+      "23": 0
+    }
+  },
+  "expected": {
+    "T3": {
+      "trust_type": 1,
+      "06": 50000,
+      "11": 50000,
+      "23": 0,
+      "24": 50000,
+      "47": 16500
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Inter vivos = trust created during settlor's lifetime (vs testamentary on death).",
+    "ITA s.122(1)(a): inter vivos trust pays 33% on full taxable income — no $57,375 graduated zone.",
+    "Total income = box 06 only = $50,000; no beneficiary allocation (line 23 = 0).",
+    "Net trust income (line 24) = $50,000.",
+    "Tax (line 47) = 50,000 × 0.33 = $16,500."
+  ]
+}

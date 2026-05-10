@@ -1,0 +1,32 @@
+{
+  "name": "T3 Graduated Rate Estate (GRE) — first 36 months testamentary",
+  "description": "Estate of deceased individual, within 36 months of death, designated as GRE. $50,000 interest income retained. Per ITA s.248(1)/122(1) GRE alone gets graduated brackets — same as a personal T1 — for first three years.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T3": {
+      "trust_type": 2,
+      "06": 50000,
+      "23": 0
+    }
+  },
+  "expected": {
+    "T3": {
+      "trust_type": 2,
+      "06": 50000,
+      "11": 50000,
+      "24": 50000,
+      "47": 7250
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "GRE = Graduated Rate Estate. Status only available for first 36 months after date of death.",
+    "Only ONE GRE per deceased individual — must be elected on first T3 return.",
+    "Tax (line 47) uses federal s.117 brackets: 50,000 × 14.5% (within first bracket of 57,375) = $7,250.",
+    "Massive savings vs flat 33% (would be $16,500). This is the planning value of the 36-month window.",
+    "After 36 months estate becomes a regular testamentary trust → flat 33% rate."
+  ]
+}

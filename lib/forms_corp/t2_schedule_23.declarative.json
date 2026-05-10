@@ -1,0 +1,41 @@
+{
+  "form_code": "T2_SCHEDULE_23",
+  "title": "Schedule 23 — Associated Corps Business Limit Allocation",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "feeds_lines": [
+    "415"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "this_corp_allocated_pct": {
+      "title": "Pct of business limit allocated to this corp",
+      "type": "pct",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('sbd_allocation_pct')"
+      }
+    },
+    "allocated_business_limit": {
+      "title": "Allocated business limit (T2 line 415)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('has_associated_corps'), rates.t2_corporate.federal.sbd_limit * line('this_corp_allocated_pct'), rates.t2_corporate.federal.sbd_limit)",
+        "feeds_t2_line": "415"
+      }
+    }
+  }
+}

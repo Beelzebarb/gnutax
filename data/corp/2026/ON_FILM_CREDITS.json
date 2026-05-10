@@ -1,0 +1,263 @@
+{
+  "form_code": "ON_FILM_CREDITS",
+  "title": "Ontario Film and Digital Media Tax Credits",
+  "form_type": "provincial_corp_credit",
+  "tax_year": 2026,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.19,
+        "sbd_net_after_general": 0.09,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 58523.0,
+        "rate": 0.14
+      },
+      {
+        "lower": 58523.0,
+        "upper": 117045.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 117045.0,
+        "upper": 181440.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 181440.0,
+        "upper": 258482.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 258482.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "ofttc_eligible_labour": {
+      "title": "OFTTC eligible labour expenditure",
+      "type": "money",
+      "section": "film",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_ofttc_labour')"
+      }
+    },
+    "ofttc_credit": {
+      "title": "OFTTC credit (35% × eligible labour)",
+      "type": "money",
+      "section": "film",
+      "source": {
+        "kind": "computed",
+        "formula": "line('ofttc_eligible_labour') * 0.35"
+      }
+    },
+    "opstc_eligible_costs": {
+      "title": "OPSTC eligible production costs",
+      "type": "money",
+      "section": "film",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_opstc_eligible_costs')"
+      }
+    },
+    "opstc_credit": {
+      "title": "OPSTC credit (21.5% × costs)",
+      "type": "money",
+      "section": "film",
+      "source": {
+        "kind": "computed",
+        "formula": "line('opstc_eligible_costs') * 0.215"
+      }
+    },
+    "ocase_credit": {
+      "title": "OCASE credit (18% × eligible labour)",
+      "type": "money",
+      "section": "film",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_ocase_labour') * 0.18"
+      }
+    },
+    "oidmtc_credit": {
+      "title": "OIDMTC credit (35% × eligible labour)",
+      "type": "money",
+      "section": "film",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_oidmtc_labour') * 0.35"
+      }
+    },
+    "obptc_credit": {
+      "title": "OBPTC book publishing TC (30%)",
+      "type": "money",
+      "section": "film",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_obptc_eligible') * 0.30"
+      }
+    },
+    "total_film_credits": {
+      "title": "Total ON film/digital media credits",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('ofttc_credit') + line('opstc_credit') + line('ocase_credit') + line('oidmtc_credit') + line('obptc_credit')"
+      }
+    }
+  }
+}

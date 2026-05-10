@@ -1,0 +1,131 @@
+{
+  "form_code": "T657",
+  "title": "Lifetime Capital Gains Exemption (T657)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2022,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 50197.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 50197.0,
+        "upper": 100392.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 100392.0,
+        "upper": 155625.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 155625.0,
+        "upper": 221708.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 221708.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 64900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 61400.0,
+      "rate_employee_employer": 0.057,
+      "max_contribution_employee": 3499.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 60300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 952.74,
+        "max_premium_employer": 1333.84
+      },
+      "quebec": {
+        "max_insurable": 60300.0,
+        "rate": 0.012,
+        "max_premium_employee": 723.6,
+        "max_premium_employer": 1013.04
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "lcge_max": {
+      "title": "Maximum LCGE this year (indexed)",
+      "type": "money",
+      "section": "t657",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('lcge_qsbc'), 1016836, 1000000)",
+        "comment": "QSBC: $1,016,836 (2024). QFFP: $1,000,000.",
+        "formula_resolved": "if_else(filing('lcge_qsbc'), 1016836, 1000000)"
+      }
+    },
+    "lcge_used_prior": {
+      "title": "LCGE used in prior years",
+      "type": "money",
+      "section": "t657",
+      "source": {
+        "kind": "computed",
+        "formula": "state('lcge_used_cumulative')",
+        "comment": "Cumulative lifetime usage; tracked via state_in.",
+        "formula_resolved": "state('lcge_used_cumulative')"
+      }
+    },
+    "lcge_remaining": {
+      "title": "LCGE available this year",
+      "type": "money",
+      "section": "t657",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('lcge_max') - line('lcge_used_prior'))",
+        "formula_resolved": "non_neg(line('lcge_max') - line('lcge_used_prior'))"
+      }
+    },
+    "qualifying_gain": {
+      "title": "Qualifying capital gain this year",
+      "type": "money",
+      "section": "t657",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('lcge_qualifying_gain')",
+        "formula_resolved": "filing('lcge_qualifying_gain')"
+      }
+    },
+    "25395": {
+      "title": "Capital gains deduction claimed (T1 line 25395)",
+      "type": "money",
+      "section": "t657_total",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('qualifying_gain'), line('lcge_remaining')) * 0.5",
+        "feeds_t1_line": "25395",
+        "comment": "Half-inclusion of qualifying gain, capped at LCGE remaining.",
+        "formula_resolved": "min(line('qualifying_gain'), line('lcge_remaining')) * 0.5"
+      },
+      "description": {
+        "summary": "Tax year: 2025 Return type: Personal income tax and benefit return If you have a capital gain from a qualifying business transfer (QBT) or a qualifying cooperative conversion (QCC) , you may be eligible for a capital gains deduction. For a QBT , you may claim the deduction, if certain conditions are met when shares of a corporation are sold to a trust (or to a corporation fully owned by that trust). To find out if your QBT qualifies for this deduction, see \"Additional information\" on Form T24EOT , Joint Election for Capital Gains Deduction in Respect of a Qualifying Business Transfer . For a Q...",
+        "full_description_path": "docs/extracted/lines/25395.json",
+        "source_url": null
+      }
+    },
+    "close_lcge_used_cumulative": {
+      "title": "Closing LCGE cumulative used",
+      "type": "money",
+      "section": "t657_total",
+      "state_out_key": "lcge_used_cumulative",
+      "source": {
+        "kind": "computed",
+        "formula": "line('lcge_used_prior') + min(line('qualifying_gain'), line('lcge_remaining'))",
+        "formula_resolved": "line('lcge_used_prior') + min(line('qualifying_gain'), line('lcge_remaining'))"
+      }
+    }
+  }
+}

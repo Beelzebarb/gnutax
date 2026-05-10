@@ -1,0 +1,813 @@
+{
+  "form_code": "FORM_428_MB",
+  "title": "Manitoba Tax — Form MB428",
+  "form_type": "provincial_tax_form",
+  "tax_year": 2026,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 58523.0,
+        "rate": 0.14
+      },
+      {
+        "lower": 58523.0,
+        "upper": 117045.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 117045.0,
+        "upper": 181440.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 181440.0,
+        "upper": 258482.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 258482.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.14,
+    "cpp": {
+      "max_pensionable": 74600.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 71100.0,
+      "rate_employee_employer": 0.059500000000000004,
+      "max_contribution_employee": 4230.45
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 68900.0,
+        "rate": 0.0163,
+        "max_premium_employee": 1123.07,
+        "max_premium_employer": 1572.3
+      },
+      "quebec": {
+        "max_insurable": 68900.0,
+        "rate": 0.013000000000000001,
+        "max_premium_employee": 895.7,
+        "max_premium_employer": 1253.98
+      }
+    },
+    "indexed_amounts_keys": [
+      "indexation_increase_per_year__indexation_increase",
+      "tax_bracket_thresholds__taxable_income_above_which_the_20_5_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_26_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_29_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_33_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__maximum_enhanced_amount_of_the_basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_less_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_children_under_age_18_a_dependant_spouse_or_common_law_partner_an_eligible_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__canada_employment_amount_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_other_infirm_dependants_age_18_or_older_maximum_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_canada_caregiver_amount",
+      "amounts_relating_to_non_refundable_tax_credits__disability_amount",
+      "amounts_relating_to_non_refundable_tax_credits__supplement_for_children_with_disabilities_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__threshold_relating_to_allowable_child_care_and_attendant_care_expenses",
+      "amounts_relating_to_non_refundable_tax_credits__adoption_expenses_maximum_per_adoption",
+      "amounts_relating_to_non_refundable_tax_credits__medical_expense_tax_credit_3_of_net_income_ceiling",
+      "old_age_security_repayment__old_age_security_repayment_threshold",
+      "certain_board_and_lodging_allowances_paid_to_players_on_sports_teams_or_members_of_recreation_programs__income_exclusion_maximum_per_month",
+      "tradesperson_s_tools_deduction__threshold_amount_relating_to_cost_of_eligible_tools",
+      "canada_training_credit_ctc__minimum_working_income_threshold",
+      "canada_training_credit_ctc__maximum_net_income",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__adult_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__child_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__phase_in_threshold_for_the_single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__family_net_income_at_which_credit_begins_to_phase_out",
+      "tax_free_savings_account_tfsa__annual_tfsa_dollar_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_before_june_25_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_after_june_24_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_exemption_amount_for_qualified_farm_or_fishing_property",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_deduction_amount_for_qualified_farm_or_fishing_property_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_before_june_25_2024_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_after_june_24_2024_since_of_the_capital_gain_is_taxable",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_under_age_6",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_aged_6_to_17",
+      "canada_child_benefit_ccb__adjusted_family_net_income_at_which_phase_out_begins",
+      "canada_child_benefit_ccb__second_phase_out_threshold",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_one_eligible_child",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_two_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_three_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_four_or_more_eligible_children",
+      "child_disability_benefit_cdb__maximum_benefit",
+      "child_disability_benefit_cdb__family_net_income_threshold_for_phase_out",
+      "federal_canada_workers_benefit_cwb__minimum_working_income_threshold",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_families",
+      "federal_canada_workers_benefit_cwb__adjusted_net_income_at_which_the_benefit_begins_to_phase_out_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__adjusted_family_net_income_at_which_the_benefit_begins_to_phase_out_for_families",
+      "federal_canada_workers_benefit_cwb__secondary_earner_exemption",
+      "cwb_disability_supplement__minimum_working_income_threshold",
+      "cwb_disability_supplement__maximum_supplement",
+      "cwb_disability_supplement__adjusted_net_income_at_which_the_supplement_begins_to_phase_out_for_single_individuals_with_no_children",
+      "cwb_disability_supplement__adjusted_family_net_income_at_which_the_supplement_begins_to_phase_out_for_families",
+      "rrsp_dollar_limit"
+    ]
+  },
+  "structure": null,
+  "lines": {
+    "50990": {
+      "title": "Manitoba tax on taxable income",
+      "type": "money",
+      "section": "prov_tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line('T1', 26000), @rates.provinces.MB.tax_brackets)",
+        "formula_resolved": "apply_brackets(line('T1', 26000), @rates.provinces.MB.tax_brackets(=[{'lower': 0, 'upper': 47000.0, 'rate': 0.10800000000000001}, {'lower': 47000.0, 'upper': 100000.0, 'rate': 0.1275}, {'lower': 100000.0, 'upper': None, 'rate': 0.174}]))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.4 — 4 Tax on split income 4.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "4",
+        "provincial_heading": "4 Tax on split income 4.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58040": {
+      "title": "Provincial basic personal amount",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.MB.basic_personal_amount",
+        "resolved": {
+          "primary_value": 16096,
+          "primary_indexed_key": "basic_personal_amount",
+          "variants": []
+        }
+      },
+      "section": "prov_credits"
+    },
+    "58080": {
+      "title": "Provincial age amount",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.MB.age_amount",
+        "resolved": null
+      },
+      "eligibility": {
+        "age_at_least": 65
+      },
+      "section": "prov_credits"
+    },
+    "58120": {
+      "title": "Provincial spouse or common-law partner amount",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.MB.indexed_amounts.spouse_or_partner_amount - filing('spouse_net_income'))",
+        "formula_resolved": "non_neg(rates.provinces.MB.indexed_amounts.spouse_or_partner_amount - filing('spouse_net_income'))"
+      },
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "section": "prov_credits"
+    },
+    "58160": {
+      "title": "Provincial amount for an eligible dependant",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.MB.indexed_amounts.eligible_dependant_amount - filing('eligible_dependant_net_income'))",
+        "formula_resolved": "non_neg(rates.provinces.MB.indexed_amounts.eligible_dependant_amount - filing('eligible_dependant_net_income'))"
+      },
+      "eligibility": {
+        "has_eligible_dependant": true
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.7.5 — 7.5 Limitations re eligible salaries 7.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "7.5",
+        "provincial_heading": "7.5 Limitations re eligible salaries 7.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58185": {
+      "title": "Provincial caregiver amount",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.5.11 — 5.11 Primary caregiver tax credit 5.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "5.11",
+        "provincial_heading": "5.11 Primary caregiver tax credit 5.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58280": {
+      "title": "Provincial CPP/QPP contributions through employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)",
+        "formula_resolved": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.8 — 8 Overseas employment tax credit 4.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "8",
+        "provincial_heading": "8 Overseas employment tax credit 4.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58300": {
+      "title": "Provincial CPP/QPP contributions on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.8 — 8 Overseas employment tax credit 4.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "8",
+        "provincial_heading": "8 Overseas employment tax credit 4.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58305": {
+      "title": "Provincial EI premiums through employment",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "18",
+        "box_info": {
+          "slip_code": "T4",
+          "box": "18",
+          "title": "Employee’s EI premiums",
+          "description_excerpt": "Report the amount of EI premiums you deducted from your employee’s earnings. If you report an amount in box 18, you have to report insurable earnings in box 24. For information about EI rates and maximums, go to EI premium rates and maximums . Do not report any amount in box 18 if you did not deduct..."
+        }
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.8 — 8 Overseas employment tax credit 4.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "8",
+        "provincial_heading": "8 Overseas employment tax credit 4.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58315": {
+      "title": "Provincial PPIP premiums (Quebec only)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.108 — 108 In this formula, A is the other person's disability amount for the year under subsection (11); B is the amount that ",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "108",
+        "provincial_heading": "108 In this formula, A is the other person's disability amount for the year under subsection (11); B is the amount that ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58330": {
+      "title": "Provincial volunteer firefighter / search & rescue amount",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58360": {
+      "title": "Provincial Canada employment amount (some provinces)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.8 — 8 Overseas employment tax credit 4.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "8",
+        "provincial_heading": "8 Overseas employment tax credit 4.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58440": {
+      "title": "Provincial disability amount (self)",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.MB.disability_amount",
+        "resolved": null
+      },
+      "eligibility": {
+        "has_dtc_certificate": true
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.108 — 108 In this formula, A is the other person's disability amount for the year under subsection (11); B is the amount that ",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "108",
+        "provincial_heading": "108 In this formula, A is the other person's disability amount for the year under subsection (11); B is the amount that ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58480": {
+      "title": "Provincial disability transferred from dependant",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.108 — 108 In this formula, A is the other person's disability amount for the year under subsection (11); B is the amount that ",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "108",
+        "provincial_heading": "108 In this formula, A is the other person's disability amount for the year under subsection (11); B is the amount that ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58520": {
+      "title": "Provincial interest paid on student loans",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.36.1 — 36.1 Where, under the Financial Administration Act (Canada), remission is granted of any tax, interest or penalty paid u",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "36.1",
+        "provincial_heading": "36.1 Where, under the Financial Administration Act (Canada), remission is granted of any tax, interest or penalty paid u",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58560": {
+      "title": "Provincial tuition + education amounts",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.9.1 — 9.1 Graduate's tuition fee income tax rebate 4.10 Repealed",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "9.1",
+        "provincial_heading": "9.1 Graduate's tuition fee income tax rebate 4.10 Repealed",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58600": {
+      "title": "Provincial tuition transferred from a child",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.9.1 — 9.1 Graduate's tuition fee income tax rebate 4.10 Repealed",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "9.1",
+        "provincial_heading": "9.1 Graduate's tuition fee income tax rebate 4.10 Repealed",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58640": {
+      "title": "Provincial spouse amounts transferred",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.11.10 — 11.10 An eligible investment may not be transferred except as permitted by the regulations",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "11.10",
+        "provincial_heading": "11.10 An eligible investment may not be transferred except as permitted by the regulations",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58729": {
+      "title": "Provincial allowable medical expenses",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58800": {
+      "title": "Total provincial non-refundable tax credit amounts",
+      "type": "money",
+      "section": "prov_credits_subtotal",
+      "source": {
+        "kind": "computed",
+        "formula": "sum_section('prov_credits')",
+        "formula_resolved": "sum_section('prov_credits')"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.6 — 6 Non-refundable tax credits 4.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "6",
+        "provincial_heading": "6 Non-refundable tax credits 4.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58840": {
+      "title": "Provincial donations and gifts",
+      "type": "money",
+      "section": "prov_credits_subtotal",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_9",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "58969": {
+      "title": "Total provincial non-refundable tax credit (value, after rate)",
+      "type": "money",
+      "section": "prov_credits_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line(58800) * rates.provinces.MB.non_refundable_credit_rate",
+        "formula_resolved": "line(58800) * rates.provinces.MB.non_refundable_credit_rate"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.5.13 — 5.13 For a taxation year ending after 2023, an individual's fertility treatment tax credit is the least of the following",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "5.13",
+        "provincial_heading": "5.13 For a taxation year ending after 2023, an individual's fertility treatment tax credit is the least of the following",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "52000": {
+      "title": "Manitoba tax after non-refundable credits",
+      "type": "money",
+      "section": "prov_tax_after_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(50990) - line(58969) - line(58840))",
+        "formula_resolved": "non_neg(line(50990) - line(58969) - line(58840))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.6 — 6 Non-refundable tax credits 4.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "6",
+        "provincial_heading": "6 Non-refundable tax credits 4.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "62120": {
+      "title": "Manitoba dividend tax credit",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T5', 25) + slip_sum('T3', 50)) * 0.08 + (slip_sum('T5', 11) + slip_sum('T3', 32)) * 0.0072725",
+        "formula_resolved": "(slip_sum('T5', 25) + slip_sum('T3', 50)) * 0.08 + (slip_sum('T5', 11) + slip_sum('T3', 32)) * 0.0072725"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.4.8 — 4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of t",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "4.8",
+        "provincial_heading": "4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of t",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "65000": {
+      "title": "Manitoba personal tax credit (refundable, family income tested)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "$190 per adult + $25 per child, phased out 1% above family net income $15,100. Form MB479."
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.4.8 — 4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of t",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "4.8",
+        "provincial_heading": "4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of t",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "mb_school_taxes_paid": {
+      "title": "MB — school taxes paid (line 61120 input)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Gross school taxes paid in MB for principal residence (MB479 line 61120)."
+      }
+    },
+    "mb_homeowners_advance": {
+      "title": "MB — homeowners affordability advance received (line 61140)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Advance shown on property tax statement (MB479 line 61140); $0 if none."
+      }
+    },
+    "mb_days_at_residence": {
+      "title": "MB — days qualifying at MB residence (line 61163)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Days in 2025 you qualified for the credit; 365 if full-year MB resident."
+      }
+    },
+    "mb_homeowners_credit": {
+      "title": "MB Homeowners Affordability Tax Credit (refundable, line 28)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(  min(    line('mb_school_taxes_paid') + line('mb_homeowners_advance'),    350 * (if_else(line('mb_days_at_residence') > 0, line('mb_days_at_residence'), 0) / 365)  ) - line('mb_homeowners_advance'))",
+        "comment": "MB Income Tax Act s.5.7. Min of (school taxes paid, $350 prorated by days) minus advance already received.",
+        "formula_resolved": "non_neg(  min(    line('mb_school_taxes_paid') + line('mb_homeowners_advance'),    350 * (if_else(line('mb_days_at_residence') > 0, line('mb_days_at_residence'), 0) / 365)  ) - line('mb_homeowners_advance'))"
+      }
+    },
+    "mb_rent_paid": {
+      "title": "MB — rent paid (line 61165 input)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Total rent paid for MB principal residence (MB479 line 61165)."
+      }
+    },
+    "mb_rental_months": {
+      "title": "MB — number of months at MB rental (line 61167 input)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Number of months you rented in MB (MB479 line 61167); 12 if full-year."
+      }
+    },
+    "mb_renters_per_month_amount": {
+      "title": "MB — per-month renters affordability rate",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('age') >= 65,  max(47.91, (400 - min(328.57, non_neg(line('T1', 23600)) * 0.008214)) / 12),  47.91)",
+        "comment": "MB Income Tax Act s.6.1. Senior phase-in: ($400 - 0.8214% × net inc) / 12, min $47.91. Under-65: flat $47.91/mo.",
+        "formula_resolved": "if_else(filing('age') >= 65,  max(47.91, (400 - min(328.57, non_neg(line('T1', 23600)) * 0.008214)) / 12),  47.91)"
+      }
+    },
+    "mb_renter_credit": {
+      "title": "MB Renters Affordability Tax Credit (refundable)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('mb_rent_paid'), line('mb_renters_per_month_amount') * line('mb_rental_months'))",
+        "comment": "MB Income Tax Act s.6.1. Capped at actual rent paid.",
+        "formula_resolved": "min(line('mb_rent_paid'), line('mb_renters_per_month_amount') * line('mb_rental_months'))"
+      },
+      "legal_basis": {
+        "primary": "Income Tax Act (MB) s.5.5",
+        "provincial": "Income Tax Act s.5.12 — 5.12 For the 2017 taxation year, an individual's advance tuition fee tax credit is (a) nil, if the individual claims an",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "5.12",
+        "provincial_heading": "5.12 For the 2017 taxation year, an individual's advance tuition fee tax credit is (a) nil, if the individual claims an",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)",
+        "concept": "Manitoba Renter's Affordability Credit"
+      }
+    },
+    "mb_education_property": {
+      "title": "MB Education Property Tax Credit (legacy, pre-2024)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "LEGACY (pre-2024). MB Income Tax Act s.5.6 (repealed). For 2024+ use Homeowners Affordability Tax Credit instead."
+      },
+      "legal_basis": {
+        "primary": "Income Tax Act (MB) s.5.4",
+        "provincial": "Income Tax Act s.8 — 8 Overseas employment tax credit 4.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "8",
+        "provincial_heading": "8 Overseas employment tax credit 4.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)",
+        "concept": "Manitoba Education Property Tax Credit"
+      }
+    },
+    "mb_ftb_basic": {
+      "title": "MB FTB — basic amount ($2,065)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "2065",
+        "formula_resolved": "2065"
+      }
+    },
+    "mb_ftb_age_self": {
+      "title": "MB FTB — age amount for self (born 1960 or earlier)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('age') >= 65, 2065, 0)",
+        "formula_resolved": "if_else(filing('age') >= 65, 2065, 0)"
+      }
+    },
+    "mb_ftb_dep_kids": {
+      "title": "MB FTB — dependent kids born 2007+ ($2,752 each)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "2752 * filing('num_dependants_under_18')",
+        "formula_resolved": "2752 * filing('num_dependants_under_18')"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.11.22 — 11.22 For each year in which an issuer has a registered ESOP, the issuer must, within 60 days after the end of the year,",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "11.22",
+        "provincial_heading": "11.22 For each year in which an issuer has a registered ESOP, the issuer must, within 60 days after the end of the year,",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "mb_ftb_max_credit": {
+      "title": "MB FTB — sum of basic + claimable amounts",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('mb_ftb_basic') + line('mb_ftb_age_self') + line('mb_ftb_dep_kids')",
+        "formula_resolved": "line('mb_ftb_basic') + line('mb_ftb_age_self') + line('mb_ftb_dep_kids')"
+      }
+    },
+    "mb_ftb_reduction": {
+      "title": "MB FTB — reduction (9% of net income)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('T1', 23600)) * 0.09",
+        "formula_resolved": "non_neg(line('T1', 23600)) * 0.09"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.4 — 4 Tax on split income 4.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "4",
+        "provincial_heading": "4 Tax on split income 4.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "mb_family_tax_benefit": {
+      "title": "MB Family Tax Benefit (auto-computed; line 61470)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('mb_ftb_max_credit') - line('mb_ftb_reduction'))",
+        "comment": "Manitoba Income Tax Act s.4.6. Schedule MB428-A. Sum of status amounts minus 9% of net income.",
+        "formula_resolved": "non_neg(line('mb_ftb_max_credit') - line('mb_ftb_reduction'))"
+      },
+      "legal_basis": {
+        "primary": "Income Tax Act (MB) s.4.6",
+        "provincial": "Income Tax Act s.1.1 — 1.1 Conferral of benefit 53.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "1.1",
+        "provincial_heading": "1.1 Conferral of benefit 53.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)",
+        "concept": "Manitoba Family Tax Benefit"
+      }
+    },
+    "mb_caregiver_credit": {
+      "title": "MB Primary Caregiver Tax Credit",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Refundable. Up to $1,400 per care recipient for unpaid caregivers."
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.5.11 — 5.11 Primary caregiver tax credit 5.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "5.11",
+        "provincial_heading": "5.11 Primary caregiver tax credit 5.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "42800": {
+      "title": "Manitoba tax (feeds T1 line 42800)",
+      "type": "money",
+      "section": "prov_tax_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(52000) + line('prov_surtax') - line('prov_reduction') + line('prov_special_credits'))",
+        "feeds_t1_line": "42800",
+        "formula_resolved": "non_neg(line(52000) + line('prov_surtax') - line('prov_reduction') + line('prov_special_credits'))"
+      },
+      "description": {
+        "summary": "Complete Form 428 for your province or territory of residence to calculate your provincial or territorial tax . Completing your tax return If you were not a resident of Quebec on December 31, 2025 Use Form 428 to calculate your provincial or territorial tax if one of the following applies: You were a resident of a province or territory in Canada (other than Quebec) at the end of the year You were a non-resident of Canada in 2025 and any of the following applies: You earned income from employment only in a province or territory in Canada (other than Quebec ) You received income from a business ...",
+        "full_description_path": "docs/extracted/lines/42800.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "Provincial Tax Acts",
+        "additional": [
+          "ITA s.120(1)"
+        ],
+        "concept": "Provincial / territorial tax (per province's own act)",
+        "provincial": "Income Tax Act s.4.8 — 4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of t",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "4.8",
+        "provincial_heading": "4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of t",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "prov_surtax": {
+      "title": "Manitoba surtax (computed in subclass)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.4.8 — 4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of t",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "4.8",
+        "provincial_heading": "4.8 The overseas employment tax credit for a taxation year of an individual who was resident in Manitoba at the end of t",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "prov_reduction": {
+      "title": "Manitoba tax reduction (low-income)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.4 — 4 Tax on split income 4.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "4",
+        "provincial_heading": "4 Tax on split income 4.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "prov_special_credits": {
+      "title": "Manitoba special credits / adjustments",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act s.6 — 6 Non-refundable tax credits 4.",
+        "provincial_source": "Income Tax Act",
+        "provincial_section": "6",
+        "provincial_heading": "6 Non-refundable tax credits 4.",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "form_code": "Schedule_8",
+  "title": "Canada Pension Plan / Quebec Pension Plan Contributions",
+  "form_type": "schedule",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "22200",
+    "22215",
+    "30800",
+    "31000",
+    "42100"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "50339": {
+      "title": "Total CPP/QPP pensionable earnings (employment)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "components": [
+          {
+            "kind": "slip_sum",
+            "slip": "T4",
+            "box": "26"
+          }
+        ]
+      }
+    },
+    "30800": {
+      "title": "Base CPP/QPP contributions through employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line_50339 * @rates.cpp.rate_employee_employer * base_portion, @rates.cpp.max_contribution_employee)",
+        "feeds_t1_line": "30800"
+      }
+    },
+    "31000": {
+      "title": "Base CPP/QPP contributions on self-employment income",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "CPP self-employment contribution — calculated based on net business income"
+      }
+    },
+    "22200": {
+      "title": "Deduction for CPP/QPP contributions on self-employment (50% of line 31000)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(31000) * 0.5",
+        "feeds_t1_line": "22200"
+      }
+    },
+    "22215": {
+      "title": "Deduction for CPP/QPP enhanced contributions on employment income",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Enhanced CPP/QPP deduction — sum of T4 box 16 enhanced portion"
+      }
+    },
+    "44800": {
+      "title": "CPP/QPP overpayment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "44800"
+      }
+    },
+    "42100": {
+      "title": "CPP contributions payable on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_31000",
+        "feeds_t1_line": "42100"
+      }
+    }
+  }
+}

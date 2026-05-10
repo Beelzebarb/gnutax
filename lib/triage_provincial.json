@@ -1,0 +1,861 @@
+{
+  "meta": {
+    "total_unwired": 146,
+    "category_counts": {
+      "PERSONAL_REFUNDABLE": 11,
+      "PERSONAL_TAX": 17,
+      "CORPORATE": 30,
+      "OTHER": 66,
+      "DEFINITION": 8,
+      "HISTORICAL": 8,
+      "PERSONAL_NONREF": 6
+    },
+    "personal_candidates_count": 34
+  },
+  "personal_candidates": [
+    {
+      "prov": "AB",
+      "section": "20.2",
+      "marginal": "Supplemental tax credit 2"
+    },
+    {
+      "prov": "AB",
+      "section": "22",
+      "marginal": "Pension credit 10"
+    },
+    {
+      "prov": "AB",
+      "section": "35.096",
+      "marginal": "Regulations Division 4.2 Alberta Climate Leadership Adjustment Rebate"
+    },
+    {
+      "prov": "AB",
+      "section": "43",
+      "marginal": "Where a separate return of income with respect to an individual is filed under subsection 70"
+    },
+    {
+      "prov": "AB",
+      "section": "6.2",
+      "marginal": "Tax payable by qualifying environmental trust Division 3 Tax Credits, Rebates and Other Deductions"
+    },
+    {
+      "prov": "AB",
+      "section": "7",
+      "marginal": "Deductions 8 Personal credits"
+    },
+    {
+      "prov": "BC",
+      "section": "18.1",
+      "marginal": "18.1 In computing a corporation's tax payable under this Act, the following provisions must be applied in the following "
+    },
+    {
+      "prov": "BC",
+      "section": "4.31",
+      "marginal": "4.31 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to"
+    },
+    {
+      "prov": "BC",
+      "section": "4.63",
+      "marginal": "4.63 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to"
+    },
+    {
+      "prov": "BC",
+      "section": "4.65",
+      "marginal": "4.65 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to"
+    },
+    {
+      "prov": "MB",
+      "section": "12",
+      "marginal": "12 Foreign tax credit 4."
+    },
+    {
+      "prov": "MB",
+      "section": "4.16",
+      "marginal": "4.16 Application of overpayment 5 Refundable tax credits 5."
+    },
+    {
+      "prov": "MB",
+      "section": "4.9",
+      "marginal": "4.9 An individual's minimum tax carry-over credit for a taxation year is an amount equal to 50% of the amount deducted u"
+    },
+    {
+      "prov": "MB",
+      "section": "5.1",
+      "marginal": "5.1 Seniors school tax rebate 5."
+    },
+    {
+      "prov": "MB",
+      "section": "6.1",
+      "marginal": "6.1 Renters affordability tax credit 5."
+    },
+    {
+      "prov": "MB",
+      "section": "6.2",
+      "marginal": "6.2 Affordability tax credit for families 6."
+    },
+    {
+      "prov": "MB",
+      "section": "7.18",
+      "marginal": "7.18 Deduction from tax payable 7."
+    },
+    {
+      "prov": "NB",
+      "section": "67",
+      "marginal": "67 Notwithstanding any other provision of this Act, the amount of tax payable under this Part shall not be reduced by an"
+    },
+    {
+      "prov": "NS",
+      "section": "12",
+      "marginal": "12 Naturopath tax credit ..............................................................................................."
+    },
+    {
+      "prov": "NS",
+      "section": "14",
+      "marginal": "14 Education credit ...................................................................................................."
+    },
+    {
+      "prov": "NS",
+      "section": "17",
+      "marginal": "17 Graduate tax credit.................................................................................................."
+    },
+    {
+      "prov": "NS",
+      "section": "18",
+      "marginal": "18 Transfer of credits.................................................................................................."
+    },
+    {
+      "prov": "NS",
+      "section": "23",
+      "marginal": "23 Ordering of credits.................................................................................................."
+    },
+    {
+      "prov": "NS",
+      "section": "24",
+      "marginal": "24 Credits in separate returns ........................................................................................."
+    },
+    {
+      "prov": "NS",
+      "section": "33",
+      "marginal": "33 MARCH 26, 2025 Transfer of credits 19 (1) For the purpose of computing the tax payable under this Part for a taxation"
+    },
+    {
+      "prov": "ON",
+      "section": "103.0.7",
+      "marginal": "Ontario fertility treatment tax credit Entitlement to tax credit"
+    },
+    {
+      "prov": "ON",
+      "section": "15",
+      "marginal": "Tax credit for minimum tax"
+    },
+    {
+      "prov": "ON",
+      "section": "34",
+      "marginal": "Foreign tax credit"
+    },
+    {
+      "prov": "ON",
+      "section": "84",
+      "marginal": "G ENERAL Refundable tax credits, deemed payments on account of tax"
+    },
+    {
+      "prov": "ON",
+      "section": "9",
+      "marginal": "Non-refundable tax credits"
+    },
+    {
+      "prov": "SK",
+      "section": "37",
+      "marginal": "37 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be "
+    },
+    {
+      "prov": "SK",
+      "section": "5",
+      "marginal": ".5 Primary steel production rebate 64"
+    },
+    {
+      "prov": "SK",
+      "section": "50",
+      "marginal": "50 Where a separate return of income with respect to an individual is filed pursuant to subsection 70(2), 104(23) or 150"
+    },
+    {
+      "prov": "YT",
+      "section": "16",
+      "marginal": "16 Business carbon price rebate ........................"
+    }
+  ],
+  "triage_by_province": {
+    "ON": {
+      "PERSONAL_REFUNDABLE": [
+        {
+          "section": "9",
+          "marginal": "Non-refundable tax credits"
+        },
+        {
+          "section": "84",
+          "marginal": "G ENERAL Refundable tax credits, deemed payments on account of tax"
+        }
+      ],
+      "PERSONAL_TAX": [
+        {
+          "section": "15",
+          "marginal": "Tax credit for minimum tax"
+        },
+        {
+          "section": "34",
+          "marginal": "Foreign tax credit"
+        }
+      ],
+      "CORPORATE": [
+        {
+          "section": "22",
+          "marginal": "Investment corporation tax credit"
+        },
+        {
+          "section": "29",
+          "marginal": "General Corporate Income Tax, Tax Credits and Surtax Basic income tax"
+        },
+        {
+          "section": "31",
+          "marginal": "Ontario small business deduction"
+        },
+        {
+          "section": "32",
+          "marginal": "Surtax re Ontario small business deduction"
+        },
+        {
+          "section": "35",
+          "marginal": "Credit union tax reduction"
+        },
+        {
+          "section": "36",
+          "marginal": "Crown Royalties and Resource Tax Credit Additional tax re crown royalties"
+        },
+        {
+          "section": "37",
+          "marginal": "Resource tax credit"
+        },
+        {
+          "section": "38",
+          "marginal": "Ontario Research and Development Tax Credit Definitions"
+        },
+        {
+          "section": "39",
+          "marginal": "Ontario research and development tax credit deduction"
+        },
+        {
+          "section": "53",
+          "marginal": "Corporate Minimum Tax Credit Corporate minimum tax credit"
+        },
+        {
+          "section": "55",
+          "marginal": "Corporate minimum tax liability, taxation years ending before July 1, 2010"
+        },
+        {
+          "section": "56",
+          "marginal": "Calculation of corporate minimum tax"
+        },
+        {
+          "section": "73",
+          "marginal": "Small business investment tax credit"
+        },
+        {
+          "section": "74",
+          "marginal": "Small business investment tax credit account"
+        },
+        {
+          "section": "83.1",
+          "marginal": "Capital tax credit for manufacturers Application"
+        },
+        {
+          "section": "93",
+          "marginal": "Ontario interactive digital media tax credit"
+        },
+        {
+          "section": "95",
+          "marginal": "Ontario book publishing tax credit"
+        },
+        {
+          "section": "96",
+          "marginal": "Ontario innovation tax credit"
+        },
+        {
+          "section": "97.1",
+          "marginal": "Regional opportunities investment tax credit"
+        },
+        {
+          "section": "142",
+          "marginal": "Inspections, privilege, information returns and corporate execution"
+        },
+        {
+          "section": "162",
+          "marginal": "Disclosure of corporate information by the Minister of Government Services"
+        }
+      ],
+      "OTHER": [
+        {
+          "section": "43",
+          "marginal": "Waiver of tax credit"
+        },
+        {
+          "section": "50",
+          "marginal": "Amount of tax credit"
+        },
+        {
+          "section": "53.3",
+          "marginal": "panded Ontario Made Manufacturing Investment Tax Credit Entitlement to tax credit"
+        },
+        {
+          "section": "62",
+          "marginal": "Limitation respecting inclusions and deductions"
+        },
+        {
+          "section": "89",
+          "marginal": "Apprenticeship training tax credit"
+        },
+        {
+          "section": "90",
+          "marginal": "C ORPORATIONS Ontario computer animation and special effects tax credit"
+        },
+        {
+          "section": "91",
+          "marginal": "Ontario film and television tax credit"
+        },
+        {
+          "section": "92",
+          "marginal": "Ontario production services tax credit"
+        },
+        {
+          "section": "93.1",
+          "marginal": "Qualifying digital game corporation’s tax credit"
+        },
+        {
+          "section": "93.2",
+          "marginal": "Specialized digital game corporation’s credit"
+        },
+        {
+          "section": "94",
+          "marginal": "Ontario sound recording tax credit"
+        },
+        {
+          "section": "97",
+          "marginal": "Ontario business-research institute tax credit"
+        },
+        {
+          "section": "97.2",
+          "marginal": "Ontario made manufacturing investment tax credit"
+        },
+        {
+          "section": "97.3",
+          "marginal": "Ontario shortline railway investment tax credit"
+        },
+        {
+          "section": "100",
+          "marginal": "Property and sales tax credits, seniors"
+        },
+        {
+          "section": "101.1",
+          "marginal": "Ontario energy and property tax credit, individual other than a senior"
+        },
+        {
+          "section": "101.2",
+          "marginal": "Ontario energy and property tax credit, seniors"
+        },
+        {
+          "section": "102",
+          "marginal": "Other Tax Credits Political contribution tax credit"
+        },
+        {
+          "section": "103.0.3",
+          "marginal": "Seniors’ home safety tax credit"
+        },
+        {
+          "section": "103.0.4",
+          "marginal": "Ontario jobs training tax credit"
+        },
+        {
+          "section": "103.0.5",
+          "marginal": "Ontario staycation tax credit"
+        },
+        {
+          "section": "103.1.1",
+          "marginal": "Healthy homes renovation tax credit"
+        },
+        {
+          "section": "103.8",
+          "marginal": "C ALCULATIONS Calculation of Ontario sales tax credit"
+        },
+        {
+          "section": "103.10",
+          "marginal": "Calculation of Ontario energy and property tax credit, seniors"
+        },
+        {
+          "section": "103.11",
+          "marginal": "Rules relating to the Ontario energy and property tax credit"
+        },
+        {
+          "section": "104.3",
+          "marginal": "Ontario tax exemption for commercialization"
+        },
+        {
+          "section": "104.16",
+          "marginal": "Small beer manufacturers’ tax credit"
+        },
+        {
+          "section": "104.20",
+          "marginal": "Northern Ontario energy credit"
+        },
+        {
+          "section": "104.21",
+          "marginal": "Eligibility for the credit"
+        },
+        {
+          "section": "104.22",
+          "marginal": "Amount and payment of credit"
+        },
+        {
+          "section": "104.36",
+          "marginal": "Ontario energy and property tax credit after 2010"
+        },
+        {
+          "section": "104.37",
+          "marginal": "Amount of tax credit, individuals other than seniors"
+        },
+        {
+          "section": "104.38",
+          "marginal": "Amount of tax credit, seniors"
+        },
+        {
+          "section": "104.39",
+          "marginal": "Rules relating to the tax credit"
+        }
+      ],
+      "DEFINITION": [
+        {
+          "section": "45",
+          "marginal": "Recapture of tax credit Definition"
+        },
+        {
+          "section": "54",
+          "marginal": "C ORPORATE M INIMUM T AX Interpretation Definitions"
+        },
+        {
+          "section": "103.0.1",
+          "marginal": "Ontario seniors’ public transit tax credit Definitions"
+        },
+        {
+          "section": "103.1",
+          "marginal": "Children’s activity tax credit Definitions"
+        },
+        {
+          "section": "104.2",
+          "marginal": "IO TAX EXEMPTION FOR COMMERCIALIZATION Definitions and interpretation Definitions"
+        }
+      ],
+      "HISTORICAL": [
+        {
+          "section": "46",
+          "marginal": "Transitional Tax Debits and Credits Definitions"
+        },
+        {
+          "section": "47",
+          "marginal": "Transitional tax debits and credits Liability for additional tax"
+        }
+      ],
+      "PERSONAL_NONREF": [
+        {
+          "section": "103.0.7",
+          "marginal": "Ontario fertility treatment tax credit Entitlement to tax credit"
+        }
+      ]
+    },
+    "BC": {
+      "PERSONAL_TAX": [
+        {
+          "section": "4.31",
+          "marginal": "4.31 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to"
+        },
+        {
+          "section": "4.63",
+          "marginal": "4.63 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to"
+        },
+        {
+          "section": "4.65",
+          "marginal": "4.65 For the purpose of computing the tax payable under this Act for a taxation year by an individual who is entitled to"
+        },
+        {
+          "section": "18.1",
+          "marginal": "18.1 In computing a corporation's tax payable under this Act, the following provisions must be applied in the following "
+        }
+      ]
+    },
+    "AB": {
+      "PERSONAL_REFUNDABLE": [
+        {
+          "section": "6.2",
+          "marginal": "Tax payable by qualifying environmental trust Division 3 Tax Credits, Rebates and Other Deductions"
+        },
+        {
+          "section": "20.2",
+          "marginal": "Supplemental tax credit 2"
+        },
+        {
+          "section": "35.096",
+          "marginal": "Regulations Division 4.2 Alberta Climate Leadership Adjustment Rebate"
+        }
+      ],
+      "PERSONAL_NONREF": [
+        {
+          "section": "7",
+          "marginal": "Deductions 8 Personal credits"
+        },
+        {
+          "section": "22",
+          "marginal": "Pension credit 10"
+        }
+      ],
+      "HISTORICAL": [
+        {
+          "section": "35.4",
+          "marginal": "Transitional Division 5 Restrictions on Credits 3 6 Trusts"
+        },
+        {
+          "section": "4.2",
+          "marginal": "Alberta Climate Leadership Adjustment Rebate 35.2 and 35.3 Repealed 2019 c20 s9"
+        }
+      ],
+      "DEFINITION": [
+        {
+          "section": "30",
+          "marginal": "Interest on student loan credit 18 Section 118.62 of the federal Act applies for the purposes of this Act, except that r"
+        }
+      ],
+      "OTHER": [
+        {
+          "section": "4.01",
+          "marginal": "Investor Tax Credits Investor tax credits 35.01"
+        },
+        {
+          "section": "57",
+          "marginal": "Restriction on credit amounts for part-year residents 36.1"
+        },
+        {
+          "section": "59",
+          "marginal": "Proration of credits for emigrants from Canada 40"
+        }
+      ],
+      "PERSONAL_TAX": [
+        {
+          "section": "43",
+          "marginal": "Where a separate return of income with respect to an individual is filed under subsection 70"
+        }
+      ]
+    },
+    "MB": {
+      "OTHER": [
+        {
+          "section": "4.11",
+          "marginal": "4.11 Political contribution credit 4."
+        },
+        {
+          "section": "6.4",
+          "marginal": "6.4 Administration of relief tax credits 6."
+        },
+        {
+          "section": "7.2",
+          "marginal": "7.2 Manufacturing investment tax credit 7."
+        },
+        {
+          "section": "2.1",
+          "marginal": "2.1 Nutrient management tax credit 10."
+        },
+        {
+          "section": "4.1",
+          "marginal": "4.1 Printing tax credit 10."
+        },
+        {
+          "section": "11.5",
+          "marginal": "11.5 Recovery of credit: redemption of share 11."
+        },
+        {
+          "section": "11.7",
+          "marginal": "11.7 Mineral exploration tax credit 11."
+        },
+        {
+          "section": "11",
+          "marginal": "11 Recovery of credit on early redemption 11.12 Regulations"
+        },
+        {
+          "section": "16",
+          "marginal": "16 Recovery of credit on early redemption or return of capital 11.17 Regulations"
+        },
+        {
+          "section": "11.18",
+          "marginal": "11.18 Purpose of employee share purchase tax credit 11."
+        },
+        {
+          "section": "6.6",
+          "marginal": "6.6 If the Minister of Finance for Manitoba determines that a payment in respect of a relief tax credit was paid to a pe"
+        }
+      ],
+      "PERSONAL_TAX": [
+        {
+          "section": "12",
+          "marginal": "12 Foreign tax credit 4."
+        },
+        {
+          "section": "7.18",
+          "marginal": "7.18 Deduction from tax payable 7."
+        },
+        {
+          "section": "4.9",
+          "marginal": "4.9 An individual's minimum tax carry-over credit for a taxation year is an amount equal to 50% of the amount deducted u"
+        }
+      ],
+      "PERSONAL_REFUNDABLE": [
+        {
+          "section": "4.16",
+          "marginal": "4.16 Application of overpayment 5 Refundable tax credits 5."
+        },
+        {
+          "section": "5.1",
+          "marginal": "5.1 Seniors school tax rebate 5."
+        },
+        {
+          "section": "6.1",
+          "marginal": "6.1 Renters affordability tax credit 5."
+        },
+        {
+          "section": "6.2",
+          "marginal": "6.2 Affordability tax credit for families 6."
+        }
+      ],
+      "HISTORICAL": [
+        {
+          "section": "5.15",
+          "marginal": "5.15 Teaching expense tax credit 6 Repealed 6.1 2022 affordability tax credits"
+        },
+        {
+          "section": "19",
+          "marginal": "19 Repealed CHILD CARE CENTRE DEVELOPMENT TAX CREDIT 7."
+        },
+        {
+          "section": "11.1",
+          "marginal": "11.1 Labour-sponsored funds tax credit 11.2-11.4 Repealed"
+        }
+      ],
+      "DEFINITION": [
+        {
+          "section": "7.16",
+          "marginal": "7.16 Regulations \"NEIGHBOURHOODS ALIVE!\" TAX CREDIT 7.17 Definitions"
+        }
+      ],
+      "CORPORATE": [
+        {
+          "section": "11.13",
+          "marginal": "11.13 Small business venture capital tax credit 11."
+        }
+      ]
+    },
+    "SK": {
+      "CORPORATE": [
+        {
+          "section": "3",
+          "marginal": ".3 Non‑refundable research and development tax credits 63"
+        }
+      ],
+      "HISTORICAL": [
+        {
+          "section": "4",
+          "marginal": ".4 Refundable and non‑refundable targeted research and development tax credits 64 Repealed 64"
+        }
+      ],
+      "PERSONAL_REFUNDABLE": [
+        {
+          "section": "5",
+          "marginal": ".5 Primary steel production rebate 64"
+        }
+      ],
+      "OTHER": [
+        {
+          "section": "16.2",
+          "marginal": "16.2 Notwithstanding subsection 10(2), for the 2017 taxation year and subsequent taxation years: (a) if an individual is"
+        },
+        {
+          "section": "67.1",
+          "marginal": "67.1 There may be deducted from the tax otherwise payable pursuant to this Act for a taxation year by a taxpayer a polit"
+        }
+      ],
+      "PERSONAL_TAX": [
+        {
+          "section": "37",
+          "marginal": "37 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be "
+        },
+        {
+          "section": "50",
+          "marginal": "50 Where a separate return of income with respect to an individual is filed pursuant to subsection 70(2), 104(23) or 150"
+        }
+      ]
+    },
+    "NS": {
+      "DEFINITION": [
+        {
+          "section": "1",
+          "marginal": "1 PART I - Interpretation and Exemptions Interpretation................................................................."
+        }
+      ],
+      "PERSONAL_NONREF": [
+        {
+          "section": "12",
+          "marginal": "12 Naturopath tax credit ..............................................................................................."
+        },
+        {
+          "section": "14",
+          "marginal": "14 Education credit ...................................................................................................."
+        },
+        {
+          "section": "17",
+          "marginal": "17 Graduate tax credit.................................................................................................."
+        }
+      ],
+      "PERSONAL_TAX": [
+        {
+          "section": "18",
+          "marginal": "18 Transfer of credits.................................................................................................."
+        },
+        {
+          "section": "23",
+          "marginal": "23 Ordering of credits.................................................................................................."
+        },
+        {
+          "section": "24",
+          "marginal": "24 Credits in separate returns ........................................................................................."
+        },
+        {
+          "section": "33",
+          "marginal": "33 MARCH 26, 2025 Transfer of credits 19 (1) For the purpose of computing the tax payable under this Part for a taxation"
+        }
+      ],
+      "OTHER": [
+        {
+          "section": "20",
+          "marginal": "20 Deduction for taxable dividends......................................................................................"
+        },
+        {
+          "section": "26",
+          "marginal": "26 Credits in year of bankruptcy ......................................................................................."
+        },
+        {
+          "section": "32",
+          "marginal": "32 Restriction on tax credits where out-of-Province income ............................................................."
+        },
+        {
+          "section": "3",
+          "marginal": "3 MARCH 26, 2025 Subdivision k - Equity Tax Credits Equity tax credit .................................................."
+        },
+        {
+          "section": "37",
+          "marginal": "37 Innovation equity tax credit........................................................................................."
+        },
+        {
+          "section": "42",
+          "marginal": "42 Subdivision d - Foreign Tax Deduction Foreign tax deduction.........................................................."
+        },
+        {
+          "section": "46",
+          "marginal": "46 Subdivision h - Film Industry Tax Credit Film industry tax credit ..................................................."
+        },
+        {
+          "section": "47",
+          "marginal": "47 Subdivision ha - Computer-assisted Labour Incentives Digital media tax credit ......................................."
+        },
+        {
+          "section": "49",
+          "marginal": "49 Subdivision k - Capital Investment Tax Credit Capital investment tax credit ........................................."
+        },
+        {
+          "section": "50",
+          "marginal": "50 Food Bank Tax Credit for Farmers Food bank tax credit for farmers ..................................................."
+        },
+        {
+          "section": "102",
+          "marginal": "102 Deductions at Source Restriction on application of tax payment......................................................"
+        },
+        {
+          "section": "107",
+          "marginal": "107 MARCH 26, 2025 (5) A trust is not entitled to a tax credit under this Section"
+        }
+      ],
+      "CORPORATE": [
+        {
+          "section": "40",
+          "marginal": "40 Subdivision b - Research and Development Tax Credit Research and development tax credit.............................."
+        },
+        {
+          "section": "41",
+          "marginal": "41 Subdivision c - Nova Scotia Corporate Tax Holiday Corporate tax holiday ............................................."
+        },
+        {
+          "section": "48",
+          "marginal": "48 Subdivision j - Manufacturing and Processing Investment Tax Credit Manufacturing and processing investment tax credit"
+        },
+        {
+          "section": "75",
+          "marginal": "75 MARCH 26, 2025 converted to commercial use, the particular property or another prop- erty that incorporates the parti"
+        },
+        {
+          "section": "79",
+          "marginal": "79 MARCH 26, 2025 (c) the amount included, in respect of the property, in the research and development tax credit of the"
+        }
+      ]
+    },
+    "NB": {
+      "PERSONAL_TAX": [
+        {
+          "section": "67",
+          "marginal": "67 Notwithstanding any other provision of this Act, the amount of tax payable under this Part shall not be reduced by an"
+        }
+      ]
+    },
+    "NL": {},
+    "PE": {},
+    "YT": {
+      "CORPORATE": [
+        {
+          "section": "10.1",
+          "marginal": "10.1 Manufacturing and processing deduction ......32"
+        },
+        {
+          "section": "52",
+          "marginal": "52 Application of federal provisions (Inspections, Privilege, Information return and corporate execution) .............."
+        }
+      ],
+      "OTHER": [
+        {
+          "section": "13",
+          "marginal": "13 Business Investment Tax Credit ....................37 15 R & D tax credit ..........................................."
+        },
+        {
+          "section": "49",
+          "marginal": "49 DIVISION 3 SPECIAL CASES 17 Exemptions ..................................................."
+        },
+        {
+          "section": "70",
+          "marginal": "70 SECTION 3 CAC SPÉCIAUX 17 Exemptions ................................................."
+        },
+        {
+          "section": "3",
+          "marginal": "3 SECTION 3 SPECIAL CASES (CA C SPÉCIAUX) SPECIAL CASES CAC SPÉCIAUX 17 Exemptions (Exemptions ) 17 Exemptions 17 Exempt"
+        }
+      ],
+      "PERSONAL_REFUNDABLE": [
+        {
+          "section": "16",
+          "marginal": "16 Business carbon price rebate ........................"
+        }
+      ]
+    },
+    "NT": {},
+    "NU": {}
+  }
+}

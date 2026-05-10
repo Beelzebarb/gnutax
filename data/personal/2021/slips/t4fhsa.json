@@ -1,0 +1,110 @@
+{
+  "slip_code": "T4FHSA",
+  "title": "First Home Savings Account Statement",
+  "tax_year": 2021,
+  "source": "pdf-extract",
+  "source_guides": [],
+  "boxes": {
+    "18": {
+      "title": "This is the amount of your FHSA contributions made in the year. Enter this Case 18 – Il s'agit du montant de vos cotisations au CELIAPP versées au cours de",
+      "description": "amount on line 68935 of your Schedule 15. l'année. Inscrivez ce montant à la ligne 68935 de votre annexe 15.",
+      "destination_t1_lines": [
+        "68935"
+      ],
+      "from_form_pdf": "t4fhsa-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4fhsa.json"
+    },
+    "20": {
+      "title": "This is the amount of qualifying withdrawals made in the year from your Case 20 – Il s'agit du montant des retraits admissibles effectués à partir de votre",
+      "description": "FHSA to buy or build a qualifying home. Enter this amount on line 68960 of your CELIAPP au cours de l'année pour acheter ou construire une habitation admissible. Schedule 15. Inscrivez ce montant à la ligne 68960 de votre annexe 15.",
+      "destination_t1_lines": [
+        "68960"
+      ],
+      "from_form_pdf": "t4fhsa-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4fhsa.json"
+    },
+    "22": {
+      "title": "This is the amount of taxable withdrawals made in the year from your FHSA. Case 22 – Il s'agit du montant des retraits imposables effectués à partir de votre",
+      "description": "Enter this amount on line 12905 of your return. CELIAPP au cours de l'année. Inscrivez ce montant à la ligne 12905 de votre déclaration.",
+      "destination_t1_lines": [
+        "12905"
+      ],
+      "from_form_pdf": "t4fhsa-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4fhsa.json"
+    },
+    "24": {
+      "title": "This is the amount of taxable distributions that you received in the year as Case 24 – Il s'agit du montant des distributions imposables que vous avez reçues au",
+      "description": "a beneficiary upon the death of an FHSA holder. Enter this amount on line 12906 of cours de l'année comme bénéficiaire à la suite du décès d'un titulaire de CELIAPP. your return. Inscrivez ce montant à la ligne 12906 de votre déclaration.",
+      "destination_t1_lines": [
+        "12906"
+      ],
+      "from_form_pdf": "t4fhsa-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4fhsa.json"
+    },
+    "26": {
+      "title": "This is the amount that must be included in your income if property Case 26 – Il s'agit du montant qui doit être inclus dans votre revenu si les biens sont",
+      "description": "remained in your account when it ceased to be an FHSA. Enter this amount on demeurés dans votre compte lorsqu'il a cessé d'être un CELIAPP. Inscrivez ce line 12905 of your return. montant à la ligne 12905 de votre déclaration. If you are a beneficiary who is entitled to the property that remains in the deceased Si vous êtes un bénéficiaire qui a droit aux biens qui restent dans le CELIAPP du holder's FHSA at the end of the exempt period, enter this amount on line 12906 of titulaire décédé à la fin de la période d'exemption, inscrivez ce montant à la ligne 12906 your return. de votre déclaration.",
+      "destination_t1_lines": [
+        "12905",
+        "12906"
+      ],
+      "from_form_pdf": "t4fhsa-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4fhsa.json"
+    },
+    "28": {
+      "title": "This is the fair market value of any property in the FHSA that was used as Case 28 – Il s'agit de la juste valeur marchande de tout bien dans le CELIAPP qui a",
+      "description": "security for a loan. Enter this amount on line 12906 of your return. été utilisé comme garantie pour un prêt. Inscrivez ce montant à la ligne 12906 de votre déclaration. If the property in the FHSA ceases to be pledged as security for a loan, an amount Si les biens du CELIAPP cessent d'être donnés en garantie pour un prêt, un montant may be deductible by the holder in the year the property ceases to be security for a peut être déductible par le titulaire au cours de l'année où les biens cessent d'être loan. Enter any deduction (amount shown in brackets) on line 23200 of your return. une garantie pour un prêt. Inscrivez toute déduction (montant entre parenthèses) à la ligne 23200 de votre déclaration.",
+      "destination_t1_lines": [
+        "12906",
+        "23200"
+      ],
+      "from_form_pdf": "t4fhsa-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4fhsa.json"
+    },
+    "30": {
+      "title": "Enter this amount on line 43700 of your return. Case 30 – Inscrivez ce montant à la ligne 43700 de votre déclaration.",
+      "description": "",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4fhsa-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4fhsa.json"
+    },
+    "32": {
+      "title": "This is the amount transferred from your RRSPs to your FHSA in the year. Case 32 – Il s'agit du montant transféré de vos REER à votre CELIAPP au cours de",
+      "description": "Enter this amount on line 68950 of your Schedule 15. l'année. Inscrivez ce montant à la ligne 68950 de votre annexe 15.",
+      "destination_t1_lines": [
+        "68950"
+      ],
+      "from_form_pdf": "t4fhsa-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4fhsa.json"
+    },
+    "34": {
+      "title": "This is the amount transferred from your spousal RRSPs to your FHSA in the Case 34 – Il s'agit du montant transféré de votre REER au profit de l'époux ou conjoint",
+      "description": "year. Enter this amount on line 68950 of your Schedule 15. de fait à votre CELIAPP au cours de l'année. Inscrivez ce montant à la ligne 68950 de votre annexe 15.",
+      "destination_t1_lines": [
+        "68950"
+      ],
+      "from_form_pdf": "t4fhsa-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4fhsa.json"
+    },
+    "36": {
+      "title": "This is the amount of designated transfers from your FHSA to your RRSPs or Case 36 – Il s'agit du montant des transferts désignés de votre CELIAPP à vos",
+      "description": "RRIFs to eliminate an excess FHSA amount. Enter this amount on line 68955 of your REER ou FERR afin d'éliminer un excédent de CELIAPP. Inscrivez ce montant à Schedule 15. la ligne 68955 de votre annexe 15.",
+      "destination_t1_lines": [
+        "68955"
+      ],
+      "from_form_pdf": "t4fhsa-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4fhsa.json"
+    },
+    "38": {
+      "title": "This is the amount of designated withdrawals from your FHSA to eliminate an Case 38 – Il s'agit du montant des retraits désignés de votre CELIAPP pour éliminer",
+      "description": "excess FHSA amount. Enter this amount on line 68945 of your Schedule 15. un excédent de CELIAPP. Inscrivez ce montant à la ligne 68945 de votre annexe 15. T4FHSA (25)",
+      "destination_t1_lines": [
+        "68945"
+      ],
+      "from_form_pdf": "t4fhsa-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4fhsa.json"
+    }
+  },
+  "codes": {},
+  "summary_lines": []
+}

@@ -1,0 +1,309 @@
+{
+  "province": "NL",
+  "name": "Newfoundland and Labrador",
+  "act_title": "Income Tax Act, 2000",
+  "source_url": "https://assembly.nl.ca/Legislation/sr/statutes/i01-1.htm",
+  "sections": [
+    {
+      "kind": "Section",
+      "section_number": "1",
+      "heading": null,
+      "marginal_note": "1",
+      "subsections": [],
+      "text_excerpt": "1. This Act may be cited as the Income Tax Act, 2000. 2000 cI-1.1 s1 PART I INTERPRETATION Back to Top Interpretation ������� 2. (1)�In this Act ������������ (a) � \"agreeing province\" means a province that has entered into an agreement with the Government of Canada under which the Government of Canada shall collect taxes payable under that province's income tax statute and shall make payments to that province in respect of the taxes so collected; �������� (a.1) � \"Canadian-controlled private corporation\" means Canadian-controlled private corporation as defined in subsection 125(7) of the feder",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "8",
+      "heading": null,
+      "marginal_note": "8",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "For the purpose of computing the tax payable under this Part by an individual who"
+        }
+      ],
+      "text_excerpt": "8. There shall be added in computing an individual's tax payable under this Part for a taxation year the amount determined by the formula A x B where ���������������������� A � is the provincial percentage; and ���������������������� B � is the total of, ������������ (a) � the amount added under section 120.3 of the federal Act for the purpose of computing the individual's tax payable under Part I of the federal Act for the taxation year; ������������ (b) � the amount added under section 120.31 of the federal Act for the purpose of computing the individual's tax payable under Part I of the fed",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "19",
+      "heading": null,
+      "marginal_note": "19",
+      "subsections": [],
+      "text_excerpt": "19. There may be deducted in computing an individual's tax payable under this Part for a taxation year the amount determined by the formula A x B where �������������� A � is the provincial percentage; and �������������� B � is the amount that the individual may deduct for the taxation year under section 120.2 of the federal Act for the purpose of computing the individual's tax payable under Part I of the federal Act. 2000 cI-1.1 s19 ; 2004 c47 s20 Back to Top Overseas employment tax credit �����",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "20",
+      "heading": null,
+      "marginal_note": "20",
+      "subsections": [],
+      "text_excerpt": "20. For the purpose of computing the tax payable under this Part for a taxation year by an individual who was resident in the province on the last day of the taxation year, there may be deducted an amount equal to the total of ������������ (a) � 3.2% of the total of the amount required under paragraph 82(1)(a) and subparagraph 82(1)(b)( i ) of the federal Act to be included in computing the individual's income for the year; and ������������ (b) � 6.3% of the total of the amount required under paragraph 82(1)(a.1) and subparagraph 82(1)(b)(ii) of the federal Act to be included in computing the",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "21",
+      "heading": null,
+      "marginal_note": "21",
+      "subsections": [],
+      "text_excerpt": "21. For the purpose of computing the tax payable under this Part for a taxation year by an individual who was resident in the province on the last day of the taxation year, there may be deducted an amount equal to the provincial percentage of the amount that the individual may deduct under section 122.3 of the federal Act for that taxation year. 2005 c10 s9 Back to Top Low income reduction �� 21.1 (1)�In this section ������������ (a) � \"adjusted income\" of an individual for a taxation year means the total of all amounts, each of which would be the income for the year of the individual and the",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "27",
+      "heading": null,
+      "marginal_note": "27",
+      "subsections": [],
+      "text_excerpt": "27. Section 122 of the federal Act applies for the purpose of this Act, except that the reference to \"29%\", or to the percentage that it is amended to read, in subsection 122(1) of the federal Act shall be read, for the purpose of this Act, as a reference to the \"highest percentage\". 2000 cI-1.1 s27 Back to Top Bankrupt individuals �����",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "28",
+      "heading": null,
+      "marginal_note": "28",
+      "subsections": [],
+      "text_excerpt": "28. Subsection 128(2) of the federal Act applies for the purpose of this Act. 2000 cI-1.1 s28 Back to Top Tax on split income ����� 29. (1)�Section 120.4 of the federal Act applies for the purpose of this Act, except that the reference to \"29%\", or to the percentage that it is amended to read, in subsection 120.4(2) of the federal Act shall be read, for the purpose of this Act, as a reference to the \"highest percentage\". ������������ (2) � Notwithstanding paragraph 2 (9)( i ), in this section a reference to \"Canada\" in the definitions of \"source individual\" and \"specified individual\" in subsec",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "30",
+      "heading": null,
+      "marginal_note": "30",
+      "subsections": [],
+      "text_excerpt": "30. Where an individual is required to pay tax under section 127.5 of the federal Act in respect of a taxation year, there shall be added to the individual's tax payable under this Part for the taxation year an amount determined by the formula A x B where �������������� A � is the provincial percentage; and �������������� B � is the amount that would be the individual's additional tax for the taxation year determined under subsection 120.2(3) of the federal Act. 2000 cI-1.1 s30 Back to Top Multi-jurisdictional and non-resident individuals �����",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "31",
+      "heading": null,
+      "marginal_note": "31",
+      "subsections": [],
+      "text_excerpt": "31. Notwithstanding sections 5 to 30, the tax payable under sections 6 to 30 for a taxation year by an individual ������������ (a) � who resided in the province on the last day of the taxation year but had income earned in the taxation year outside the province; or ������������ (b) � who did not reside in the province on the last day of the taxation year but had income earned in the taxation year in the province, shall be the amount determined by the formula A x B ������ C where �������������� A � is the tax otherwise payable by the individual under sections 6 to 30; �������������� B � is the",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "36",
+      "heading": null,
+      "marginal_note": "36",
+      "subsections": [],
+      "text_excerpt": "36. Where a taxpayer has requested that an amount, considered under subsection 34 (3) of this Act to be an amount paid by an individual on account of the individual�s tax payable under this Act for a taxation year, be applied to a liability of the taxpayer and the taxpayer's return of income for the year is filed on or before the day it was required by section 150 of the federal Act to be filed, the amount shall be considered to have been applied on the day on which it would have been refunded if the taxpayer was not liable to make a payment to Her Majesty in right of Canada. 2000 cI-1.1 s36 ;",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "37",
+      "heading": null,
+      "marginal_note": "37",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(1)",
+          "marginal_note": null,
+          "text_excerpt": "The tax payable by a corporation for a taxation year is 15% of the corporation's"
+        }
+      ],
+      "text_excerpt": "37. For the purpose of applying paragraph 2 (9)(c) of this Act, section 122.5 of the federal Act is considered to be the same as or similar to section 34 of this Act. 2000 cI-1.1 s37 Back to Top Newfoundland and Labrador child tax benefit ����� 38. (1)�In this section ������������ (a) � \"adjusted income\", \"base taxation year\", \"cohabitating spouse\", \"eligible individual\", \"qualified dependant\", \"return of income\" and \"shared-custody parent\" have the meanings assigned to them under section 122.6 of the federal Act; and ������������ (b) � \"Newfoundland and Labrador child benefit\" means, with res",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "49",
+      "heading": null,
+      "marginal_note": "49",
+      "subsections": [],
+      "text_excerpt": "49. Subsection 70(7), except the portion of it that is after paragraph (a), sections 150, 150.1 and 151 and subsections 152(1) to (3.1), (4) to (9), 153(1), (1.01), (1.1) to (3) and 156.1(4) of the federal Act apply for the purpose of this Act. 2000 cI-1.1 s49 ; 2022 c10 s17 Back to Top Reassessment ����� 50. (1)�Where a collection agreement is in effect, notwithstanding the normal reassessment period for a taxpayer in respect of a taxation year has elapsed, if the tax payable under Part I of the federal Act by the taxpayer for the year is reassessed, the minister shall reassess, make addition",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "51",
+      "heading": null,
+      "marginal_note": "51",
+      "subsections": [],
+      "text_excerpt": "51. Section 155 of the federal Act applies for the purpose of this Act. 2000 cI-1.1 s51 Back to Top Instalments by other individuals �����",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "52",
+      "heading": null,
+      "marginal_note": "52",
+      "subsections": [],
+      "text_excerpt": "52. Section 156 and paragraph 156.1(2)(c) of the federal Act apply for the purpose of this Act. 2000 cI-1.1 s52 ; 2022 c10 s19 Back to Top Payment by corporations ����� 53. (1)�Subsections 157(1), (2), (2.1) and (4) of the federal Act apply for the purpose of this Act. ������������ (2) � Where a collection agreement is in effect, a corporation that pays amounts in respect of a taxation year computed under subparagraph 157(1)(a)(i), (ii) or (iii) of the federal Act and that is required to make payments under subsection 157(1) of the federal Act as it applies for the purpose of this Act shall pa",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "54",
+      "heading": null,
+      "marginal_note": "54",
+      "subsections": [],
+      "text_excerpt": "54. Subsections 70(2) and 104(2), sections 158, 159 and 160, subsections 160.1(1), (1.1), (2.1), (3) and (4), sections 160.2 and 160.3 and subsections 161(1), (2), (2.1), (2.2), (4), (4.01), (4.1), (5), (6), (6.1), (7), (9) and (11) of the federal Act apply for the purpose of this Act. 2000 cI-1.1 s54 ; 2022 c10 s20 Back to Top Computing instalments ����� 55. (1)�Where an individual is considered under subsection 161(4) of the federal Act to be liable, in respect of tax payable under Part I of the federal Act for a taxation year, to pay a part or instalment computed by reference to an amount d",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "56",
+      "heading": null,
+      "marginal_note": "56",
+      "subsections": [],
+      "text_excerpt": "56. Where a collection agreement is in effect and a taxpayer is considered under subsection 161(4) of the federal Act to be liable to pay, in respect of the taxpayer�s tax payable under Part I of the federal Act for a particular taxation year, a part or instalment computed by reference to an amount described in paragraph 161(4)(c) or (d) of the federal Act as it applies for the purpose of this Act, the taxpayer shall be considered for the purpose of subsection 161(2) of the federal Act, as it applies for the purpose of this Act, to be liable to pay, in respect of the taxpayer�s tax payable und",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "65",
+      "heading": null,
+      "marginal_note": "65",
+      "subsections": [],
+      "text_excerpt": "65. Sections 166, 167, 171 and 179 of the federal Act apply for the purpose of this Act. 2000 cI-1.1 s65 Back to Top Practice and procedure �����",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "66",
+      "heading": null,
+      "marginal_note": "66",
+      "subsections": [
+        {
+          "kind": "Subsection",
+          "label": "(3)",
+          "marginal_note": null,
+          "text_excerpt": "Subsection 190"
+        }
+      ],
+      "text_excerpt": "66. Except as provided in regulations made by the Lieutenant-Governor in Council, the practice and procedure of the court including the right of appeal and the practice and procedure relating to appeals, apply to a matter considered to be an action under section 64 , and a judgment and order given or made in such an action may be enforced in the same manner and by the same process as a judgment or order given or made in an action commenced in that court. 2000 cI-1.1 s66 PART II.1 CAPITAL TAX ADMINISTRATION 2008 c33 s1 Back to Top Interpretation �� 66.1 (1)�In this Part ������������ (a) � \"auth",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "69",
+      "heading": null,
+      "marginal_note": "69",
+      "subsections": [],
+      "text_excerpt": "69. Section 222 of the federal Act applies for the purpose of this Act. 2000 cI-1.1 s69 Back to Top Certificates �����",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "70",
+      "heading": null,
+      "marginal_note": "70",
+      "subsections": [],
+      "text_excerpt": "70. Subsection 223(1), except paragraphs (b), (c) and (d), and subsections 223(2) to (4) of the federal Act apply for the purpose of this Act with respect to an amount payable by a person under this Act that the Minister of National Revenue may not collect under a collection agreement. 2000 cI-1.1 s70 Back to Top Minister's warrant �����",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "71",
+      "heading": null,
+      "marginal_note": "71",
+      "subsections": [],
+      "text_excerpt": "71. The minister may issue a warrant directed to the sheriff for the amount of the tax, interest and penalty owing by the taxpayer, together with interest from the date of the issue of the warrant and the costs and expenses of the sheriff and the warrant shall have the same effect as a judgment of the court and may be registered as a notice of judgment under the Judgment Enforcement Act. 2000 cI-1.1 s71 Back to Top Acquisition of debtor's property ����� 72. Section 224.2 of the federal Act applies for the purpose of this Act. 2000 cI-1.1 s72 Back to Top Payment of money seized from tax debtor",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "74",
+      "heading": null,
+      "marginal_note": "74",
+      "subsections": [],
+      "text_excerpt": "74. Section 225 of the federal Act applies for the purpose of this Act. 2000 cI-1.1 s74 Back to Top Taxpayers leaving Canada �����",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "75",
+      "heading": null,
+      "marginal_note": "75",
+      "subsections": [],
+      "text_excerpt": "75. Section 226 of the federal Act applies for the purpose of this Act. 2000 cI-1.1 s75 Back to Top Money withheld ����� 76. (1)�Subsections 227(1) to (5.2), (8), (8.2) to (9), (9.2), (9.4), (9.5), (10) and (10.2) to (13) of the federal Act apply for the purpose of this Act. ������������ (2) � The minister may assess ������������ (a) � a person for an amount that has been deducted or withheld by that person under this Act or a regulation or under a provision of the federal Act or of the federal regulations that applies for the purpose of this Act; and ������������ (b) � a person for an amount",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "79",
+      "heading": null,
+      "marginal_note": "79",
+      "subsections": [],
+      "text_excerpt": "79. Sections 231 to 231.8, 232, 233 and 236 of the federal Act apply for the purpose of this Act. 2000 cI-1.1 s79 ; 2022 c10 s25 Back to Top Penalty for failure to comply with regulations ����� 80. (1)�A person who fails to comply with a regulation made under paragraph 221(1)(d) or (e) of the federal Act as it applies by virtue of subsection 68 (2) of this Act is liable in respect of each failure to comply to a penalty of $10 a day for each day of default but not exceeding in all $2,500. ������������ (2) � A person who fails to comply with regulations made under section 68 or incorporated by r",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "82",
+      "heading": null,
+      "marginal_note": "82",
+      "subsections": [],
+      "text_excerpt": "82. Subsections 239(1) and (1.1) of the federal Act apply for the purpose of this Act. 2000 cI-1.1 s82 Back to Top Actions or suits ����� 83. (1)�Actions, suits or other legal proceedings brought or taken under this Act shall be brought or taken by and in the name of the Attorney General and, where a collection agreement is entered into, those actions, suits or other legal proceedings may be brought or taken by the Minister of National Revenue on behalf of the province in the Minister of National Revenue�s own name or in the name of the Attorney General of the province. ������������ (2) � Wher",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "85",
+      "heading": null,
+      "marginal_note": "85",
+      "subsections": [],
+      "text_excerpt": "85. Section 242 of the federal Act applies for the purpose of this Act. 2000 cI-1.1 s85 Back to Top No power to decrease punishment �����",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "86",
+      "heading": null,
+      "marginal_note": "86",
+      "subsections": [],
+      "text_excerpt": "86. Section 243 of the federal Act applies for the purpose of this Act. 2000 cI-1.1 s86 Back to Top Information or complaint �����",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "87",
+      "heading": null,
+      "marginal_note": "87",
+      "subsections": [],
+      "text_excerpt": "87. Subsections 244(1) to (11), (13) to (17) and (20) to (22) of the federal Act apply for the purpose of this Act. 2000 cI-1.1 s87 ; 2022 c10 s28 Back to Top General anti-avoidance rule �����",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "88",
+      "heading": null,
+      "marginal_note": "88",
+      "subsections": [],
+      "text_excerpt": "88. Sections 245 and 246 of the federal Act apply for the purpose of this Act. 2000 cI-1.1 s88 Back to Top Provincial anti-avoidance rule �� 88.1 (1)�In this section ������������ (a) � \"avoidance transaction\" means a transaction that, if not for this section, would result directly or indirectly in a tax benefit or is a part of a series of transactions which series would result directly or indirectly in a tax benefit but does not include a transaction that may reasonably be considered to have been undertaken or arranged primarily for bona fide purposes other than to ��������������������� (i) �",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "91",
+      "heading": null,
+      "marginal_note": "91",
+      "subsections": [],
+      "text_excerpt": "91. Where a collection agreement is in effect and an amount is remitted to the minister under subsection 153(1) of the federal Act, as it applies for the purpose of this Act, on account of the tax of an individual who is resident on the last day of the taxation year in another agreeing province, ������������ (a) � no action lies for recovery of that amount by that individual; and ������������ (b) � the amount may not be applied in discharge of a liability of that individual under this Act. 2000 cI-1.1 s91 Back to Top Deduction at source ����� 92. (1)�Where a collection agreement is entered int",
+      "part_path": []
+    },
+    {
+      "kind": "Section",
+      "section_number": "95",
+      "heading": null,
+      "marginal_note": "95",
+      "subsections": [],
+      "text_excerpt": "95. The Income Tax Act is repealed. 2000 cI-1.1 s95 Back to Top Schedule Student Loan Tax Credit Factor Table Taxable income Tax credit factor Taxable income Tax credit factor Taxable income Tax credit factor Taxable income Tax credit factor Equal to or over A B Equal to or over A B Equal to or over A B Equal to or over A B � � � 35,000 0.1625 0.2625 40,100 0.1243 0.2243 45,200 0.0860 0.1860 0 0.2000 0.3000 35,100 0.1618 0.2618 40,200 0.1235 0.2235 45,300 0.0853 0.1853 30,100 0.1993 0.2993 35,200 0.1610 0.2610 40,300 0.1228 0.2228 45,400 0.0845 0.1845 30,200 0.1985 0.2985 35,300 0.1603 0.2603",
+      "part_path": []
+    }
+  ],
+  "heading_tree": []
+}

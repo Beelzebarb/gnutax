@@ -1,0 +1,116 @@
+{
+  "slip_code": "T4A-NR",
+  "title": "Statement of Fees, Commissions, or Other Amounts Paid to Non-Residents for Services Rendered in Canada",
+  "tax_year": 2020,
+  "source": "html-guide",
+  "source_guides": [
+    "RC4445"
+  ],
+  "boxes": {
+    "11": {
+      "title": "Recipient code",
+      "description": "Enter the appropriate code from the following list: Recipient codes and related types of recipient Recipient code Type of recipient 1 individual 3 corporation 4 other (for example, association, trust, including fiduciary-trustee, nominee, estate, or partnership) 5 government, government enterprise, or international organizations and agencies",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    },
+    "12": {
+      "title": "Social insurance number (SIN) or individual tax number (ITN)",
+      "description": "Enter the Canadian social insurance number (SIN) assigned to the non-resident individual. If a SIN has not been assigned, ask the non-resident if they have been assigned an individual tax number (ITN) or a temporary tax number (TTN) by the Canada Revenue Agency and enter it here. An ITN is normally assigned to a non-resident individual if they have applied for a waiver or a reduction of withholding or if they have previously filed a Canadian tax return. If a SIN , ITN , or TTN has not been assigned to the non-resident, leave the box blank.",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    },
+    "13": {
+      "title": "Account number",
+      "description": "If the recipient of the reported amount is a business (sole proprietor, partnership, or corporation), enter the recipient’s 15-character account number.",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    },
+    "14": {
+      "title": "Foreign tax identification number",
+      "description": "Enter the tax identification number (such as the social security number or other number) assigned to the non-resident for tax purposes by their country of residence.",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    },
+    "16": {
+      "title": "Professional name (if applicable)",
+      "description": "If the professional or operating name is different from the real or legal name of the non-resident, enter the professional name in this box.",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    },
+    "18": {
+      "title": "Gross income",
+      "description": "Enter the gross amount of fees, commissions, or other amounts you paid to the non-resident for services rendered in Canada. Do not include travel expenses that you included in box 20 .",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    },
+    "20": {
+      "title": "Travel expenses",
+      "description": "Enter all travel expenses you paid directly to third parties for the benefit of the non-resident, and travel expenses you reimbursed to the non-resident . Travel expenses are restricted to reasonable expenses incurred for transportation, accommodation, and meals. Keep vouchers to support these travel expenses if the invoice from the non-resident does not give enough details of the expenses or if the amount does not seem reasonable. Do not include these expenses in box 18 , “Gross income.”",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    },
+    "22": {
+      "title": "Income tax deducted",
+      "description": "Enter the amount of income tax you deducted from the recipient during the year. Leave this box blank if you did not deduct income tax.",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    },
+    "23": {
+      "title": "Reduction authorized",
+      "description": "Enter a “1” if you have received written authorization from the CRA to reduce or waive the required withholding on the gross payment to the non-resident. Enter a “2” if both you and the non-resident completed Form R105-S, Simplified Waiver Application for Non-resident Artists and Athletes Earning No More Than CAN $15,000, allowing for a reduction or waiver of the withholding tax due.",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    },
+    "24": {
+      "title": "City and province or territory where services rendered",
+      "description": "Enter the name of the city and the appropriate province or territory code from the following list to indicate where the non-resident performed the services: List of provinces and territories and their corresponding codes Province or territory Code Alberta AB British Columbia BC Manitoba MB New Brunswick NB Newfoundland and Labrador NL Northwest Territories NT Nova Scotia NS Nunavut NU Ontario ON Prince Edward Island PE Quebec QC Saskatchewan SK Yukon YT",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    },
+    "26": {
+      "title": "Number of days recipient was present in Canada",
+      "description": "Enter the total number of days the non-resident was in Canada (continuous or not) during the calendar year while under contract with you. Include weekends and holidays.",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    },
+    "27": {
+      "title": "Country code of residence",
+      "description": "From the list in Appendix A enter the three-letter code for the country in which the recipient is a resident for tax purposes. Only use the codes listed in Appendix A. Generally, the recipient’s country for tax and mailing purposes will be the same. However, if they are different, you must always enter the country of residency for tax purposes.",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    },
+    "28": {
+      "title": "Non-resident’s industry type code",
+      "description": "Enter one of the following classification system codes that best describes the non-resident’s industry: Code and type of industry for the non-resident Code Type of industry 21 Mining, oil, or gas extraction 23 Construction 48 Transportation 49 Warehousing 50 Film industry 51 Information and cultural industries 54 Professional, technical and scientific services 61 Educational services 62 Health care and social assistance 71 Arts, entertainment, and recreation 81 Other personal services (except public administration) 91 Public administration Code 50 is for non-residents working in the film or television industry, including commercials, but does not include film actors. For non-residents involved in live performances or sporting events, including stage actors, use code 71 “Arts, entertainment, and recreation.”",
+      "destination_t1_lines": [],
+      "from_guide": "RC4445",
+      "description_ref": "docs/extracted/slips/t4a-nr.json"
+    }
+  },
+  "codes": {},
+  "summary_lines": [
+    "88",
+    "18",
+    "20",
+    "22",
+    "82",
+    "84",
+    "86",
+    "74",
+    "75",
+    "76",
+    "78"
+  ]
+}

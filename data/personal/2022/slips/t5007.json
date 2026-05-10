@@ -1,0 +1,54 @@
+{
+  "slip_code": "T5007",
+  "title": "Statement of Benefits",
+  "tax_year": 2022,
+  "source": "html-guide",
+  "source_guides": [
+    "T4115"
+  ],
+  "boxes": {
+    "10": {
+      "title": "Workers' compensation benefits",
+      "description": "There are three methods of payment: direct payment to a claimant full-salaried employee award , when the workers' compensation board repays the awarded amount to the employer who has advanced the money to the employee in anticipation of the award self-insured employee award , when the workers' compensation board determines the eligibility of the claim and the amount of the award, but full responsibility for payment rests with the employer, or with an insurance company Direct payment to claimant – Enter in box 10 the total amount (dollars and cents) of workers' compensation benefits paid to the recipient in the year. Full-salaried employee award and self-insured employee award – Enter in box 10 the total amount (dollars and cents) of the workers' compensation award for the calendar year. The total payment must be reported in the year in which it is paid. Example 1 When the claim and the benefit payments occur in different calendar years – An employee is injured and files a claim in year A. The board accepts the claim and reimburses the employer in the next year ( year B ). In this case, the board has to file a T5007 slip for year B for the full amount of the award. Example 2 When reimbursements of wage-loss replacement plan benefits are deductible – An employee received $5,000 as wage-loss replacement plan benefits in year A . This amount is included in income in year A . In year B , the employee receives another $5,000 in wage-loss replacement plan benefits and workers' compensation benefits of $15,000. It is later determined that he is required to reimburse $8,000 of the wage-loss replacement plan benefits. For year B , he would include both the $5,000 wage-loss replacement and the $15,000 workers' compensation benefits in his income. Assuming these are his only sources of income, his total income would be $20,000. He is entitled to an $8,000 deduction representing the reimbursement of the wage-loss replacement plan benefits as other employment expenses (repayment of salary or wages). He can also deduct the $15,000 of workers' compensation benefits which he added to his income. After deducting these amounts from net income, he has a non-capital loss of $3,000. This can be carried back 3 years and forward 20 years and deducted from income from all sources. If it is carried back to the previous tax years, the employee should send to his tax centre a completed Form T1A , Request for Loss Carryback , or a signed letter providing the details of the request. Example 3 When an insurance company pays the immediate benefits – A worker is injured or sick and files a claim. The insurance company pays $500 to the worker, and the worker assigns workers' compensation board rights to the insurance company. The board awards $400 to the worker and pays that amount to the insurance company. The insurance company issues a T4A slip to the worker for $100, which is the amount of unrecovered benefit payments to the worker. The board should issue a T5007 slip to the worker for the full $400 benefit awarded. Note Employers who continue to pay an employee's salary before and after a workers' compensation board claim is decided, have to withhold amounts for income tax, Canada Pension Plan, and Employment Insurance, and report these amounts on a T4 slip, Statement of Remuneration Paid . For more information, see Guide T4001, Employers' Guide – Payroll Deductions and Remittances , and G uide RC4120 , Employers' Guide – Filing the T4 Slip and Summary .",
+      "destination_t1_lines": [
+        "144",
+        "14400"
+      ],
+      "from_guide": "T4115",
+      "description_ref": "docs/extracted/slips/t5007.json"
+    },
+    "11": {
+      "title": "Social assistance payments or provincial or territorial supplements",
+      "description": "Enter the total amount (dollars and cents) of assistance paid to the recipient in the calendar year. When there is a legal transfer of certain income amounts – In some circumstances, individuals can formally assign their rights to receive certain income, or a province or territory can transfer their rights to receive such income (for example, child support and alimony payments). Once an individual transfers his or her rights to support payments to a provincial or territorial authority, the province or territory then has the legal right to collect these payments. In this case, report in box 11 the total social assistance payments paid to the recipient in a calendar year, minus the money recovered through a formal assignment or transfer. When certain income amounts are assigned to repay assistance – Individuals could face financial difficulties while waiting for certain income amounts (for example, workers' compensation benefits, employment insurance benefits, and Canada Pension Plan payments). During these waiting periods, they may rely on a social services agency for financial support. In such situations, they could sign agreements to repay any assistance they receive. In these agreements, they could assign their rights to all or part of any income amounts to the social services agency. In such a situation, you have to issue a T5007 slip for the amount of social assistance advanced to the individual less any amounts recovered by assignments. The income that is received from the other agencies in repayment for the social assistance advances keeps its identity and those agencies will issue the applicable information slip to the individual for whom the payments were made. Child support payments paid under an order or agreement made or varied after April 1997 are neither included in the recipient's income nor deductible by the payer.",
+      "destination_t1_lines": [
+        "145",
+        "14500"
+      ],
+      "from_guide": "T4115",
+      "description_ref": "docs/extracted/slips/t5007.json"
+    },
+    "12": {
+      "title": "Social insurance number",
+      "description": "Enter the individual's social insurance number (SIN) . You have to make a reasonable effort to get the SIN from each recipient. If the individual does not have a SIN , he or she has to apply for one. If you have not received the SIN by the time you prepare the T5007 slip , do not delay completing the T5007 information return beyond the required filing date. Instead, leave this box blank and file the return on time. If an individual gives you his or her SIN after you have sent the T5007 information return to us, the individual does not need to receive an amended T5007 slip with the correct SIN but a copy should be sent to us. For more information, see Chapter 9 – After you file . For more information about SIN reporting requirements and the related penalties , see Failure to provide a social insurance number and Using the social insurance number . For more information, see Information Circular IC82-2R2 , Social Insurance Number Legislation that Relates to the Preparation of Information Slips , or visit Service Canada .",
+      "destination_t1_lines": [],
+      "from_guide": "T4115",
+      "description_ref": "docs/extracted/slips/t5007.json"
+    },
+    "13": {
+      "title": "Report code",
+      "description": "Enter on each slip one of the following codes to indicate whether the slip is: \"O\" original \"A\" amended (changing the financial data or identification information) \"C\" cancelled When using code \"A\" or \"C,\" enter a description at the top of the slip (for example, \"AMENDED\" or \"CANCELLED\") and include a written explanation of the reason for filing the slip. For more information, see Chapter 9 – After you file .",
+      "destination_t1_lines": [],
+      "from_guide": "T4115",
+      "description_ref": "docs/extracted/slips/t5007.json"
+    },
+    "31": {
+      "title": "Total number of T5007 slips attached",
+      "description": "Enter the total number of T5007 slips you are submitting with this T5007 Summary .",
+      "destination_t1_lines": [],
+      "from_guide": "T4115",
+      "description_ref": "docs/extracted/slips/t5007.json"
+    }
+  },
+  "codes": {},
+  "summary_lines": []
+}

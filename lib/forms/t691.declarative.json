@@ -1,0 +1,99 @@
+{
+  "form_code": "T691",
+  "title": "Alternative Minimum Tax",
+  "form_type": "supporting_form",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "41700",
+    "40427"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "capital_gains_addback": {
+      "title": "Capital gains add-back (other 50% to make AMT inclusion 100%)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1', 12700)",
+        "comment": "Regular line 12700 already at 50% inclusion; AMT requires 100%, so add back the other 50% (= same value as line 12700)."
+      }
+    },
+    "amt_taxable_income": {
+      "title": "Adjusted taxable income for AMT (AMTI)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1', 26000) + line('capital_gains_addback')"
+      }
+    },
+    "amt_exemption": {
+      "title": "AMT basic exemption",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "rates.federal.amt.exemption"
+      }
+    },
+    "amt_rate": {
+      "title": "AMT rate (2024+: 20.5%, pre-2024: 15%)",
+      "type": "decimal",
+      "source": {
+        "kind": "computed",
+        "formula": "rates.federal.amt.rate"
+      }
+    },
+    "amt_basic_credits": {
+      "title": "Basic AMT non-refundable credits (BPA + CPP + EI at AMT rate)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(line('T1', 30000) + line('T1', 30800) + line('T1', 31200)) * line('amt_rate')",
+        "comment": "Subset of regular non-refundable credits allowed against AMT."
+      }
+    },
+    "amt_calculated": {
+      "title": "AMT amount payable (before comparison with regular tax)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg((line('amt_taxable_income') - line('amt_exemption')) * line('amt_rate') - line('amt_basic_credits'))"
+      }
+    },
+    "amt_excess_over_regular": {
+      "title": "AMT excess over regular net federal tax (the AMT addition)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('amt_calculated') - line('regular_net_federal_tax'))",
+        "comment": "If positive, this gets added to line 41700 as the AMT delta. Generates a 7-year carryforward (line 40427)."
+      }
+    },
+    "regular_net_federal_tax": {
+      "title": "Regular net federal tax (T1 line 41700 BEFORE AMT comparison)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('T1', 40400) - line('T1', 33800) - line('T1', 40425) - line('T1', 40500) - line('T1', 41200))",
+        "comment": "Mirrors the T1.41700 formula. Engine evaluates this independently to avoid cycle when T1.41700 references AMT."
+      }
+    },
+    "40427": {
+      "title": "Minimum tax carryover from prior years",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "User enters carryforward from prior AMT years (Form T691 line 40427)."
+      }
+    }
+  }
+}

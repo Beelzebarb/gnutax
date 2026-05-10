@@ -1,0 +1,75 @@
+{
+  "form_code": "T3_SCHEDULE_2",
+  "title": "T3 Schedule 2 — Reserves and Trustee Transactions",
+  "form_type": "trust_schedule",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "capital_gain_reserve_open": {
+      "title": "Capital gain reserve opening",
+      "type": "money",
+      "section": "reserves",
+      "source": {
+        "kind": "computed",
+        "formula": "state('trust_capital_gain_reserve')"
+      }
+    },
+    "capital_gain_reserve_addition": {
+      "title": "Capital gain reserve added",
+      "type": "money",
+      "section": "reserves",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_gain_reserve_used": {
+      "title": "Reserve used (income inclusion)",
+      "type": "money",
+      "section": "reserves",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_gain_reserve_close": {
+      "title": "Reserve closing",
+      "type": "money",
+      "section": "reserves",
+      "state_out_key": "trust_capital_gain_reserve",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('capital_gain_reserve_open') + line('capital_gain_reserve_addition') - line('capital_gain_reserve_used'))"
+      }
+    }
+  }
+}

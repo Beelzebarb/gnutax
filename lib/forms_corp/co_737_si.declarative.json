@@ -1,0 +1,54 @@
+{
+  "form_code": "CO_737_SI",
+  "title": "CO-737.SI — Tax Holiday for Foreign Researchers",
+  "form_type": "co17_schedule",
+  "feeds_form": "CO17",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "salary_to_qualifying_researcher": {
+      "title": "Salary paid to qualifying foreign researcher",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "year_of_employment": {
+      "title": "Year of employment with QC employer (1-5)",
+      "type": "int",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('qc_foreign_researcher_year')"
+      }
+    },
+    "exemption_pct": {
+      "title": "Exemption percentage by year",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('year_of_employment') <= 2, 1.0, if_else(line('year_of_employment') == 3, 0.75, if_else(line('year_of_employment') == 4, 0.50, if_else(line('year_of_employment') == 5, 0.25, 0))))"
+      }
+    },
+    "deduction": {
+      "title": "Deduction amount",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('salary_to_qualifying_researcher') * line('exemption_pct')"
+      }
+    }
+  }
+}

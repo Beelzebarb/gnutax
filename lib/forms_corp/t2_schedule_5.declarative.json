@@ -1,0 +1,74 @@
+{
+  "form_code": "T2_SCHEDULE_5",
+  "title": "Schedule 5 — Tax Calculation Supplementary (provincial allocation)",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "feeds_lines": [
+    "390"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "revenue_total": {
+      "title": "Total gross revenue",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "wages_total": {
+      "title": "Total wages and salaries",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "revenue_at_pe_in_filing_prov": {
+      "title": "Revenue at PE in primary province",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "wages_at_pe_in_filing_prov": {
+      "title": "Wages at PE in primary province",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "allocation_ratio": {
+      "title": "Allocation ratio for primary province",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('single_pe'), 1.0, (line('revenue_at_pe_in_filing_prov') / max(1, line('revenue_total')) + line('wages_at_pe_in_filing_prov') / max(1, line('wages_total'))) * 0.5)",
+        "comment": "Reg 402: 50% revenue ratio + 50% wages ratio. If single PE, 100%."
+      }
+    },
+    "390": {
+      "title": "Income allocated to primary province (T2 line 390)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2', 360) * line('allocation_ratio')",
+        "feeds_t2_line": "390"
+      }
+    }
+  }
+}

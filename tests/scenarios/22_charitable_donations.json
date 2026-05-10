@@ -1,0 +1,42 @@
+{
+  "name": "Charitable donations (Schedule 9)",
+  "description": "ON, age 50, single, $90,000 T4 income, donated $5,000 to registered charities. Tests Schedule 9 → T1 line 34900 (federal donation credit).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 50
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 90000,
+        "16": 4034,
+        "18": 1077,
+        "22": 14000,
+        "46": 5000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "34900": 1422
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 90000,
+      "26000": 89322,
+      "34900": 1422,
+      "43700": 14000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "T4 box 46 = $5,000 charitable donations through payroll.",
+    "Donation credit (line 34900): 15% on first $200 + 29% on rest = 200*0.15 + 4800*0.29 = 30 + 1392 = $1,422.",
+    "(Higher 33% rate applies only to donations supported by income above 33% bracket — not relevant here.)",
+    "Manual override sets line 34900 since Schedule_9 auto-compute not yet wired to slip box 46."
+  ]
+}

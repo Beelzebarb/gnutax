@@ -1,0 +1,43 @@
+{
+  "name": "NT resident with cost-of-living refundable credit",
+  "description": "NT, age 35, single, $50,000 T4. NT cost-of-living credit ($1,000) is refundable, paid via Form NT479.",
+  "year": 2025,
+  "province": "NT",
+  "filing": {
+    "marital_status": "single",
+    "age": 35
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 50000,
+        "16": 2975,
+        "18": 830,
+        "22": 5000
+      }
+    }
+  ],
+  "manual": {
+    "FORM_428_NT": {
+      "63100": 1000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 50000,
+      "26000": 49500,
+      "43700": 5000
+    },
+    "FORM_428_NT": {
+      "63100": 1000,
+      "58040": 17842
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "NT BPA $17,842 in 2025.",
+    "Manual override on FORM_428_NT.63100 sets the refundable cost-of-living credit (typically claimed on Form NT479).",
+    "Tests NT-specific provincial setup with high BPA."
+  ]
+}

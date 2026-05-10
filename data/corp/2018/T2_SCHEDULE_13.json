@@ -1,0 +1,272 @@
+{
+  "form_code": "T2_SCHEDULE_13",
+  "title": "Schedule 13 — Continuity of Reserves",
+  "form_type": "corp_schedule",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.18,
+        "sbd_net_after_general": 0.1,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "capital_gain_reserve_open": {
+      "title": "Capital gain reserve opening",
+      "type": "money",
+      "section": "cg_reserve",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_capital_gain_reserve')"
+      }
+    },
+    "capital_gain_reserve_addition": {
+      "title": "Capital gain reserve added this year",
+      "type": "money",
+      "section": "cg_reserve",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_gain_reserve_used": {
+      "title": "Reserve used (income inclusion)",
+      "type": "money",
+      "section": "cg_reserve",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_gain_reserve_close": {
+      "title": "Capital gain reserve closing",
+      "type": "money",
+      "section": "cg_reserve",
+      "state_out_key": "corp_capital_gain_reserve",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('capital_gain_reserve_open') + line('capital_gain_reserve_addition') - line('capital_gain_reserve_used'))"
+      }
+    },
+    "doubtful_accounts_open": {
+      "title": "Doubtful accounts reserve opening",
+      "type": "money",
+      "section": "doubtful",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_doubtful_accounts_reserve')"
+      }
+    },
+    "doubtful_accounts_addition": {
+      "title": "Doubtful accounts addition",
+      "type": "money",
+      "section": "doubtful",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "doubtful_accounts_close": {
+      "title": "Doubtful accounts closing",
+      "type": "money",
+      "section": "doubtful",
+      "state_out_key": "corp_doubtful_accounts_reserve",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('doubtful_accounts_open') + line('doubtful_accounts_addition'))"
+      }
+    },
+    "warranty_reserve_open": {
+      "title": "Warranty reserve opening",
+      "type": "money",
+      "section": "warranty",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_warranty_reserve')"
+      }
+    },
+    "warranty_reserve_close": {
+      "title": "Warranty reserve closing",
+      "type": "money",
+      "section": "warranty",
+      "state_out_key": "corp_warranty_reserve",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_warranty_reserve_close')"
+      }
+    }
+  }
+}

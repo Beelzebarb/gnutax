@@ -1,0 +1,33 @@
+{
+  "name": "T3 spousal trust — full allocation to surviving spouse, $0 trust tax",
+  "description": "Testamentary spousal trust under ITA s.70(6): all income of trust must be paid/payable to surviving spouse during their lifetime. $40,000 income fully allocated → trust net income = $0 → no trust-level tax. Spouse picks up $40,000 on personal T1 via T3 slip.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T3": {
+      "trust_type": 5,
+      "06": 40000,
+      "23": 40000
+    }
+  },
+  "expected": {
+    "T3": {
+      "trust_type": 5,
+      "06": 40000,
+      "11": 40000,
+      "23": 40000,
+      "24": 0,
+      "47": 0
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Spousal trust = trust where spouse is sole beneficiary entitled to all income.",
+    "ITA s.104(6)(b): trust deducts amount paid/payable → reduces taxable income to $0.",
+    "Income retains character (interest stays interest) when flowed out via T3 slips.",
+    "If spouse dies, deemed disposition under ITA s.104(4) — capital gains crystallize at trust level.",
+    "Spousal trust is type 5 (other than spousal types 4=QDT). Without GRE/QDT status → flat 33% applies to ANY retained income (here $0)."
+  ]
+}

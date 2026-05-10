@@ -1,0 +1,275 @@
+{
+  "form_code": "T2054",
+  "title": "T2054 — Election for a Capital Dividend",
+  "form_type": "corp_election",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.18,
+        "sbd_net_after_general": 0.1,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "cda_open": {
+      "title": "Opening CDA balance",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_cda')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.89(1) 'capital dividend account'",
+        "concept": "Capital Dividend Account (CDA) opening balance",
+        "ita_heading": "Tax-free pool of non-taxable capital gains and life insurance proceeds"
+      }
+    },
+    "cda_additions_capital_gains": {
+      "title": "Additions: 50% of net capital gains",
+      "type": "money",
+      "section": "additions",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2_SCHEDULE_6', 'net_capital_gain_loss') * 0.5"
+      },
+      "legal_basis": {
+        "primary": "ITA s.89(1) CDA definition para. (a)",
+        "concept": "CDA addition — non-taxable portion of capital gains (50%)",
+        "ita_text_excerpt": "The CDA of a private corporation includes the amount by which non-taxable portions of capital gains exceed non-allowable portions of capital losses, accumulated since incorporation or the corporation's becoming private."
+      }
+    },
+    "cda_additions_life_insurance": {
+      "title": "Additions: life insurance proceeds (death benefit - ACB)",
+      "type": "money",
+      "section": "additions",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.89(1) CDA definition para. (d)",
+        "concept": "CDA addition — life insurance proceeds in excess of ACB",
+        "ita_heading": "Death benefit on a corporate-owned life insurance policy, less ACB"
+      }
+    },
+    "capital_dividends_paid": {
+      "title": "Capital dividends paid",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.83(2)",
+        "concept": "Capital dividends paid — election under s.83(2)",
+        "ita_heading": "Tax-free dividend election; T2054 must be filed at time of payment",
+        "ita_text_excerpt": "Where at any particular time a private corporation pays a dividend to shareholders ... the corporation may elect that the full amount of the dividend be deemed to be a capital dividend, payable from the CDA, received tax-free by the shareholder."
+      }
+    },
+    "cda_close": {
+      "title": "Closing CDA balance",
+      "type": "money",
+      "section": "output",
+      "state_out_key": "corp_cda",
+      "source": {
+        "kind": "computed",
+        "formula": "line('cda_open') + line('cda_additions_capital_gains') + line('cda_additions_life_insurance') - line('capital_dividends_paid')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.89(1) 'capital dividend account'",
+        "concept": "CDA closing balance carried forward"
+      }
+    },
+    "excess_election_part_iii_tax": {
+      "title": "Excess election Part III tax (60%)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('capital_dividends_paid') - (line('cda_open') + line('cda_additions_capital_gains') + line('cda_additions_life_insurance'))) * 0.60"
+      },
+      "legal_basis": {
+        "primary": "ITA s.184(2)",
+        "concept": "Excess CDA election — 60% Part III tax",
+        "ita_heading": "Penalty when capital dividend exceeds CDA balance",
+        "ita_text_excerpt": "Where the amount of a capital dividend exceeds the corporation's CDA at the time of payment, Part III tax of 60% applies to the excess. Avoidable via shareholder consent + late-filed election under s.184(3)."
+      }
+    }
+  }
+}

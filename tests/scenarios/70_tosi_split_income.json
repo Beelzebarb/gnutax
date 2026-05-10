@@ -1,0 +1,34 @@
+{
+  "name": "TOSI — Tax on Split Income (line 40424)",
+  "description": "ON, age 22, single (specified individual), received $40,000 dividend from family-owned corp (where parent works full-time, kid received via private corp shares). TOSI rules apply — dividend taxed at top marginal rate.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single", "age": 22,
+    "is_specified_individual_for_tosi": true
+  },
+  "slips": [
+    {"type": "T4", "boxes": {"14": 5000, "16": 0, "18": 0, "22": 0}},
+    {"type": "T5", "boxes": {"24": 40000, "25": 55200, "26": 8291}}
+  ],
+  "manual": {
+    "T1": {"40424": 18216}
+  },
+  "expected": {
+    "T1": {
+      "10100": 5000,
+      "12000": 55200,
+      "15000": 60200,
+      "26000": 60200,
+      "40424": 18216
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "ITA s.120.4: TOSI applies to specified individuals (post-2018, expanded beyond minor children).",
+    "Split income (taxable amount of dividends from non-public corp where related person works) → line 40424.",
+    "Tax on split income = highest marginal federal rate × split income = 33% × $55,200 = $18,216 (overrides regular bracket calc).",
+    "Eligibility tests: kiddie tax (under 18), excluded amount, reasonableness, age-of-majority bright-line.",
+    "Tests TOSI line populates correctly."
+  ]
+}

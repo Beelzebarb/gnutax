@@ -1,0 +1,128 @@
+{
+  "form_code": "T1A",
+  "title": "Request for Loss Carryback (Form T1A)",
+  "form_type": "supplementary_request",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 58700.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 55200.0,
+      "rate_employee_employer": 0.0525,
+      "max_contribution_employee": 2898.0
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 54200.0,
+        "rate": 0.0158,
+        "max_premium_employee": 856.36,
+        "max_premium_employer": 1198.9
+      },
+      "quebec": {
+        "max_insurable": 54200.0,
+        "rate": 0.012,
+        "max_premium_employee": 650.4,
+        "max_premium_employer": 910.56
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "capital_loss_carryback_year_minus_1": {
+      "title": "Capital loss to carry back to prior year (line 67100)",
+      "type": "money",
+      "section": "t1a_capital",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_loss_carryback_year_minus_2": {
+      "title": "Capital loss to carry back to year minus 2 (line 67110)",
+      "type": "money",
+      "section": "t1a_capital",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_loss_carryback_year_minus_3": {
+      "title": "Capital loss to carry back to year minus 3 (line 67120)",
+      "type": "money",
+      "section": "t1a_capital",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "noncap_loss_carryback_year_minus_1": {
+      "title": "Non-capital loss to carry back to prior year (line 67200)",
+      "type": "money",
+      "section": "t1a_noncap",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "noncap_loss_carryback_year_minus_2": {
+      "title": "Non-capital loss to carry back to year minus 2 (line 67210)",
+      "type": "money",
+      "section": "t1a_noncap",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "noncap_loss_carryback_year_minus_3": {
+      "title": "Non-capital loss to carry back to year minus 3 (line 67220)",
+      "type": "money",
+      "section": "t1a_noncap",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "farm_loss_carryback_year_minus_1": {
+      "title": "Restricted farm loss to carry back to prior year (line 67300)",
+      "type": "money",
+      "section": "t1a_farm",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "t1a_total_carryback": {
+      "title": "Total loss carryback requested",
+      "type": "money",
+      "section": "t1a_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('capital_loss_carryback_year_minus_1') + line('capital_loss_carryback_year_minus_2') + line('capital_loss_carryback_year_minus_3') + line('noncap_loss_carryback_year_minus_1') + line('noncap_loss_carryback_year_minus_2') + line('noncap_loss_carryback_year_minus_3') + line('farm_loss_carryback_year_minus_1')",
+        "comment": "Total losses requested for carryback. Engine doesn't apply these to current year — they trigger CRA reassessment of prior years.",
+        "formula_resolved": "line('capital_loss_carryback_year_minus_1') + line('capital_loss_carryback_year_minus_2') + line('capital_loss_carryback_year_minus_3') + line('noncap_loss_carryback_year_minus_1') + line('noncap_loss_carryback_year_minus_2') + line('noncap_loss_carryback_year_minus_3') + line('farm_loss_carryback_year_minus_1')"
+      }
+    }
+  }
+}

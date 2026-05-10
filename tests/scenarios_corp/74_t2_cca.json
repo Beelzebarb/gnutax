@@ -1,0 +1,41 @@
+{
+  "name": "T2 CCPC with Capital Cost Allowance (Schedule 8)",
+  "description": "ON CCPC bought $50K of M&P equipment (Class 53, 50% DB rate) and $20K of office furniture (Class 8, 20% DB). Tests Schedule 8 CCA computation feeding into Sch 1 deductions.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T2_SCHEDULE_8": {
+      "uccc_class_8": 0,
+      "additions_class_8": 20000,
+      "uccc_class_53": 0,
+      "cca_class_8": 6000,
+      "299": 31000
+    },
+    "T2": {
+      "299": 31000,
+      "300": 100000,
+      "360": 100000,
+      "400": 100000
+    }
+  },
+  "expected": {
+    "T2": {
+      "299": 31000,
+      "300": 100000,
+      "360": 100000
+    },
+    "T2_SCHEDULE_8": {
+      "additions_class_8": 20000,
+      "cca_class_8": 6000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Class 8 (20% DB): $20K addition × 1.5 (AccII) × 20% = $6,000 max year-1 CCA.",
+    "Class 53 (50% DB, 100% AccII for M&P): $50K addition × 100% accelerated = $25,000 year-1.",
+    "Total CCA (line 299) = $6,000 + $25,000 = $31,000.",
+    "Goes into Schedule 1 deductions, reducing net income for tax purposes."
+  ]
+}

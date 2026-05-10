@@ -1,0 +1,32 @@
+{
+  "slip_code": "T5018",
+  "title": "Statement of Contract Payments",
+  "tax_year": 2018,
+  "source": "pdf-extract",
+  "source_guides": [],
+  "boxes": {
+    "20": {
+      "title": "For the period ending – The last day of the payer's Case 20 – Pour la période se terminant – Le dernier jour de la",
+      "description": "reporting period for this return. période de déclaration du payeur pour cette déclaration.",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t5018-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5018.json"
+    },
+    "22": {
+      "title": "Construction subcontractor payments – The total Case 22 – Paiements à un sous-traitant de la construction – Le",
+      "description": "amount of payments made by the payer to the recipient in the montant total des paiements versés par le payeur au bénéficiaire reporting period. This total may include goods and services tax/ durant la période de déclaration. Ce total peut inclure la taxe sur harmonized sales tax and provincial or territorial sales tax, if les produits et services/taxe de vente harmonisée et la taxe de vente applicable. provinciale ou territoriale, le cas échéant.",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t5018-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5018.json"
+    },
+    "24": {
+      "title": "Recipient's program account number (Account number Case 24 – Numéro de compte de programme du bénéficiaire",
+      "description": "or SIN) – Enter the recipient's 15-character program account number (Numéro de compte ou NAS) – Inscrivez le numéro de compte de (which consists of the nine-digit business number, a two-letter programme de 15 caractères du bénéficiaire (consiste du numéro program identifier, and a four-digit reference number) or the social d'entreprise de neuf chiffres, l'identification de programme de deux insurance number. You can go to canada.ca/gst-hst-registry to lettres et le numéro de référence de quatre chiffres) ou le numéro verify if the subcontractor is registered for GST/HST, or call d'assurance sociale. Vous pouvez aller à canada.ca/registre-tps-tvh 1-800-959-5525 if you are unable to use the registry. pour vérifier si le sous-traitant est inscrit à la TPS/TVH, ou appeler au 1-800-959-7775 si vous ne parvenez pas à utiliser le registre. Payer's name – The name of the contractor who made payments Nom du payeur – Le nom de l'entrepreneur qui a versé des to subcontractors. paiements à des sous-traitants. Payer's program account number – Do not enter your business Numéro de compte de programme du payeur – N'inscrivez pas number on the copies you give to the subcontractors. votre numéro d’entreprise sur les copies que vous fournissez aux sous-traitants. This slip is issued to subcontractors in the construction industry. Ce feuillet est émis aux sous-traitants de l'industrie de la construction. For information on how to report your business income, including Pour savoir comment déclare",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t5018-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t5018.json"
+    }
+  },
+  "codes": {},
+  "summary_lines": []
+}

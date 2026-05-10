@@ -1,0 +1,133 @@
+{
+  "form_code": "SCHEDULE_7",
+  "title": "RRSP, PRPP, and SPP Contributions and Deduction",
+  "form_type": "schedule",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 58700.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 55200.0,
+      "rate_employee_employer": 0.0525,
+      "max_contribution_employee": 2898.0
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 54200.0,
+        "rate": 0.0158,
+        "max_premium_employee": 856.36,
+        "max_premium_employer": 1198.9
+      },
+      "quebec": {
+        "max_insurable": 54200.0,
+        "rate": 0.012,
+        "max_premium_employee": 650.4,
+        "max_premium_employer": 910.56
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": {
+    "parts": [
+      {
+        "id": "A",
+        "title": "Contributions"
+      },
+      {
+        "id": "B",
+        "title": "Repayments under the HBP and LLP"
+      },
+      {
+        "id": "C",
+        "title": "RRSP/PRPP/SPP deduction"
+      },
+      {
+        "id": "D",
+        "title": "Unused contributions"
+      },
+      {
+        "id": "E",
+        "title": "Withdrawals (HBP/LLP)"
+      }
+    ]
+  },
+  "lines": {
+    "24500": {
+      "title": "Total RRSP/PRPP/SPP contributions",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "24600": {
+      "title": "Contributions to your spousal RRSP",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "24640": {
+      "title": "Unused contributions from prior years (carry-forward)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "24500_minus_repayments": {
+      "title": "Contributions available to deduct (after HBP/LLP designations)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_24500 - HBP_designated - LLP_designated",
+        "formula_resolved": "line_24500 - HBP_designated - LLP_designated"
+      }
+    },
+    "24640_total": {
+      "title": "Available contributions",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_24500_after + line_24640",
+        "formula_resolved": "line_24500_after + line_24640"
+      }
+    },
+    "24700": {
+      "title": "Total RRSP/PRPP/SPP deduction (claim on T1 line 20800)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(rrsp_deduction_limit, available_contributions)",
+        "feeds_t1_line": "20800",
+        "formula_resolved": "min(rrsp_deduction_limit, available_contributions)"
+      }
+    }
+  }
+}

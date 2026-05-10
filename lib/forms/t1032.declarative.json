@@ -1,0 +1,58 @@
+{
+  "form_code": "T1032",
+  "title": "Joint Election to Split Pension Income",
+  "form_type": "election",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "11600",
+    "21000"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "transferring_spouse_eligible_pension": {
+      "title": "Eligible pension income of transferring spouse",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "elected_split_amount": {
+      "title": "Elected split-pension amount (max 50% of eligible pension)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Filer enters the elected amount (≤ 50% of eligible pension). Joint election with spouse, signed by both."
+      }
+    },
+    "11600": {
+      "title": "Elected split-pension amount (received by receiving spouse)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('pension_split_role') == 'receiving', line('elected_split_amount'), 0)",
+        "feeds_t1_line": "11600",
+        "comment": "Only populated for the RECEIVING spouse (filer received the split). Gate on filing flag pension_split_role."
+      }
+    },
+    "21000": {
+      "title": "Deduction for elected split-pension amount (transferring spouse)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('pension_split_role') == 'transferring', line('elected_split_amount'), 0)",
+        "feeds_t1_line": "21000",
+        "comment": "Only populated for the TRANSFERRING spouse (filer gave up portion of own pension)."
+      }
+    }
+  }
+}

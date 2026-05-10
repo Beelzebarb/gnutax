@@ -1,0 +1,72 @@
+{
+  "form_code": "T2038-IND",
+  "title": "Investment Tax Credit (Individuals) (T2038-IND)",
+  "form_type": "supplementary_t1",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "41200",
+    "45400"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "ITA s.127(5). 10% ITC on qualifying property (apprenticeship, child care space, qualifying clean economy investments). Refundable portion goes to line 45400; non-refundable portion goes to line 41200.",
+  "lines": {
+    "qualifying_expenses": {
+      "title": "Qualifying expenses this year",
+      "type": "money",
+      "section": "t2038",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "itc_rate": {
+      "title": "ITC rate (10% standard, 35% SR&ED)",
+      "type": "pct",
+      "section": "t2038",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('itc_sr_ed_eligible'), 0.35, 0.10)"
+      }
+    },
+    "itc_earned": {
+      "title": "ITC earned this year",
+      "type": "money",
+      "section": "t2038",
+      "source": {
+        "kind": "computed",
+        "formula": "line('qualifying_expenses') * line('itc_rate')"
+      }
+    },
+    "41200": {
+      "title": "ITC claimed (T1 line 41200)",
+      "type": "money",
+      "section": "t2038_total",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('itc_earned'), line('T1', 40400) - line('T1', 33800))",
+        "feeds_t1_line": "41200",
+        "comment": "Capped at federal tax payable before ITC."
+      }
+    },
+    "45400": {
+      "title": "Refundable ITC portion (T1 line 45400)",
+      "type": "money",
+      "section": "t2038_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('itc_earned') - line('41200')) * if_else(filing('itc_sr_ed_eligible'), 0.4, 0)",
+        "feeds_t1_line": "45400",
+        "comment": "SR&ED CCPC excess: 40% refundable. Other ITC: not refundable."
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "T2222 Northern residents auto-computed (no manual override)",
+  "description": "NU resident, full year (366 days, 2024 wasn't leap but using 365). Zone A residency deduction = 365 × $11 = $4,015.",
+  "year": 2025,
+  "province": "NU",
+  "filing": {
+    "marital_status": "single", "age": 35,
+    "northern_days_zone_a": 365,
+    "northern_days_zone_b": 0
+  },
+  "slips": [
+    {"type": "T4", "boxes": {"14": 65000, "16": 3500, "18": 1077, "22": 9000}}
+  ],
+  "manual": {},
+  "expected": {
+    "T2222": {
+      "residency_deduction": 4015,
+      "25500": 4015
+    },
+    "T1": {
+      "25500": 4015
+    }
+  },
+  "tolerance_cents": 100
+}

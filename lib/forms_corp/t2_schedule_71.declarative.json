@@ -1,0 +1,47 @@
+{
+  "form_code": "T2_SCHEDULE_71",
+  "title": "Schedule 71 — Income Inclusion for Non-CCPC Investment Income",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "is_substantive_ccpc": {
+      "title": "Substantive CCPC under s.248(1)?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('substantive_ccpc')"
+      }
+    },
+    "investment_income": {
+      "title": "Investment income (non-active)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2', 440)"
+      }
+    },
+    "additional_tax": {
+      "title": "Additional tax (substantive CCPC at CCPC ART rate)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_substantive_ccpc'), line('investment_income') * 0.10667, 0)",
+        "comment": "ITA s.123.3 extended via substantive-CCPC rules."
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Disability supports deduction (line 21500) — T929",
+  "description": "ON, age 40, single, $60,000 T4. Filer has a disability and paid $5,000 for attendant care to enable employment. Deductible at line 21500 (ITA s.64).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 40,
+    "has_dtc_certificate": true,
+    "disability_supports_total": 5000
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 60000,
+        "16": 3570,
+        "18": 996,
+        "22": 8500
+      }
+    }
+  ],
+  "manual": {
+    "T1": {}
+  },
+  "expected": {
+    "T1": {
+      "10100": 60000,
+      "21500": 5000,
+      "23400": 54400,
+      "23600": 54400,
+      "26000": 54400,
+      "43700": 8500
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "ITA s.64: deduction for disability-related supports (attendant care, sign language interpreter, note-taker, etc.) that enable employment, business, or education.",
+    "Form T929 details the calculation; deduction is min(supports cost, employment income + bursaries).",
+    "DTC certificate alone is not required for line 21500 — it's about the supports enabling work/study."
+  ]
+}

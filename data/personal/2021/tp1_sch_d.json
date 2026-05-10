@@ -1,0 +1,126 @@
+{
+  "form_code": "TP1_SCH_D",
+  "title": "TP-1 Schedule D — Solidarity Tax Credit",
+  "form_type": "schedule",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 61600.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 58100.0,
+      "rate_employee_employer": 0.0545,
+      "max_contribution_employee": 3166.45
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 56300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 889.54,
+        "max_premium_employer": 1245.36
+      },
+      "quebec": {
+        "max_insurable": 56300.0,
+        "rate": 0.0118,
+        "max_premium_employee": 664.34,
+        "max_premium_employer": 930.08
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "qst_component": {
+      "title": "QST component",
+      "type": "money",
+      "section": "components",
+      "source": {
+        "kind": "computed",
+        "formula": "333 + if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', 105, 0)",
+        "comment": "$333 base + $105 if married/common-law (2025).",
+        "formula_resolved": "333 + if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', 105, 0)"
+      }
+    },
+    "housing_component": {
+      "title": "Housing component",
+      "type": "money",
+      "section": "components",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('housing_status') == 'owner', 698, if_else(filing('housing_status') == 'tenant', 689, if_else(filing('housing_status') == 'northern_village', 193, 0)))",
+        "comment": "Owner $698 / Tenant $689 / Northern-village resident $193 (2025). Plus per-roommate adjustment.",
+        "formula_resolved": "if_else(filing('housing_status') == 'owner', 698, if_else(filing('housing_status') == 'tenant', 689, if_else(filing('housing_status') == 'northern_village', 193, 0)))"
+      }
+    },
+    "northern_village_component": {
+      "title": "Northern village component",
+      "type": "money",
+      "section": "components",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('lives_northern_village'), 1976, 0)",
+        "comment": "$1,976 (filer) + $1,976 (spouse if applicable) for Northern Village residents.",
+        "formula_resolved": "if_else(filing('lives_northern_village'), 1976, 0)"
+      }
+    },
+    "before_phaseout": {
+      "title": "Sum before income phase-out",
+      "type": "money",
+      "section": "components",
+      "source": {
+        "kind": "computed",
+        "formula": "line('qst_component') + line('housing_component') + line('northern_village_component')",
+        "formula_resolved": "line('qst_component') + line('housing_component') + line('northern_village_component')"
+      }
+    },
+    "phaseout_reduction": {
+      "title": "Income phase-out reduction (6% over $42,460)",
+      "type": "money",
+      "section": "components",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('TP1', 276) + filing('spouse_net_income') - 42460) * 0.06",
+        "comment": "Threshold $42,460 (single) / $42,460 (couple) for 2025; 6% phase-out.",
+        "formula_resolved": "non_neg(line('TP1', 276) + filing('spouse_net_income') - 42460) * 0.06"
+      }
+    },
+    "credit": {
+      "title": "Solidarity credit (refundable)",
+      "type": "money",
+      "section": "credit",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('before_phaseout') - line('phaseout_reduction'))",
+        "feeds_t1_line": "454",
+        "formula_resolved": "non_neg(line('before_phaseout') - line('phaseout_reduction'))"
+      }
+    }
+  }
+}

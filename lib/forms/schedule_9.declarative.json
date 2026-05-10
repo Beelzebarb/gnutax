@@ -1,0 +1,63 @@
+{
+  "form_code": "Schedule_9",
+  "title": "Donations and Gifts",
+  "form_type": "schedule",
+  "feeds_form": "T1",
+  "feeds_line": "34900",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "33700": {
+      "title": "Total donations to registered charities + government",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "46"
+      }
+    },
+    "33500_pct": {
+      "title": "Donations limit (75% of net income, 100% in year of death)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1', 23600) * 0.75"
+      }
+    },
+    "34000": {
+      "title": "Eligible amount of charitable donations claimed",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(min(line(33700), line('33500_pct')), line('T1', 23600) * 0.75)",
+        "comment": "ITA s.118.1(1) total charitable gifts cap: 75% of net income. Excess can be carried forward 5 years."
+      }
+    },
+    "34200": {
+      "title": "Cultural and ecological gifts",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "34900": {
+      "title": "Donations and gifts (federal credit)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line(34000), 200) * 0.15 + max(0, line(34000) - 200) * 0.29 + line(34200) * 0.33",
+        "feeds_t1_line": "34900",
+        "comment": "ITA s.118.1: 15% on first $200; 29% on remainder (or 33% if income above the 33% bracket); 33% on cultural/ecological gifts."
+      }
+    }
+  }
+}

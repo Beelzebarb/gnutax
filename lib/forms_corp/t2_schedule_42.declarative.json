@@ -1,0 +1,55 @@
+{
+  "form_code": "T2_SCHEDULE_42",
+  "title": "Schedule 42 — Calculation of Unused Part I Tax Credit",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "itc_unused_cf_open": {
+      "title": "ITC carryforward opening",
+      "type": "money",
+      "section": "itc",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_itc_cf')"
+      }
+    },
+    "itc_used_this_year": {
+      "title": "ITC used this year",
+      "type": "money",
+      "section": "itc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2_SCHEDULE_31', 'itc_claimed_current_year')"
+      }
+    },
+    "itc_cf_close": {
+      "title": "ITC CF closing",
+      "type": "money",
+      "section": "itc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2_SCHEDULE_31', 'close_corp_itc_cf')"
+      }
+    },
+    "ftc_business_excess_cf": {
+      "title": "Business FTC excess CF (10-year)",
+      "type": "money",
+      "section": "ftc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2_SCHEDULE_21', 'total_business_excess_cf')"
+      }
+    }
+  }
+}

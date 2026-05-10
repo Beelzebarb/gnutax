@@ -1,0 +1,45 @@
+{
+  "name": "Loss carryback request (T1A)",
+  "description": "ON, age 50, self-employed had business loss of $20,000 in 2025. Wants to carry the loss BACK 3 years to recover tax paid in 2022. Tests T1A loss carryback (doesn't change current year T1 directly — separate request).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 50
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 50000,
+        "16": 2975,
+        "18": 830,
+        "22": 7000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {},
+    "T2125": {
+      "9946": -20000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 50000,
+      "13500": -20000,
+      "15000": 30000,
+      "23600": 29500,
+      "26000": 29500,
+      "43700": 7000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Self-employment LOSS reduces total income to $30,000 in current year.",
+    "Form T1A: request to carry back the unused portion to 2022/2023/2024 returns.",
+    "ITA s.111(1)(a) non-capital loss carryback: 3 prior years + 20 forward.",
+    "Engine accepts negative line 13500 = $20K loss. Net income = $30K (T4 minus loss).",
+    "Tests negative income propagation."
+  ]
+}

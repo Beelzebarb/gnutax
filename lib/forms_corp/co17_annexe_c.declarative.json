@@ -1,0 +1,108 @@
+{
+  "form_code": "CO17_ANNEXE_C",
+  "title": "CO-17 Annexe C — Capital Cost Allowance (Quebec)",
+  "form_type": "co17_schedule",
+  "feeds_form": "CO17",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "qc_uccc_class_8_open": {
+      "title": "Class 8 UCC opening (QC)",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "computed",
+        "formula": "state('qc_corp_class_8_ucc')"
+      }
+    },
+    "qc_additions_class_8": {
+      "title": "Class 8 additions",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "qc_dispositions_class_8": {
+      "title": "Class 8 dispositions",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "qc_cca_class_8": {
+      "title": "Class 8 CCA (20% AccII)",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('qc_uccc_class_8_open') + line('qc_additions_class_8') * 1.5 - line('qc_dispositions_class_8')) * 0.20"
+      }
+    },
+    "qc_uccc_class_8_close": {
+      "title": "Class 8 UCC closing",
+      "type": "money",
+      "section": "class_8",
+      "state_out_key": "qc_corp_class_8_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('qc_uccc_class_8_open') + line('qc_additions_class_8') - line('qc_dispositions_class_8') - line('qc_cca_class_8'))"
+      }
+    },
+    "qc_uccc_class_53_open": {
+      "title": "Class 53 UCC opening (M&P)",
+      "type": "money",
+      "section": "class_53",
+      "source": {
+        "kind": "computed",
+        "formula": "state('qc_corp_class_53_ucc')"
+      }
+    },
+    "qc_additions_class_53": {
+      "title": "Class 53 additions",
+      "type": "money",
+      "section": "class_53",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "qc_cca_class_53": {
+      "title": "Class 53 CCA (50% AccII)",
+      "type": "money",
+      "section": "class_53",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('qc_uccc_class_53_open') + line('qc_additions_class_53') * 1.5) * 0.50"
+      }
+    },
+    "qc_uccc_class_53_close": {
+      "title": "Class 53 UCC closing",
+      "type": "money",
+      "section": "class_53",
+      "state_out_key": "qc_corp_class_53_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('qc_uccc_class_53_open') + line('qc_additions_class_53') - line('qc_cca_class_53'))"
+      }
+    },
+    "qc_total_cca": {
+      "title": "Total QC CCA claimed",
+      "type": "money",
+      "section": "total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('qc_cca_class_8') + line('qc_cca_class_53')"
+      }
+    }
+  }
+}

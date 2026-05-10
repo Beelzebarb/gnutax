@@ -1,0 +1,31 @@
+{
+  "name": "Self-employed (T2125 net business income)",
+  "description": "ON resident, age 45, no T4 (no employment). Self-employment net business income $50,000 reported on T2125 line 9946. Tests cross-form: T2125 9946 -> T1 13500.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 45
+  },
+  "slips": [],
+  "manual": {
+    "T2125": {
+      "9946": 50000
+    }
+  },
+  "expected": {
+    "T1": {
+      "13500": 50000,
+      "15000": 50000,
+      "23600": 50000,
+      "26000": 50000,
+      "30000": 16129
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "T2125 9946 (your net income) = $50,000 manual entry",
+    "Should propagate to T1 line 13500 via from_form (declarative on T1.13500 says feeds from T2125)",
+    "Plus CPP self-employment contribution would normally apply (line 31000/22200/42100) but Schedule 8 wiring not yet asserted."
+  ]
+}

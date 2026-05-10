@@ -1,0 +1,33 @@
+{
+  "name": "Self-employed fishing income (T2121)",
+  "description": "NL, age 45, single, commercial fisher. Net fishing income $35,000 (T2121) → T1 line 14300.",
+  "year": 2025,
+  "province": "NL",
+  "filing": {
+    "marital_status": "single",
+    "age": 45
+  },
+  "slips": [],
+  "manual": {
+    "T1": {},
+    "T2121": {
+      "gross_revenue": 40000,
+      "expenses": 5000
+    }
+  },
+  "expected": {
+    "T1": {
+      "14300": 35000,
+      "15000": 35000,
+      "23600": 35000,
+      "26000": 35000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "T2121 = Statement of Fishing Activities.",
+    "Net fishing income → T1 line 14300.",
+    "Fishers are eligible for the qualified fishing property capital gains exemption (line 25400) similar to farmers.",
+    "Tests NL fishing income flow."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "form_code": "AT1_SCHEDULE_3",
+  "title": "AT1 Schedule 3 — Capital Cost Allowance (AB)",
+  "form_type": "at1_schedule",
+  "feeds_form": "AT1",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "ab_uccc_class_8_open": {
+      "title": "Class 8 UCC opening (AB)",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "computed",
+        "formula": "state('ab_corp_class_8_ucc')"
+      }
+    },
+    "ab_additions_class_8": {
+      "title": "Class 8 additions",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "ab_dispositions_class_8": {
+      "title": "Class 8 dispositions",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "ab_cca_class_8": {
+      "title": "Class 8 CCA (20% AccII)",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('ab_uccc_class_8_open') + line('ab_additions_class_8') * 1.5 - line('ab_dispositions_class_8')) * 0.20"
+      }
+    },
+    "ab_uccc_class_8_close": {
+      "title": "Class 8 UCC closing",
+      "type": "money",
+      "section": "class_8",
+      "state_out_key": "ab_corp_class_8_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('ab_uccc_class_8_open') + line('ab_additions_class_8') - line('ab_dispositions_class_8') - line('ab_cca_class_8'))"
+      }
+    },
+    "ab_total_cca": {
+      "title": "Total AB CCA",
+      "type": "money",
+      "section": "total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('ab_cca_class_8')"
+      }
+    }
+  }
+}

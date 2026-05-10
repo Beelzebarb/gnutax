@@ -1,0 +1,999 @@
+{
+  "year": 2023,
+  "currency": "CAD",
+  "sources": {
+    "brackets": "https://www.canada.ca/api/assets/cra-arc/content-fragments/income-tax-rates.json",
+    "indexed_amounts": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "cpp": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "ei": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+  },
+  "federal": {
+    "tax_brackets": [
+      {
+        "lower": 0,
+        "upper": 53359.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 53359.0,
+        "upper": 106717.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 106717.0,
+        "upper": 165430.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 165430.0,
+        "upper": 235675.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 235675.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "non_refundable_credit_rate": 0.15,
+    "indexed_amounts": {
+      "indexation_increase_per_year__indexation_increase": {
+        "value_string": "6.3%",
+        "caption": "Indexation increase per year",
+        "description": "Indexation increase",
+        "value_money": 6.3,
+        "value_pct": 0.063
+      },
+      "tax_bracket_thresholds__taxable_income_above_which_the_20_5_bracket_begins": {
+        "value_string": "$53,359",
+        "caption": "Tax bracket thresholds",
+        "description": "Taxable income above which the 20.5% bracket begins",
+        "value_money": 53359.0,
+        "value_pct": null
+      },
+      "tax_bracket_thresholds__taxable_income_above_which_the_26_bracket_begins": {
+        "value_string": "$106,717",
+        "caption": "Tax bracket thresholds",
+        "description": "Taxable income above which the 26% bracket begins",
+        "value_money": 106717.0,
+        "value_pct": null
+      },
+      "tax_bracket_thresholds__taxable_income_above_which_the_29_bracket_begins": {
+        "value_string": "$165,430",
+        "caption": "Tax bracket thresholds",
+        "description": "Taxable income above which the 29% bracket begins",
+        "value_money": 165430.0,
+        "value_pct": null
+      },
+      "tax_bracket_thresholds__taxable_income_above_which_the_33_bracket_begins": {
+        "value_string": "$235,675",
+        "caption": "Tax bracket thresholds",
+        "description": "Taxable income above which the 33% bracket begins",
+        "value_money": 235675.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins": {
+        "value_string": "$13,520",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Basic personal amount for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins",
+        "value_money": 13520.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__maximum_enhanced_amount_of_the_basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_less_than_the_amount_at_which_the_33_tax_bracket_begins": {
+        "value_string": "$1,480",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Maximum enhanced amount of the basic personal amount for individuals whose net income for the year is less than the amount at which the 33% tax bracket begins",
+        "value_money": 1480.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins": {
+        "value_string": "$15,000",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Basic personal amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins",
+        "value_money": 15000.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_the_amount_at_which_the_33_tax_bracket_begins": {
+        "value_string": "$13,520",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Spouse or common-law partner amount (maximum) for individuals whose net income for the year is greater than the amount at which the 33% tax bracket begins",
+        "value_money": 13520.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins": {
+        "value_string": "$15,000",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Spouse or common-law partner amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins",
+        "value_money": 15000.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner": {
+        "value_string": "$16,019",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Spouse or common-law partner amount for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependent spouse or common-law partner)",
+        "value_money": 16019.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner": {
+        "value_string": "$17,499",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Spouse or common-law partner amount for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependent spouse or common-law partner)",
+        "value_money": 17499.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins": {
+        "value_string": "$13,520",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Amount for an eligible dependant (maximum) for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins",
+        "value_money": 13520.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins": {
+        "value_string": "$15,000",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Amount for an eligible dependant (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins",
+        "value_money": 15000.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant": {
+        "value_string": "$16,019",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Amount for an eligible dependant for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependant)",
+        "value_money": 16019.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant": {
+        "value_string": "$17,499",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Amount for an eligible dependant for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins (maximum if eligible for the Canada caregiver amount for a dependant)",
+        "value_money": 17499.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_children_under_age_18_a_dependant_spouse_or_common_law_partner_an_eligible_dependant": {
+        "value_string": "$2,499",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Canada caregiver amount for children under age 18, a dependant spouse or common-law partner, an eligible dependant",
+        "value_money": 2499.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__age_amount": {
+        "value_string": "$8,396",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Age amount",
+        "value_money": 8396.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_age_amount": {
+        "value_string": "$42,335",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Net income threshold for age amount",
+        "value_money": 42335.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__canada_employment_amount_maximum": {
+        "value_string": "$1,368",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Canada employment amount (maximum)",
+        "value_money": 1368.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_other_infirm_dependants_age_18_or_older_maximum_amount": {
+        "value_string": "$7,999",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Canada caregiver amount for other infirm dependants age 18 or older (maximum amount)",
+        "value_money": 7999.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_canada_caregiver_amount": {
+        "value_string": "$18,783",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Net income threshold for Canada caregiver amount",
+        "value_money": 18783.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__disability_amount": {
+        "value_string": "$9,428",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Disability amount",
+        "value_money": 9428.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__supplement_for_children_with_disabilities_maximum": {
+        "value_string": "$5,500",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Supplement for children with disabilities (maximum)",
+        "value_money": 5500.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__threshold_relating_to_allowable_child_care_and_attendant_care_expenses": {
+        "value_string": "$3,221",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Threshold relating to allowable child care and attendant care expenses",
+        "value_money": 3221.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__adoption_expenses_maximum_per_adoption": {
+        "value_string": "$18,210",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Adoption expenses (maximum per adoption)",
+        "value_money": 18210.0,
+        "value_pct": null
+      },
+      "amounts_relating_to_non_refundable_tax_credits__medical_expense_tax_credit_3_of_net_income_ceiling": {
+        "value_string": "$2,635",
+        "caption": "Amounts relating to non-refundable tax credits",
+        "description": "Medical expense tax credit (3% of net income ceiling)",
+        "value_money": 2635.0,
+        "value_pct": null
+      },
+      "old_age_security_repayment__old_age_security_repayment_threshold": {
+        "value_string": "$86,912",
+        "caption": "Old age security repayment",
+        "description": "Old age security repayment threshold",
+        "value_money": 86912.0,
+        "value_pct": null
+      },
+      "certain_board_and_lodging_allowances_paid_to_players_on_sports_teams_or_members_of_recreation_programs__income_exclusion_maximum_per_month": {
+        "value_string": "$411",
+        "caption": "Certain board and lodging allowances paid to players on sports teams or members of recreation programs",
+        "description": "Income exclusion (maximum per month)",
+        "value_money": 411.0,
+        "value_pct": null
+      },
+      "tradesperson_s_tools_deduction__threshold_amount_relating_to_cost_of_eligible_tools": {
+        "value_string": "$1,368",
+        "caption": "Tradesperson’s tools deduction",
+        "description": "Threshold amount relating to cost of eligible tools",
+        "value_money": 1368.0,
+        "value_pct": null
+      },
+      "canada_training_credit_ctc__minimum_working_income_threshold": {
+        "value_string": "$10,994",
+        "caption": "Canada training credit (CTC)",
+        "description": "Minimum working income threshold",
+        "value_money": 10994.0,
+        "value_pct": null
+      },
+      "canada_training_credit_ctc__maximum_net_income": {
+        "value_string": "$155,625",
+        "caption": "Canada training credit (CTC)",
+        "description": "Maximum net income",
+        "value_money": 155625.0,
+        "value_pct": null
+      },
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__adult_maximum": {
+        "value_string": "$325",
+        "caption": "Canada Groceries and Essentials Benefit (formerly Goods and services tax/harmonized sales tax credit)",
+        "description": "Adult maximum",
+        "value_money": 325.0,
+        "value_pct": null
+      },
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__child_maximum": {
+        "value_string": "$171",
+        "caption": "Canada Groceries and Essentials Benefit (formerly Goods and services tax/harmonized sales tax credit)",
+        "description": "Child maximum",
+        "value_money": 171.0,
+        "value_pct": null
+      },
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__single_supplement": {
+        "value_string": "$171",
+        "caption": "Canada Groceries and Essentials Benefit (formerly Goods and services tax/harmonized sales tax credit)",
+        "description": "Single supplement",
+        "value_money": 171.0,
+        "value_pct": null
+      },
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__phase_in_threshold_for_the_single_supplement": {
+        "value_string": "$10,544",
+        "caption": "Canada Groceries and Essentials Benefit (formerly Goods and services tax/harmonized sales tax credit)",
+        "description": "Phase-in threshold for the single supplement",
+        "value_money": 10544.0,
+        "value_pct": null
+      },
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__family_net_income_at_which_credit_begins_to_phase_out": {
+        "value_string": "$42,335",
+        "caption": "Canada Groceries and Essentials Benefit (formerly Goods and services tax/harmonized sales tax credit)",
+        "description": "Family net income at which credit begins to phase out",
+        "value_money": 42335.0,
+        "value_pct": null
+      },
+      "tax_free_savings_account_tfsa__annual_tfsa_dollar_limit": {
+        "value_string": "$6,500",
+        "caption": "Tax-free savings account (TFSA)",
+        "description": "Annual TFSA dollar limit",
+        "value_money": 6500.0,
+        "value_pct": null
+      },
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit": {
+        "value_string": "$971,190",
+        "caption": "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares",
+        "description": "Exemption limit",
+        "value_money": 971190.0,
+        "value_pct": null
+      },
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_before_june_25_2024": {
+        "value_string": "NA",
+        "caption": "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares",
+        "description": "Exemption limit – before June 25, 2024",
+        "value_money": null,
+        "value_pct": null
+      },
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_after_june_24_2024": {
+        "value_string": "NA",
+        "caption": "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares",
+        "description": "Exemption limit – after June 24, 2024",
+        "value_money": null,
+        "value_pct": null
+      },
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_exemption_amount_for_qualified_farm_or_fishing_property": {
+        "value_string": "$28,810",
+        "caption": "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares",
+        "description": "Additional exemption amount for qualified farm or fishing property",
+        "value_money": 28810.0,
+        "value_pct": null
+      },
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_deduction_amount_for_qualified_farm_or_fishing_property_since_of_the_capital_gain_is_taxable": {
+        "value_string": "$14,405",
+        "caption": "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares",
+        "description": "Additional deduction amount for qualified farm or fishing property (since ½ of the capital gain is taxable)",
+        "value_money": 14405.0,
+        "value_pct": null
+      },
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_since_of_the_capital_gain_is_taxable": {
+        "value_string": "$485,595",
+        "caption": "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares",
+        "description": "Deduction limit (since ½ of the capital gain is taxable)",
+        "value_money": 485595.0,
+        "value_pct": null
+      },
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_before_june_25_2024_since_of_the_capital_gain_is_taxable": {
+        "value_string": "NA",
+        "caption": "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares",
+        "description": "Deduction limit before June 25, 2024 (since ½ of the capital gain is taxable)",
+        "value_money": null,
+        "value_pct": null
+      },
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_after_june_24_2024_since_of_the_capital_gain_is_taxable": {
+        "value_string": "NA",
+        "caption": "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares",
+        "description": "Deduction limit after June 24, 2024 (since ½ of the capital gain is taxable)",
+        "value_money": null,
+        "value_pct": null
+      },
+      "canada_child_benefit_ccb__ccb_base_benefit_child_under_age_6": {
+        "value_string": "$7,437",
+        "caption": "Canada child benefit (CCB)",
+        "description": "CCB (base benefit, child under age 6)",
+        "value_money": 7437.0,
+        "value_pct": null
+      },
+      "canada_child_benefit_ccb__ccb_base_benefit_child_aged_6_to_17": {
+        "value_string": "$6,275",
+        "caption": "Canada child benefit (CCB)",
+        "description": "CCB (base benefit, child aged 6 to 17)",
+        "value_money": 6275.0,
+        "value_pct": null
+      },
+      "canada_child_benefit_ccb__adjusted_family_net_income_at_which_phase_out_begins": {
+        "value_string": "$34,863",
+        "caption": "Canada child benefit (CCB)",
+        "description": "Adjusted family net income at which phase out begins",
+        "value_money": 34863.0,
+        "value_pct": null
+      },
+      "canada_child_benefit_ccb__second_phase_out_threshold": {
+        "value_string": "$75,537",
+        "caption": "Canada child benefit (CCB)",
+        "description": "Second phase out threshold",
+        "value_money": 75537.0,
+        "value_pct": null
+      },
+      "canada_child_benefit_ccb__base_phase_out_amount_for_one_eligible_child": {
+        "value_string": "$2,847",
+        "caption": "Canada child benefit (CCB)",
+        "description": "Base phase out amount for one eligible child",
+        "value_money": 2847.0,
+        "value_pct": null
+      },
+      "canada_child_benefit_ccb__base_phase_out_amount_for_two_eligible_children": {
+        "value_string": "$5,491",
+        "caption": "Canada child benefit (CCB)",
+        "description": "Base phase out amount for two eligible children",
+        "value_money": 5491.0,
+        "value_pct": null
+      },
+      "canada_child_benefit_ccb__base_phase_out_amount_for_three_eligible_children": {
+        "value_string": "$7,728",
+        "caption": "Canada child benefit (CCB)",
+        "description": "Base phase out amount for three eligible children",
+        "value_money": 7728.0,
+        "value_pct": null
+      },
+      "canada_child_benefit_ccb__base_phase_out_amount_for_four_or_more_eligible_children": {
+        "value_string": "$9,355",
+        "caption": "Canada child benefit (CCB)",
+        "description": "Base phase out amount for four or more eligible children",
+        "value_money": 9355.0,
+        "value_pct": null
+      },
+      "child_disability_benefit_cdb__maximum_benefit": {
+        "value_string": "$3,173",
+        "caption": "Child disability benefit (CDB)",
+        "description": "Maximum benefit",
+        "value_money": 3173.0,
+        "value_pct": null
+      },
+      "child_disability_benefit_cdb__family_net_income_threshold_for_phase_out": {
+        "value_string": "$75,537",
+        "caption": "Child disability benefit (CDB)",
+        "description": "Family net income threshold for phase out",
+        "value_money": 75537.0,
+        "value_pct": null
+      },
+      "children_s_special_allowance_csa__csa_base_amount": {
+        "value_string": "",
+        "caption": "Children’s special allowance (CSA)",
+        "description": "CSA base amount",
+        "value_money": null,
+        "value_pct": null
+      },
+      "federal_canada_workers_benefit_cwb__minimum_working_income_threshold": {
+        "value_string": "$3,000",
+        "caption": "Federal Canada Workers Benefit (CWB)",
+        "description": "Minimum working income threshold",
+        "value_money": 3000.0,
+        "value_pct": null
+      },
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_single_individuals_with_no_children": {
+        "value_string": "$1,518",
+        "caption": "Federal Canada Workers Benefit (CWB)",
+        "description": "Maximum benefit for single individuals with no children",
+        "value_money": 1518.0,
+        "value_pct": null
+      },
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_families": {
+        "value_string": "$2,616",
+        "caption": "Federal Canada Workers Benefit (CWB)",
+        "description": "Maximum benefit for families",
+        "value_money": 2616.0,
+        "value_pct": null
+      },
+      "federal_canada_workers_benefit_cwb__adjusted_net_income_at_which_the_benefit_begins_to_phase_out_for_single_individuals_with_no_children": {
+        "value_string": "$24,975",
+        "caption": "Federal Canada Workers Benefit (CWB)",
+        "description": "Adjusted net income at which the benefit begins to phase out for single individuals with no children",
+        "value_money": 24975.0,
+        "value_pct": null
+      },
+      "federal_canada_workers_benefit_cwb__adjusted_family_net_income_at_which_the_benefit_begins_to_phase_out_for_families": {
+        "value_string": "$28,494",
+        "caption": "Federal Canada Workers Benefit (CWB)",
+        "description": "Adjusted family net income at which the benefit begins to phase out for families",
+        "value_money": 28494.0,
+        "value_pct": null
+      },
+      "federal_canada_workers_benefit_cwb__secondary_earner_exemption": {
+        "value_string": "$15,239",
+        "caption": "Federal Canada Workers Benefit (CWB)",
+        "description": "Secondary earner exemption",
+        "value_money": 15239.0,
+        "value_pct": null
+      },
+      "cwb_disability_supplement__minimum_working_income_threshold": {
+        "value_string": "$1,150",
+        "caption": "CWB disability supplement",
+        "description": "Minimum working income threshold",
+        "value_money": 1150.0,
+        "value_pct": null
+      },
+      "cwb_disability_supplement__maximum_supplement": {
+        "value_string": "$784",
+        "caption": "CWB disability supplement",
+        "description": "Maximum supplement",
+        "value_money": 784.0,
+        "value_pct": null
+      },
+      "cwb_disability_supplement__adjusted_net_income_at_which_the_supplement_begins_to_phase_out_for_single_individuals_with_no_children": {
+        "value_string": "$35,098",
+        "caption": "CWB disability supplement",
+        "description": "Adjusted net income at which the supplement begins to phase out for single individuals with no children",
+        "value_money": 35098.0,
+        "value_pct": null
+      },
+      "cwb_disability_supplement__adjusted_family_net_income_at_which_the_supplement_begins_to_phase_out_for_families": {
+        "value_string": "$45,932",
+        "caption": "CWB disability supplement",
+        "description": "Adjusted family net income at which the supplement begins to phase out for families",
+        "value_money": 45932.0,
+        "value_pct": null
+      }
+    },
+    "amt": {
+      "exemption": 40000,
+      "rate": 0.15
+    }
+  },
+  "cpp": {
+    "max_pensionable": 66600.0,
+    "basic_exemption": 3500.0,
+    "max_contributory": 63100.0,
+    "rate_employee_employer": 0.059500000000000004,
+    "max_contribution_employee": 3754.45
+  },
+  "ei": {
+    "federal": {
+      "max_insurable": 61500.0,
+      "rate": 0.0163,
+      "max_premium_employee": 1002.45,
+      "max_premium_employer": 1403.43
+    },
+    "quebec": {
+      "max_insurable": 61500.0,
+      "rate": 0.0127,
+      "max_premium_employee": 781.05,
+      "max_premium_employer": 1093.47
+    }
+  },
+  "provinces": {
+    "NL": {
+      "name": "Newfoundland and Labrador",
+      "code": "NL",
+      "tax_brackets": [
+        {
+          "lower": 0,
+          "upper": 41457.0,
+          "rate": 0.087
+        },
+        {
+          "lower": 41457.0,
+          "upper": 82913.0,
+          "rate": 0.145
+        },
+        {
+          "lower": 82913.0,
+          "upper": 148027.0,
+          "rate": 0.158
+        },
+        {
+          "lower": 148027.0,
+          "upper": 207239.0,
+          "rate": 0.17800000000000002
+        },
+        {
+          "lower": 207239.0,
+          "upper": 264750.0,
+          "rate": 0.198
+        },
+        {
+          "lower": 264750.0,
+          "upper": 529500.0,
+          "rate": 0.20800000000000002
+        },
+        {
+          "lower": 529500.0,
+          "upper": 1059000.0,
+          "rate": 0.213
+        },
+        {
+          "lower": 1059000.0,
+          "upper": null,
+          "rate": 0.218
+        }
+      ],
+      "non_refundable_credit_rate": 0.087
+    },
+    "PE": {
+      "name": "Prince Edward Island",
+      "code": "PE",
+      "tax_brackets": [
+        {
+          "lower": 0,
+          "upper": 31984.0,
+          "rate": 0.098
+        },
+        {
+          "lower": 31984.0,
+          "upper": 63969.0,
+          "rate": 0.138
+        },
+        {
+          "lower": 63969.0,
+          "upper": null,
+          "rate": 0.16699999999999998
+        }
+      ],
+      "non_refundable_credit_rate": 0.098
+    },
+    "NS": {
+      "name": "Nova Scotia",
+      "code": "NS",
+      "tax_brackets": [
+        {
+          "lower": 0,
+          "upper": 29590.0,
+          "rate": 0.08789999999999999
+        },
+        {
+          "lower": 29590.0,
+          "upper": 59180.0,
+          "rate": 0.1495
+        },
+        {
+          "lower": 59180.0,
+          "upper": 93000.0,
+          "rate": 0.16670000000000001
+        },
+        {
+          "lower": 93000.0,
+          "upper": 150000.0,
+          "rate": 0.175
+        },
+        {
+          "lower": 150000.0,
+          "upper": null,
+          "rate": 0.21
+        }
+      ],
+      "non_refundable_credit_rate": 0.08789999999999999
+    },
+    "NB": {
+      "name": "New Brunswick",
+      "code": "NB",
+      "tax_brackets": [
+        {
+          "lower": 0,
+          "upper": 47715.0,
+          "rate": 0.094
+        },
+        {
+          "lower": 47715.0,
+          "upper": 95431.0,
+          "rate": 0.14
+        },
+        {
+          "lower": 95431.0,
+          "upper": 176756.0,
+          "rate": 0.16
+        },
+        {
+          "lower": 176756.0,
+          "upper": null,
+          "rate": 0.195
+        }
+      ],
+      "non_refundable_credit_rate": 0.094
+    },
+    "QC": {
+      "name": "Quebec",
+      "code": "QC",
+      "tax_brackets": [],
+      "non_refundable_credit_rate": null
+    },
+    "ON": {
+      "name": "Ontario",
+      "code": "ON",
+      "tax_brackets": [
+        {
+          "lower": 0,
+          "upper": 49231.0,
+          "rate": 0.050499999999999996
+        },
+        {
+          "lower": 49231.0,
+          "upper": 98463.0,
+          "rate": 0.0915
+        },
+        {
+          "lower": 98463.0,
+          "upper": 150000.0,
+          "rate": 0.1116
+        },
+        {
+          "lower": 150000.0,
+          "upper": 220000.0,
+          "rate": 0.1216
+        },
+        {
+          "lower": 220000.0,
+          "upper": null,
+          "rate": 0.1316
+        }
+      ],
+      "non_refundable_credit_rate": 0.050499999999999996
+    },
+    "MB": {
+      "name": "Manitoba",
+      "code": "MB",
+      "tax_brackets": [
+        {
+          "lower": 0,
+          "upper": 36842.0,
+          "rate": 0.10800000000000001
+        },
+        {
+          "lower": 36842.0,
+          "upper": 79625.0,
+          "rate": 0.1275
+        },
+        {
+          "lower": 79625.0,
+          "upper": null,
+          "rate": 0.174
+        }
+      ],
+      "non_refundable_credit_rate": 0.10800000000000001
+    },
+    "SK": {
+      "name": "Saskatchewan",
+      "code": "SK",
+      "tax_brackets": [
+        {
+          "lower": 0,
+          "upper": 49720.0,
+          "rate": 0.105
+        },
+        {
+          "lower": 49720.0,
+          "upper": 142058.0,
+          "rate": 0.125
+        },
+        {
+          "lower": 142058.0,
+          "upper": null,
+          "rate": 0.145
+        }
+      ],
+      "non_refundable_credit_rate": 0.105
+    },
+    "AB": {
+      "name": "Alberta",
+      "code": "AB",
+      "tax_brackets": [
+        {
+          "lower": 0,
+          "upper": 142292.0,
+          "rate": 0.1
+        },
+        {
+          "lower": 142292.0,
+          "upper": 170751.0,
+          "rate": 0.12
+        },
+        {
+          "lower": 170751.0,
+          "upper": 227668.0,
+          "rate": 0.13
+        },
+        {
+          "lower": 227668.0,
+          "upper": 341502.0,
+          "rate": 0.14
+        },
+        {
+          "lower": 341502.0,
+          "upper": null,
+          "rate": 0.15
+        }
+      ],
+      "non_refundable_credit_rate": 0.1
+    },
+    "BC": {
+      "name": "British Columbia",
+      "code": "BC",
+      "tax_brackets": [
+        {
+          "lower": 0,
+          "upper": 45654.0,
+          "rate": 0.0506
+        },
+        {
+          "lower": 45654.0,
+          "upper": 91310.0,
+          "rate": 0.077
+        },
+        {
+          "lower": 91310.0,
+          "upper": 104835.0,
+          "rate": 0.105
+        },
+        {
+          "lower": 104835.0,
+          "upper": 127299.0,
+          "rate": 0.1229
+        },
+        {
+          "lower": 127299.0,
+          "upper": 172602.0,
+          "rate": 0.147
+        },
+        {
+          "lower": 172602.0,
+          "upper": 240716.0,
+          "rate": 0.168
+        },
+        {
+          "lower": 240716.0,
+          "upper": null,
+          "rate": 0.205
+        }
+      ],
+      "non_refundable_credit_rate": 0.0506
+    },
+    "YT": {
+      "name": "Yukon",
+      "code": "YT",
+      "tax_brackets": [
+        {
+          "lower": 0,
+          "upper": 53359.0,
+          "rate": 0.064
+        },
+        {
+          "lower": 53359.0,
+          "upper": 106717.0,
+          "rate": 0.09
+        },
+        {
+          "lower": 106717.0,
+          "upper": 165430.0,
+          "rate": 0.109
+        },
+        {
+          "lower": 165430.0,
+          "upper": 500000.0,
+          "rate": 0.128
+        },
+        {
+          "lower": 500000.0,
+          "upper": null,
+          "rate": 0.15
+        }
+      ],
+      "non_refundable_credit_rate": 0.064
+    },
+    "NT": {
+      "name": "Northwest Territories",
+      "code": "NT",
+      "tax_brackets": [
+        {
+          "lower": 0,
+          "upper": 48326.0,
+          "rate": 0.059000000000000004
+        },
+        {
+          "lower": 48326.0,
+          "upper": 96655.0,
+          "rate": 0.086
+        },
+        {
+          "lower": 96655.0,
+          "upper": 157139.0,
+          "rate": 0.122
+        },
+        {
+          "lower": 157139.0,
+          "upper": null,
+          "rate": 0.1405
+        }
+      ],
+      "non_refundable_credit_rate": 0.059000000000000004
+    },
+    "NU": {
+      "name": "Nunavut",
+      "code": "NU",
+      "tax_brackets": [
+        {
+          "lower": 0,
+          "upper": 50877.0,
+          "rate": 0.04
+        },
+        {
+          "lower": 50877.0,
+          "upper": 101754.0,
+          "rate": 0.07
+        },
+        {
+          "lower": 101754.0,
+          "upper": 165429.0,
+          "rate": 0.09
+        },
+        {
+          "lower": 165429.0,
+          "upper": null,
+          "rate": 0.115
+        }
+      ],
+      "non_refundable_credit_rate": 0.04
+    }
+  },
+  "t2_corporate": {
+    "federal": {
+      "general_nominal": 0.38,
+      "abatement": 0.1,
+      "general_reduction": 0.13,
+      "general_net": 0.15,
+      "sbd_rate": 0.19,
+      "sbd_net_after_general": 0.09,
+      "sbd_limit": 500000,
+      "capital_gains_inclusion": 0.5,
+      "part_iv_tax": 0.3833,
+      "rdtoh_refund_rate": 0.3833
+    },
+    "provinces": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    },
+    "notes": [
+      "general_nominal - abatement - general_reduction = general_net",
+      "general_net + provincial_general = total general corporate rate",
+      "SBD rate replaces general_reduction for active business income up to sbd_limit"
+    ]
+  },
+  "qpip": {
+    "rate_employee": 0.00494,
+    "rate_self_employed": 0.00878,
+    "max_insurable_earnings": 91000
+  }
+}

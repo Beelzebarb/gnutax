@@ -1,0 +1,2710 @@
+{
+  "meta": {
+    "what_this_is": "Master pointer index for every (year, form) artifact in dist/. Grab one of these to use that form for that tax year — fully self-contained."
+  },
+  "by_year": {
+    "2013": {
+      "year": "2013",
+      "forms": [],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2013/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2013/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2013/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2013/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2013/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2013/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2013/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2013/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2013/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2013/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2013/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2013/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2013/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2013/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2013/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2013/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2013/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2013/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2013/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2014": {
+      "year": "2014",
+      "forms": [],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2014/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2014/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2014/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2014/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2014/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2014/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2014/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2014/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2014/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2014/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2014/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2014/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2014/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2014/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2014/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2014/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2014/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2014/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2014/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2015": {
+      "year": "2015",
+      "forms": [],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2015/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2015/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2015/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2015/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2015/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2015/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2015/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2015/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2015/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2015/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2015/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2015/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2015/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2015/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2015/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2015/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2015/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2015/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2015/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2016": {
+      "year": "2016",
+      "forms": [],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2016/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2016/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2016/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2016/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2016/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2016/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2016/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2016/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2016/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2016/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2016/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2016/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2016/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2016/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2016/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2016/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2016/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2016/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2016/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2017": {
+      "year": "2017",
+      "forms": [],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2017/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2017/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2017/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2017/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2017/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2017/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2017/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2017/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2017/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2017/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2017/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2017/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2017/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2017/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2017/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2017/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2017/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2017/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2017/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2018": {
+      "year": "2018",
+      "forms": [
+        {
+          "code": "FORM_428_AB",
+          "path": "dist/2018/form_428_ab.json",
+          "size_kb": 8.5
+        },
+        {
+          "code": "FORM_428_BC",
+          "path": "dist/2018/form_428_bc.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "FORM_428_MB",
+          "path": "dist/2018/form_428_mb.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_NB",
+          "path": "dist/2018/form_428_nb.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NL",
+          "path": "dist/2018/form_428_nl.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NS",
+          "path": "dist/2018/form_428_ns.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NT",
+          "path": "dist/2018/form_428_nt.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NU",
+          "path": "dist/2018/form_428_nu.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_ON",
+          "path": "dist/2018/form_428_on.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "FORM_428_PE",
+          "path": "dist/2018/form_428_pe.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_QC",
+          "path": "dist/2018/form_428_qc.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "FORM_428_SK",
+          "path": "dist/2018/form_428_sk.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_YT",
+          "path": "dist/2018/form_428_yt.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "RC381",
+          "path": "dist/2018/rc381.json",
+          "size_kb": 10.4
+        },
+        {
+          "code": "SCHEDULE_11",
+          "path": "dist/2018/schedule_11.json",
+          "size_kb": 5.9
+        },
+        {
+          "code": "SCHEDULE_3",
+          "path": "dist/2018/schedule_3.json",
+          "size_kb": 7.1
+        },
+        {
+          "code": "SCHEDULE_5",
+          "path": "dist/2018/schedule_5.json",
+          "size_kb": 11.1
+        },
+        {
+          "code": "SCHEDULE_7",
+          "path": "dist/2018/schedule_7.json",
+          "size_kb": 3.2
+        },
+        {
+          "code": "SCHEDULE_8",
+          "path": "dist/2018/schedule_8.json",
+          "size_kb": 13.7
+        },
+        {
+          "code": "SCHEDULE_9",
+          "path": "dist/2018/schedule_9.json",
+          "size_kb": 4.1
+        },
+        {
+          "code": "T1",
+          "path": "dist/2018/t1.json",
+          "size_kb": 277.2
+        },
+        {
+          "code": "T1032",
+          "path": "dist/2018/t1032.json",
+          "size_kb": 5.6
+        },
+        {
+          "code": "T1135",
+          "path": "dist/2018/t1135.json",
+          "size_kb": 2.2
+        },
+        {
+          "code": "T1206",
+          "path": "dist/2018/t1206.json",
+          "size_kb": 3.7
+        },
+        {
+          "code": "T2",
+          "path": "dist/2018/t2.json",
+          "size_kb": 138.2
+        },
+        {
+          "code": "T2125",
+          "path": "dist/2018/t2125.json",
+          "size_kb": 4.4
+        },
+        {
+          "code": "T691",
+          "path": "dist/2018/t691.json",
+          "size_kb": 4.5
+        },
+        {
+          "code": "T776",
+          "path": "dist/2018/t776.json",
+          "size_kb": 3.2
+        }
+      ],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2018/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2018/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2018/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2018/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2018/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2018/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2018/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2018/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2018/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2018/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2018/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2018/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2018/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2018/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2018/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2018/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2018/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2018/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2018/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2019": {
+      "year": "2019",
+      "forms": [
+        {
+          "code": "FORM_428_AB",
+          "path": "dist/2019/form_428_ab.json",
+          "size_kb": 8.5
+        },
+        {
+          "code": "FORM_428_BC",
+          "path": "dist/2019/form_428_bc.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "FORM_428_MB",
+          "path": "dist/2019/form_428_mb.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_NB",
+          "path": "dist/2019/form_428_nb.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NL",
+          "path": "dist/2019/form_428_nl.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NS",
+          "path": "dist/2019/form_428_ns.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NT",
+          "path": "dist/2019/form_428_nt.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NU",
+          "path": "dist/2019/form_428_nu.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_ON",
+          "path": "dist/2019/form_428_on.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "FORM_428_PE",
+          "path": "dist/2019/form_428_pe.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_QC",
+          "path": "dist/2019/form_428_qc.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "FORM_428_SK",
+          "path": "dist/2019/form_428_sk.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_YT",
+          "path": "dist/2019/form_428_yt.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "RC381",
+          "path": "dist/2019/rc381.json",
+          "size_kb": 10.4
+        },
+        {
+          "code": "SCHEDULE_11",
+          "path": "dist/2019/schedule_11.json",
+          "size_kb": 5.9
+        },
+        {
+          "code": "SCHEDULE_3",
+          "path": "dist/2019/schedule_3.json",
+          "size_kb": 7.1
+        },
+        {
+          "code": "SCHEDULE_5",
+          "path": "dist/2019/schedule_5.json",
+          "size_kb": 11.1
+        },
+        {
+          "code": "SCHEDULE_7",
+          "path": "dist/2019/schedule_7.json",
+          "size_kb": 3.2
+        },
+        {
+          "code": "SCHEDULE_8",
+          "path": "dist/2019/schedule_8.json",
+          "size_kb": 13.7
+        },
+        {
+          "code": "SCHEDULE_9",
+          "path": "dist/2019/schedule_9.json",
+          "size_kb": 4.1
+        },
+        {
+          "code": "T1",
+          "path": "dist/2019/t1.json",
+          "size_kb": 277.2
+        },
+        {
+          "code": "T1032",
+          "path": "dist/2019/t1032.json",
+          "size_kb": 5.6
+        },
+        {
+          "code": "T1135",
+          "path": "dist/2019/t1135.json",
+          "size_kb": 2.2
+        },
+        {
+          "code": "T1206",
+          "path": "dist/2019/t1206.json",
+          "size_kb": 3.7
+        },
+        {
+          "code": "T2",
+          "path": "dist/2019/t2.json",
+          "size_kb": 138.2
+        },
+        {
+          "code": "T2125",
+          "path": "dist/2019/t2125.json",
+          "size_kb": 4.4
+        },
+        {
+          "code": "T691",
+          "path": "dist/2019/t691.json",
+          "size_kb": 4.5
+        },
+        {
+          "code": "T776",
+          "path": "dist/2019/t776.json",
+          "size_kb": 3.2
+        }
+      ],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2019/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2019/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2019/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2019/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2019/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2019/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2019/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2019/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2019/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2019/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2019/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2019/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2019/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2019/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2019/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2019/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2019/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2019/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2019/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2020": {
+      "year": "2020",
+      "forms": [
+        {
+          "code": "FORM_428_AB",
+          "path": "dist/2020/form_428_ab.json",
+          "size_kb": 8.4
+        },
+        {
+          "code": "FORM_428_BC",
+          "path": "dist/2020/form_428_bc.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "FORM_428_MB",
+          "path": "dist/2020/form_428_mb.json",
+          "size_kb": 8.0
+        },
+        {
+          "code": "FORM_428_NB",
+          "path": "dist/2020/form_428_nb.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NL",
+          "path": "dist/2020/form_428_nl.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NS",
+          "path": "dist/2020/form_428_ns.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NT",
+          "path": "dist/2020/form_428_nt.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NU",
+          "path": "dist/2020/form_428_nu.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_ON",
+          "path": "dist/2020/form_428_on.json",
+          "size_kb": 9.3
+        },
+        {
+          "code": "FORM_428_PE",
+          "path": "dist/2020/form_428_pe.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_QC",
+          "path": "dist/2020/form_428_qc.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "FORM_428_SK",
+          "path": "dist/2020/form_428_sk.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_YT",
+          "path": "dist/2020/form_428_yt.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "RC381",
+          "path": "dist/2020/rc381.json",
+          "size_kb": 10.4
+        },
+        {
+          "code": "SCHEDULE_11",
+          "path": "dist/2020/schedule_11.json",
+          "size_kb": 5.8
+        },
+        {
+          "code": "SCHEDULE_3",
+          "path": "dist/2020/schedule_3.json",
+          "size_kb": 7.0
+        },
+        {
+          "code": "SCHEDULE_5",
+          "path": "dist/2020/schedule_5.json",
+          "size_kb": 11.1
+        },
+        {
+          "code": "SCHEDULE_7",
+          "path": "dist/2020/schedule_7.json",
+          "size_kb": 3.2
+        },
+        {
+          "code": "SCHEDULE_8",
+          "path": "dist/2020/schedule_8.json",
+          "size_kb": 13.7
+        },
+        {
+          "code": "SCHEDULE_9",
+          "path": "dist/2020/schedule_9.json",
+          "size_kb": 4.1
+        },
+        {
+          "code": "T1",
+          "path": "dist/2020/t1.json",
+          "size_kb": 277.2
+        },
+        {
+          "code": "T1032",
+          "path": "dist/2020/t1032.json",
+          "size_kb": 5.5
+        },
+        {
+          "code": "T1135",
+          "path": "dist/2020/t1135.json",
+          "size_kb": 2.2
+        },
+        {
+          "code": "T1206",
+          "path": "dist/2020/t1206.json",
+          "size_kb": 3.7
+        },
+        {
+          "code": "T2",
+          "path": "dist/2020/t2.json",
+          "size_kb": 138.2
+        },
+        {
+          "code": "T2125",
+          "path": "dist/2020/t2125.json",
+          "size_kb": 4.4
+        },
+        {
+          "code": "T691",
+          "path": "dist/2020/t691.json",
+          "size_kb": 4.5
+        },
+        {
+          "code": "T776",
+          "path": "dist/2020/t776.json",
+          "size_kb": 3.2
+        }
+      ],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2020/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2020/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2020/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2020/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2020/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2020/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2020/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2020/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2020/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2020/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2020/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2020/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2020/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2020/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2020/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2020/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2020/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2020/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2020/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2021": {
+      "year": "2021",
+      "forms": [
+        {
+          "code": "FORM_428_AB",
+          "path": "dist/2021/form_428_ab.json",
+          "size_kb": 8.5
+        },
+        {
+          "code": "FORM_428_BC",
+          "path": "dist/2021/form_428_bc.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "FORM_428_MB",
+          "path": "dist/2021/form_428_mb.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_NB",
+          "path": "dist/2021/form_428_nb.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NL",
+          "path": "dist/2021/form_428_nl.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NS",
+          "path": "dist/2021/form_428_ns.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NT",
+          "path": "dist/2021/form_428_nt.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NU",
+          "path": "dist/2021/form_428_nu.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_ON",
+          "path": "dist/2021/form_428_on.json",
+          "size_kb": 9.3
+        },
+        {
+          "code": "FORM_428_PE",
+          "path": "dist/2021/form_428_pe.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_QC",
+          "path": "dist/2021/form_428_qc.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "FORM_428_SK",
+          "path": "dist/2021/form_428_sk.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_YT",
+          "path": "dist/2021/form_428_yt.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "RC381",
+          "path": "dist/2021/rc381.json",
+          "size_kb": 10.4
+        },
+        {
+          "code": "SCHEDULE_11",
+          "path": "dist/2021/schedule_11.json",
+          "size_kb": 5.8
+        },
+        {
+          "code": "SCHEDULE_3",
+          "path": "dist/2021/schedule_3.json",
+          "size_kb": 7.1
+        },
+        {
+          "code": "SCHEDULE_5",
+          "path": "dist/2021/schedule_5.json",
+          "size_kb": 11.1
+        },
+        {
+          "code": "SCHEDULE_7",
+          "path": "dist/2021/schedule_7.json",
+          "size_kb": 3.2
+        },
+        {
+          "code": "SCHEDULE_8",
+          "path": "dist/2021/schedule_8.json",
+          "size_kb": 13.7
+        },
+        {
+          "code": "SCHEDULE_9",
+          "path": "dist/2021/schedule_9.json",
+          "size_kb": 4.1
+        },
+        {
+          "code": "T1",
+          "path": "dist/2021/t1.json",
+          "size_kb": 277.2
+        },
+        {
+          "code": "T1032",
+          "path": "dist/2021/t1032.json",
+          "size_kb": 5.5
+        },
+        {
+          "code": "T1135",
+          "path": "dist/2021/t1135.json",
+          "size_kb": 2.2
+        },
+        {
+          "code": "T1206",
+          "path": "dist/2021/t1206.json",
+          "size_kb": 3.7
+        },
+        {
+          "code": "T2",
+          "path": "dist/2021/t2.json",
+          "size_kb": 138.2
+        },
+        {
+          "code": "T2125",
+          "path": "dist/2021/t2125.json",
+          "size_kb": 4.4
+        },
+        {
+          "code": "T691",
+          "path": "dist/2021/t691.json",
+          "size_kb": 4.5
+        },
+        {
+          "code": "T776",
+          "path": "dist/2021/t776.json",
+          "size_kb": 3.2
+        }
+      ],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2021/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2021/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2021/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2021/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2021/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2021/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2021/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2021/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2021/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2021/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2021/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2021/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2021/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2021/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2021/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2021/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2021/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2021/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2021/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2022": {
+      "year": "2022",
+      "forms": [
+        {
+          "code": "FORM_428_AB",
+          "path": "dist/2022/form_428_ab.json",
+          "size_kb": 8.5
+        },
+        {
+          "code": "FORM_428_BC",
+          "path": "dist/2022/form_428_bc.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "FORM_428_MB",
+          "path": "dist/2022/form_428_mb.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_NB",
+          "path": "dist/2022/form_428_nb.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NL",
+          "path": "dist/2022/form_428_nl.json",
+          "size_kb": 8.4
+        },
+        {
+          "code": "FORM_428_NS",
+          "path": "dist/2022/form_428_ns.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NT",
+          "path": "dist/2022/form_428_nt.json",
+          "size_kb": 8.2
+        },
+        {
+          "code": "FORM_428_NU",
+          "path": "dist/2022/form_428_nu.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_ON",
+          "path": "dist/2022/form_428_on.json",
+          "size_kb": 9.3
+        },
+        {
+          "code": "FORM_428_PE",
+          "path": "dist/2022/form_428_pe.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_QC",
+          "path": "dist/2022/form_428_qc.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "FORM_428_SK",
+          "path": "dist/2022/form_428_sk.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "FORM_428_YT",
+          "path": "dist/2022/form_428_yt.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "RC381",
+          "path": "dist/2022/rc381.json",
+          "size_kb": 10.4
+        },
+        {
+          "code": "SCHEDULE_11",
+          "path": "dist/2022/schedule_11.json",
+          "size_kb": 5.8
+        },
+        {
+          "code": "SCHEDULE_3",
+          "path": "dist/2022/schedule_3.json",
+          "size_kb": 7.1
+        },
+        {
+          "code": "SCHEDULE_5",
+          "path": "dist/2022/schedule_5.json",
+          "size_kb": 11.1
+        },
+        {
+          "code": "SCHEDULE_7",
+          "path": "dist/2022/schedule_7.json",
+          "size_kb": 3.2
+        },
+        {
+          "code": "SCHEDULE_8",
+          "path": "dist/2022/schedule_8.json",
+          "size_kb": 13.7
+        },
+        {
+          "code": "SCHEDULE_9",
+          "path": "dist/2022/schedule_9.json",
+          "size_kb": 4.1
+        },
+        {
+          "code": "T1",
+          "path": "dist/2022/t1.json",
+          "size_kb": 277.2
+        },
+        {
+          "code": "T1032",
+          "path": "dist/2022/t1032.json",
+          "size_kb": 5.5
+        },
+        {
+          "code": "T1135",
+          "path": "dist/2022/t1135.json",
+          "size_kb": 2.2
+        },
+        {
+          "code": "T1206",
+          "path": "dist/2022/t1206.json",
+          "size_kb": 3.7
+        },
+        {
+          "code": "T2",
+          "path": "dist/2022/t2.json",
+          "size_kb": 138.2
+        },
+        {
+          "code": "T2125",
+          "path": "dist/2022/t2125.json",
+          "size_kb": 4.4
+        },
+        {
+          "code": "T691",
+          "path": "dist/2022/t691.json",
+          "size_kb": 4.5
+        },
+        {
+          "code": "T776",
+          "path": "dist/2022/t776.json",
+          "size_kb": 3.2
+        }
+      ],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2022/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2022/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2022/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2022/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2022/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2022/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2022/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2022/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2022/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2022/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2022/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2022/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2022/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2022/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2022/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2022/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2022/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2022/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2022/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2023": {
+      "year": "2023",
+      "forms": [
+        {
+          "code": "FORM_428_AB",
+          "path": "dist/2023/form_428_ab.json",
+          "size_kb": 17.1
+        },
+        {
+          "code": "FORM_428_BC",
+          "path": "dist/2023/form_428_bc.json",
+          "size_kb": 17.5
+        },
+        {
+          "code": "FORM_428_MB",
+          "path": "dist/2023/form_428_mb.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "FORM_428_NB",
+          "path": "dist/2023/form_428_nb.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "FORM_428_NL",
+          "path": "dist/2023/form_428_nl.json",
+          "size_kb": 17.0
+        },
+        {
+          "code": "FORM_428_NS",
+          "path": "dist/2023/form_428_ns.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "FORM_428_NT",
+          "path": "dist/2023/form_428_nt.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "FORM_428_NU",
+          "path": "dist/2023/form_428_nu.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "FORM_428_ON",
+          "path": "dist/2023/form_428_on.json",
+          "size_kb": 18.0
+        },
+        {
+          "code": "FORM_428_PE",
+          "path": "dist/2023/form_428_pe.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "FORM_428_QC",
+          "path": "dist/2023/form_428_qc.json",
+          "size_kb": 17.2
+        },
+        {
+          "code": "FORM_428_SK",
+          "path": "dist/2023/form_428_sk.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "FORM_428_YT",
+          "path": "dist/2023/form_428_yt.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "RC381",
+          "path": "dist/2023/rc381.json",
+          "size_kb": 19.0
+        },
+        {
+          "code": "SCHEDULE_11",
+          "path": "dist/2023/schedule_11.json",
+          "size_kb": 14.4
+        },
+        {
+          "code": "SCHEDULE_12",
+          "path": "dist/2023/schedule_12.json",
+          "size_kb": 12.0
+        },
+        {
+          "code": "SCHEDULE_3",
+          "path": "dist/2023/schedule_3.json",
+          "size_kb": 15.7
+        },
+        {
+          "code": "SCHEDULE_5",
+          "path": "dist/2023/schedule_5.json",
+          "size_kb": 21.4
+        },
+        {
+          "code": "SCHEDULE_7",
+          "path": "dist/2023/schedule_7.json",
+          "size_kb": 11.8
+        },
+        {
+          "code": "SCHEDULE_8",
+          "path": "dist/2023/schedule_8.json",
+          "size_kb": 22.3
+        },
+        {
+          "code": "SCHEDULE_9",
+          "path": "dist/2023/schedule_9.json",
+          "size_kb": 12.7
+        },
+        {
+          "code": "T1",
+          "path": "dist/2023/t1.json",
+          "size_kb": 297.7
+        },
+        {
+          "code": "T1032",
+          "path": "dist/2023/t1032.json",
+          "size_kb": 14.1
+        },
+        {
+          "code": "T1135",
+          "path": "dist/2023/t1135.json",
+          "size_kb": 10.8
+        },
+        {
+          "code": "T1206",
+          "path": "dist/2023/t1206.json",
+          "size_kb": 12.3
+        },
+        {
+          "code": "T2",
+          "path": "dist/2023/t2.json",
+          "size_kb": 146.8
+        },
+        {
+          "code": "T2125",
+          "path": "dist/2023/t2125.json",
+          "size_kb": 13.0
+        },
+        {
+          "code": "T691",
+          "path": "dist/2023/t691.json",
+          "size_kb": 13.1
+        },
+        {
+          "code": "T776",
+          "path": "dist/2023/t776.json",
+          "size_kb": 11.8
+        }
+      ],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2023/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2023/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2023/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2023/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2023/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2023/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2023/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2023/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2023/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2023/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2023/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2023/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2023/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2023/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2023/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2023/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2023/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2023/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2023/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2024": {
+      "year": "2024",
+      "forms": [
+        {
+          "code": "FORM_428_AB",
+          "path": "dist/2024/form_428_ab.json",
+          "size_kb": 17.1
+        },
+        {
+          "code": "FORM_428_BC",
+          "path": "dist/2024/form_428_bc.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "FORM_428_MB",
+          "path": "dist/2024/form_428_mb.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "FORM_428_NB",
+          "path": "dist/2024/form_428_nb.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "FORM_428_NL",
+          "path": "dist/2024/form_428_nl.json",
+          "size_kb": 17.1
+        },
+        {
+          "code": "FORM_428_NS",
+          "path": "dist/2024/form_428_ns.json",
+          "size_kb": 16.9
+        },
+        {
+          "code": "FORM_428_NT",
+          "path": "dist/2024/form_428_nt.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "FORM_428_NU",
+          "path": "dist/2024/form_428_nu.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "FORM_428_ON",
+          "path": "dist/2024/form_428_on.json",
+          "size_kb": 18.0
+        },
+        {
+          "code": "FORM_428_PE",
+          "path": "dist/2024/form_428_pe.json",
+          "size_kb": 16.9
+        },
+        {
+          "code": "FORM_428_QC",
+          "path": "dist/2024/form_428_qc.json",
+          "size_kb": 17.2
+        },
+        {
+          "code": "FORM_428_SK",
+          "path": "dist/2024/form_428_sk.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "FORM_428_YT",
+          "path": "dist/2024/form_428_yt.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "RC381",
+          "path": "dist/2024/rc381.json",
+          "size_kb": 18.9
+        },
+        {
+          "code": "SCHEDULE_11",
+          "path": "dist/2024/schedule_11.json",
+          "size_kb": 14.4
+        },
+        {
+          "code": "SCHEDULE_12",
+          "path": "dist/2024/schedule_12.json",
+          "size_kb": 12.0
+        },
+        {
+          "code": "SCHEDULE_3",
+          "path": "dist/2024/schedule_3.json",
+          "size_kb": 15.6
+        },
+        {
+          "code": "SCHEDULE_5",
+          "path": "dist/2024/schedule_5.json",
+          "size_kb": 21.3
+        },
+        {
+          "code": "SCHEDULE_7",
+          "path": "dist/2024/schedule_7.json",
+          "size_kb": 11.8
+        },
+        {
+          "code": "SCHEDULE_8",
+          "path": "dist/2024/schedule_8.json",
+          "size_kb": 22.3
+        },
+        {
+          "code": "SCHEDULE_9",
+          "path": "dist/2024/schedule_9.json",
+          "size_kb": 12.7
+        },
+        {
+          "code": "T1",
+          "path": "dist/2024/t1.json",
+          "size_kb": 297.7
+        },
+        {
+          "code": "T1032",
+          "path": "dist/2024/t1032.json",
+          "size_kb": 14.1
+        },
+        {
+          "code": "T1135",
+          "path": "dist/2024/t1135.json",
+          "size_kb": 10.8
+        },
+        {
+          "code": "T1206",
+          "path": "dist/2024/t1206.json",
+          "size_kb": 12.2
+        },
+        {
+          "code": "T2",
+          "path": "dist/2024/t2.json",
+          "size_kb": 146.7
+        },
+        {
+          "code": "T2125",
+          "path": "dist/2024/t2125.json",
+          "size_kb": 13.0
+        },
+        {
+          "code": "T691",
+          "path": "dist/2024/t691.json",
+          "size_kb": 13.0
+        },
+        {
+          "code": "T776",
+          "path": "dist/2024/t776.json",
+          "size_kb": 11.8
+        }
+      ],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2024/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2024/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2024/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2024/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2024/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2024/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2024/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2024/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2024/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2024/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2024/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2024/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2024/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2024/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2024/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2024/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2024/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2024/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2024/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2025": {
+      "year": "2025",
+      "forms": [
+        {
+          "code": "FORM_428_AB",
+          "path": "dist/2025/form_428_ab.json",
+          "size_kb": 17.2
+        },
+        {
+          "code": "FORM_428_BC",
+          "path": "dist/2025/form_428_bc.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "FORM_428_MB",
+          "path": "dist/2025/form_428_mb.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "FORM_428_NB",
+          "path": "dist/2025/form_428_nb.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "FORM_428_NL",
+          "path": "dist/2025/form_428_nl.json",
+          "size_kb": 17.1
+        },
+        {
+          "code": "FORM_428_NS",
+          "path": "dist/2025/form_428_ns.json",
+          "size_kb": 16.9
+        },
+        {
+          "code": "FORM_428_NT",
+          "path": "dist/2025/form_428_nt.json",
+          "size_kb": 16.9
+        },
+        {
+          "code": "FORM_428_NU",
+          "path": "dist/2025/form_428_nu.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "FORM_428_ON",
+          "path": "dist/2025/form_428_on.json",
+          "size_kb": 18.0
+        },
+        {
+          "code": "FORM_428_PE",
+          "path": "dist/2025/form_428_pe.json",
+          "size_kb": 16.9
+        },
+        {
+          "code": "FORM_428_QC",
+          "path": "dist/2025/form_428_qc.json",
+          "size_kb": 17.3
+        },
+        {
+          "code": "FORM_428_SK",
+          "path": "dist/2025/form_428_sk.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "FORM_428_YT",
+          "path": "dist/2025/form_428_yt.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "RC381",
+          "path": "dist/2025/rc381.json",
+          "size_kb": 18.9
+        },
+        {
+          "code": "SCHEDULE_11",
+          "path": "dist/2025/schedule_11.json",
+          "size_kb": 14.4
+        },
+        {
+          "code": "SCHEDULE_12",
+          "path": "dist/2025/schedule_12.json",
+          "size_kb": 12.0
+        },
+        {
+          "code": "SCHEDULE_3",
+          "path": "dist/2025/schedule_3.json",
+          "size_kb": 15.6
+        },
+        {
+          "code": "SCHEDULE_5",
+          "path": "dist/2025/schedule_5.json",
+          "size_kb": 21.3
+        },
+        {
+          "code": "SCHEDULE_7",
+          "path": "dist/2025/schedule_7.json",
+          "size_kb": 11.8
+        },
+        {
+          "code": "SCHEDULE_8",
+          "path": "dist/2025/schedule_8.json",
+          "size_kb": 22.3
+        },
+        {
+          "code": "SCHEDULE_9",
+          "path": "dist/2025/schedule_9.json",
+          "size_kb": 12.7
+        },
+        {
+          "code": "T1",
+          "path": "dist/2025/t1.json",
+          "size_kb": 297.7
+        },
+        {
+          "code": "T1032",
+          "path": "dist/2025/t1032.json",
+          "size_kb": 14.1
+        },
+        {
+          "code": "T1135",
+          "path": "dist/2025/t1135.json",
+          "size_kb": 10.8
+        },
+        {
+          "code": "T1206",
+          "path": "dist/2025/t1206.json",
+          "size_kb": 12.2
+        },
+        {
+          "code": "T2",
+          "path": "dist/2025/t2.json",
+          "size_kb": 146.7
+        },
+        {
+          "code": "T2125",
+          "path": "dist/2025/t2125.json",
+          "size_kb": 13.0
+        },
+        {
+          "code": "T691",
+          "path": "dist/2025/t691.json",
+          "size_kb": 13.1
+        },
+        {
+          "code": "T776",
+          "path": "dist/2025/t776.json",
+          "size_kb": 11.8
+        }
+      ],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2025/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2025/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2025/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2025/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2025/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2025/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2025/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2025/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2025/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2025/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2025/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2025/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2025/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2025/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2025/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2025/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2025/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2025/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2025/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    },
+    "2026": {
+      "year": "2026",
+      "forms": [
+        {
+          "code": "FORM_428_AB",
+          "path": "dist/2026/form_428_ab.json",
+          "size_kb": 17.2
+        },
+        {
+          "code": "FORM_428_BC",
+          "path": "dist/2026/form_428_bc.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "FORM_428_MB",
+          "path": "dist/2026/form_428_mb.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "FORM_428_NB",
+          "path": "dist/2026/form_428_nb.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "FORM_428_NL",
+          "path": "dist/2026/form_428_nl.json",
+          "size_kb": 17.1
+        },
+        {
+          "code": "FORM_428_NS",
+          "path": "dist/2026/form_428_ns.json",
+          "size_kb": 16.9
+        },
+        {
+          "code": "FORM_428_NT",
+          "path": "dist/2026/form_428_nt.json",
+          "size_kb": 16.9
+        },
+        {
+          "code": "FORM_428_NU",
+          "path": "dist/2026/form_428_nu.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "FORM_428_ON",
+          "path": "dist/2026/form_428_on.json",
+          "size_kb": 18.0
+        },
+        {
+          "code": "FORM_428_PE",
+          "path": "dist/2026/form_428_pe.json",
+          "size_kb": 16.9
+        },
+        {
+          "code": "FORM_428_QC",
+          "path": "dist/2026/form_428_qc.json",
+          "size_kb": 17.3
+        },
+        {
+          "code": "FORM_428_SK",
+          "path": "dist/2026/form_428_sk.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "FORM_428_YT",
+          "path": "dist/2026/form_428_yt.json",
+          "size_kb": 16.8
+        },
+        {
+          "code": "RC381",
+          "path": "dist/2026/rc381.json",
+          "size_kb": 18.9
+        },
+        {
+          "code": "SCHEDULE_11",
+          "path": "dist/2026/schedule_11.json",
+          "size_kb": 14.4
+        },
+        {
+          "code": "SCHEDULE_12",
+          "path": "dist/2026/schedule_12.json",
+          "size_kb": 12.0
+        },
+        {
+          "code": "SCHEDULE_3",
+          "path": "dist/2026/schedule_3.json",
+          "size_kb": 15.6
+        },
+        {
+          "code": "SCHEDULE_5",
+          "path": "dist/2026/schedule_5.json",
+          "size_kb": 21.3
+        },
+        {
+          "code": "SCHEDULE_7",
+          "path": "dist/2026/schedule_7.json",
+          "size_kb": 11.8
+        },
+        {
+          "code": "SCHEDULE_8",
+          "path": "dist/2026/schedule_8.json",
+          "size_kb": 22.3
+        },
+        {
+          "code": "SCHEDULE_9",
+          "path": "dist/2026/schedule_9.json",
+          "size_kb": 12.7
+        },
+        {
+          "code": "T1",
+          "path": "dist/2026/t1.json",
+          "size_kb": 297.7
+        },
+        {
+          "code": "T1032",
+          "path": "dist/2026/t1032.json",
+          "size_kb": 14.1
+        },
+        {
+          "code": "T1135",
+          "path": "dist/2026/t1135.json",
+          "size_kb": 10.8
+        },
+        {
+          "code": "T1206",
+          "path": "dist/2026/t1206.json",
+          "size_kb": 12.2
+        },
+        {
+          "code": "T2",
+          "path": "dist/2026/t2.json",
+          "size_kb": 146.7
+        },
+        {
+          "code": "T2125",
+          "path": "dist/2026/t2125.json",
+          "size_kb": 13.0
+        },
+        {
+          "code": "T691",
+          "path": "dist/2026/t691.json",
+          "size_kb": 13.1
+        },
+        {
+          "code": "T776",
+          "path": "dist/2026/t776.json",
+          "size_kb": 11.8
+        }
+      ],
+      "slips": [
+        {
+          "code": "NR4",
+          "path": "dist/2026/slips/nr4.json",
+          "size_kb": 16.7
+        },
+        {
+          "code": "T101",
+          "path": "dist/2026/slips/t101.json",
+          "size_kb": 4.8
+        },
+        {
+          "code": "T2202",
+          "path": "dist/2026/slips/t2202.json",
+          "size_kb": 0.2
+        },
+        {
+          "code": "T3",
+          "path": "dist/2026/slips/t3.json",
+          "size_kb": 19.3
+        },
+        {
+          "code": "T4",
+          "path": "dist/2026/slips/t4.json",
+          "size_kb": 66.1
+        },
+        {
+          "code": "T4A-NR",
+          "path": "dist/2026/slips/t4a-nr.json",
+          "size_kb": 7.5
+        },
+        {
+          "code": "T4A-RCA",
+          "path": "dist/2026/slips/t4a-rca.json",
+          "size_kb": 8.9
+        },
+        {
+          "code": "T4A",
+          "path": "dist/2026/slips/t4a.json",
+          "size_kb": 37.0
+        },
+        {
+          "code": "T4E",
+          "path": "dist/2026/slips/t4e.json",
+          "size_kb": 8.6
+        },
+        {
+          "code": "T4EQ",
+          "path": "dist/2026/slips/t4eq.json",
+          "size_kb": 8.8
+        },
+        {
+          "code": "T4FHSA",
+          "path": "dist/2026/slips/t4fhsa.json",
+          "size_kb": 7.2
+        },
+        {
+          "code": "T4RIF",
+          "path": "dist/2026/slips/t4rif.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T4RSP",
+          "path": "dist/2026/slips/t4rsp.json",
+          "size_kb": 17.6
+        },
+        {
+          "code": "T5",
+          "path": "dist/2026/slips/t5.json",
+          "size_kb": 21.7
+        },
+        {
+          "code": "T5003",
+          "path": "dist/2026/slips/t5003.json",
+          "size_kb": 9.4
+        },
+        {
+          "code": "T5007",
+          "path": "dist/2026/slips/t5007.json",
+          "size_kb": 8.1
+        },
+        {
+          "code": "T5008",
+          "path": "dist/2026/slips/t5008.json",
+          "size_kb": 3.0
+        },
+        {
+          "code": "T5013",
+          "path": "dist/2026/slips/t5013.json",
+          "size_kb": 129.5
+        },
+        {
+          "code": "T5018",
+          "path": "dist/2026/slips/t5018.json",
+          "size_kb": 3.2
+        }
+      ]
+    }
+  }
+}

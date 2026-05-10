@@ -1,0 +1,69 @@
+{
+  "form_code": "AT1_SCHEDULE_2",
+  "title": "AT1 Schedule 2 — Allocation of Taxable Income to AB",
+  "form_type": "at1_schedule",
+  "feeds_form": "AT1",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "ab_revenue_total": {
+      "title": "Total revenue (worldwide)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "ab_wages_total": {
+      "title": "Total wages (worldwide)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "ab_revenue_at_ab_pe": {
+      "title": "Revenue at AB PE",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "ab_wages_at_ab_pe": {
+      "title": "Wages at AB PE",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "ab_allocation_ratio": {
+      "title": "AB allocation ratio (Reg 402)",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('ab_single_pe'), 1.0, (line('ab_revenue_at_ab_pe') / max(1, line('ab_revenue_total')) + line('ab_wages_at_ab_pe') / max(1, line('ab_wages_total'))) * 0.5)"
+      }
+    },
+    "ab_taxable_income_allocated": {
+      "title": "Taxable income allocated to AB",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('AT1', 'ab_taxable_income') * line('ab_allocation_ratio')"
+      }
+    }
+  }
+}

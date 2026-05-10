@@ -1,0 +1,295 @@
+{
+  "form_code": "T3",
+  "title": "T3 Trust Income Tax and Information Return",
+  "form_type": "trust_return",
+  "tax_year": 2024,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 55867.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 55867.0,
+        "upper": 111733.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 111733.0,
+        "upper": 173205.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 173205.0,
+        "upper": 246752.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 246752.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "trust_name": {
+      "title": "Trust name",
+      "type": "string",
+      "section": "identification",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "trust_account_number": {
+      "title": "Trust account number",
+      "type": "string",
+      "section": "identification",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "trust_type": {
+      "title": "Trust type code (1-8)",
+      "type": "int",
+      "section": "identification",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "1=inter vivos, 2=GRE (first 36 months), 3=testamentary other, 4=QDT, 5=spousal, 6=alter ego, 7=unit, 8=communal."
+      }
+    },
+    "tax_year_end": {
+      "title": "Tax year end date",
+      "type": "date",
+      "section": "identification",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "province_of_residence": {
+      "title": "Province of residence (Dec 31)",
+      "type": "string",
+      "section": "identification",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('province')"
+      }
+    },
+    "01": {
+      "title": "Taxable capital gains",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3_SCHEDULE_1', 'taxable_capital_gains')"
+      }
+    },
+    "02": {
+      "title": "Pension income",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "03": {
+      "title": "Actual amount of dividends from taxable Cdn corps",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "04": {
+      "title": "Foreign business income",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "05": {
+      "title": "Foreign non-business income",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "06": {
+      "title": "Other investment income (interest)",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "07": {
+      "title": "Business income",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "08": {
+      "title": "Net rental income",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "10": {
+      "title": "Other income",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "11": {
+      "title": "Total income before allocations",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "line('01') + line('02') + line('03') + line('04') + line('05') + line('06') + line('07') + line('08') + line('10')"
+      }
+    },
+    "23": {
+      "title": "Total income allocated/designated to beneficiaries (Schedule 9)",
+      "type": "money",
+      "section": "allocations",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3_SCHEDULE_9', 'total_allocations')",
+        "comment": "Per s.104(6). Trust deducts amounts paid/payable to beneficiaries."
+      }
+    },
+    "24": {
+      "title": "Net income for trust = total income - allocations",
+      "type": "money",
+      "section": "net_income",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('11') - line('23'))",
+        "comment": "Retained income taxed at the trust level."
+      }
+    },
+    "26": {
+      "title": "Non-capital losses CF claimed",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "computed",
+        "formula": "min(state('trust_noncap_loss_cf'), line('24'))"
+      }
+    },
+    "27": {
+      "title": "Net capital losses CF claimed",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "computed",
+        "formula": "min(state('trust_capital_loss_cf'), line('01'))"
+      }
+    },
+    "30": {
+      "title": "Trust taxable income",
+      "type": "money",
+      "section": "taxable_income",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('24') - line('26') - line('27'))"
+      }
+    },
+    "47": {
+      "title": "Federal tax payable",
+      "type": "money",
+      "section": "tax",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3_SCHEDULE_11', 'federal_tax')",
+        "comment": "Computed on Schedule 11 — graduated for GRE/QDT, flat 33% for others."
+      }
+    },
+    "48": {
+      "title": "Provincial tax payable (mirrors personal brackets in trust's province)",
+      "type": "money",
+      "section": "tax",
+      "source": {
+        "kind": "computed",
+        "formula": "line('FORM_T3_PROV', 'provincial_tax')",
+        "comment": "Provincial trust tax computed via FORM_T3_PROV dispatcher to province-specific form."
+      }
+    },
+    "49": {
+      "title": "Total tax payable",
+      "type": "money",
+      "section": "tax",
+      "source": {
+        "kind": "computed",
+        "formula": "line('47') + line('48')"
+      }
+    },
+    "50": {
+      "title": "Tax instalments paid",
+      "type": "money",
+      "section": "payable",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "51": {
+      "title": "Refund",
+      "type": "money",
+      "section": "payable",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('50') - line('49'))"
+      }
+    },
+    "52": {
+      "title": "Balance owing",
+      "type": "money",
+      "section": "payable",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('49') - line('50'))"
+      }
+    },
+    "close_trust_noncap_loss_cf": {
+      "title": "Closing non-cap loss CF",
+      "type": "money",
+      "section": "carryover",
+      "state_out_key": "trust_noncap_loss_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(state('trust_noncap_loss_cf') - line('26'))"
+      }
+    },
+    "close_trust_capital_loss_cf": {
+      "title": "Closing cap loss CF",
+      "type": "money",
+      "section": "carryover",
+      "state_out_key": "trust_capital_loss_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(state('trust_capital_loss_cf') - line('27'))"
+      }
+    },
+    "uses_graduated_rates_proxy": {
+      "title": "Trust uses graduated rates? (1 if GRE or QDT, else 0)",
+      "type": "boolean",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('trust_type') == 2, 1, if_else(line('trust_type') == 4, 1, 0))"
+      }
+    }
+  }
+}

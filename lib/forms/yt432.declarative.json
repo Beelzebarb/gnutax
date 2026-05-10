@@ -1,0 +1,52 @@
+{
+  "form_code": "YT432",
+  "title": "Yukon First Nations Tax (Form YT432)",
+  "form_type": "supplementary_t1",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "feeds_form": "T1",
+  "notes": "Reduces federal + YT tax payable for citizens of a self-governing Yukon First Nation residing on settlement land. Rates negotiated per Nation.",
+  "lines": {
+    "fn_abatement": {
+      "title": "Federal refundable First Nations abatement (line 3 → T1.44100)",
+      "type": "money",
+      "section": "yt432_step1",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('is_yt_first_nations'), line('T1', 42900) * filing('yt_fn_abatement_rate'), 0)",
+        "feeds_t1_line": "44100",
+        "comment": "ITA s.120(2.1) and Yukon FN tax administration agreements. Default rate ~0.75; varies per Nation."
+      }
+    },
+    "yt_fn_credit": {
+      "title": "Yukon First Nations income tax credit (line 6 → reduces YT428)",
+      "type": "money",
+      "section": "yt432_step2",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('is_yt_first_nations'), line('FORM_428_YT', 42800) * filing('yt_fn_credit_rate'), 0)",
+        "comment": "Yukon Income Tax Act and FN tax administration agreements. Default rate ~0.95; varies per Nation."
+      }
+    },
+    "yt432_total": {
+      "title": "Yukon First Nations tax (T1 line 43200)",
+      "type": "money",
+      "section": "yt432_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('fn_abatement') + line('yt_fn_credit')",
+        "feeds_t1_line": "43200",
+        "comment": "Sum of federal abatement + YT credit, feeds T1 line 43200."
+      }
+    }
+  }
+}

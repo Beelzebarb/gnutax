@@ -1,0 +1,43 @@
+{
+  "name": "Manitoba filer with personal tax credit (refundable)",
+  "description": "MB, age 32, single, $25,000 T4. Tests MB personal tax credit (refundable on Form MB479): $190 base, phased out 1% above family income $15,100.",
+  "year": 2025,
+  "province": "MB",
+  "filing": {
+    "marital_status": "single",
+    "age": 32
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 25000,
+        "16": 1238,
+        "18": 415,
+        "22": 1500
+      }
+    }
+  ],
+  "manual": {
+    "FORM_428_MB": {
+      "65000": 90
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 25000,
+      "26000": 24792,
+      "43700": 1500
+    },
+    "FORM_428_MB": {
+      "58040": 15780,
+      "65000": 90
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "MB BPA $15,780 in 2025.",
+    "MB personal tax credit (manual override): $190 - 0.01 * (25000 - 15100) = $190 - $99 = $91.",
+    "Refundable on Form MB479. Engine accepts manual entry on FORM_428_MB.65000 (treated as section prov_refundable)."
+  ]
+}

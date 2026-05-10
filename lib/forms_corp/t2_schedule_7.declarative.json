@@ -1,0 +1,93 @@
+{
+  "form_code": "T2_SCHEDULE_7",
+  "title": "Schedule 7 — Aggregate Investment Income & Active Business Income",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "feeds_lines": [
+    "400",
+    "440"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "aii_interest_income": {
+      "title": "Interest income",
+      "type": "money",
+      "section": "aaii",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "aii_taxable_capital_gains": {
+      "title": "Taxable capital gains (from Sch 6)",
+      "type": "money",
+      "section": "aaii",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2_SCHEDULE_6', 'taxable_capital_gains')"
+      }
+    },
+    "aii_rental_net": {
+      "title": "Net rental income",
+      "type": "money",
+      "section": "aaii",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "aii_royalties": {
+      "title": "Royalties",
+      "type": "money",
+      "section": "aaii",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "aii_other_property_income": {
+      "title": "Other income from property",
+      "type": "money",
+      "section": "aaii",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "aggregate_investment_income": {
+      "title": "Aggregate investment income (T2 line 440)",
+      "type": "money",
+      "section": "aaii_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('aii_interest_income') + line('aii_taxable_capital_gains') + line('aii_rental_net') + line('aii_royalties') + line('aii_other_property_income')",
+        "feeds_t2_line": "440"
+      }
+    },
+    "aaii_reduction": {
+      "title": "Business limit reduction for passive income",
+      "type": "money",
+      "section": "aaii_total",
+      "source": {
+        "kind": "computed",
+        "formula": "min(500000, max(0, (line('aggregate_investment_income') - 50000) * 5))"
+      }
+    },
+    "active_business_income_canada": {
+      "title": "Active business income from Canada (T2 line 400)",
+      "type": "money",
+      "section": "abi",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('T2', 300) - line('aggregate_investment_income') - filing('foreign_business_income_amount'))",
+        "feeds_t2_line": "400"
+      }
+    }
+  }
+}

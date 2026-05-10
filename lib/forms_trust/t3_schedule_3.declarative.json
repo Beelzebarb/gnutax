@@ -1,0 +1,45 @@
+{
+  "form_code": "T3_SCHEDULE_3",
+  "title": "T3 Schedule 3 — Eligible Taxable Capital Gains",
+  "form_type": "trust_schedule",
+  "feeds_form": "T3",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "qsbc_gain": {
+      "title": "QSBC share gain (eligible for LCGE)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "qfp_gain": {
+      "title": "QFP gain (qualified farm/fishing property)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_eligible_gain": {
+      "title": "Total eligible capital gain (LCGE-flowable)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('qsbc_gain') + line('qfp_gain')",
+        "comment": "Trust may flow LCGE-eligible gain through to beneficiaries who use their personal LCGE."
+      }
+    }
+  }
+}

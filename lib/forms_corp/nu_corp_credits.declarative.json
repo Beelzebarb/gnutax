@@ -1,0 +1,46 @@
+{
+  "form_code": "NU_CORP_CREDITS",
+  "title": "Nunavut Corporate Tax Credits",
+  "form_type": "provincial_corp_credit",
+  "feeds_form": "FORM_T2_CORP_NU",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "nu_risk_capital_investment": {
+      "title": "NU Risk Capital qualifying investment",
+      "type": "money",
+      "section": "rcitc",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('nu_risk_capital_investment')"
+      }
+    },
+    "nu_rcitc_credit": {
+      "title": "NU Risk Capital ITC (15%)",
+      "type": "money",
+      "section": "rcitc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('nu_risk_capital_investment') * 0.15"
+      }
+    },
+    "total_refundable": {
+      "title": "Total NU refundable corp credits",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('nu_rcitc_credit')"
+      }
+    }
+  }
+}

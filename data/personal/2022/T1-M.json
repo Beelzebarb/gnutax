@@ -1,0 +1,122 @@
+{
+  "form_code": "T1-M",
+  "title": "Moving Expenses Deduction (T1-M)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2022,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 50197.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 50197.0,
+        "upper": 100392.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 100392.0,
+        "upper": 155625.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 155625.0,
+        "upper": 221708.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 221708.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 64900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 61400.0,
+      "rate_employee_employer": 0.057,
+      "max_contribution_employee": 3499.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 60300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 952.74,
+        "max_premium_employer": 1333.84
+      },
+      "quebec": {
+        "max_insurable": 60300.0,
+        "rate": 0.012,
+        "max_premium_employee": 723.6,
+        "max_premium_employer": 1013.04
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "transportation_storage": {
+      "title": "Transportation + storage of household effects",
+      "type": "money",
+      "section": "t1m",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "temp_lodging": {
+      "title": "Temporary living expenses (max 15 days)",
+      "type": "money",
+      "section": "t1m",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "old_home_costs": {
+      "title": "Cost of selling old home",
+      "type": "money",
+      "section": "t1m",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "new_home_costs": {
+      "title": "Cost of buying new home (legal fees, transfer tax)",
+      "type": "money",
+      "section": "t1m",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "21900": {
+      "title": "Moving expenses deduction (T1 line 21900)",
+      "type": "money",
+      "section": "t1m_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('transportation_storage') + line('temp_lodging') + line('old_home_costs') + line('new_home_costs')",
+        "feeds_t1_line": "21900",
+        "comment": "Capped externally at income earned at new location (filer self-checks).",
+        "formula_resolved": "line('transportation_storage') + line('temp_lodging') + line('old_home_costs') + line('new_home_costs')"
+      },
+      "description": {
+        "summary": "Federal: Line 21900 Tax year: 2025 | Prior tax years: 2024 and earlier Generally, you can claim moving expenses you paid in the year if both of the following apply: You moved to a new home to work or to run a business out of a new location , or you moved to be a student in full-time attendance in a post-secondary program at a university, college, or other educational institution Your new home must be at least 40 kilometres closer (by the shortest public route) to your new work location or school On this page Who can claim moving expenses Expenses you can claim How to claim Who can claim moving...",
+        "full_description_path": "docs/extracted/lines/21900.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.62",
+        "additional": [],
+        "concept": "Moving expenses",
+        "ita_heading": "Moving expenses",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Deductions in Computing Income"
+        ],
+        "ita_text_excerpt": "Moving expenses 62 (1) There may be deducted in computing a taxpayer’s income for a taxation year amounts paid by the taxpayer as or on account of moving expenses incurred in respect of an eligible relocation, to the extent that (a) they were not paid on the taxpayer’s behalf in respect of, in the course of or because of, the taxpayer’s office or employment; (b) they were not deductible because of"
+      }
+    }
+  }
+}

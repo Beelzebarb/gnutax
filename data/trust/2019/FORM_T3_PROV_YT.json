@@ -1,0 +1,76 @@
+{
+  "form_code": "FORM_T3_PROV_YT",
+  "title": "Provincial Trust Tax — YT",
+  "form_type": "provincial_trust",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "uses_graduated_rates": {
+      "title": "Trust uses graduated rates?",
+      "type": "boolean",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 'uses_graduated_rates_proxy')"
+      }
+    },
+    "tax_at_graduated": {
+      "title": "YT tax at graduated brackets",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line('T3', 30), [{\"lower\": 0, \"upper\": 57375, \"rate\": 0.064}, {\"lower\": 57375, \"upper\": 114750, \"rate\": 0.09}, {\"lower\": 114750, \"upper\": 177882, \"rate\": 0.109}, {\"lower\": 177882, \"upper\": 500000, \"rate\": 0.128}, {\"lower\": 500000, \"upper\": null, \"rate\": 0.15}])"
+      }
+    },
+    "tax_at_flat": {
+      "title": "YT tax at top-bracket flat rate (15.00%)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 30) * 0.15"
+      }
+    },
+    "provincial_tax": {
+      "title": "YT provincial trust tax",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('uses_graduated_rates'), line('tax_at_graduated'), line('tax_at_flat'))"
+      }
+    }
+  }
+}

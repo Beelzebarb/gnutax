@@ -1,0 +1,34 @@
+{
+  "form_code": "Schedule_12",
+  "title": "Multigenerational Home Renovation Tax Credit (2023+) / AMT calculations (older)",
+  "form_type": "schedule",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "45355"
+  ],
+  "applicable_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "From 2023, line 45355 is for the Multigenerational Home Renovation Tax Credit. AMT moved to Form T691.",
+  "lines": {
+    "qualifying_expenses": {
+      "title": "Qualifying renovation expenses (cap $50,000 per renovation)",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "45355": {
+      "title": "Multigenerational Home Renovation Tax Credit",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('qualifying_expenses'), 50000) * 0.15",
+        "feeds_t1_line": "45355"
+      }
+    }
+  }
+}

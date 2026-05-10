@@ -1,0 +1,46 @@
+{
+  "form_code": "T2_SCHEDULE_17",
+  "title": "Schedule 17 — Credit Unions Deductions",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "is_credit_union": {
+      "title": "Is a credit union?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('is_credit_union')"
+      }
+    },
+    "patronage_dividends_paid": {
+      "title": "Patronage dividends paid to members",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "credit_union_deduction": {
+      "title": "Credit union deduction (s.137)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('is_credit_union'), line('patronage_dividends_paid'), 0)",
+        "comment": "Patronage dividends fully deductible per s.137."
+      }
+    }
+  }
+}

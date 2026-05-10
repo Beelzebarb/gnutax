@@ -1,0 +1,134 @@
+{
+  "form_code": "TP1_SCH_P",
+  "title": "TP-1 Schedule P — Work Premium",
+  "form_type": "schedule",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 61600.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 58100.0,
+      "rate_employee_employer": 0.0545,
+      "max_contribution_employee": 3166.45
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 56300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 889.54,
+        "max_premium_employer": 1245.36
+      },
+      "quebec": {
+        "max_insurable": 56300.0,
+        "rate": 0.0118,
+        "max_premium_employee": 664.34,
+        "max_premium_employer": 930.08
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "earned_income": {
+      "title": "Earned income (line 101 + line 122)",
+      "type": "money",
+      "section": "earned",
+      "source": {
+        "kind": "computed",
+        "formula": "line('TP1', 101) + line('TP1', 122)",
+        "formula_resolved": "line('TP1', 101) + line('TP1', 122)"
+      }
+    },
+    "earned_income_above_floor": {
+      "title": "Earned income above $2,400 floor",
+      "type": "money",
+      "section": "earned",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('earned_income') - 2400)",
+        "formula_resolved": "non_neg(line('earned_income') - 2400)"
+      }
+    },
+    "max_credit": {
+      "title": "Maximum work premium based on family type",
+      "type": "money",
+      "section": "credit",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', if_else(filing('has_eligible_dependant'), 3827, 1735), if_else(filing('has_eligible_dependant'), 2965, 1176))",
+        "comment": "Max: couple+kids $3,827 / couple $1,735 / single+kids $2,965 / single $1,176 (2025).",
+        "formula_resolved": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', if_else(filing('has_eligible_dependant'), 3827, 1735), if_else(filing('has_eligible_dependant'), 2965, 1176))"
+      }
+    },
+    "credit_rate": {
+      "title": "Credit rate based on family type",
+      "type": "pct",
+      "section": "credit",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', if_else(filing('has_eligible_dependant'), 0.25, 0.09), if_else(filing('has_eligible_dependant'), 0.25, 0.11))",
+        "formula_resolved": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', if_else(filing('has_eligible_dependant'), 0.25, 0.09), if_else(filing('has_eligible_dependant'), 0.25, 0.11))"
+      }
+    },
+    "computed_credit": {
+      "title": "Credit before phase-out",
+      "type": "money",
+      "section": "credit",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('max_credit'), line('earned_income_above_floor') * line('credit_rate'))",
+        "formula_resolved": "min(line('max_credit'), line('earned_income_above_floor') * line('credit_rate'))"
+      }
+    },
+    "phaseout_reduction": {
+      "title": "Phase-out reduction (10% above family income threshold)",
+      "type": "money",
+      "section": "credit",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('TP1', 276) + filing('spouse_net_income') - if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', 22315, 13690)) * 0.10",
+        "comment": "Phase-out 10% on family income above $13,690 (single) / $22,315 (couple). 2025 thresholds.",
+        "formula_resolved": "non_neg(line('TP1', 276) + filing('spouse_net_income') - if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', 22315, 13690)) * 0.10"
+      }
+    },
+    "work_premium": {
+      "title": "Work premium (refundable)",
+      "type": "money",
+      "section": "credit",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('computed_credit') - line('phaseout_reduction'))",
+        "feeds_t1_line": "456",
+        "formula_resolved": "non_neg(line('computed_credit') - line('phaseout_reduction'))"
+      }
+    }
+  }
+}

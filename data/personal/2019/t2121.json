@@ -1,0 +1,88 @@
+{
+  "form_code": "T2121",
+  "title": "Statement of Fishing Activities (T2121)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 57400.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 53900.0,
+      "rate_employee_employer": 0.051,
+      "max_contribution_employee": 2748.9
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 53100.0,
+        "rate": 0.016200000000000003,
+        "max_premium_employee": 860.22,
+        "max_premium_employer": 1204.31
+      },
+      "quebec": {
+        "max_insurable": 53100.0,
+        "rate": 0.0125,
+        "max_premium_employee": 663.75,
+        "max_premium_employer": 929.25
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "gross_revenue": {
+      "title": "Gross fishing revenue",
+      "type": "money",
+      "section": "t2121",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "expenses": {
+      "title": "Total fishing expenses",
+      "type": "money",
+      "section": "t2121",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "9946": {
+      "title": "Net fishing income (T1 line 14300)",
+      "type": "money",
+      "section": "t2121_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('gross_revenue') - line('expenses')",
+        "feeds_t1_line": "14300",
+        "formula_resolved": "line('gross_revenue') - line('expenses')"
+      }
+    }
+  }
+}

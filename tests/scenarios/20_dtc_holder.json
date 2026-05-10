@@ -1,0 +1,48 @@
+{
+  "name": "DTC holder: disability tax credit applies",
+  "description": "ON, age 45, single, has Disability Tax Credit certificate, $50,000 T4 income. Should claim federal disability amount (line 31600) AND provincial disability amount (Form 428 ON line 58440).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 45,
+    "has_dtc_certificate": true
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 50000,
+        "16": 2975,
+        "18": 830,
+        "22": 5000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 50000,
+      "26000": 49500,
+      "30000": 16129,
+      "31600": 10138,
+      "30800": 2475,
+      "31200": 830,
+      "33500": 31043,
+      "43700": 5000
+    },
+    "FORM_428_ON": {
+      "58040": 12747,
+      "58440": 10138
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Federal disability amount 2025: $10,138.",
+    "Federal credits sum: 16129 (BPA) + 2975 (CPP) + 830 (EI) + 1471 (CEA) + 10138 (DTC) = 31,543",
+    "Federal credit value: 31543 * 14.5% = 4573.74",
+    "Net federal tax: 7250 - 4573.74 = 2676.26",
+    "ON disability amount also $10,138 (provincial DTC mirrors federal in our rates table).",
+    "Adds significant credit reduction to total payable."
+  ]
+}

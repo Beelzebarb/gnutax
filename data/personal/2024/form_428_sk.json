@@ -1,0 +1,620 @@
+{
+  "form_code": "FORM_428_SK",
+  "title": "Saskatchewan Tax — Form SK428",
+  "form_type": "provincial_tax_form",
+  "tax_year": 2024,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 55867.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 55867.0,
+        "upper": 111733.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 111733.0,
+        "upper": 173205.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 173205.0,
+        "upper": 246752.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 246752.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 68500.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 65000.0,
+      "rate_employee_employer": 0.059500000000000004,
+      "max_contribution_employee": 3867.5
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 63200.0,
+        "rate": 0.0166,
+        "max_premium_employee": 1049.12,
+        "max_premium_employer": 1468.77
+      },
+      "quebec": {
+        "max_insurable": 63200.0,
+        "rate": 0.0132,
+        "max_premium_employee": 834.24,
+        "max_premium_employer": 1167.94
+      }
+    },
+    "indexed_amounts_keys": [
+      "indexation_increase_per_year__indexation_increase",
+      "tax_bracket_thresholds__taxable_income_above_which_the_20_5_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_26_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_29_bracket_begins",
+      "tax_bracket_thresholds__taxable_income_above_which_the_33_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__maximum_enhanced_amount_of_the_basic_personal_amount_for_individuals_whose_net_income_for_the_year_is_less_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__basic_personal_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__spouse_or_common_law_partner_amount_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependent_spouse_or_common_law_partner",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_maximum_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_greater_than_or_equal_to_the_amount_at_which_the_33_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__amount_for_an_eligible_dependant_for_individuals_whose_net_income_for_the_year_is_less_than_or_equal_to_the_amount_at_which_the_29_tax_bracket_begins_maximum_if_eligible_for_the_canada_caregiver_amount_for_a_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_children_under_age_18_a_dependant_spouse_or_common_law_partner_an_eligible_dependant",
+      "amounts_relating_to_non_refundable_tax_credits__age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_age_amount",
+      "amounts_relating_to_non_refundable_tax_credits__canada_employment_amount_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__canada_caregiver_amount_for_other_infirm_dependants_age_18_or_older_maximum_amount",
+      "amounts_relating_to_non_refundable_tax_credits__net_income_threshold_for_canada_caregiver_amount",
+      "amounts_relating_to_non_refundable_tax_credits__disability_amount",
+      "amounts_relating_to_non_refundable_tax_credits__supplement_for_children_with_disabilities_maximum",
+      "amounts_relating_to_non_refundable_tax_credits__threshold_relating_to_allowable_child_care_and_attendant_care_expenses",
+      "amounts_relating_to_non_refundable_tax_credits__adoption_expenses_maximum_per_adoption",
+      "amounts_relating_to_non_refundable_tax_credits__medical_expense_tax_credit_3_of_net_income_ceiling",
+      "old_age_security_repayment__old_age_security_repayment_threshold",
+      "certain_board_and_lodging_allowances_paid_to_players_on_sports_teams_or_members_of_recreation_programs__income_exclusion_maximum_per_month",
+      "tradesperson_s_tools_deduction__threshold_amount_relating_to_cost_of_eligible_tools",
+      "canada_training_credit_ctc__minimum_working_income_threshold",
+      "canada_training_credit_ctc__maximum_net_income",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__adult_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__child_maximum",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__phase_in_threshold_for_the_single_supplement",
+      "canada_groceries_and_essentials_benefit_formerly_goods_and_services_tax_harmonized_sales_tax_credit__family_net_income_at_which_credit_begins_to_phase_out",
+      "tax_free_savings_account_tfsa__annual_tfsa_dollar_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_before_june_25_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__exemption_limit_after_june_24_2024",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_exemption_amount_for_qualified_farm_or_fishing_property",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__additional_deduction_amount_for_qualified_farm_or_fishing_property_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_before_june_25_2024_since_of_the_capital_gain_is_taxable",
+      "lifetime_capital_gains_exemption_for_qualified_farm_or_fishing_property_and_qualified_small_business_corporation_shares__deduction_limit_after_june_24_2024_since_of_the_capital_gain_is_taxable",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_under_age_6",
+      "canada_child_benefit_ccb__ccb_base_benefit_child_aged_6_to_17",
+      "canada_child_benefit_ccb__adjusted_family_net_income_at_which_phase_out_begins",
+      "canada_child_benefit_ccb__second_phase_out_threshold",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_one_eligible_child",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_two_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_three_eligible_children",
+      "canada_child_benefit_ccb__base_phase_out_amount_for_four_or_more_eligible_children",
+      "child_disability_benefit_cdb__maximum_benefit",
+      "child_disability_benefit_cdb__family_net_income_threshold_for_phase_out",
+      "federal_canada_workers_benefit_cwb__minimum_working_income_threshold",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__maximum_benefit_for_families",
+      "federal_canada_workers_benefit_cwb__adjusted_net_income_at_which_the_benefit_begins_to_phase_out_for_single_individuals_with_no_children",
+      "federal_canada_workers_benefit_cwb__adjusted_family_net_income_at_which_the_benefit_begins_to_phase_out_for_families",
+      "federal_canada_workers_benefit_cwb__secondary_earner_exemption",
+      "cwb_disability_supplement__minimum_working_income_threshold",
+      "cwb_disability_supplement__maximum_supplement",
+      "cwb_disability_supplement__adjusted_net_income_at_which_the_supplement_begins_to_phase_out_for_single_individuals_with_no_children",
+      "cwb_disability_supplement__adjusted_family_net_income_at_which_the_supplement_begins_to_phase_out_for_families",
+      "rrsp_dollar_limit"
+    ]
+  },
+  "structure": null,
+  "lines": {
+    "50990": {
+      "title": "Saskatchewan tax on taxable income",
+      "type": "money",
+      "section": "prov_tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line('T1', 26000), @rates.provinces.SK.tax_brackets)",
+        "formula_resolved": "apply_brackets(line('T1', 26000), @rates.provinces.SK.tax_brackets(=[{'lower': 0, 'upper': 52057.0, 'rate': 0.105}, {'lower': 52057.0, 'upper': 148734.0, 'rate': 0.125}, {'lower': 148734.0, 'upper': None, 'rate': 0.145}]))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.01 — .01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "01",
+        "provincial_heading": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58040": {
+      "title": "Provincial basic personal amount",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.SK.basic_personal_amount",
+        "resolved": {
+          "primary_value": 18491,
+          "primary_indexed_key": "basic_personal_amount",
+          "variants": []
+        }
+      },
+      "section": "prov_credits"
+    },
+    "58080": {
+      "title": "Provincial age amount",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.SK.age_amount",
+        "resolved": null
+      },
+      "eligibility": {
+        "age_at_least": 65
+      },
+      "section": "prov_credits"
+    },
+    "58120": {
+      "title": "Provincial spouse or common-law partner amount",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.SK.indexed_amounts.spouse_or_partner_amount - filing('spouse_net_income'))",
+        "formula_resolved": "non_neg(rates.provinces.SK.indexed_amounts.spouse_or_partner_amount - filing('spouse_net_income'))"
+      },
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "section": "prov_credits"
+    },
+    "58160": {
+      "title": "Provincial amount for an eligible dependant",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.SK.indexed_amounts.eligible_dependant_amount - filing('eligible_dependant_net_income'))",
+        "formula_resolved": "non_neg(rates.provinces.SK.indexed_amounts.eligible_dependant_amount - filing('eligible_dependant_net_income'))"
+      },
+      "eligibility": {
+        "has_eligible_dependant": true
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.56.2 — 56.2 Where a corporation other than a credit union to which section 56.3 applies is eligible for a deduction pursuant to",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "56.2",
+        "provincial_heading": "56.2 Where a corporation other than a credit union to which section 56.3 applies is eligible for a deduction pursuant to",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58185": {
+      "title": "Provincial caregiver amount",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58280": {
+      "title": "Provincial CPP/QPP contributions through employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)",
+        "formula_resolved": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.28 — 28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "28",
+        "provincial_heading": "28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58300": {
+      "title": "Provincial CPP/QPP contributions on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.28 — 28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "28",
+        "provincial_heading": "28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58305": {
+      "title": "Provincial EI premiums through employment",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "18",
+        "box_info": {
+          "slip_code": "T4",
+          "box": "18",
+          "title": "Employee’s EI premiums",
+          "description_excerpt": "Report the amount of EI premiums you deducted from your employee’s earnings. If you report an amount in box 18, you have to report insurable earnings in box 24. For information about EI rates and maximums, go to EI premium rates and maximums . Do not report any amount in box 18 if you did not deduct..."
+        }
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.28 — 28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "28",
+        "provincial_heading": "28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58315": {
+      "title": "Provincial PPIP premiums (Quebec only)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.28 — 28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "28",
+        "provincial_heading": "28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58330": {
+      "title": "Provincial volunteer firefighter / search & rescue amount",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58360": {
+      "title": "Provincial Canada employment amount (some provinces)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.28 — 28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "28",
+        "provincial_heading": "28 For the purpose of computing the tax payable pursuant to this Act for a taxation year by an individual, there may be ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58440": {
+      "title": "Provincial disability amount (self)",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.SK.disability_amount",
+        "resolved": null
+      },
+      "eligibility": {
+        "has_dtc_certificate": true
+      },
+      "section": "prov_credits"
+    },
+    "58480": {
+      "title": "Provincial disability transferred from dependant",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58520": {
+      "title": "Provincial interest paid on student loans",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58560": {
+      "title": "Provincial tuition + education amounts",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.56.1 — 56.1 Except as otherwise provided in sections 56.2 to 56.4, the tax payable by a corporation pursuant to this Act for a ",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "56.1",
+        "provincial_heading": "56.1 Except as otherwise provided in sections 56.2 to 56.4, the tax payable by a corporation pursuant to this Act for a ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58600": {
+      "title": "Provincial tuition transferred from a child",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58640": {
+      "title": "Provincial spouse amounts transferred",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.56.1 — 56.1 Except as otherwise provided in sections 56.2 to 56.4, the tax payable by a corporation pursuant to this Act for a ",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "56.1",
+        "provincial_heading": "56.1 Except as otherwise provided in sections 56.2 to 56.4, the tax payable by a corporation pursuant to this Act for a ",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58729": {
+      "title": "Provincial allowable medical expenses",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58800": {
+      "title": "Total provincial non-refundable tax credit amounts",
+      "type": "money",
+      "section": "prov_credits_subtotal",
+      "source": {
+        "kind": "computed",
+        "formula": "sum_section('prov_credits')",
+        "formula_resolved": "sum_section('prov_credits')"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.1 — .1 Refundable research and development tax credit 63",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "1",
+        "provincial_heading": ".1 Refundable research and development tax credit 63",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58840": {
+      "title": "Provincial donations and gifts",
+      "type": "money",
+      "section": "prov_credits_subtotal",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_9",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "58969": {
+      "title": "Total provincial non-refundable tax credit (value, after rate)",
+      "type": "money",
+      "section": "prov_credits_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line(58800) * rates.provinces.SK.non_refundable_credit_rate",
+        "formula_resolved": "line(58800) * rates.provinces.SK.non_refundable_credit_rate"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.1 — .1 Refundable research and development tax credit 63",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "1",
+        "provincial_heading": ".1 Refundable research and development tax credit 63",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "52000": {
+      "title": "Saskatchewan tax after non-refundable credits",
+      "type": "money",
+      "section": "prov_tax_after_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(50990) - line(58969) - line(58840))",
+        "formula_resolved": "non_neg(line(50990) - line(58969) - line(58840))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.2 — .2 Refundable and non‑refundable research and development tax credits 63",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "2",
+        "provincial_heading": ".2 Refundable and non‑refundable research and development tax credits 63",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "62120": {
+      "title": "Saskatchewan dividend tax credit",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T5', 25) + slip_sum('T3', 50)) * 0.11 + (slip_sum('T5', 11) + slip_sum('T3', 32)) * 0.02105",
+        "formula_resolved": "(slip_sum('T5', 25) + slip_sum('T3', 50)) * 0.11 + (slip_sum('T5', 11) + slip_sum('T3', 32)) * 0.02105"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.01 — .01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "01",
+        "provincial_heading": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "65000": {
+      "title": "Saskatchewan low-income tax credit (refundable)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Refundable, paid quarterly with GST credit."
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.01 — .01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "01",
+        "provincial_heading": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "sk_active_families": {
+      "title": "Saskatchewan Active Families Benefit",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('num_dependants_under_18') * 150",
+        "comment": "$150/child under 18 for sport, art, cultural activities.",
+        "formula_resolved": "filing('num_dependants_under_18') * 150"
+      },
+      "legal_basis": {
+        "primary": "Income Tax Act, 2000 (SK) s.39.1",
+        "provincial": "Income Tax Act, 2000 s.6 — .6 Saskatchewan Commercial Innovation Incentive 64",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "6",
+        "provincial_heading": ".6 Saskatchewan Commercial Innovation Incentive 64",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)",
+        "concept": "Saskatchewan Active Families Benefit",
+        "ita_heading": "$150 per child under 18 for sport, art, or cultural activities"
+      }
+    },
+    "sk_home_reno": {
+      "title": "Saskatchewan Home Renovation Tax Credit",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Refundable. 10.5% of eligible expenses up to $20,000 (max credit $2,100). Means-tested."
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.01 — .01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "01",
+        "provincial_heading": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "sk_first_time_buyer": {
+      "title": "SK First-Time Home Buyers' Tax Credit",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Provincial parallel to federal home buyer's credit. ~$1,100 (10.5% × $10,500 amount in 2025)."
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.01 — .01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "01",
+        "provincial_heading": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "42800": {
+      "title": "Saskatchewan tax (feeds T1 line 42800)",
+      "type": "money",
+      "section": "prov_tax_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(52000) + line('prov_surtax') - line('prov_reduction') + line('prov_special_credits'))",
+        "feeds_t1_line": "42800",
+        "formula_resolved": "non_neg(line(52000) + line('prov_surtax') - line('prov_reduction') + line('prov_special_credits'))"
+      },
+      "description": {
+        "summary": "Complete Form 428 for your province or territory of residence to calculate your provincial or territorial tax . Completing your tax return If you were not a resident of Quebec on December 31, 2025 Use Form 428 to calculate your provincial or territorial tax if one of the following applies: You were a resident of a province or territory in Canada (other than Quebec) at the end of the year You were a non-resident of Canada in 2025 and any of the following applies: You earned income from employment only in a province or territory in Canada (other than Quebec ) You received income from a business ...",
+        "full_description_path": "docs/extracted/lines/42800.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "Provincial Tax Acts",
+        "additional": [
+          "ITA s.120(1)"
+        ],
+        "concept": "Provincial / territorial tax (per province's own act)",
+        "provincial": "Income Tax Act, 2000 s.6 — .6 Saskatchewan Commercial Innovation Incentive 64",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "6",
+        "provincial_heading": ".6 Saskatchewan Commercial Innovation Incentive 64",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "prov_surtax": {
+      "title": "Saskatchewan surtax (computed in subclass)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.6 — .6 Saskatchewan Commercial Innovation Incentive 64",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "6",
+        "provincial_heading": ".6 Saskatchewan Commercial Innovation Incentive 64",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "prov_reduction": {
+      "title": "Saskatchewan tax reduction (low-income)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.01 — .01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "01",
+        "provincial_heading": ".01 INCOME TAX, 2000 63 Research and development tax credit 63",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "prov_special_credits": {
+      "title": "Saskatchewan special credits / adjustments",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Income Tax Act, 2000 s.2 — .2 Refundable and non‑refundable research and development tax credits 63",
+        "provincial_source": "Income Tax Act, 2000",
+        "provincial_section": "2",
+        "provincial_heading": ".2 Refundable and non‑refundable research and development tax credits 63",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    }
+  }
+}

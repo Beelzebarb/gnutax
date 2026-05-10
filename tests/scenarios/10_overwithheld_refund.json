@@ -1,0 +1,53 @@
+{
+  "name": "Refund: over-withheld T4 income tax",
+  "description": "ON resident, age 35, single, $40,000 T4 employment income. Employer withheld $9,000 income tax (way too much). Should yield a refund.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 35
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 40000,
+        "16": 2380,
+        "18": 664,
+        "22": 9000,
+        "24": 40000,
+        "26": 40000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 40000,
+      "26000": 39600,
+      "40400": 5742,
+      "33500": 20244,
+      "33800": 2935.38,
+      "41700": 2806.62,
+      "42800": 1152.55,
+      "43500": 3959.17,
+      "43700": 9000,
+      "48200": 9000,
+      "48400": 5040.83,
+      "48500": 0
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Demonstrates the GOVERNMENT OWES YOU case (refund > 0).",
+    "Federal tax: 40000 * 14.5% = 5800",
+    "Federal credits sum: 16129+2380+664+1471 = 20644 * 14.5% = 2993.38",
+    "Net federal tax: 5800 - 2993.38 = 2806.62",
+    "ON tax: 40000 * 5.05% = 2020",
+    "ON credits: 12747+2380+664 = 15791 * 5.05% = 797.45",
+    "ON net: 2020 - 797.45 = 1222.55",
+    "Total payable: 2806.62 + 1222.55 = 4029.17",
+    "Tax deducted: 9000",
+    "REFUND: 9000 - 4029.17 = 4970.83 (government owes filer)"
+  ]
+}

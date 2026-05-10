@@ -1,0 +1,195 @@
+{
+  "form_code": "RC381",
+  "title": "Inter-provincial Calculation for CPP/QPP Contributions and Overpayments",
+  "form_type": "supporting_form",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 58700.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 55200.0,
+      "rate_employee_employer": 0.0525,
+      "max_contribution_employee": 2898.0
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 54200.0,
+        "rate": 0.0158,
+        "max_premium_employee": 856.36,
+        "max_premium_employer": 1198.9
+      },
+      "quebec": {
+        "max_insurable": 54200.0,
+        "rate": 0.012,
+        "max_premium_employee": 650.4,
+        "max_premium_employer": 910.56
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "30800": {
+      "title": "Combined CPP+QPP base contributions through employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "30800"
+      },
+      "description": {
+        "summary": "For individuals 60 to 70 years of age , go to Canada Pension Plan (CPP) contributions for CPP working beneficiaries . Your CPP or Quebec Pension Plan (QPP) contributions are shown in boxes 16 , 16A , 17 , and 17A of your T4 Slip . Canada Pension Plan (CPP) and Quebec Pension Plan (QPP) rates for base contributions are different. Your CPP or QPP contributions consist of: a base amount a first additional amount, depending on your year's maximum pensionable earnings (YMPE) a second additional amount if your pensionable earnings are more than the YMPE but not more than the year's additional maximu...",
+        "full_description_path": "docs/extracted/lines/30800.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118.7",
+        "additional": [],
+        "concept": "CPP/QPP base contributions through employment (credit)",
+        "ita_heading": "Credit for EI and QPIP premiums and CPP contributions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Credit for EI and QPIP premiums and CPP contributions 118.7 For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted the amount determined by the formula A × B where A is the appropriate percentage for the year; and B is the total of (a) the total of all amounts each of which is an amount payable by the individual as an employee’s pre"
+      }
+    },
+    "31000": {
+      "title": "Combined CPP+QPP contributions on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "31000"
+      },
+      "description": {
+        "summary": "For individuals 60 to 70 years of age For more information, see Canada Pension Plan (CPP) contributions for CPP working beneficiaries . You can claim your total CPP and Quebec Pension Plan (QPP) contributions calculated on your self-employment income and other earnings using whichever applies to you: Schedule 8 , Canada Pension Plan Contributions and Overpayment Schedule 8 , Quebec Pension Plan Contributions Form RC381 , Inter-Provincial Calculation for CPP and QPP Contributions and Overpayments For more information, see line 22200 . Completing your tax return Enter, in dollars and cents, the ...",
+        "full_description_path": "docs/extracted/lines/31000.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118.7",
+        "additional": [],
+        "concept": "CPP/QPP base contributions on self-employment (credit, 50%)",
+        "ita_heading": "Credit for EI and QPIP premiums and CPP contributions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Credit for EI and QPIP premiums and CPP contributions 118.7 For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted the amount determined by the formula A × B where A is the appropriate percentage for the year; and B is the total of (a) the total of all amounts each of which is an amount payable by the individual as an employee’s pre"
+      }
+    },
+    "22215": {
+      "title": "Deduction for enhanced contributions on employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "22215"
+      },
+      "description": {
+        "summary": "Canada Pension Plan (CPP) and Quebec Pension Plan (QPP) rates for base contributions are different. Your CPP or QPP contributions consist of: a base amount a first additional amount, depending on your year's maximum pensionable earnings (YMPE) a second additional amount if your pensionable earnings are more than the YMPE but not more than the year's additional maximum pensionable earnings (YAMPE) For 2025, the YMPE is $71,300 and the YAMPE is $81,200. You can claim a deduction for the enhanced contributions on CPP and QPP pensionable earnings that you made through your employment income. Calcu...",
+        "full_description_path": "docs/extracted/lines/22215.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.60(e.1)",
+        "additional": [],
+        "concept": "Deduction for enhanced CPP/QPP contributions on employment income",
+        "ita_heading": "Other deductions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Deductions in Computing Income"
+        ],
+        "ita_text_excerpt": "Other deductions 60 There may be deducted in computing a taxpayer’s income for a taxation year such of the following amounts as are applicable Capital element of annuity payments (a) the capital element of each annuity payment included by virtue of paragraph 56(1)(d) in computing the taxpayer’s income for the year, that is to say, (i) if the annuity was paid under a contract, an amount equal to th"
+      }
+    },
+    "44800": {
+      "title": "CPP/QPP overpayment (refundable)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "44800"
+      },
+      "description": {
+        "summary": "Residents of a province or territory other than Quebec on December 31, 2025 Complete Schedule 8, Canada Pension Plan Contributions and Overpayment , or Form RC381, Inter-Provincial Calculation for CPP and QPP Contributions and Overpayments , whichever applies, to calculate the amount, if any, of your overpayment to enter on line 44800 of your return. The CRA will refund the excess contributions to you or use them to reduce your balance owing. Residents of Quebec on December 31, 2025 Line 44800 does not apply to you. If after completing Schedule 8, Quebec Pension Plan Contributions or Form RC38...",
+        "full_description_path": "docs/extracted/lines/44800.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118.7",
+        "additional": [
+          "CPP Act"
+        ],
+        "concept": "CPP / QPP overpayment",
+        "ita_heading": "Credit for EI and QPIP premiums and CPP contributions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Credit for EI and QPIP premiums and CPP contributions 118.7 For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted the amount determined by the formula A × B where A is the appropriate percentage for the year; and B is the total of (a) the total of all amounts each of which is an amount payable by the individual as an employee’s pre"
+      }
+    },
+    "42100": {
+      "title": "CPP contributions payable on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line_31000",
+        "feeds_t1_line": "42100",
+        "formula_resolved": "line_31000"
+      },
+      "description": {
+        "summary": "For individuals 60 to 70 years of age only For more information, go to Canada Pension Plan (CPP) contributions for CPP working beneficiaries . Residents of a province or territory other than Quebec on December 31, 2025 Complete Schedule 8, Canada Pension Plan Contributions and Overpayment , or Form RC381, Inter-Provincial calculation for CPP and QPP contributions and overpayments , whichever applies, to calculate the amount to enter on line 42100 of your return. Residents of Quebec on December 31, 2025 Line 42100 does not apply to you. Claim the Quebec Pension Plan contributions that you have ...",
+        "full_description_path": "docs/extracted/lines/42100.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.60(e)",
+        "additional": [
+          "CPP Act s.10"
+        ],
+        "concept": "CPP contributions payable on self-employment",
+        "ita_heading": "Other deductions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Deductions in Computing Income"
+        ],
+        "ita_text_excerpt": "Other deductions 60 There may be deducted in computing a taxpayer’s income for a taxation year such of the following amounts as are applicable Capital element of annuity payments (a) the capital element of each annuity payment included by virtue of paragraph 56(1)(d) in computing the taxpayer’s income for the year, that is to say, (i) if the annuity was paid under a contract, an amount equal to th"
+      }
+    }
+  }
+}

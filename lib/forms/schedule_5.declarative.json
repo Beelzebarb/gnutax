@@ -1,0 +1,94 @@
+{
+  "form_code": "Schedule_5",
+  "title": "Amounts for Spouse or Common-Law Partner and Dependants",
+  "form_type": "schedule",
+  "feeds_form": "T1",
+  "feeds_lines": [
+    "30300",
+    "30400",
+    "30425",
+    "30450",
+    "30500"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "spouse_net_income": {
+      "title": "Net income of spouse / common-law partner",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "30300": {
+      "title": "Spouse or common-law partner amount",
+      "type": "money",
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(indexed('spouse_amount') - filing('spouse_net_income'))",
+        "feeds_t1_line": "30300",
+        "comment": "ITA s.118(1)(a): up to spouse_amount, reduced dollar-for-dollar by spouse's net income."
+      }
+    },
+    "eligible_dependant_net_income": {
+      "title": "Net income of eligible dependant",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "30400": {
+      "title": "Amount for an eligible dependant",
+      "type": "money",
+      "eligibility": {
+        "has_eligible_dependant": true
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(indexed('eligible_dependant_amount') - filing('eligible_dependant_net_income'))",
+        "feeds_t1_line": "30400"
+      }
+    },
+    "30425": {
+      "title": "Canada caregiver amount for spouse or eligible dependant 18+",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "phased_amount based on dependant net income; cap @rates.federal.indexed_amounts.canada_caregiver_amount",
+        "feeds_t1_line": "30425"
+      }
+    },
+    "30450": {
+      "title": "Canada caregiver amount for other infirm dependants 18+",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "30450"
+      }
+    },
+    "30500": {
+      "title": "Canada caregiver amount for infirm children under 18",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.federal.indexed_amounts.canada_caregiver_amount",
+        "feeds_t1_line": "30500"
+      }
+    }
+  }
+}

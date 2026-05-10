@@ -1,0 +1,637 @@
+{
+  "form_code": "T2_SCHEDULE_21",
+  "title": "Schedule 21 — Federal Foreign Income Tax Credits (corporate)",
+  "form_type": "corp_schedule",
+  "tax_year": 2025,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.19,
+        "sbd_net_after_general": 0.09,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 57375.0,
+        "rate": 0.145
+      },
+      {
+        "lower": 57375.0,
+        "upper": 114750.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 114750.0,
+        "upper": 177882.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 177882.0,
+        "upper": 253414.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 253414.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "country_1_foreign_income_business": {
+      "title": "Country 1 — Foreign business income",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_business_income_country_1')"
+      }
+    },
+    "country_1_foreign_tax_business": {
+      "title": "Country 1 — Foreign business tax paid",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_business_tax_country_1')"
+      }
+    },
+    "country_1_foreign_income_nonbus": {
+      "title": "Country 1 — Foreign non-business income",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_nonbus_income_country_1')"
+      }
+    },
+    "country_1_foreign_tax_nonbus": {
+      "title": "Country 1 — Foreign non-business tax paid",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_nonbus_tax_country_1')"
+      }
+    },
+    "country_1_canadian_cap_business": {
+      "title": "Country 1 — Canadian tax on this business income (proportional)",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_1_foreign_income_business') / max(1, line('T2', 360)) * (line('T2', 550) - line('T2', 608) - line('T2', 430))",
+        "comment": "Cap = foreign biz income / total TI × federal tax (post-abatement-and-SBD)."
+      }
+    },
+    "country_1_canadian_cap_nonbus": {
+      "title": "Country 1 — Canadian tax on this non-business income",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_1_foreign_income_nonbus') / max(1, line('T2', 360)) * line('T2', 550)",
+        "comment": "Cap on non-bus FTC: non-bus income / TI × base Part I tax (line 550)."
+      }
+    },
+    "country_1_ftc_business": {
+      "title": "Country 1 — Business FTC (lesser of foreign tax or cap)",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_1_foreign_tax_business'), line('country_1_canadian_cap_business'))"
+      }
+    },
+    "country_1_ftc_nonbus": {
+      "title": "Country 1 — Non-business FTC",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_1_foreign_tax_nonbus'), line('country_1_canadian_cap_nonbus'))"
+      }
+    },
+    "country_1_business_excess": {
+      "title": "Country 1 — Business excess (CF)",
+      "type": "money",
+      "section": "country_1",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('country_1_foreign_tax_business') - line('country_1_ftc_business'))"
+      }
+    },
+    "country_2_foreign_income_business": {
+      "title": "Country 2 — Foreign business income",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_business_income_country_2')"
+      }
+    },
+    "country_2_foreign_tax_business": {
+      "title": "Country 2 — Foreign business tax paid",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_business_tax_country_2')"
+      }
+    },
+    "country_2_foreign_income_nonbus": {
+      "title": "Country 2 — Foreign non-business income",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_nonbus_income_country_2')"
+      }
+    },
+    "country_2_foreign_tax_nonbus": {
+      "title": "Country 2 — Foreign non-business tax paid",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_nonbus_tax_country_2')"
+      }
+    },
+    "country_2_canadian_cap_business": {
+      "title": "Country 2 — Canadian tax on this business income (proportional)",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_2_foreign_income_business') / max(1, line('T2', 360)) * (line('T2', 550) - line('T2', 608) - line('T2', 430))",
+        "comment": "Cap = foreign biz income / total TI × federal tax (post-abatement-and-SBD)."
+      }
+    },
+    "country_2_canadian_cap_nonbus": {
+      "title": "Country 2 — Canadian tax on this non-business income",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_2_foreign_income_nonbus') / max(1, line('T2', 360)) * line('T2', 550)",
+        "comment": "Cap on non-bus FTC: non-bus income / TI × base Part I tax (line 550)."
+      }
+    },
+    "country_2_ftc_business": {
+      "title": "Country 2 — Business FTC (lesser of foreign tax or cap)",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_2_foreign_tax_business'), line('country_2_canadian_cap_business'))"
+      }
+    },
+    "country_2_ftc_nonbus": {
+      "title": "Country 2 — Non-business FTC",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_2_foreign_tax_nonbus'), line('country_2_canadian_cap_nonbus'))"
+      }
+    },
+    "country_2_business_excess": {
+      "title": "Country 2 — Business excess (CF)",
+      "type": "money",
+      "section": "country_2",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('country_2_foreign_tax_business') - line('country_2_ftc_business'))"
+      }
+    },
+    "country_3_foreign_income_business": {
+      "title": "Country 3 — Foreign business income",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_business_income_country_3')"
+      }
+    },
+    "country_3_foreign_tax_business": {
+      "title": "Country 3 — Foreign business tax paid",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_business_tax_country_3')"
+      }
+    },
+    "country_3_foreign_income_nonbus": {
+      "title": "Country 3 — Foreign non-business income",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_nonbus_income_country_3')"
+      }
+    },
+    "country_3_foreign_tax_nonbus": {
+      "title": "Country 3 — Foreign non-business tax paid",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_nonbus_tax_country_3')"
+      }
+    },
+    "country_3_canadian_cap_business": {
+      "title": "Country 3 — Canadian tax on this business income (proportional)",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_3_foreign_income_business') / max(1, line('T2', 360)) * (line('T2', 550) - line('T2', 608) - line('T2', 430))",
+        "comment": "Cap = foreign biz income / total TI × federal tax (post-abatement-and-SBD)."
+      }
+    },
+    "country_3_canadian_cap_nonbus": {
+      "title": "Country 3 — Canadian tax on this non-business income",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_3_foreign_income_nonbus') / max(1, line('T2', 360)) * line('T2', 550)",
+        "comment": "Cap on non-bus FTC: non-bus income / TI × base Part I tax (line 550)."
+      }
+    },
+    "country_3_ftc_business": {
+      "title": "Country 3 — Business FTC (lesser of foreign tax or cap)",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_3_foreign_tax_business'), line('country_3_canadian_cap_business'))"
+      }
+    },
+    "country_3_ftc_nonbus": {
+      "title": "Country 3 — Non-business FTC",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_3_foreign_tax_nonbus'), line('country_3_canadian_cap_nonbus'))"
+      }
+    },
+    "country_3_business_excess": {
+      "title": "Country 3 — Business excess (CF)",
+      "type": "money",
+      "section": "country_3",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('country_3_foreign_tax_business') - line('country_3_ftc_business'))"
+      }
+    },
+    "country_4_foreign_income_business": {
+      "title": "Country 4 — Foreign business income",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_business_income_country_4')"
+      }
+    },
+    "country_4_foreign_tax_business": {
+      "title": "Country 4 — Foreign business tax paid",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_business_tax_country_4')"
+      }
+    },
+    "country_4_foreign_income_nonbus": {
+      "title": "Country 4 — Foreign non-business income",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_nonbus_income_country_4')"
+      }
+    },
+    "country_4_foreign_tax_nonbus": {
+      "title": "Country 4 — Foreign non-business tax paid",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_nonbus_tax_country_4')"
+      }
+    },
+    "country_4_canadian_cap_business": {
+      "title": "Country 4 — Canadian tax on this business income (proportional)",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_4_foreign_income_business') / max(1, line('T2', 360)) * (line('T2', 550) - line('T2', 608) - line('T2', 430))",
+        "comment": "Cap = foreign biz income / total TI × federal tax (post-abatement-and-SBD)."
+      }
+    },
+    "country_4_canadian_cap_nonbus": {
+      "title": "Country 4 — Canadian tax on this non-business income",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_4_foreign_income_nonbus') / max(1, line('T2', 360)) * line('T2', 550)",
+        "comment": "Cap on non-bus FTC: non-bus income / TI × base Part I tax (line 550)."
+      }
+    },
+    "country_4_ftc_business": {
+      "title": "Country 4 — Business FTC (lesser of foreign tax or cap)",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_4_foreign_tax_business'), line('country_4_canadian_cap_business'))"
+      }
+    },
+    "country_4_ftc_nonbus": {
+      "title": "Country 4 — Non-business FTC",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_4_foreign_tax_nonbus'), line('country_4_canadian_cap_nonbus'))"
+      }
+    },
+    "country_4_business_excess": {
+      "title": "Country 4 — Business excess (CF)",
+      "type": "money",
+      "section": "country_4",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('country_4_foreign_tax_business') - line('country_4_ftc_business'))"
+      }
+    },
+    "country_5_foreign_income_business": {
+      "title": "Country 5 — Foreign business income",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_business_income_country_5')"
+      }
+    },
+    "country_5_foreign_tax_business": {
+      "title": "Country 5 — Foreign business tax paid",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_business_tax_country_5')"
+      }
+    },
+    "country_5_foreign_income_nonbus": {
+      "title": "Country 5 — Foreign non-business income",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_nonbus_income_country_5')"
+      }
+    },
+    "country_5_foreign_tax_nonbus": {
+      "title": "Country 5 — Foreign non-business tax paid",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('corp_foreign_nonbus_tax_country_5')"
+      }
+    },
+    "country_5_canadian_cap_business": {
+      "title": "Country 5 — Canadian tax on this business income (proportional)",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_5_foreign_income_business') / max(1, line('T2', 360)) * (line('T2', 550) - line('T2', 608) - line('T2', 430))",
+        "comment": "Cap = foreign biz income / total TI × federal tax (post-abatement-and-SBD)."
+      }
+    },
+    "country_5_canadian_cap_nonbus": {
+      "title": "Country 5 — Canadian tax on this non-business income",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_5_foreign_income_nonbus') / max(1, line('T2', 360)) * line('T2', 550)",
+        "comment": "Cap on non-bus FTC: non-bus income / TI × base Part I tax (line 550)."
+      }
+    },
+    "country_5_ftc_business": {
+      "title": "Country 5 — Business FTC (lesser of foreign tax or cap)",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_5_foreign_tax_business'), line('country_5_canadian_cap_business'))"
+      }
+    },
+    "country_5_ftc_nonbus": {
+      "title": "Country 5 — Non-business FTC",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('country_5_foreign_tax_nonbus'), line('country_5_canadian_cap_nonbus'))"
+      }
+    },
+    "country_5_business_excess": {
+      "title": "Country 5 — Business excess (CF)",
+      "type": "money",
+      "section": "country_5",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('country_5_foreign_tax_business') - line('country_5_ftc_business'))"
+      }
+    },
+    "total_business_ftc": {
+      "title": "Total business FTC (T2 line 636)",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_1_ftc_business') + line('country_2_ftc_business') + line('country_3_ftc_business') + line('country_4_ftc_business') + line('country_5_ftc_business')",
+        "feeds_t2_line": "636"
+      }
+    },
+    "total_nonbusiness_ftc": {
+      "title": "Total non-business FTC (T2 line 632)",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_1_ftc_nonbus') + line('country_2_ftc_nonbus') + line('country_3_ftc_nonbus') + line('country_4_ftc_nonbus') + line('country_5_ftc_nonbus')",
+        "feeds_t2_line": "632"
+      }
+    },
+    "total_business_excess_cf": {
+      "title": "Business FTC excess (carryforward)",
+      "type": "money",
+      "section": "totals",
+      "state_out_key": "corp_ftc_business_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "line('country_1_business_excess') + line('country_2_business_excess') + line('country_3_business_excess') + line('country_4_business_excess') + line('country_5_business_excess')",
+        "comment": "ITA s.126(2.21). 10-year forward carryforward."
+      }
+    }
+  }
+}

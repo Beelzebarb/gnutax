@@ -1,0 +1,33 @@
+{
+  "name": "T2054 Capital Dividend Account — life insurance + capital gains tax-free pool",
+  "description": "ON CCPC. CDA opening $30,000. Realized $200,000 net capital gains this year (tax-free portion = $100,000). Life insurance death benefit $500,000 (ACB $50,000 → tax-free portion $450,000). Pays $400,000 capital dividend under s.83(2). Closing balance carries forward.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T2054": {
+      "cda_open": 30000,
+      "cda_additions_capital_gains": 100000,
+      "cda_additions_life_insurance": 450000,
+      "capital_dividends_paid": 400000
+    }
+  },
+  "expected": {
+    "T2054": {
+      "cda_open": 30000,
+      "cda_additions_capital_gains": 100000,
+      "cda_additions_life_insurance": 450000,
+      "capital_dividends_paid": 400000,
+      "cda_close": 180000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "CDA = Capital Dividend Account, ITA s.89(1) defined / s.83(2) election.",
+    "Tax-free pool: 50% of net capital gains (the non-taxable half) + life insurance proceeds in excess of ACB.",
+    "CDA closing = 30K + 100K + 450K - 400K = $180K available for next year.",
+    "If a CCPC elects more than CDA balance, ITA s.184(2) imposes 60% Part III tax on excess (but s.184(3) lets corp avoid via shareholder consent + late-file election).",
+    "Form T2054 filed at time of dividend payment; required election (no automatic CDA designation)."
+  ]
+}

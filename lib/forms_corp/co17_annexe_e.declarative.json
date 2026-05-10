@@ -1,0 +1,69 @@
+{
+  "form_code": "CO17_ANNEXE_E",
+  "title": "CO-17 Annexe E — Allocation of Taxable Income to QC",
+  "form_type": "co17_schedule",
+  "feeds_form": "CO17",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "qc_revenue_total": {
+      "title": "Total revenue (worldwide)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "qc_wages_total": {
+      "title": "Total wages and salaries (worldwide)",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "qc_revenue_at_qc_pe": {
+      "title": "Revenue at QC PE",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "qc_wages_at_qc_pe": {
+      "title": "Wages at QC PE",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "qc_allocation_ratio": {
+      "title": "QC allocation ratio (Reg 402 mirror)",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('qc_single_pe'), 1.0, (line('qc_revenue_at_qc_pe') / max(1, line('qc_revenue_total')) + line('qc_wages_at_qc_pe') / max(1, line('qc_wages_total'))) * 0.5)"
+      }
+    },
+    "qc_taxable_income_allocated": {
+      "title": "QC taxable income allocated",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('CO17', 'qc_taxable_income') * line('qc_allocation_ratio')"
+      }
+    }
+  }
+}

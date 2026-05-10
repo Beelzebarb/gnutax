@@ -1,0 +1,44 @@
+{
+  "name": "Employment expenses with T2200 (line 22900) — T777",
+  "description": "ON, age 38, single, $80,000 T4 commission salesperson. Has signed T2200 from employer. Claims $4,000 in legitimate employment expenses (motor vehicle, supplies) on Form T777.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 38
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 80000,
+        "16": 4034,
+        "18": 1077,
+        "22": 12000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {},
+    "T777": {
+      "other": 4000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 80000,
+      "22900": 4000,
+      "23400": 75322,
+      "23600": 75322,
+      "26000": 75322,
+      "43700": 12000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "ITA s.8: deductions allowed against employment income.",
+    "Requires T2200 from employer attesting that expenses were required.",
+    "Form T777 details the calculation: motor vehicle, supplies, work-from-home, etc.",
+    "Tests employment expenses reducing taxable income."
+  ]
+}

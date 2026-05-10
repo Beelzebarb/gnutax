@@ -1,0 +1,226 @@
+{
+  "form_code": "SCHEDULE_5",
+  "title": "Amounts for Spouse or Common-Law Partner and Dependants",
+  "form_type": "schedule",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 55900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 52400.0,
+      "rate_employee_employer": 0.0495,
+      "max_contribution_employee": 2593.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 51700.0,
+        "rate": 0.0166,
+        "max_premium_employee": 858.22,
+        "max_premium_employer": 1201.51
+      },
+      "quebec": {
+        "max_insurable": 51700.0,
+        "rate": 0.013000000000000001,
+        "max_premium_employee": 672.1,
+        "max_premium_employer": 940.94
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "spouse_net_income": {
+      "title": "Net income of spouse / common-law partner",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "30300": {
+      "title": "Spouse or common-law partner amount",
+      "type": "money",
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(indexed('spouse_amount') - filing('spouse_net_income'))",
+        "feeds_t1_line": "30300",
+        "comment": "ITA s.118(1)(a): up to spouse_amount, reduced dollar-for-dollar by spouse's net income.",
+        "formula_resolved": "non_neg(indexed('spouse_amount') - filing('spouse_net_income'))"
+      },
+      "description": {
+        "summary": "Federal: Line 30300 Tax year: 2025 | Prior tax years: 2024 and earlier You may be able to claim this amount if you supported your spouse or common-law partner during the year and their net income ( line 23600 of their return or an estimate if they are not filing) was less than your basic personal amount. If your spouse or common-law partner had a mental or physical infirmity, you may also be able to claim $2,687 for the Canada caregiver amount as part of this line. Only one spouse or common-law partner may claim the other in any given year. Who can claim this amount You can claim this amount i...",
+        "full_description_path": "docs/extracted/lines/30300.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118(1)(a)",
+        "additional": [],
+        "concept": "Spouse or common-law partner amount",
+        "ita_heading": "Personal credits",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Personal credits 118 (1) For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted an amount determined by the formula A × B where A is the appropriate percentage for the year, and B is the total of, Married or common-law partnership status (a) in the case of an individual who at any time in the year is a married person or a person who"
+      }
+    },
+    "eligible_dependant_net_income": {
+      "title": "Net income of eligible dependant",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "30400": {
+      "title": "Amount for an eligible dependant",
+      "type": "money",
+      "eligibility": {
+        "has_eligible_dependant": true
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(indexed('eligible_dependant_amount') - filing('eligible_dependant_net_income'))",
+        "feeds_t1_line": "30400",
+        "formula_resolved": "non_neg(indexed('eligible_dependant_amount') - filing('eligible_dependant_net_income'))"
+      },
+      "description": {
+        "summary": "Federal: Line 30400 Tax year: 2025 | Prior tax years: 2024 and earlier You may be able to claim the amount for an eligible dependant if, at any time in the year, you supported an eligible dependant and met certain conditions. You cannot claim this amount if you claimed an amount for the year on line 30300 of your return. On this page Who can claim this amount When you cannot claim this amount How to complete your tax return Canada caregiver amount Claims made by more than one person Supporting documents Who can claim this amount Answer these 2 questions to find out if you can claim the amount ...",
+        "full_description_path": "docs/extracted/lines/30400.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118(1)(b)",
+        "additional": [],
+        "concept": "Amount for an eligible dependant",
+        "ita_heading": "Personal credits",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Personal credits 118 (1) For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted an amount determined by the formula A × B where A is the appropriate percentage for the year, and B is the total of, Married or common-law partnership status (a) in the case of an individual who at any time in the year is a married person or a person who"
+      }
+    },
+    "30425": {
+      "title": "Canada caregiver amount for spouse or eligible dependant 18+",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "phased_amount based on dependant net income; cap @rates.federal.indexed_amounts.canada_caregiver_amount",
+        "feeds_t1_line": "30425",
+        "formula_resolved": "phased_amount based on dependant net income; cap @rates.federal.indexed_amounts.canada_caregiver_amount"
+      },
+      "description": {
+        "summary": "For spouse or common-law partner, or eligible dependant age 18 or older Federal: Line 30425 Tax year: 2025 | Prior tax years: 2024 and earlier Who can claim this amount You may be able to claim this amount if all of the following apply: You supported your spouse or common-law partner (see line 30300 ) or another eligible dependant who is 18 years of age or older (see line 30400 ) That person had a physical or mental infirmity Their net income for 2025 was between $8,624 and $28,798 Before you claim this amount Complete line 30300 (for spouse or common-law partner) or line 30400 (for eligible d...",
+        "full_description_path": "docs/extracted/lines/30425.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118(1)(b.1)",
+        "additional": [
+          "ITA s.118(1)(c.1)",
+          "ITA s.118(1)(d)"
+        ],
+        "concept": "Canada caregiver amount for spouse / eligible dependant",
+        "ita_heading": "Personal credits",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Personal credits 118 (1) For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted an amount determined by the formula A × B where A is the appropriate percentage for the year, and B is the total of, Married or common-law partnership status (a) in the case of an individual who at any time in the year is a married person or a person who"
+      }
+    },
+    "30450": {
+      "title": "Canada caregiver amount for other infirm dependants 18+",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "feeds_t1_line": "30450"
+      },
+      "description": {
+        "summary": "For other infirm dependants age 18 or older Federal: Line 30450 Tax year: 2025 | Prior tax years: 2024 and earlier You may be able to claim up to $8,601 for each dependent who is 18 years of age or older and relies on you because of a mental or physical infirmity. This can include a dependant of your spouse or common-law partner. You can claim this amount for more than one dependant if each person meets all of the conditions below. Who can be a dependant To claim this amount, each dependant must meet all of these conditions: They were dependent on you because of a mental or physical infirmity ...",
+        "full_description_path": "docs/extracted/lines/30450.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118(1)(d)",
+        "additional": [],
+        "concept": "Canada caregiver amount for other infirm dependants 18+",
+        "ita_heading": "Personal credits",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Personal credits 118 (1) For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted an amount determined by the formula A × B where A is the appropriate percentage for the year, and B is the total of, Married or common-law partnership status (a) in the case of an individual who at any time in the year is a married person or a person who"
+      }
+    },
+    "30500": {
+      "title": "Canada caregiver amount for infirm children under 18",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.federal.indexed_amounts.canada_caregiver_amount",
+        "feeds_t1_line": "30500",
+        "resolved": null
+      },
+      "description": {
+        "summary": "If your spouse or common-law partner is eligible to claim the Canada caregiver amount for infirm children under 18 years of age on line 30500 of your return, enter this amount on line 35300 of Schedule 2.",
+        "full_description_path": "docs/extracted/lines/30500.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118(1)(b.1)",
+        "additional": [],
+        "concept": "Canada caregiver amount for infirm children under 18",
+        "ita_heading": "Personal credits",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Personal credits 118 (1) For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted an amount determined by the formula A × B where A is the appropriate percentage for the year, and B is the total of, Married or common-law partnership status (a) in the case of an individual who at any time in the year is a married person or a person who"
+      }
+    }
+  }
+}

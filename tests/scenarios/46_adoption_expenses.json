@@ -1,0 +1,42 @@
+{
+  "name": "Adoption expense credit (line 31300)",
+  "description": "ON, age 38, married, $90,000 T4, adopted a child mid-year. Eligible adoption expenses $18,000 (close to 2025 max of $19,066).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "married",
+    "age": 38,
+    "spouse_net_income": 30000,
+    "num_dependants_under_18": 1
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 90000,
+        "16": 4034,
+        "18": 1077,
+        "22": 14000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "31300": 18000
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 90000,
+      "31300": 18000,
+      "26000": 89322,
+      "43700": 14000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "ITA s.118.01: adoption-related expenses (agency fees, legal, travel for the child). 2025 max $19,066.",
+    "Either parent can claim, or split between them. Non-refundable.",
+    "Federal credit value: 18000 × 14.5% = $2,610."
+  ]
+}

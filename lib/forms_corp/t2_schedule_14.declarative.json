@@ -1,0 +1,73 @@
+{
+  "form_code": "T2_SCHEDULE_14",
+  "title": "Schedule 14 — M&P Profits Deduction",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "feeds_lines": [
+    "616"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "mp_capital_cost": {
+      "title": "Cost of M&P capital",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "mp_labour_cost": {
+      "title": "Cost of M&P labour",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_capital_cost": {
+      "title": "Total capital cost",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "total_labour_cost": {
+      "title": "Total labour cost",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "mp_profits_ratio": {
+      "title": "M&P profits ratio",
+      "type": "pct",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('total_capital_cost') + line('total_labour_cost') > 0, (line('mp_capital_cost') + line('mp_labour_cost')) / (line('total_capital_cost') + line('total_labour_cost')), 0)"
+      }
+    },
+    "zero_emission_mp_deduction": {
+      "title": "Zero-emission tech mfg deduction (s.125.2, 7.5%)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('is_zero_emission_mfg'), line('T2', 555) * line('mp_profits_ratio') * 0.075, 0)",
+        "feeds_t2_line": "616"
+      }
+    }
+  }
+}

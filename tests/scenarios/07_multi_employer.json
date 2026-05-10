@@ -1,0 +1,49 @@
+{
+  "name": "Multi-employer T4s (two T4 slips combined)",
+  "description": "AB resident, age 30, two part-time jobs each with their own T4. Tests slip aggregation.",
+  "year": 2025,
+  "province": "AB",
+  "filing": {
+    "marital_status": "single",
+    "age": 30
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 25000,
+        "16": 1100,
+        "18": 410,
+        "22": 1500
+      }
+    },
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 18000,
+        "16": 700,
+        "18": 295,
+        "22": 800
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 43000,
+      "15000": 43000,
+      "23600": 42697,
+      "26000": 42697,
+      "30000": 16129,
+      "30800": 1497,
+      "31200": 705,
+      "43700": 2300
+    }
+  },
+  "tolerance_cents": 100,
+  "notes": [
+    "Sums across multiple T4 slips: box 14 = 25000+18000=43000, box 16 = 1100+700=1800, box 18 = 410+295=705, box 22 = 1500+800=2300.",
+    "All in first federal bracket: 43000 * 14.5% = 6235 federal tax.",
+    "Federal tax not asserted to keep test focused on slip aggregation."
+  ]
+}

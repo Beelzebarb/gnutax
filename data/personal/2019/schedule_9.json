@@ -1,0 +1,131 @@
+{
+  "form_code": "SCHEDULE_9",
+  "title": "Donations and Gifts",
+  "form_type": "schedule",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 57400.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 53900.0,
+      "rate_employee_employer": 0.051,
+      "max_contribution_employee": 2748.9
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 53100.0,
+        "rate": 0.016200000000000003,
+        "max_premium_employee": 860.22,
+        "max_premium_employer": 1204.31
+      },
+      "quebec": {
+        "max_insurable": 53100.0,
+        "rate": 0.0125,
+        "max_premium_employee": 663.75,
+        "max_premium_employer": 929.25
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "33700": {
+      "title": "Total donations to registered charities + government",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "46",
+        "box_info": {
+          "slip_code": "T4",
+          "box": "46",
+          "title": "Charitable donations",
+          "description_excerpt": "Report the amount you deducted from the employee’s earnings for donations to qualified donees in Canada. For more information about the listing of codes and special situations, go to T4 slip – Information for employers ."
+        }
+      }
+    },
+    "33500_pct": {
+      "title": "Donations limit (75% of net income, 100% in year of death)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1', 23600) * 0.75",
+        "formula_resolved": "line('T1', 23600) * 0.75"
+      }
+    },
+    "34000": {
+      "title": "Eligible amount of charitable donations claimed",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(min(line(33700), line('33500_pct')), line('T1', 23600) * 0.75)",
+        "comment": "ITA s.118.1(1) total charitable gifts cap: 75% of net income. Excess can be carried forward 5 years.",
+        "formula_resolved": "min(min(line(33700), line('33500_pct')), line('T1', 23600) * 0.75)"
+      }
+    },
+    "34200": {
+      "title": "Cultural and ecological gifts",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "34900": {
+      "title": "Donations and gifts (federal credit)",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line(34000), 200) * 0.15 + max(0, line(34000) - 200) * 0.29 + line(34200) * 0.33",
+        "feeds_t1_line": "34900",
+        "comment": "ITA s.118.1: 15% on first $200; 29% on remainder (or 33% if income above the 33% bracket); 33% on cultural/ecological gifts.",
+        "formula_resolved": "min(line(34000), 200) * 0.15 + max(0, line(34000) - 200) * 0.29 + line(34200) * 0.33"
+      },
+      "description": {
+        "summary": "Personal income tax Donations and gifts – Personal income tax Federal: Line 34900 Provincial or territorial: Line 58969 Tax year: 2025 | Prior tax years: 2025 and earlier If you or your spouse or common-law partner made a gift of money or other property to certain institutions, you may be able to claim federal and provincial or territorial non-refundable tax credits when you file your income tax and benefit return. Generally, you can claim part or all of the eligible amount of your gifts, up to 75% of your net income for the year. For information about a gift made in a previous year, you will ...",
+        "full_description_path": "docs/extracted/lines/34900.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.118.1",
+        "additional": [],
+        "concept": "Donations and gifts",
+        "ita_heading": "Definitions",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Tax",
+          "Rules Applicable to Individuals",
+          "Annual Adjustment of Deductions and Other Amounts"
+        ],
+        "ita_text_excerpt": "Definitions 118.1 (1) In this section, first-time donor [Repealed, 2013, c. 33, s. 10] total charitable gifts , of an individual for a particular taxation year, means the total of all amounts each of which is the eligible amount — to the extent it is not otherwise included in determining an amount that is deducted under this section in computing any individual’s tax payable under this Part for any"
+      }
+    }
+  }
+}

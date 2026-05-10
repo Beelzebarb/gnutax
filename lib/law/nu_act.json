@@ -1,0 +1,1222 @@
+{
+  "province": "NU",
+  "name": "Nunavut",
+  "act_title": "Income Tax Act",
+  "source_url": "user-supplied PDF (official provincial legislative source)",
+  "acts": [
+    {
+      "title": "Income Tax Act",
+      "kind": "act",
+      "key_prefix": "NU",
+      "source_file": "docs/law/nu/income_tax_act.pdf",
+      "sections": [
+        {
+          "kind": "Section",
+          "section_number": "2.1",
+          "heading": null,
+          "marginal_note": "2.1",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "An income tax shall be paid as hereinafter required for each taxation year by eve"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed, S"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed, S"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed, S"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed, S"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed, S"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed, S"
+            }
+          ],
+          "text_excerpt": "2.1. Tax payable by corporations (2) An income tax shall be paid as hereinafter required for each taxation year by every corporation that maintained a permanent establishment in Nunavut at any time in the year. S.Nu. 2001,c.14,s.2(1)(b),4. DIVISION B – COMPUTATION OF TAX INDIVIDUAL INCOME TAX Subdivision a – Computation of Tax Definitions 2.1. In this section and sections 2.11 to 2.44 and 3: \"appropriate percentage\", for a taxation year, means the lowest percentage referred to in section 2.11 that is applicable in determining tax payable under this Part for the specified taxation year; (taux d",
+          "part_path": [],
+          "key": "NU s.2.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "2.11",
+          "heading": null,
+          "marginal_note": "2.11",
+          "subsections": [],
+          "text_excerpt": "2.11. The tax payable under this Part for the 2011 and subsequent taxation years by an individual on his or her taxable income or taxable income earned in Canada, as the case may be, referred to in this Division as the \"amount taxable\", is: (a) if the amount taxable does not exceed $39,612, 4.0% of the amount taxable; (b) if the amount taxable exceeds $39,612 and does not exceed $79,224, $1,584 plus 7.0% of the amount by which the amount taxable exceeds $39,612; (c) if the amount taxable exceeds $79,224 and does not exceed $128,800, $4,357 plus 9.0% of the amount by which the amount taxable ex",
+          "part_path": [],
+          "key": "NU s.2.11"
+        },
+        {
+          "kind": "Section",
+          "section_number": "2.12",
+          "heading": null,
+          "marginal_note": "2.12",
+          "subsections": [],
+          "text_excerpt": "2.12. There shall be added in computing an individual's tax payable under this Part for a taxation year the amount determined by the formula: A x B where A is the specific percentage for the year; and B is the total of (a) the amount added under section 120.3 of the federal Act for the purpose of computing the individual's tax payable under Part I of the federal Act for the taxation year; (b) the amount added under section 120.31 of the federal Act for the purpose of computing the individual's tax payable under Part I of the federal Act for the taxation year; and (c) the amount added under sec",
+          "part_path": [],
+          "key": "NU s.2.12"
+        },
+        {
+          "kind": "Section",
+          "section_number": "3",
+          "heading": null,
+          "marginal_note": "3",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section, \"relevant provision\" means the applicable subsection of section"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of computing the tax payable by an individual for a taxation year"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "If an amount to which subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "In this section, the Consumer Price Index for Canada for any 12-month period is t"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed, S"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of paragraph"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "This section applies to an individual who, at any time in the taxation year,"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed S"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of computing the tax payable under this Part for a taxation year"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 118"
+            }
+          ],
+          "text_excerpt": "3. Definition of \"relevant provision\" 2.13. (1) In this section, \"relevant provision\" means the applicable subsection of section 2.11, sections 2.14 to 2.2, section 2.24 or subsection 6.2(1). Annual adjustment (2) For the purpose of computing the tax payable by an individual for a taxation year, each amount expressed in dollars in a relevant provision shall be adjusted so that the amount to be used under the relevant provision for the year is the total of: (a) the amount that would, but for subsection (3), be the amount to be used under the relevant provision for the preceding taxation year; a",
+          "part_path": [],
+          "key": "NU s.3"
+        },
+        {
+          "kind": "Section",
+          "section_number": "2",
+          "heading": null,
+          "marginal_note": "2",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "This section applies to an individual who is not entitled to claim a deduction fo"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed S"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of computing the tax payable under this Part a taxation year by a"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 118"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed S"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Except in the case of an individual entitled to a deduction under section 2"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "This section applies to an individual who, at any time in the taxation year, alon"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of computing the tax payable under this Part for a taxation year"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 118"
+            }
+          ],
+          "text_excerpt": "2. Income Tax Act, Consolidation of Current to: 2020-01-19 R.S.N.W.T. 1988,c.I-1 10 Amount for eligible dependant 2.15. (1) This section applies to an individual who is not entitled to claim a deduction for the taxation year under section 2.14 and who at any time in the taxation year (a) is (i) a person who is unmarried and who does not live in a common- law partnership, or (ii) a person who is married or in a common-law partnership, who neither supported nor lived with his or her spouse or common- law partner and who is not supported by that spouse or common-law partner; and (b) whether alone",
+          "part_path": [],
+          "key": "NU s.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "5",
+          "heading": null,
+          "marginal_note": "5",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "This section applies to an individual who has any dependant for the taxation year"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of computing the tax payable under this Part for a taxation year"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 118"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "This section applies to an individual entitled to a deduction in respect of a per"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of computing the tax payable under this Part for a taxation year"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 118"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed S"
+            }
+          ],
+          "text_excerpt": "5. Dependant credit 2.18. (1) This section applies to an individual who has any dependant for the taxation year who attained the age of 18 years before the end of the year and who was dependent on the individual because of mental or physical infirmity. Calculation of credit (2) For the purpose of computing the tax payable under this Part for a taxation year by an individual referred to in subsection (1), there may be deducted an amount determined by the formula A x B where A is the appropriate percentage for the year; and B is the amount determined by the formula $8,466 - C where C is the grea",
+          "part_path": [],
+          "key": "NU s.5"
+        },
+        {
+          "kind": "Section",
+          "section_number": "2.2",
+          "heading": null,
+          "marginal_note": "2.2",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of computing the tax payable under this Part by an individual for"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 118"
+            }
+          ],
+          "text_excerpt": "2.2. For the purpose of computing the tax payable under this Part for the 2002 and subsequent taxation years by an individual who has attained the age of 65 years before the end of the year, there may be deducted the amount determined by the formula A x ($7,500 - B) where A is the appropriate percentage for the year; and B is 15% of the amount, if any, by which the individual's income for the year would exceed $27,749 if, in computing that income, no amount were included in respect of a gain from a disposition of property to which section 79 of the federal Act applies and no amount were deduct",
+          "part_path": [],
+          "key": "NU s.2.2"
+        },
+        {
+          "kind": "Section",
+          "section_number": "4",
+          "heading": null,
+          "marginal_note": "4",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of computing the tax payable for a taxation year by an eligible"
+            }
+          ],
+          "text_excerpt": "4. Credit for young children 2.211. (1) For the purposes of computing the tax payable for a taxation year by an eligible individual, there may be deducted, in respect of each qualified dependent, an amount determined by the formula A x B where A is the appropriate percentage for the year; and B is, (a) for the 2006 taxation year, $600; and (b) for the 2007 and subsequent taxation years, $1,",
+          "part_path": [],
+          "key": "NU s.4"
+        },
+        {
+          "kind": "Section",
+          "section_number": "200",
+          "heading": null,
+          "marginal_note": "200",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "In subsection"
+            }
+          ],
+          "text_excerpt": "200. Definitions (2) In subsection (1), \"eligible individual\" means a person who, on the last day of the taxation year is resident in Nunavut and who, at that time, (a) does not have a cohabiting spouse or common-law partner as defined in section 122.6 of the federal Act, (b) has a cohabiting spouse or common-law partner, as defined in section 122.6 of the federal Act, whose income for the year is greater than the individual's income for the year, or (c) has a cohabiting spouse or common-law partner, as defined in section 122.6 of the federal Act, whose income for the year is equal to the indi",
+          "part_path": [],
+          "key": "NU s.200"
+        },
+        {
+          "kind": "Section",
+          "section_number": "22",
+          "heading": null,
+          "marginal_note": "22",
+          "subsections": [],
+          "text_excerpt": "22. For the purpose of computing the tax payable under this Part by an individual for a taxation year, if the individual is entitled to a deduction under subsection 118.1(3) of the federal Act for the year, there may be deducted such amount as the individual claims determined by the formula (A x B) + [C x (D - B)] where A is the appropriate percentage for the year; B is the lesser of $200 and the amount determined for D; C is the highest percentage for the year; and D is the amount of the individual's total gifts used to determine the amount deducted under subsection 118.1(3) of the federal Ac",
+          "part_path": [],
+          "key": "NU s.22"
+        },
+        {
+          "kind": "Section",
+          "section_number": "2.29",
+          "heading": null,
+          "marginal_note": "2.29",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "In this section an individual's unused tuition, education and textbook tax credit"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where an individual did not reside in Nunavut on the last day of the preceding ta"
+            }
+          ],
+          "text_excerpt": "2.29. Income Tax Act, Consolidation of Current to: 2020-01-19 R.S.N.W.T. 1988,c.I-1 18 Determination of amount (2) In this section an individual's unused tuition, education and textbook tax credits at the end of a taxation year is the amount determined by the formula A + (B - C) - (D + E) where A is the individual's unused tuition, education and textbook tax credits at the end of the preceding taxation year; B is the total of all amounts each of which may be deducted under section 2.25 or 2.26 in computing the individual's tax payable under this Part for the year; C is the lesser of the value",
+          "part_path": [],
+          "key": "NU s.2.29"
+        },
+        {
+          "kind": "Section",
+          "section_number": "28",
+          "heading": null,
+          "marginal_note": "28",
+          "subsections": [],
+          "text_excerpt": "28. For the purpose of computing the tax payable under this Part by an individual for a taxation year, if the individual is entitled to a deduction under section 118.62 of the federal Act for the year, there may be deducted an amount determined by the formula Income Tax Act, Consolidation of Current to: 2020-01-19 R.S.N.W.T. 1988,c.I-1 19 A x B where A is the appropriate percentage for the year; and B is the amount determined for B in the formula in section 118.62 of the federal Act for the purpose of computing the individual's tax payable under Part I of the federal Act for the year. S.Nu. 20",
+          "part_path": [],
+          "key": "NU s.28"
+        },
+        {
+          "kind": "Section",
+          "section_number": "31",
+          "heading": null,
+          "marginal_note": "31",
+          "subsections": [],
+          "text_excerpt": "31. There may be deducted in computing an individual's tax payable under this Part for a taxation year the amount determined by the formula A x B where A is the specific percentage for the year; and B is the amount that the individual may deduct for the taxation year under section 120.2 of the federal Act for the purpose of computing the individual's tax payable under Part I of the federal Act. S.Nu. 2001,c.14,s.",
+          "part_path": [],
+          "key": "NU s.31"
+        },
+        {
+          "kind": "Section",
+          "section_number": "33",
+          "heading": null,
+          "marginal_note": "33",
+          "subsections": [],
+          "text_excerpt": "33. For the purposes of computing tax payable under this Part by an individual for a taxation year, there may be deducted an amount equal to the specific percentage of the amount that the individual may deduct under section 122.3 of the federal Act for that taxation year. S.Nu. 2001,c.14,s.",
+          "part_path": [],
+          "key": "NU s.33"
+        },
+        {
+          "kind": "Section",
+          "section_number": "6",
+          "heading": null,
+          "marginal_note": "6",
+          "subsections": [],
+          "text_excerpt": "6. Ordering of non-refundable credits 2.35. In computing an individual's tax payable under this Part, the following provisions shall be applied in the following order: sections 2.14 to 2.19, 2.211, 2.2, 2.29, 2.21, 2.24, 2.27, 2.25 and 2.26, subsections 2.3(2) and 2.3(1) and sections 2.23, 2.22, 2.28 and 2.32. S.Nu. 2001,c.14,s.5; S.Nu. 2008,c.5,s.",
+          "part_path": [],
+          "key": "NU s.6"
+        },
+        {
+          "kind": "Section",
+          "section_number": "7",
+          "heading": null,
+          "marginal_note": "7",
+          "subsections": [],
+          "text_excerpt": "7. Credits in separate returns 2.36. Section 118.93 of the federal Act applies for the purposes of this Act. S.Nu. 2001,c.14,s.",
+          "part_path": [],
+          "key": "NU s.7"
+        },
+        {
+          "kind": "Section",
+          "section_number": "8",
+          "heading": null,
+          "marginal_note": "8",
+          "subsections": [],
+          "text_excerpt": "8. Tax payable by inter vivos trust 2.",
+          "part_path": [],
+          "key": "NU s.8"
+        },
+        {
+          "kind": "Section",
+          "section_number": "39",
+          "heading": null,
+          "marginal_note": "39",
+          "subsections": [],
+          "text_excerpt": "39. Subsections 122(1) and (2) of the federal Act apply for the purposes of this Act, except that the reference to \"highest individual percentage\", in subsection 122(1) of the federal Act shall be read, for the purposes of this Act, as a reference to the \"highest percentage\" as defined in section 2.1. S.Nu. 2001,c.14,s.5;S.Nu. 2019,c.6,s.6. * See S.Nu. 2019,c.6,s.10(2) respecting the application of amendments to this section. Deductions not permitted for trusts 2.4. Subsection 122(1.1) of the federal Act applies for the purposes of this Act. S.Nu. 2001,c.14,s.",
+          "part_path": [],
+          "key": "NU s.39"
+        },
+        {
+          "kind": "Section",
+          "section_number": "41",
+          "heading": null,
+          "marginal_note": "41",
+          "subsections": [],
+          "text_excerpt": "41. Subsection 128(2) of the federal Act applies for the purposes of this Act. S.Nu. 2001,c.14,s.",
+          "part_path": [],
+          "key": "NU s.41"
+        },
+        {
+          "kind": "Section",
+          "section_number": "921",
+          "heading": null,
+          "marginal_note": "921",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(a)",
+              "marginal_note": null,
+              "text_excerpt": "A is the amount determined by the formula in subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(b)",
+              "marginal_note": null,
+              "text_excerpt": "B is the amount determined by the formula in subsection"
+            }
+          ],
+          "text_excerpt": "921. Income Tax Act, Consolidation of Current to: 2020-01-19 R.S.N.W.T. 1988,c.I-1 30 Calculation of overpayment – shared custody parent (2.1) Notwithstanding subsection (2), where an eligible individual is a shared custody parent in respect of one or more qualified dependants at the beginning of a month, the amount of the overpayment deemed to have been made under subsection (1) during the month is equal to the amount determined by the formula (A + B) / 2 where (a) A is the amount determined by the formula in subsection (2), calculated without reference to this subsection; and (b) B is the am",
+          "part_path": [],
+          "key": "NU s.921"
+        },
+        {
+          "kind": "Section",
+          "section_number": "3.1",
+          "heading": null,
+          "marginal_note": "3.1",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection 122"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of this section, unless a person was resident in Canada througho"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of this section and sections 3"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "A refund of an amount deemed by this section to be an overpayment on account of a"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(7)",
+              "marginal_note": null,
+              "text_excerpt": "Each amount"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(8)",
+              "marginal_note": null,
+              "text_excerpt": "The amount of $6,250 referred to in subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(9)",
+              "marginal_note": null,
+              "text_excerpt": "Where an amount referred to in subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "For the purposes of this section and sections 3"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The Minister may at any time extend the time for filing a notice under subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where during a particular month a person ceases to be an eligible individual in r"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Where"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "Where"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "Where"
+            }
+          ],
+          "text_excerpt": "3.1. Exception (3) Subsection 122.61(2) of the federal Act applies with such modifications as the circumstances require for the purposes of this Act. Non-residents and part-year residents (4) For the purposes of this section, unless a person was resident in Canada throughout a taxation year, (a) for greater certainty, the person's income for the year shall be deemed to be equal to the amount that would have been the person's income for the year had the person been resident in Canada throughout the year; and (b) the person's earned income for the year shall not exceed that portion of the amount",
+          "part_path": [],
+          "key": "NU s.3.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "3.4",
+          "heading": null,
+          "marginal_note": "3.4",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed S"
+            }
+          ],
+          "text_excerpt": "3.4. Where a taxpayer has requested that an amount, considered under subsection 3.2(1) to be an overpayment on account of the taxpayer's liability under this Act for a taxation year, be applied to a liability of the taxpayer and the taxpayer's return of income is filed on or before the day it was required by section 150 of the federal Act to be filed, the amount shall be considered to have been applied on the day on which it would have been refunded if the taxpayer were not liable to make a payment to Her Majesty in right of Canada. S.N.W.T. 1998,c.12,s.2(1). * See S.N.W.T. 1998,c.12,s.2(2) re",
+          "part_path": [],
+          "key": "NU s.3.4"
+        },
+        {
+          "kind": "Section",
+          "section_number": "500",
+          "heading": null,
+          "marginal_note": "500",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "An individual or corporation claiming a deduction pursuant to subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "The amount of money contributed to a candidate must be paid during the election p"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "The financial agent of a candidate shall keep records and books of account at an"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Repealed, S"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 230"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section, \"investment tax credit\" means the aggregate of the tax credit am"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "There may be deducted from the tax otherwise payable by a taxpayer under this Act"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "A taxpayer who is entitled to a deduction under this section shall file, with the"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "A taxpayer is not entitled to a deduction under this section unless the taxpayer"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "Subject to subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "No individual may claim the investment tax credit carryforward or carryback set o"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(7)",
+              "marginal_note": null,
+              "text_excerpt": "No corporation may claim the investment tax credit carryforward or carryback set"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(8)",
+              "marginal_note": null,
+              "text_excerpt": "This section is deemed to have come into force on September 25, 1998"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "An eligible volunteer firefighter may deduct from tax otherwise payable under thi"
+            }
+          ],
+          "text_excerpt": "500. Filing of receipt (3) An individual or corporation claiming a deduction pursuant to subsection (2) shall file a receipt signed by the financial agent of a candidate that contains prescribed information to prove the amount contributed. Issue of receipts (3.1) The financial agent shall, in accordance with the Nunavut Elections Act, issue a receipt referred to in subsection (3) only to the contributor who made it and only in respect of the contribution for which it provides evidence. Payment of contribution (4) The amount of money contributed to a candidate must be paid during the election p",
+          "part_path": [],
+          "key": "NU s.500"
+        },
+        {
+          "kind": "Section",
+          "section_number": "10",
+          "heading": null,
+          "marginal_note": "10",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Where an amount is to be refunded to a mutual fund corporation in respect of a ta"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "For the purpose of computing the capital gains refund under subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Instead of making a refund that might otherwise be made under subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "In this section, \"mutual fund corporation\" has the same meaning as in section 131"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is in effect, notwithstanding that the normal reasse"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Notwithstanding that the normal reassessment period has elapsed, the Commissioner"
+            }
+          ],
+          "text_excerpt": "10. Capital gains refund to mutual fund corporations 10. (1) Where an amount is to be refunded to a mutual fund corporation in respect of a taxation year, pursuant to section 131 of the federal Act, the Commissioner shall, subject to Income Tax Act, Consolidation of Current to: 2020-01-19 R.S.N.W.T. 1988,c.I-1 44 subsection (2), at such time and in such manner as is provided in section 131 of the federal Act, refund to the corporation an amount (referred to in this section as its \"capital gains refund\" for the year) equal to that proportion of the amount of the refund for the year calculated u",
+          "part_path": [],
+          "key": "NU s.10"
+        },
+        {
+          "kind": "Section",
+          "section_number": "12",
+          "heading": null,
+          "marginal_note": "12",
+          "subsections": [],
+          "text_excerpt": "12. Incorporation of federal provisions respecting returns, payments and interest 19. Subsections 70(2) and 104(2), paragraph 104(23)(e), sections 158 to 160, subsections 160.1(1), (2.1), (3) and (4), sections 160.2 and 160.3 and subsections 161(1), (2), (4) to (7), (9) and (11) of the federal Act apply for the purposes of this Act. R.S.N.W.T. 1988,c.19(Supp.),s.13; S.N.W.T. 1995,c.4,s.8; S.N.W.T. 1998,c.12,s.5(1). * See S.N.W.T. 1998,c.12,s.5(2) respecting the application of amendments to this section. Refund for tax credits 20. In applying subsection 160.1(1) of the federal Act for the purpo",
+          "part_path": [],
+          "key": "NU s.12"
+        },
+        {
+          "kind": "Section",
+          "section_number": "21",
+          "heading": null,
+          "marginal_note": "21",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Subsections 162"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is in effect, the Commissioner may refrain from levy"
+            }
+          ],
+          "text_excerpt": "21. Where a collection agreement is in effect and a taxpayer is deemed under subsection 161(4) of the federal Act to be liable to pay, in respect of his or her tax payable under Part I of the federal Act for a particular taxation year, a part or instalment computed by reference to an amount described in paragraph 161(4)(c) or (d) of the federal Act, notwithstanding subsection 161(4) of the federal Act as it applies for the purposes of this Act, the taxpayer shall be deemed for the purposes of subsection 161(2) of the federal Act, as it applies for the purposes of this Act, to be liable to pay,",
+          "part_path": [],
+          "key": "NU s.21"
+        },
+        {
+          "kind": "Section",
+          "section_number": "9",
+          "heading": null,
+          "marginal_note": "9",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection 163"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is in effect, the Commissioner may refrain from levy"
+            }
+          ],
+          "text_excerpt": "9. Incorporation of federal provisions respecting repeated failures 23. (1) Subsection 163(1), paragraph 163(2)(a) as it would apply without the references to subsection 120(2) of the federal Act therein, and subsections 163(2.1), (3) and (4) of the federal Act apply for the purposes of this Act. * See S.N.W.T. 1995,c.4,s.9(4) respecting the application of amendments to this subsection. Where collection agreement (2) Where a collection agreement is in effect, the Commissioner may refrain from levying or may reduce a penalty provided in this section if the person who is liable to the penalty is",
+          "part_path": [],
+          "key": "NU s.9"
+        },
+        {
+          "kind": "Section",
+          "section_number": "29",
+          "heading": null,
+          "marginal_note": "29",
+          "subsections": [],
+          "text_excerpt": "29. Sections 166, 167, 171 and 179 of the federal Act apply for the purposes of this Act. R.S.N.W.T. 1988,c.19(Supp.),s.22; S.N.W.T. 1995,c.4,s.",
+          "part_path": [],
+          "key": "NU s.29"
+        },
+        {
+          "kind": "Section",
+          "section_number": "14",
+          "heading": null,
+          "marginal_note": "14",
+          "subsections": [],
+          "text_excerpt": "14. Practice and procedure of court 30. Except as provided in the regulations, the practice and procedure of the Nunavut Court of Justice, including the right of appeal and the practice and procedure relating to appeals, apply to every matter deemed to be an action under section 28 and every judgment and order given or made in every such action may be enforced in the same manner and by the like process as a judgment or order given or made in an action commenced in the Nunavut Court of Justice. S.N.W.T. 1995,c.4,s.12; S.Nu. 2001,c.14,s.2(2)(c). 31. Repealed, R.S.N.W.T. 1988,c.19(Supp.),s.23. PA",
+          "part_path": [],
+          "key": "NU s.14"
+        },
+        {
+          "kind": "Section",
+          "section_number": "32.1",
+          "heading": null,
+          "marginal_note": "32.1",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "The Commissioner, on the recommendation of the Minister responsible for this Act,"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Except to the extent that they are inconsistent with any regulations made under s"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "A regulation made under this Act is a regulation to which the Statutory Instrumen"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Where a regulation made under the federal Act is applicable, with such modificati"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "A regulation made under this Act or made under the federal Act and that is applic"
+            }
+          ],
+          "text_excerpt": "32.1. The Commissioner may grant remission of all or any part of any tax, interest or penalty paid under this Act and may authorize the repayment to the person of that amount if all the following criteria are met: (a) remission was granted, under the Financial Administration Act (Canada), of any tax, interest or penalty paid under the federal Act by or for an individual; (b) any tax, interest or penalty was paid by that individual under this Act in respect of the same circumstances that gave rise to the remission granted under the Financial Administration Act (Canada); and (c) the Commissioner",
+          "part_path": [],
+          "key": "NU s.32.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "34",
+          "heading": null,
+          "marginal_note": "34",
+          "subsections": [],
+          "text_excerpt": "34. Section 222 of the federal Act applies for the purposes of this Act. S.N.W.T. 1995,c.4,s.",
+          "part_path": [],
+          "key": "NU s.34"
+        },
+        {
+          "kind": "Section",
+          "section_number": "16",
+          "heading": null,
+          "marginal_note": "16",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Paragraph 223"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is in effect, subsection"
+            }
+          ],
+          "text_excerpt": "16. Incorporation of federal provisions respecting certificates 35. (1) Paragraph 223(1)(d) and subsections 223(2) to (4) of the federal Act apply for the purposes of this Act. Proceedings under section 223 of the federal Act (2) Where a collection agreement is in effect, subsection (1) does not apply, but the Commissioner may proceed under section 223 of the federal Act for the purpose of collecting any amount payable under this Act by a taxpayer. R.S.N.W.T. 1988,c.19(Supp.),s.25; S.N.W.T. 1995,c.4,s.",
+          "part_path": [],
+          "key": "NU s.16"
+        },
+        {
+          "kind": "Section",
+          "section_number": "26",
+          "heading": null,
+          "marginal_note": "26",
+          "subsections": [],
+          "text_excerpt": "26. Incorporation of federal provisions respecting right of Commissioner to acquire taxpayer's property and right to money seized by police 38. Sections 224.2 and 224.3 of the federal Act apply for the purposes of this Act. S.N.W.T. 1995,c.4,s.17. 39. Repealed, S.N.W.T. 1995,c.4,s.",
+          "part_path": [],
+          "key": "NU s.26"
+        },
+        {
+          "kind": "Section",
+          "section_number": "17",
+          "heading": null,
+          "marginal_note": "17",
+          "subsections": [],
+          "text_excerpt": "17. Incorporation of federal provisions respecting seizure of chattels 40. Sections 225 and 225.1 of the federal Act apply for the purposes of this Act. R.S.N.W.T. 1988,c.19(Supp.),s.27; S.N.W.T. 1995,c.4,s.18; S.N.W.T. 1998,c.12,s.",
+          "part_path": [],
+          "key": "NU s.17"
+        },
+        {
+          "kind": "Section",
+          "section_number": "45",
+          "heading": null,
+          "marginal_note": "45",
+          "subsections": [],
+          "text_excerpt": "45. Sections 231 to 231.5, 232, 233 and 236 of the federal Act apply for the purposes of this Act. R.S.N.W.T. 1988,c.19(Supp.),s.",
+          "part_path": [],
+          "key": "NU s.45"
+        },
+        {
+          "kind": "Section",
+          "section_number": "32",
+          "heading": null,
+          "marginal_note": "32",
+          "subsections": [],
+          "text_excerpt": "32. Income Tax Act, Consolidation of Current to: 2020-01-19 R.S.N.W.T. 1988,c.I-1 55 46. Repealed, R.S.N.W.T. 1988,c.19(Supp.),s.32. 47. Repealed, R.S.N.W.T. 1988,c.19(Supp.),s.",
+          "part_path": [],
+          "key": "NU s.32"
+        },
+        {
+          "kind": "Section",
+          "section_number": "48",
+          "heading": null,
+          "marginal_note": "48",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Every person who fails to file a return as and when required by or under this Act"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection 238"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where a person is convicted under this section for failure to comply with a provi"
+            }
+          ],
+          "text_excerpt": "48. Every person who fails to comply with a regulation made under section 33 or incorporated by reference by virtue of subsection 33(2), particularly a regulation made under paragraph 221(1)(d) or (e) of the federal Act, is liable in respect of each failure to comply to a penalty of $10 for each day of default, to maximum penalty of $2,500. S.Nu. 2011,c.9,s.13. 49. Repealed, R.S.N.W.T. 1988,c.19(Supp.),s.33. OFFENCES Offence and penalty 50. (1) Every person who fails to file a return as and when required by or under this Act or a regulation, or by or under a provision of the federal Act or of",
+          "part_path": [],
+          "key": "NU s.48"
+        },
+        {
+          "kind": "Section",
+          "section_number": "19",
+          "heading": null,
+          "marginal_note": "19",
+          "subsections": [],
+          "text_excerpt": "19. Income Tax Act, Consolidation of Current to: 2020-01-19 R.S.N.W.T. 1988,c.I-1 56 Incorporation of federal provision respecting specific penalties",
+          "part_path": [],
+          "key": "NU s.19"
+        },
+        {
+          "kind": "Section",
+          "section_number": "51",
+          "heading": null,
+          "marginal_note": "51",
+          "subsections": [],
+          "text_excerpt": "51. Subsection 239(1) of the federal Act applies for the purposes of this Act. R.S.N.W.T. 1988,c.19(Supp.),s.35; S.N.W.T. 1995,c.4,s.",
+          "part_path": [],
+          "key": "NU s.51"
+        },
+        {
+          "kind": "Section",
+          "section_number": "20",
+          "heading": null,
+          "marginal_note": "20",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Every person who, while employed in the administration of this Act,"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Subsection"
+            }
+          ],
+          "text_excerpt": "20. Minister's right of action 52. Where a collection agreement is entered into and proceedings under section 238 or 239 of the federal Act are taken against any person, the Minister may take or refrain from any action against such person contemplated by section 50 or 51 of this Act, as the case may be. Revealing confidential information 53. (1) Every person who, while employed in the administration of this Act, (a) knowingly communicates or knowingly allows to be communicated to any person not legally entitled thereto any information obtained by or on behalf of the Commissioner for the purpos",
+          "part_path": [],
+          "key": "NU s.20"
+        },
+        {
+          "kind": "Section",
+          "section_number": "54",
+          "heading": null,
+          "marginal_note": "54",
+          "subsections": [],
+          "text_excerpt": "54. Section 242 of the federal Act applies for the purposes of this Act. S.N.W.T. 1995,c.4,s.",
+          "part_path": [],
+          "key": "NU s.54"
+        },
+        {
+          "kind": "Section",
+          "section_number": "56.1",
+          "heading": null,
+          "marginal_note": "56.1",
+          "subsections": [],
+          "text_excerpt": "56.1. Sections 245 and 246 of the federal Act apply for the purpose of this Act. S.Nu. 2011,c.9,s.",
+          "part_path": [],
+          "key": "NU s.56.1"
+        },
+        {
+          "kind": "Section",
+          "section_number": "15",
+          "heading": null,
+          "marginal_note": "15",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section, \"avoidance transaction\" means, subject to subsection 245"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "If a transaction is an avoidance transaction, the tax consequences to a person sh"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Without restricting the generality of subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "If a notice of assessment, reassessment or additional assessment reflecting the a"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(5)",
+              "marginal_note": null,
+              "text_excerpt": "Upon receipt of a request under subsection"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(6)",
+              "marginal_note": null,
+              "text_excerpt": "The tax consequences to a person after the application of this section shall only"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "The Commissioner may, on behalf of the Government of Nunavut, enter into a collec"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "The Commissioner may, on behalf of the Government of Nunavut, enter into an agree"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is entered into, the Minister, on behalf of, or as a"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is entered into, the Commissioner of Revenue of Cana"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "A collection agreement may provide that where any payment is received by the Mini"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Any payment or part thereof applied by the Minister in accordance with a collecti"
+            }
+          ],
+          "text_excerpt": "15. Income Tax Act, Consolidation of Current to: 2020-01-19 R.S.N.W.T. 1988,c.I-1 59 Definitions 56.2. (1) In this section, \"avoidance transaction\" means, subject to subsection 245(4) of the federal Act, a transaction or a part of a series of transactions that, if not for this section, would result directly or indirectly in a tax benefit, unless the transaction may reasonably be considered to have been undertaken or arranged primarily for a bona fide purpose other than to obtain a tax benefit; (opération d’évitement) \"tax benefit\" means a reduction, avoidance or deferral of tax or other amount",
+          "part_path": [],
+          "key": "NU s.15"
+        },
+        {
+          "kind": "Section",
+          "section_number": "59",
+          "heading": null,
+          "marginal_note": "59",
+          "subsections": [],
+          "text_excerpt": "59. Where a collection agreement is in effect and an amount is remitted to the Commissioner under subsection 153(1) of the federal Act, as it applies for the purposes of this Act, on account of the tax of an individual who is resident on the last day of the taxation year in another agreeing province, (a) no action lies for recovery of such amount by that individual; and (b) the amount may not be applied in discharge of any liability of that individual under this Act. R.S.N.W.T. 1988,c.19(Supp.),s.",
+          "part_path": [],
+          "key": "NU s.59"
+        },
+        {
+          "kind": "Section",
+          "section_number": "38",
+          "heading": null,
+          "marginal_note": "38",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is entered into, an individual resident in Nunavut o"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where the total amount deducted or withheld on account of tax payable under this"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "In this section, \"adjusting payment\" means a payment, calculated in accordance wi"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where, in respect of a taxation year, a non-agreeing province is authorized to ma"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where a collection agreement is entered into, the adjusting payment that may be m"
+            }
+          ],
+          "text_excerpt": "38. Liability to remit reduced by tax withheld outside Nunavut 60. (1) Where a collection agreement is entered into, an individual resident in Nunavut on the last day of the taxation year is not required to remit any amount on account of tax payable by him or her under this Act for the taxation year to the extent of the amount deducted or Income Tax Act, Consolidation of Current to: 2020-01-19 R.S.N.W.T. 1988,c.I-1 62 withheld on account of his or her tax for that year under the income tax statute of another agreeing province. Overpayment by excessive withholding or deduction (2) Where the tot",
+          "part_path": [],
+          "key": "NU s.38"
+        }
+      ]
+    },
+    {
+      "title": "Income Tax Regulations",
+      "kind": "regulation",
+      "key_prefix": "NU Reg",
+      "source_file": "docs/law/nu/income_tax_regulations.pdf",
+      "sections": [
+        {
+          "kind": "Section",
+          "section_number": "4",
+          "heading": null,
+          "marginal_note": "Where a payment in respect of a bonus or retroactive increase in remuneration is made by an employer to an employee whos",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "Where a payment in respect of a bonus or retroactive increase in remuneration is"
+            }
+          ],
+          "text_excerpt": "4. (1) Where a payment in respect of a bonus or retroactive increase in remuneration is made by an employer to an employee whose total remuneration from the employer (including the bonus or retroactive increase) may reasonably be expected not to exceed $5,000 in the calendar year in which the payment is made, the employer shall deduct or withhold 43/134 of 15% of such payment in lieu of the amount determined under section 3.",
+          "part_path": [],
+          "key": "NU Reg s.4"
+        },
+        {
+          "kind": "Section",
+          "section_number": "3",
+          "heading": null,
+          "marginal_note": "Where a payment in respect of a bonus is made by an employer to an employee whose total remuneration from the employer (",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Where a payment in respect of a bonus is made by an employer to an employee whose"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(2)",
+              "marginal_note": null,
+              "text_excerpt": "Lorsqu'un employeur effectue un paiement à l'égard d'une gratification à un emplo"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Where a payment in respect of a retroactive increase in remuneration is made by a"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(3)",
+              "marginal_note": null,
+              "text_excerpt": "Lorsqu'un employeur effectue un paiement à l'égard d'une augmentation de rémunéra"
+            },
+            {
+              "kind": "Subsection",
+              "label": "(4)",
+              "marginal_note": null,
+              "text_excerpt": "In respect of a payment described in section 40 of the Income Tax Application Rul"
+            }
+          ],
+          "text_excerpt": "3. (2) Where a payment in respect of a bonus is made by an employer to an employee whose total remuneration from the employer (including the bonus) may reasonably be expected to exceed $5,000 in the taxation year of the employee in which the payment is made, the amount to be deducted or withheld from the payment by the employer is (a) the amount determined under section 3 in (2) Lorsqu'un employeur effectue un paiement à l'égard d'une gratification à un employé dont la rémunération totale provenant de l'employeur, y compris la gratification, peut vraisemblablement excéder 5 000 $ pour l'année",
+          "part_path": [],
+          "key": "NU Reg s.3"
+        },
+        {
+          "kind": "Section",
+          "section_number": "5",
+          "heading": null,
+          "marginal_note": "No amount shall be deducted or withheld from a payment in accordance with section",
+          "subsections": [
+            {
+              "kind": "Subsection",
+              "label": "(1)",
+              "marginal_note": null,
+              "text_excerpt": "No amount shall be deducted or withheld from a payment in accordance with section"
+            }
+          ],
+          "text_excerpt": "5. (1) No amount shall be deducted or withheld from a payment in accordance with section 3 or 4 where, because of section 104 of the federal regulations, no deduction is required to be made under section 102 or 103 of those regulations.",
+          "part_path": [],
+          "key": "NU Reg s.5"
+        }
+      ]
+    }
+  ],
+  "section_count_by_act": {
+    "Income Tax Act": 45,
+    "Income Tax Regulations": 3
+  }
+}

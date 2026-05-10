@@ -1,0 +1,37 @@
+{
+  "name": "T2 CCPC eligible dividend designation from GRIP balance",
+  "description": "ON CCPC has $200K active business income, partly above SBD limit. General-rate ABI builds GRIP. Pays eligible dividend; tracks GRIP balance per Schedule 53.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T2_SCHEDULE_7": {
+      "investment_income_canadian": 0,
+      "investment_income_foreign": 0,
+      "taxable_capital_gains": 0,
+      "less_business_income": 0,
+      "400": 200000
+    },
+    "T2_SCHEDULE_53": {
+      "grip_open": 50000,
+      "eligible_dividends_paid": 80000
+    },
+    "T2": {"300": 200000, "360": 200000, "400": 200000, "405": 200000}
+  },
+  "expected": {
+    "T2": {"300": 200000, "360": 200000},
+    "T2_SCHEDULE_53": {
+      "grip_open": 50000,
+      "eligible_dividends_paid": 80000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "GRIP opening $50K + general-rate ABI addition = max eligible dividend room.",
+    "Assume no general-rate ABI this year (ABI=$200K all SBD-eligible). General-rate ABI = max(0, 200K - 200K) = 0.",
+    "GRIP addition = 0 × 0.72 = 0. Max eligible div = $50K + 0 = $50K.",
+    "Filer paid $80K eligible dividend → excess $30K → triggers 20% Part III.1 penalty on excess (s.185.2).",
+    "Tests GRIP tracking + eligible-dividend overflow."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "form_code": "TP1_SCH_E",
+  "title": "TP-1 Schedule E — Alternative Minimum Tax",
+  "form_type": "schedule",
+  "feeds_form": "TP1",
+  "feeds_lines": [
+    "401"
+  ],
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "Loi sur les impots art. 776.46.5. QC AMT parallel calculation. Exemption $40K (single), rate 19%. Filer pays GREATER of regular tax or AMT.",
+  "lines": {
+    "amt_taxable_income": {
+      "title": "AMT-adjusted taxable income",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('TP1', 299) + line('TP1_SCH_G', 'net_capital_gains') * 0.5)",
+        "comment": "Add back the 50% non-taxable portion of capital gains (preference item)."
+      }
+    },
+    "amt_exemption": {
+      "title": "AMT exemption ($40,000)",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "40000"
+      }
+    },
+    "amt_calculated": {
+      "title": "AMT amount (19% × excess over exemption)",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg((line('amt_taxable_income') - line('amt_exemption')) * 0.19 - line('TP1', 399))",
+        "comment": "AMT = 19% × (adjusted income - $40K) - non-refundable credits."
+      }
+    },
+    "amt_excess_over_regular": {
+      "title": "AMT excess (paid this year, recoverable in next 7 years)",
+      "type": "money",
+      "section": "amt_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('amt_calculated') - line('TP1', 401))"
+      }
+    }
+  }
+}

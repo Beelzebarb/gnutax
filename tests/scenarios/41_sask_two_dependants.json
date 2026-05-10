@@ -1,0 +1,55 @@
+{
+  "name": "Saskatchewan filer with 2 dependants and dividend income",
+  "description": "SK, age 40, married, 2 children, $80,000 T4 + $5,000 dividends ($6,900 grossed up). Tests SK provincial dividend credit at 11% (eligible).",
+  "year": 2025,
+  "province": "SK",
+  "filing": {
+    "marital_status": "married",
+    "age": 40,
+    "spouse_net_income": 0,
+    "num_dependants_under_18": 2
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 80000,
+        "16": 4034,
+        "18": 1077,
+        "22": 12000
+      }
+    },
+    {
+      "type": "T5",
+      "boxes": {
+        "24": 5000,
+        "25": 6900,
+        "26": 1037
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 80000,
+      "12000": 6900,
+      "15000": 86900,
+      "23600": 86222,
+      "26000": 86222,
+      "30300": 16129,
+      "43700": 12000
+    },
+    "FORM_428_SK": {
+      "58040": 18491,
+      "58120": 18491
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "SK BPA $18,491. Spouse amount also $18,491 (SK uses same BPA for spouse).",
+    "Schedule_5 auto-computes 30300 from filing.spouse_net_income=0 → 18491.",
+    "Wait — Schedule_5 uses indexed('spouse_amount') = $16,129 (federal). T1.30300 = federal spouse amount = 16,129.",
+    "But provincial spouse amount Form_428_SK.58120 should use SK rates, computed via filing('spouse_net_income').",
+    "Tests SK-specific high BPA scenario."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Single-source: T4A(OAS) only — line 11300 = box 18",
+  "description": "Pure T4A(OAS) box 18 = $7,000. Total income = $7,000.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {"marital_status": "single", "age": 75},
+  "slips": [{"type": "T4A(OAS)", "boxes": {"18": 7000}}],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "11300": 7000,
+      "15000": 7000
+    }
+  },
+  "tolerance_cents": 100
+}

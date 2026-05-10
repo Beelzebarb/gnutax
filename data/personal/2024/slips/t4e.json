@@ -1,0 +1,127 @@
+{
+  "slip_code": "T4E",
+  "title": "Statement of Employment Insurance and Other Benefits",
+  "tax_year": 2024,
+  "source": "pdf-extract",
+  "source_guides": [],
+  "boxes": {
+    "7": {
+      "title": "If the rate is 30%, see the repayment chart on the previous page.",
+      "description": "précédente.",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "14": {
+      "title": "Take this amount and subtract any amount in box 18. Write the total",
+      "description": "Case 14 – Prenez ce montant et soustrayez tout montant de la case 18. Inscrivez on line 11900 of your return. These benefits may include benefits earned in the le total à la ligne 11900 de votre déclaration. Ces prestations peuvent inclure des previous year but paid in the year shown on this slip. Box 14 includes amounts in prestations gagnées au cours de l'année précédente mais payées au cours de boxes 15, 17, 18, 33, 36, and 37. l'année visée par ce feuillet. La case 14 comprend les montants inscrits aux",
+      "destination_t1_lines": [
+        "11900"
+      ],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "15": {
+      "title": "This box includes work-sharing benefits paid and the income benefits cases 15, 17, 18, 33, 36 et 37.",
+      "description": "under section 25 of the Employment Insurance Act. Case 15 – Cette case comprend des prestations d'un programme de travail partagé",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "17": {
+      "title": "This box includes employment insurance funded financial assistance et des prestations de revenu selon l'article 25 de la Loi sur l'assurance-emploi.",
+      "description": "paid while you were taking part in an approved employment program (that is not Case 17 – Cette case comprend de l'aide financière de l'assurance-emploi payée included in box 15). This amount is included in box 14. lorsque vous participiez à un programme d'emploi agréé (qui n'est pas inclus à la",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "20": {
+      "title": "See Form T2202 for more information on claiming a tax credit. This case 15). Ce montant est inclus à la case 14.",
+      "description": "amount is included in box 17 or 33. Case 20 – Consultez le formulaire T2202 pour en savoir plus sur la façon de",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "21": {
+      "title": "Enter this amount on line 25600 of your return. This amount does not demander un crédit d’impôt. Ce montant est inclus à la case 17 ou 33.",
+      "description": "qualify for a non-refundable tax credit. This amount is included in box 17 or 33. Case 21 – Inscrivez ce montant à la ligne 25600 de votre déclaration. Ce montant",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "22": {
+      "title": "Enter this amount on line 43700 of your return. ne donne pas droit à un crédit d'impôt non remboursable. Ce montant est inclus à",
+      "description": "la case 17 ou 33.",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "23": {
+      "title": "If you were a resident of Quebec on December 31, enter this amount",
+      "description": "on your Quebec provincial return. If you were a resident of a province or territory Case 22 – Inscrivez ce montant à la ligne 43700 de votre déclaration. other than Quebec, enter this amount on line 43700 of your federal return. Case 23 – Si vous étiez un résident du Québec le 31 décembre, inscrivez ce montant dans votre déclaration provinciale du Québec. Si vous étiez un résident d'une province ou d'un territoire autre que le Québec, inscrivez ce montant à la ligne 43700 de votre déclaration fédérale. Other information Autres renseignements The Canada Revenue Agency uses the term Indian because it has legal meaning L'Agence du revenu du Canada utilise le terme Indien en raison de sa signification in the Indian Act. légale dans la Loi sur les Indiens. Case 18 – Prestations exonérées d'impôt : Cette case s'applique aux Indiens inscrits",
+      "destination_t1_lines": [
+        "43700"
+      ],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "18": {
+      "title": "Tax exempt benefits: This box applies to Indians registered, or eligible ou ayant le droit de l'être selon la Loi sur les Indiens. Consultez le formulaire T90.",
+      "description": "to be registered, under the Indian Act. See Form 90. Case 24 – Impôt retenu des non-résidents : Inscrivez ce montant à la ligne 43700",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "24": {
+      "title": "Non-resident tax deducted: Enter this amount on line 43700 of your de votre déclaration.",
+      "description": "return. Case 26 – Paiement en trop recouvré ou remboursé : Le montant recouvré des",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "26": {
+      "title": "Overpayment recovered or repaid: The amount recovered from prestations versées, en argent comptant ou par mandat retourné, s'appliquant à un",
+      "description": "benefits paid, cash or a returned warrant applied to an overpayment. paiement en trop.",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "27": {
+      "title": "Reversal of income tax deducted: This is a reversal of the income tax Case 27 – Annulation de l'impôt sur le revenu retenu : Il s'agit de l'annulation du",
+      "description": "deducted from an amount that was repaid. The amount of the reversal is included montant d'impôt retenu sur le montant qui a été remboursé. Le montant de in box 30. l'annulation est inclus à la case 30.",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "30": {
+      "title": "Total repayment: Enter this amount on line 23200 of your return. The Case 30 – Total des remboursements : Inscrivez ce montant à la ligne 23200 de",
+      "description": "amount in this box is the total of boxes 26 and 27. Use the amount in box 30 to votre déclaration. Ce montant correspond au total des cases 26 et 27. Utilisez le determine the amount to report on line 0 of the repayment chart on the previous montant de la case 30 pour déterminer le montant à inscrire à la ligne 0 du tableau page. de remboursement à la page précédente.",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "33": {
+      "title": "Payments out of the consolidated revenue fund: This amount is Case 33 – Montants versés du fonds du revenu consolidé : Ce montant est",
+      "description": "included in box 14. inclus à la case 14.",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "36": {
+      "title": "Provincial Parental Insurance Plan benefits: This amount is included Case 36 – Prestations du Régime provincial d'assurance parentale : Ce montant",
+      "description": "in box 14. est inclus à la case 14.",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    },
+    "37": {
+      "title": "EI maternity and parental benefits payments: This amount is included Case 37– Prestations de maternité et prestations parentales de l'AE. Ce",
+      "description": "in box 14. montant est inclus à la case 14. T4E (25)",
+      "destination_t1_lines": [],
+      "from_form_pdf": "t4e-fill-25e.pdf",
+      "description_ref": "docs/extracted/pdf_extract/forms/t4e.json"
+    }
+  },
+  "codes": {},
+  "summary_lines": []
+}

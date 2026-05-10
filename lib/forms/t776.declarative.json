@@ -1,0 +1,102 @@
+{
+  "form_code": "T776",
+  "title": "Statement of Real Estate Rentals",
+  "form_type": "supporting_statement",
+  "feeds_form": "T1",
+  "feeds_line": "12600",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "structure": {
+    "parts": [
+      {
+        "id": 1,
+        "title": "Identification"
+      },
+      {
+        "id": 2,
+        "title": "Details of other co-owners and partners"
+      },
+      {
+        "id": 3,
+        "title": "Income"
+      },
+      {
+        "id": 4,
+        "title": "Expenses"
+      },
+      {
+        "id": 5,
+        "title": "Capital cost allowance"
+      },
+      {
+        "id": 6,
+        "title": "Summary"
+      }
+    ]
+  },
+  "lines": {
+    "8141": {
+      "title": "Gross rents",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "8230": {
+      "title": "Other income",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "8299": {
+      "title": "Total gross rental income",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(8141) + line(8230)"
+      }
+    },
+    "9281": {
+      "title": "Motor vehicle expenses",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "9947": {
+      "title": "Total expenses",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Sum of T776 expense lines 8521 through 9281; manual until line-by-line input wired."
+      }
+    },
+    "9369": {
+      "title": "Net income (loss) before adjustments",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "line(8299) - line(9947)"
+      }
+    },
+    "9946": {
+      "title": "Your net rental income (loss) — bottom of T776",
+      "type": "money",
+      "source": {
+        "kind": "manual_entry",
+        "feeds_t1_line": "12600",
+        "comment": "Net rental income after share-to-co-owners and CCA. Manual entry from completed T776."
+      }
+    }
+  }
+}

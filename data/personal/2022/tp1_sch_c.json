@@ -1,0 +1,103 @@
+{
+  "form_code": "TP1_SCH_C",
+  "title": "TP-1 Schedule C — Tax Credit for Childcare Expenses",
+  "form_type": "schedule",
+  "tax_year": 2022,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 50197.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 50197.0,
+        "upper": 100392.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 100392.0,
+        "upper": 155625.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 155625.0,
+        "upper": 221708.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 221708.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 64900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 61400.0,
+      "rate_employee_employer": 0.057,
+      "max_contribution_employee": 3499.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 60300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 952.74,
+        "max_premium_employer": 1333.84
+      },
+      "quebec": {
+        "max_insurable": 60300.0,
+        "rate": 0.012,
+        "max_premium_employee": 723.6,
+        "max_premium_employer": 1013.04
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "childcare_expenses": {
+      "title": "Total eligible childcare expenses",
+      "type": "money",
+      "section": "childcare",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('childcare_expenses_total')",
+        "formula_resolved": "filing('childcare_expenses_total')"
+      }
+    },
+    "family_income": {
+      "title": "Family income (filer + spouse)",
+      "type": "money",
+      "section": "childcare",
+      "source": {
+        "kind": "computed",
+        "formula": "line('TP1', 276) + filing('spouse_net_income')",
+        "formula_resolved": "line('TP1', 276) + filing('spouse_net_income')"
+      }
+    },
+    "credit_rate": {
+      "title": "Credit rate (family-income graduated)",
+      "type": "pct",
+      "section": "childcare",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('family_income') < 41090, 0.78, if_else(line('family_income') < 100000, 0.55, if_else(line('family_income') < 120000, 0.45, if_else(line('family_income') < 160000, 0.35, 0.26))))",
+        "comment": "Per Loi sur les impôts s.1029.8.79. Bands updated for 2025.",
+        "formula_resolved": "if_else(line('family_income') < 41090, 0.78, if_else(line('family_income') < 100000, 0.55, if_else(line('family_income') < 120000, 0.45, if_else(line('family_income') < 160000, 0.35, 0.26))))"
+      }
+    },
+    "credit": {
+      "title": "Refundable childcare credit",
+      "type": "money",
+      "section": "credit",
+      "source": {
+        "kind": "computed",
+        "formula": "line('childcare_expenses') * line('credit_rate')",
+        "feeds_t1_line": "452",
+        "formula_resolved": "line('childcare_expenses') * line('credit_rate')"
+      }
+    }
+  }
+}

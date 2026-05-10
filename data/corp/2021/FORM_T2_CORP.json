@@ -1,0 +1,210 @@
+{
+  "form_code": "FORM_T2_CORP",
+  "title": "Provincial Corporate Tax — dispatcher",
+  "form_type": "provincial_corp_dispatcher",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.19,
+        "sbd_net_after_general": 0.09,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "total_provincial_tax": {
+      "title": "Total provincial tax payable (province-specific)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('province') == 'ON', line('FORM_T2_CORP_ON', 'total_provincial_tax'), if_else(filing('province') == 'BC', line('FORM_T2_CORP_BC', 'total_provincial_tax'), if_else(filing('province') == 'NL', line('FORM_T2_CORP_NL', 'total_provincial_tax'), if_else(filing('province') == 'NS', line('FORM_T2_CORP_NS', 'total_provincial_tax'), if_else(filing('province') == 'NB', line('FORM_T2_CORP_NB', 'total_provincial_tax'), if_else(filing('province') == 'PE', line('FORM_T2_CORP_PE', 'total_provincial_tax'), if_else(filing('province') == 'MB', line('FORM_T2_CORP_MB', 'total_provincial_tax'), if_else(filing('province') == 'SK', line('FORM_T2_CORP_SK', 'total_provincial_tax'), if_else(filing('province') == 'YT', line('FORM_T2_CORP_YT', 'total_provincial_tax'), if_else(filing('province') == 'NT', line('FORM_T2_CORP_NT', 'total_provincial_tax'), if_else(filing('province') == 'NU', line('FORM_T2_CORP_NU', 'total_provincial_tax'), 0)))))))))))",
+        "comment": "Routes to province-specific form. QC and AB return 0 (separate returns CO-17 / AT1)."
+      }
+    },
+    "refundable_credits_total": {
+      "title": "Total provincial refundable credits",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('province') == 'ON', line('FORM_T2_CORP_ON', 'refundable_credits_total'), if_else(filing('province') == 'BC', line('FORM_T2_CORP_BC', 'refundable_credits_total'), if_else(filing('province') == 'NL', line('FORM_T2_CORP_NL', 'refundable_credits_total'), if_else(filing('province') == 'NS', line('FORM_T2_CORP_NS', 'refundable_credits_total'), if_else(filing('province') == 'NB', line('FORM_T2_CORP_NB', 'refundable_credits_total'), if_else(filing('province') == 'PE', line('FORM_T2_CORP_PE', 'refundable_credits_total'), if_else(filing('province') == 'MB', line('FORM_T2_CORP_MB', 'refundable_credits_total'), if_else(filing('province') == 'SK', line('FORM_T2_CORP_SK', 'refundable_credits_total'), if_else(filing('province') == 'YT', line('FORM_T2_CORP_YT', 'refundable_credits_total'), if_else(filing('province') == 'NT', line('FORM_T2_CORP_NT', 'refundable_credits_total'), if_else(filing('province') == 'NU', line('FORM_T2_CORP_NU', 'refundable_credits_total'), 0)))))))))))"
+      }
+    }
+  }
+}

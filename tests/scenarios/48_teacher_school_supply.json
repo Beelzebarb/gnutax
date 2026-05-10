@@ -1,0 +1,41 @@
+{
+  "name": "Teacher's school supply credit (line 46900) — refundable",
+  "description": "ON, age 35, elementary school teacher, $65,000 T4. Bought $1,000 in classroom supplies eligible for the educator school supply credit. Refundable: 25% of up to $1,000 = $250 max.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 35
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 65000,
+        "16": 3868,
+        "18": 1077,
+        "22": 9000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {
+      "46900": 250
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 65000,
+      "46900": 250,
+      "26000": 64350,
+      "43700": 9000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "ITA s.122.9: refundable credit for eligible educators (K-12 teachers + early childhood educators).",
+    "25% × min(eligible_supplies, $1,000) = max $250 in 2025 (rate doubled from 15% for 2021+).",
+    "Refundable — paid out even if no tax owing.",
+    "Credit increases refund by $250 over the no-credit baseline."
+  ]
+}

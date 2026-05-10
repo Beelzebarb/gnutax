@@ -1,0 +1,64 @@
+{
+  "form_code": "T3_SCHEDULE_8",
+  "title": "T3 Schedule 8 — Capital Cost Allowance",
+  "form_type": "trust_schedule",
+  "feeds_form": "T3",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "uccc_class_1_open": {
+      "title": "Class 1 (buildings) UCC opening",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "computed",
+        "formula": "state('trust_class_1_ucc')"
+      }
+    },
+    "additions_class_1": {
+      "title": "Class 1 additions",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "cca_class_1": {
+      "title": "Class 1 CCA (4%)",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_1_open') + line('additions_class_1') * 1.5) * 0.04"
+      }
+    },
+    "uccc_class_1_close": {
+      "title": "Class 1 UCC closing",
+      "type": "money",
+      "section": "class_1",
+      "state_out_key": "trust_class_1_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_1_open') + line('additions_class_1') - line('cca_class_1'))"
+      }
+    },
+    "total_cca": {
+      "title": "Total CCA (deducted in computing trust income)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "line('cca_class_1')"
+      }
+    }
+  }
+}

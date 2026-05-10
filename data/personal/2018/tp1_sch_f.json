@@ -1,0 +1,106 @@
+{
+  "form_code": "TP1_SCH_F",
+  "title": "TP-1 Schedule F — Contribution to the Health Services Fund",
+  "form_type": "schedule",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 55900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 52400.0,
+      "rate_employee_employer": 0.0495,
+      "max_contribution_employee": 2593.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 51700.0,
+        "rate": 0.0166,
+        "max_premium_employee": 858.22,
+        "max_premium_employer": 1201.51
+      },
+      "quebec": {
+        "max_insurable": 51700.0,
+        "rate": 0.013000000000000001,
+        "max_premium_employee": 672.1,
+        "max_premium_employer": 940.94
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "income_for_hsf": {
+      "title": "Income subject to HSF (mostly investment + non-employment)",
+      "type": "money",
+      "section": "hsf_income",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('TP1', 276) - line('TP1', 101) - line('TP1', 119))",
+        "comment": "Net income minus employment minus EI. HSF is on investment + business + pension income.",
+        "formula_resolved": "non_neg(line('TP1', 276) - line('TP1', 101) - line('TP1', 119))"
+      }
+    },
+    "band_1_excess": {
+      "title": "Income above $16,780 (band 1)",
+      "type": "money",
+      "section": "hsf_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "max(0, min(line('income_for_hsf') - 16780, 35160 - 16780))",
+        "comment": "Band 1 caps at $35,160 (2025); rate 1%.",
+        "formula_resolved": "max(0, min(line('income_for_hsf') - 16780, 35160 - 16780))"
+      }
+    },
+    "band_2_excess": {
+      "title": "Income above $35,160 (band 2)",
+      "type": "money",
+      "section": "hsf_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('income_for_hsf') - 35160)",
+        "comment": "Band 2 above $35,160; rate ~5% — capped at total $1,000 contribution.",
+        "formula_resolved": "non_neg(line('income_for_hsf') - 35160)"
+      }
+    },
+    "contribution": {
+      "title": "Contribution to health services fund",
+      "type": "money",
+      "section": "contribution",
+      "source": {
+        "kind": "computed",
+        "formula": "min(1000, line('band_1_excess') * 0.01 + line('band_2_excess') * 0.05)",
+        "feeds_t1_line": "446",
+        "comment": "1% on band 1, 5% on band 2, capped at $1,000 (2025).",
+        "formula_resolved": "min(1000, line('band_1_excess') * 0.01 + line('band_2_excess') * 0.05)"
+      }
+    }
+  }
+}

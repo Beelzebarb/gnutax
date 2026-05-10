@@ -1,0 +1,54 @@
+{
+  "form_code": "T2_SCHEDULE_54",
+  "title": "Schedule 54 — Low Rate Income Pool (LRIP)",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "lrip_open": {
+      "title": "Opening LRIP balance",
+      "type": "money",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_lrip')"
+      }
+    },
+    "lrip_additions": {
+      "title": "LRIP additions",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "non_eligible_dividends_paid": {
+      "title": "Non-eligible dividends paid",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "lrip_close": {
+      "title": "Closing LRIP",
+      "type": "money",
+      "section": "output",
+      "state_out_key": "corp_lrip",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('lrip_open') + line('lrip_additions') - line('non_eligible_dividends_paid'))"
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Nova Scotia low-income tax reduction",
+  "description": "NS, age 30, married, 2 children under 18, $35,000 T4 income, spouse net income $0. Tests NS reduction = $300 + $300 (spouse) + $165*2 (kids) = $930, reduced 5% above $30,000.",
+  "year": 2025,
+  "province": "NS",
+  "filing": {
+    "marital_status": "married",
+    "age": 30,
+    "spouse_net_income": 0,
+    "has_eligible_spouse_or_dependant_for_credit": true,
+    "num_dependants_under_18": 2
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 35000,
+        "16": 1750,
+        "18": 581,
+        "22": 3500
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 35000,
+      "26000": 34706,
+      "43700": 3500
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "NS reduction: max(0, (300 + 300 + 165*2) - 0.05 * (35000 - 30000)) = max(0, 930 - 250) = $680.",
+    "NS tax on $35k at 8.79% (first bracket) = $3,076.50.",
+    "Reduction $680 reduces NS tax to $2,396.50 before credits — but credits will reduce further.",
+    "Tests NS-specific reduction formula working."
+  ]
+}

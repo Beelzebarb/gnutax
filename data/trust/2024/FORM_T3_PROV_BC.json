@@ -1,0 +1,76 @@
+{
+  "form_code": "FORM_T3_PROV_BC",
+  "title": "Provincial Trust Tax — BC",
+  "form_type": "provincial_trust",
+  "tax_year": 2024,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 55867.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 55867.0,
+        "upper": 111733.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 111733.0,
+        "upper": 173205.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 173205.0,
+        "upper": 246752.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 246752.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "uses_graduated_rates": {
+      "title": "Trust uses graduated rates?",
+      "type": "boolean",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 'uses_graduated_rates_proxy')"
+      }
+    },
+    "tax_at_graduated": {
+      "title": "BC tax at graduated brackets",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line('T3', 30), [{\"lower\": 0, \"upper\": 49279, \"rate\": 0.0506}, {\"lower\": 49279, \"upper\": 98560, \"rate\": 0.077}, {\"lower\": 98560, \"upper\": 113158, \"rate\": 0.105}, {\"lower\": 113158, \"upper\": 137407, \"rate\": 0.1229}, {\"lower\": 137407, \"upper\": 186306, \"rate\": 0.147}, {\"lower\": 186306, \"upper\": 259829, \"rate\": 0.168}, {\"lower\": 259829, \"upper\": null, \"rate\": 0.205}])"
+      }
+    },
+    "tax_at_flat": {
+      "title": "BC tax at top-bracket flat rate (20.50%)",
+      "type": "money",
+      "section": "calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T3', 30) * 0.205"
+      }
+    },
+    "provincial_tax": {
+      "title": "BC provincial trust tax",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('uses_graduated_rates'), line('tax_at_graduated'), line('tax_at_flat'))"
+      }
+    }
+  }
+}

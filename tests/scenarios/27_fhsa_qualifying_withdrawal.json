@@ -1,0 +1,48 @@
+{
+  "name": "FHSA qualifying withdrawal (tax-free)",
+  "description": "ON, age 32, single, $70,000 T4 + $40,000 FHSA qualifying withdrawal for first home (T4FHSA box 20 = qualifying, tax-free). Should NOT add to taxable income.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 32
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 70000,
+        "16": 4034,
+        "18": 1077,
+        "22": 11000
+      }
+    },
+    {
+      "type": "T4FHSA",
+      "boxes": {
+        "20": 40000,
+        "22": 0,
+        "24": 0,
+        "26": 0
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 70000,
+      "12905": 0,
+      "12906": 0,
+      "15000": 70000,
+      "23600": 69322,
+      "26000": 69322,
+      "43700": 11000
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "T4FHSA box 20 = qualifying withdrawal (tax-free, used for first home). Box 22 = taxable withdrawal. Box 24 = taxable distribution.",
+    "Lines 12905 and 12906 only count TAXABLE FHSA — should be 0 here.",
+    "Total income = T4 only ($70,000)."
+  ]
+}

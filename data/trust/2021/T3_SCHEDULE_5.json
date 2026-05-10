@@ -1,0 +1,58 @@
+{
+  "form_code": "T3_SCHEDULE_5",
+  "title": "T3 Schedule 5 — Spousal Trust Attribution",
+  "form_type": "trust_schedule",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "trust_flat_rate": 0.33
+  },
+  "structure": null,
+  "lines": {
+    "trust_type_check": {
+      "title": "Trust type 5 (spousal/CLP) or 6 (alter ego)?",
+      "type": "boolean",
+      "section": "input",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('T3', 'trust_type') == 5, 1, if_else(line('T3', 'trust_type') == 6, 1, 0))"
+      }
+    },
+    "income_attributable_to_settlor": {
+      "title": "Income attributable back to settlor under s.75(2)",
+      "type": "money",
+      "section": "output",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "ITA s.75(2). For spousal/alter-ego trusts, certain income attributes back to settlor during settlor's life."
+      }
+    }
+  }
+}

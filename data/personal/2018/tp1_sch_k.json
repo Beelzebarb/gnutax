@@ -1,0 +1,94 @@
+{
+  "form_code": "TP1_SCH_K",
+  "title": "TP-1 Schedule K — Premium for Prescription Drug Insurance Plan",
+  "form_type": "schedule",
+  "tax_year": 2018,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 46605.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 46605.0,
+        "upper": 93208.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 93208.0,
+        "upper": 144489.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 144489.0,
+        "upper": 205842.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 205842.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 55900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 52400.0,
+      "rate_employee_employer": 0.0495,
+      "max_contribution_employee": 2593.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 51700.0,
+        "rate": 0.0166,
+        "max_premium_employee": 858.22,
+        "max_premium_employer": 1201.51
+      },
+      "quebec": {
+        "max_insurable": 51700.0,
+        "rate": 0.013000000000000001,
+        "max_premium_employee": 672.1,
+        "max_premium_employer": 940.94
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "exempt": {
+      "title": "Exempt from drug insurance premium?",
+      "type": "boolean",
+      "section": "exemption",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('drug_insurance_exempt')",
+        "comment": "True if covered by private plan or RAMQ public exemption (low income, age 65+ on guaranteed income supplement, etc.).",
+        "formula_resolved": "filing('drug_insurance_exempt')"
+      }
+    },
+    "family_income": {
+      "title": "Family income (filer + spouse)",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "line('TP1', 276) + filing('spouse_net_income')",
+        "formula_resolved": "line('TP1', 276) + filing('spouse_net_income')"
+      }
+    },
+    "premium": {
+      "title": "Drug insurance premium",
+      "type": "money",
+      "section": "premium",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('exempt'), 0, if_else(line('family_income') < 18910, 0, min(744, (line('family_income') - 18910) * 0.07262)))",
+        "feeds_t1_line": "447",
+        "comment": "2025: threshold $18,910 single, max $744. Rate ~7.26% above threshold (simplified single-band; actual is graduated).",
+        "formula_resolved": "if_else(line('exempt'), 0, if_else(line('family_income') < 18910, 0, min(744, (line('family_income') - 18910) * 0.07262)))"
+      }
+    }
+  }
+}

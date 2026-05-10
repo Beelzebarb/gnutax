@@ -1,0 +1,37 @@
+{
+  "form_code": "CO17_ANNEXE_B",
+  "title": "CO-17 Annexe B — Associated Corporations",
+  "form_type": "co17_schedule",
+  "feeds_form": "CO17",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "associated_count_qc": {
+      "title": "Number of associated corps (QC)",
+      "type": "int",
+      "section": "info",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('associated_corp_count')"
+      }
+    },
+    "qc_sbd_allocation_pct": {
+      "title": "QC SBD allocation pct",
+      "type": "pct",
+      "section": "info",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('qc_sbd_allocation_pct')"
+      }
+    }
+  }
+}

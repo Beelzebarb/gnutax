@@ -1,0 +1,46 @@
+{
+  "form_code": "T2_SCHEDULE_19",
+  "title": "Schedule 19 — Non-Resident Shareholder Information",
+  "form_type": "corp_schedule",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "non_resident_shareholders_count": {
+      "title": "Number of non-resident shareholders >25%",
+      "type": "int",
+      "section": "info",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('non_resident_shareholders_count')"
+      }
+    },
+    "non_resident_ownership_pct": {
+      "title": "Total ownership pct held by non-residents",
+      "type": "pct",
+      "section": "info",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('non_resident_ownership_pct')"
+      }
+    },
+    "specified_non_resident_flag": {
+      "title": "Has 'specified non-resident' shareholder?",
+      "type": "boolean",
+      "section": "info",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('non_resident_ownership_pct') >= 0.25, 1, 0)",
+        "comment": "Triggers thin-cap rules (Sch 43) per s.18(5)."
+      }
+    }
+  }
+}

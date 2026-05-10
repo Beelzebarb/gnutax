@@ -1,0 +1,594 @@
+{
+  "form_code": "T1_CARRYOVER",
+  "title": "T1 Multi-Year Carryover State",
+  "form_type": "carryover",
+  "tax_year": 2022,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 50197.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 50197.0,
+        "upper": 100392.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 100392.0,
+        "upper": 155625.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 155625.0,
+        "upper": 221708.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 221708.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 64900.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 61400.0,
+      "rate_employee_employer": 0.057,
+      "max_contribution_employee": 3499.8
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 60300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 952.74,
+        "max_premium_employer": 1333.84
+      },
+      "quebec": {
+        "max_insurable": 60300.0,
+        "rate": 0.012,
+        "max_premium_employee": 723.6,
+        "max_premium_employer": 1013.04
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "open_rrsp_room": {
+      "title": "Opening RRSP deduction limit (from prior NOA line A)",
+      "type": "money",
+      "section": "rrsp",
+      "source": {
+        "kind": "computed",
+        "formula": "state('rrsp_deduction_limit')",
+        "comment": "From prior year's NOA. ITA s.146(1) 'unused RRSP deduction room'.",
+        "formula_resolved": "state('rrsp_deduction_limit')"
+      }
+    },
+    "rrsp_earned_income_addition": {
+      "title": "RRSP room earned this year (18% of prior-year earned income)",
+      "type": "money",
+      "section": "rrsp",
+      "source": {
+        "kind": "computed",
+        "formula": "min(state('prior_year_earned_income') * 0.18, indexed('rrsp_dollar_limit'))",
+        "comment": "ITA s.146(1) 'RRSP dollar limit'. 18% of prior earned income capped at the year's RRSP dollar limit ($32,490 for 2024 contribs in 2025).",
+        "formula_resolved": "min(state('prior_year_earned_income') * 0.18, indexed('rrsp_dollar_limit'))"
+      }
+    },
+    "rrsp_pa_subtraction": {
+      "title": "Pension adjustment (T4 box 52) — reduces room",
+      "type": "money",
+      "section": "rrsp",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T4', 52)",
+        "comment": "PA from prior year's T4 box 52. Reduces RRSP room.",
+        "formula_resolved": "slip_sum('T4', 52)"
+      }
+    },
+    "rrsp_par_addition": {
+      "title": "Pension adjustment reversal (T10) — adds room back",
+      "type": "money",
+      "section": "rrsp",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('rrsp_par_amount')",
+        "comment": "From T10 slip when leaving an RPP early. Restores deemed-PA that didn't materialize.",
+        "formula_resolved": "filing('rrsp_par_amount')"
+      }
+    },
+    "rrsp_contributions_used": {
+      "title": "RRSP contributions deducted this year (T1 line 20800)",
+      "type": "money",
+      "section": "rrsp",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1', 20800)",
+        "comment": "Deducted contribs reduce next year's room.",
+        "formula_resolved": "line('T1', 20800)"
+      }
+    },
+    "close_rrsp_room": {
+      "title": "Closing RRSP deduction limit (carries to next year)",
+      "type": "money",
+      "section": "rrsp",
+      "state_out_key": "rrsp_deduction_limit",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('open_rrsp_room') + line('rrsp_earned_income_addition') - line('rrsp_pa_subtraction') + line('rrsp_par_addition') - line('rrsp_contributions_used'))",
+        "comment": "Closing room = opening + 18% earned - PA + PAR - deducted contribs. Floored at 0.",
+        "formula_resolved": "non_neg(line('open_rrsp_room') + line('rrsp_earned_income_addition') - line('rrsp_pa_subtraction') + line('rrsp_par_addition') - line('rrsp_contributions_used'))"
+      }
+    },
+    "open_capital_loss_cf": {
+      "title": "Opening net capital loss carryforward (s.111(1)(b))",
+      "type": "money",
+      "section": "capital_loss",
+      "source": {
+        "kind": "computed",
+        "formula": "state('capital_loss_cf')",
+        "comment": "Net capital losses from prior years. No expiry.",
+        "formula_resolved": "state('capital_loss_cf')"
+      }
+    },
+    "capital_loss_applied_current_year": {
+      "title": "Net capital loss applied against current year gains (T1 line 25300)",
+      "type": "money",
+      "section": "capital_loss",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('open_capital_loss_cf'), line('T1', 12700))",
+        "feeds_t1_line": "25300",
+        "comment": "Applied against TAXABLE capital gains (T1.12700 = 1/2 of net cap gains). Floored at remaining CF balance.",
+        "formula_resolved": "min(line('open_capital_loss_cf'), line('T1', 12700))"
+      }
+    },
+    "capital_loss_added_this_year": {
+      "title": "Net capital loss CREATED this year (excess allowable losses over gains)",
+      "type": "money",
+      "section": "capital_loss",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('Schedule_3', 19700) * -0.5)",
+        "comment": "If Schedule 3 line 19700 (net gain/loss × 1) is negative, half becomes a NET CAPITAL LOSS. Goes to CF, NOT current year deduction.",
+        "formula_resolved": "non_neg(line('Schedule_3', 19700) * -0.5)"
+      }
+    },
+    "close_capital_loss_cf": {
+      "title": "Closing net capital loss CF (carries to next year)",
+      "type": "money",
+      "section": "capital_loss",
+      "state_out_key": "capital_loss_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('open_capital_loss_cf') - line('capital_loss_applied_current_year') + line('capital_loss_added_this_year'))",
+        "formula_resolved": "non_neg(line('open_capital_loss_cf') - line('capital_loss_applied_current_year') + line('capital_loss_added_this_year'))"
+      }
+    },
+    "open_noncap_loss_cf": {
+      "title": "Opening non-capital loss CF (s.111(1)(a), 20-year)",
+      "type": "money",
+      "section": "noncap_loss",
+      "source": {
+        "kind": "computed",
+        "formula": "state('noncap_loss_cf')",
+        "comment": "Aggregate non-capital losses from prior 20 years. Year-tagged buckets handled by GUI; engine just sees total.",
+        "formula_resolved": "state('noncap_loss_cf')"
+      }
+    },
+    "noncap_loss_applied_current_year": {
+      "title": "Non-capital loss applied (T1 line 25200)",
+      "type": "money",
+      "section": "noncap_loss",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('open_noncap_loss_cf'), line('T1', 23400))",
+        "feeds_t1_line": "25200",
+        "comment": "Applied against net income before taxable income (T1.23400). Caps at amount available.",
+        "formula_resolved": "min(line('open_noncap_loss_cf'), line('T1', 23400))"
+      }
+    },
+    "close_noncap_loss_cf": {
+      "title": "Closing non-capital loss CF",
+      "type": "money",
+      "section": "noncap_loss",
+      "state_out_key": "noncap_loss_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('open_noncap_loss_cf') - line('noncap_loss_applied_current_year'))",
+        "formula_resolved": "non_neg(line('open_noncap_loss_cf') - line('noncap_loss_applied_current_year'))"
+      }
+    },
+    "open_tuition_cf_federal": {
+      "title": "Opening federal tuition CF (Schedule 11)",
+      "type": "money",
+      "section": "tuition_federal",
+      "source": {
+        "kind": "computed",
+        "formula": "state('tuition_cf_federal')",
+        "comment": "ITA s.118.61. Indefinite carryforward of unused federal tuition.",
+        "formula_resolved": "state('tuition_cf_federal')"
+      }
+    },
+    "tuition_used_current_year": {
+      "title": "Tuition used to reduce tax this year (Schedule 11 line 32300)",
+      "type": "money",
+      "section": "tuition_federal",
+      "source": {
+        "kind": "computed",
+        "formula": "line('Schedule_11', 32300)",
+        "comment": "How much tuition the filer claimed this year (caps at tax payable before credit).",
+        "formula_resolved": "line('Schedule_11', 32300)"
+      }
+    },
+    "tuition_transferred_to_spouse": {
+      "title": "Tuition transferred to spouse (Schedule 2 line 36000)",
+      "type": "money",
+      "section": "tuition_federal",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('tuition_transferred_to_spouse')",
+        "comment": "Designated transfer to spouse, max $5K. Reduces filer's CF.",
+        "formula_resolved": "filing('tuition_transferred_to_spouse')"
+      }
+    },
+    "tuition_added_this_year": {
+      "title": "New tuition this year (T2202 box A)",
+      "type": "money",
+      "section": "tuition_federal",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T2202', 'A')",
+        "comment": "Eligible tuition fees from T2202 slips.",
+        "formula_resolved": "slip_sum('T2202', 'A')"
+      }
+    },
+    "close_tuition_cf_federal": {
+      "title": "Closing federal tuition CF",
+      "type": "money",
+      "section": "tuition_federal",
+      "state_out_key": "tuition_cf_federal",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('open_tuition_cf_federal') + line('tuition_added_this_year') - line('tuition_used_current_year') - line('tuition_transferred_to_spouse'))",
+        "formula_resolved": "non_neg(line('open_tuition_cf_federal') + line('tuition_added_this_year') - line('tuition_used_current_year') - line('tuition_transferred_to_spouse'))"
+      }
+    },
+    "open_donations_cf": {
+      "title": "Opening donations CF (5-year)",
+      "type": "money",
+      "section": "donations",
+      "source": {
+        "kind": "computed",
+        "formula": "state('donations_cf')",
+        "comment": "ITA s.118.1(1) total charitable gifts. Carry forward 5 years (any unused amount expires Y+6).",
+        "formula_resolved": "state('donations_cf')"
+      }
+    },
+    "donations_added_this_year": {
+      "title": "Donations made this year",
+      "type": "money",
+      "section": "donations",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('donations_total_current_year')",
+        "comment": "Total receipted donations made this year (entered by filer).",
+        "formula_resolved": "filing('donations_total_current_year')"
+      }
+    },
+    "donations_claimed_this_year": {
+      "title": "Donations claimed on Schedule 9 this year",
+      "type": "money",
+      "section": "donations",
+      "source": {
+        "kind": "computed",
+        "formula": "line('Schedule_9', 34000)",
+        "comment": "Schedule 9 line 34000 — total donations claimed.",
+        "formula_resolved": "line('Schedule_9', 34000)"
+      }
+    },
+    "close_donations_cf": {
+      "title": "Closing donations CF (carries 5 years)",
+      "type": "money",
+      "section": "donations",
+      "state_out_key": "donations_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('open_donations_cf') + line('donations_added_this_year') - line('donations_claimed_this_year'))",
+        "comment": "Year-tagging for 5-year expiry handled by GUI.",
+        "formula_resolved": "non_neg(line('open_donations_cf') + line('donations_added_this_year') - line('donations_claimed_this_year'))"
+      }
+    },
+    "open_hbp_balance": {
+      "title": "Opening HBP balance (s.146.01)",
+      "type": "money",
+      "section": "hbp",
+      "source": {
+        "kind": "computed",
+        "formula": "state('hbp_balance')",
+        "comment": "Outstanding HBP withdrawal not yet repaid. 15-year amortization.",
+        "formula_resolved": "state('hbp_balance')"
+      }
+    },
+    "hbp_required_repayment": {
+      "title": "HBP required repayment this year (CRA-calculated, on NOA)",
+      "type": "money",
+      "section": "hbp",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('hbp_required_repayment')",
+        "comment": "Annual minimum from CRA's HBP statement of account. From prior NOA.",
+        "formula_resolved": "filing('hbp_required_repayment')"
+      }
+    },
+    "hbp_actual_repayment": {
+      "title": "HBP repayment designated this year (Schedule 7)",
+      "type": "money",
+      "section": "hbp",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('hbp_designated_this_year')",
+        "comment": "Filer's designated portion of RRSP contribs as HBP repayment (Sch 7 line 24600).",
+        "formula_resolved": "filing('hbp_designated_this_year')"
+      }
+    },
+    "hbp_shortfall_to_income": {
+      "title": "HBP repayment shortfall — added to T1 line 12900",
+      "type": "money",
+      "section": "hbp",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('hbp_required_repayment') - line('hbp_actual_repayment'))",
+        "feeds_t1_line": "12900",
+        "comment": "Per s.146.01(4): missed repayment is included in income.",
+        "formula_resolved": "non_neg(line('hbp_required_repayment') - line('hbp_actual_repayment'))"
+      }
+    },
+    "close_hbp_balance": {
+      "title": "Closing HBP balance",
+      "type": "money",
+      "section": "hbp",
+      "state_out_key": "hbp_balance",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('open_hbp_balance') - line('hbp_actual_repayment') - line('hbp_shortfall_to_income'))",
+        "comment": "Repayments + income inclusion both reduce outstanding balance.",
+        "formula_resolved": "non_neg(line('open_hbp_balance') - line('hbp_actual_repayment') - line('hbp_shortfall_to_income'))"
+      }
+    },
+    "open_llp_balance": {
+      "title": "Opening LLP balance (s.146.02)",
+      "type": "money",
+      "section": "llp",
+      "source": {
+        "kind": "computed",
+        "formula": "state('llp_balance')",
+        "comment": "Outstanding Lifelong Learning Plan withdrawal. 10-year amortization.",
+        "formula_resolved": "state('llp_balance')"
+      }
+    },
+    "llp_required_repayment": {
+      "title": "LLP required repayment this year",
+      "type": "money",
+      "section": "llp",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('llp_required_repayment')",
+        "formula_resolved": "filing('llp_required_repayment')"
+      }
+    },
+    "llp_actual_repayment": {
+      "title": "LLP repayment designated this year",
+      "type": "money",
+      "section": "llp",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('llp_designated_this_year')",
+        "formula_resolved": "filing('llp_designated_this_year')"
+      }
+    },
+    "llp_shortfall_to_income": {
+      "title": "LLP repayment shortfall — added to T1 line 12900",
+      "type": "money",
+      "section": "llp",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('llp_required_repayment') - line('llp_actual_repayment'))",
+        "feeds_t1_line": "12900",
+        "comment": "Per s.146.02(4): missed repayment included in income.",
+        "formula_resolved": "non_neg(line('llp_required_repayment') - line('llp_actual_repayment'))"
+      }
+    },
+    "close_llp_balance": {
+      "title": "Closing LLP balance",
+      "type": "money",
+      "section": "llp",
+      "state_out_key": "llp_balance",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('open_llp_balance') - line('llp_actual_repayment') - line('llp_shortfall_to_income'))",
+        "formula_resolved": "non_neg(line('open_llp_balance') - line('llp_actual_repayment') - line('llp_shortfall_to_income'))"
+      }
+    },
+    "open_amt_cf": {
+      "title": "Opening AMT carryover (T691, 7-year)",
+      "type": "money",
+      "section": "amt",
+      "source": {
+        "kind": "computed",
+        "formula": "state('amt_cf')",
+        "comment": "ITA s.120.2(1). Excess AMT paid in prior years recoverable when regular tax > AMT in next 7 years.",
+        "formula_resolved": "state('amt_cf')"
+      }
+    },
+    "amt_recovery_used": {
+      "title": "AMT recovery applied this year (T1 line 40427)",
+      "type": "money",
+      "section": "amt",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('open_amt_cf'), non_neg(line('T1', 40400) - line('T691', 'amt_calculated')))",
+        "feeds_t1_line": "40427",
+        "comment": "Lesser of AMT CF and (regular - AMT). Reduces this year's tax.",
+        "formula_resolved": "min(line('open_amt_cf'), non_neg(line('T1', 40400) - line('T691', 'amt_calculated')))"
+      }
+    },
+    "amt_added_this_year": {
+      "title": "AMT excess added to CF this year",
+      "type": "money",
+      "section": "amt",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('T691', 'amt_calculated') - line('T1', 40400))",
+        "comment": "When AMT > regular, excess is added to recovery pool.",
+        "formula_resolved": "non_neg(line('T691', 'amt_calculated') - line('T1', 40400))"
+      }
+    },
+    "close_amt_cf": {
+      "title": "Closing AMT carryover",
+      "type": "money",
+      "section": "amt",
+      "state_out_key": "amt_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('open_amt_cf') - line('amt_recovery_used') + line('amt_added_this_year'))",
+        "formula_resolved": "non_neg(line('open_amt_cf') - line('amt_recovery_used') + line('amt_added_this_year'))"
+      }
+    },
+    "open_itc_cf": {
+      "title": "Opening ITC carryforward (s.127(5), 10-year)",
+      "type": "money",
+      "section": "itc",
+      "source": {
+        "kind": "computed",
+        "formula": "state('itc_cf')",
+        "formula_resolved": "state('itc_cf')"
+      }
+    },
+    "itc_used_current_year": {
+      "title": "ITC claimed this year (T1 line 41200)",
+      "type": "money",
+      "section": "itc",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('open_itc_cf'), line('T1', 42000))",
+        "comment": "Capped at federal tax payable. Reduces line 41200.",
+        "formula_resolved": "min(line('open_itc_cf'), line('T1', 42000))"
+      }
+    },
+    "close_itc_cf": {
+      "title": "Closing ITC CF",
+      "type": "money",
+      "section": "itc",
+      "state_out_key": "itc_cf",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('open_itc_cf') - line('itc_used_current_year'))",
+        "formula_resolved": "non_neg(line('open_itc_cf') - line('itc_used_current_year'))"
+      }
+    },
+    "open_tfsa_room": {
+      "title": "Opening TFSA contribution room",
+      "type": "money",
+      "section": "tfsa",
+      "source": {
+        "kind": "computed",
+        "formula": "state('tfsa_room')",
+        "comment": "TFSA contribution room is purely info-only on T1 — never appears on the form. Tracked for the GUI to warn on over-contribution.",
+        "formula_resolved": "state('tfsa_room')"
+      }
+    },
+    "tfsa_annual_addition": {
+      "title": "Annual TFSA dollar limit (added each year)",
+      "type": "money",
+      "section": "tfsa",
+      "source": {
+        "kind": "computed",
+        "formula": "indexed('tfsa_annual_limit')",
+        "comment": "ITA s.207.01 'TFSA dollar limit'. $7,000 for 2024, $7,000 for 2025.",
+        "formula_resolved": "indexed('tfsa_annual_limit')"
+      }
+    },
+    "tfsa_contributions_this_year": {
+      "title": "TFSA contributions made this year",
+      "type": "money",
+      "section": "tfsa",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('tfsa_contributions_this_year')",
+        "formula_resolved": "filing('tfsa_contributions_this_year')"
+      }
+    },
+    "tfsa_withdrawals_prior_year": {
+      "title": "TFSA withdrawals made in PRIOR year (added back to room)",
+      "type": "money",
+      "section": "tfsa",
+      "source": {
+        "kind": "computed",
+        "formula": "state('tfsa_withdrawals_prior_year')",
+        "comment": "Withdrawals are added back to room ON JAN 1 of the FOLLOWING year. Track separately.",
+        "formula_resolved": "state('tfsa_withdrawals_prior_year')"
+      }
+    },
+    "close_tfsa_room": {
+      "title": "Closing TFSA room",
+      "type": "money",
+      "section": "tfsa",
+      "state_out_key": "tfsa_room",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('open_tfsa_room') + line('tfsa_annual_addition') + line('tfsa_withdrawals_prior_year') - line('tfsa_contributions_this_year'))",
+        "formula_resolved": "non_neg(line('open_tfsa_room') + line('tfsa_annual_addition') + line('tfsa_withdrawals_prior_year') - line('tfsa_contributions_this_year'))"
+      }
+    },
+    "open_fhsa_carryforward": {
+      "title": "Opening FHSA unused contribution room CF",
+      "type": "money",
+      "section": "fhsa",
+      "source": {
+        "kind": "computed",
+        "formula": "state('fhsa_carryforward')",
+        "comment": "ITA s.146.6. Each year's $8,000 is added; max $40,000 lifetime. Up to $8,000 unused can be carried forward 1 year.",
+        "formula_resolved": "state('fhsa_carryforward')"
+      }
+    },
+    "fhsa_annual_addition": {
+      "title": "FHSA annual room addition ($8,000)",
+      "type": "money",
+      "section": "fhsa",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('fhsa_account_open'), 8000, 0)",
+        "comment": "Only filers with an open FHSA accrue room.",
+        "formula_resolved": "if_else(filing('fhsa_account_open'), 8000, 0)"
+      }
+    },
+    "fhsa_contributions_this_year": {
+      "title": "FHSA contributions this year (T4FHSA)",
+      "type": "money",
+      "section": "fhsa",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T4FHSA', 18)",
+        "comment": "T4FHSA box 18 = contributions.",
+        "formula_resolved": "slip_sum('T4FHSA', 18)"
+      }
+    },
+    "close_fhsa_carryforward": {
+      "title": "Closing FHSA CF (capped at $8K, lifetime max $40K)",
+      "type": "money",
+      "section": "fhsa",
+      "state_out_key": "fhsa_carryforward",
+      "source": {
+        "kind": "computed",
+        "formula": "min(8000, non_neg(line('open_fhsa_carryforward') + line('fhsa_annual_addition') - line('fhsa_contributions_this_year')))",
+        "comment": "FHSA carryforward capped at one year's room ($8K). Lifetime cap of $40K is enforced separately.",
+        "formula_resolved": "min(8000, non_neg(line('open_fhsa_carryforward') + line('fhsa_annual_addition') - line('fhsa_contributions_this_year')))"
+      }
+    }
+  }
+}

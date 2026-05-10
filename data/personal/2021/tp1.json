@@ -1,0 +1,573 @@
+{
+  "form_code": "TP1",
+  "title": "Quebec Personal Income Tax Return (TP-1)",
+  "form_type": "return",
+  "tax_year": 2021,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 49020.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 49020.0,
+        "upper": 98040.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 98040.0,
+        "upper": 151978.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 151978.0,
+        "upper": 216511.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 216511.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 61600.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 58100.0,
+      "rate_employee_employer": 0.0545,
+      "max_contribution_employee": 3166.45
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 56300.0,
+        "rate": 0.0158,
+        "max_premium_employee": 889.54,
+        "max_premium_employer": 1245.36
+      },
+      "quebec": {
+        "max_insurable": 56300.0,
+        "rate": 0.0118,
+        "max_premium_employee": 664.34,
+        "max_premium_employer": 930.08
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "filing_status": {
+      "title": "Marital status (line 12)",
+      "type": "string",
+      "section": "identification",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('marital_status')",
+        "comment": "Mirrors federal.",
+        "formula_resolved": "filing('marital_status')"
+      }
+    },
+    "101": {
+      "title": "Employment income (RL-1 box A)",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(slip_sum('RL-1', 'A') > 0, slip_sum('RL-1', 'A'), slip_sum('T4', 14))",
+        "comment": "Prefer RL-1 box A; fall back to T4 box 14 (out-of-province employer reports federal-only).",
+        "formula_resolved": "if_else(slip_sum('RL-1', 'A') > 0, slip_sum('RL-1', 'A'), slip_sum('T4', 14))"
+      }
+    },
+    "105": {
+      "title": "Other employment income",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "107": {
+      "title": "Old age security pension",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T4A_OAS', 18)",
+        "comment": "OAS is federal — same source as T1.11300.",
+        "formula_resolved": "slip_sum('T4A_OAS', 18)"
+      }
+    },
+    "108": {
+      "title": "QPP / CPP benefits",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T4A_P', 20) + slip_sum('RL-2', 'C')",
+        "comment": "QPP retirement on RL-2 box C; CPP from T4A(P) box 20.",
+        "formula_resolved": "slip_sum('T4A_P', 20) + slip_sum('RL-2', 'C')"
+      }
+    },
+    "110": {
+      "title": "Other pension income (RL-2 box A + B)",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('RL-2', 'A') + slip_sum('RL-2', 'B')",
+        "comment": "Pension from RPP/RRIF reported on RL-2 boxes A (RRIF/RRSP) + B (other).",
+        "formula_resolved": "slip_sum('RL-2', 'A') + slip_sum('RL-2', 'B')"
+      }
+    },
+    "111": {
+      "title": "Pension splitting election received",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "From spouse's TP-1 line 123 transferred portion."
+      }
+    },
+    "114": {
+      "title": "Disability benefits paid by QPP",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('RL-2', 'D')",
+        "formula_resolved": "slip_sum('RL-2', 'D')"
+      }
+    },
+    "119": {
+      "title": "Employment Insurance (EI) benefits",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('T4E', 14)",
+        "formula_resolved": "slip_sum('T4E', 14)"
+      }
+    },
+    "120": {
+      "title": "Taxable amount of dividends from Canadian corporations",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('RL-3', 'A1') * 1.15 + slip_sum('RL-3', 'A2') * 1.38 + slip_sum('T5', 24) + slip_sum('T5', 11)",
+        "comment": "RL-3 box A1 = ordinary dividends (gross-up 15%), A2 = eligible dividends (gross-up 38%). Also T5 boxes 24 + 11.",
+        "formula_resolved": "slip_sum('RL-3', 'A1') * 1.15 + slip_sum('RL-3', 'A2') * 1.38 + slip_sum('T5', 24) + slip_sum('T5', 11)"
+      }
+    },
+    "122": {
+      "title": "Net business income",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T2125', 9946)",
+        "comment": "Mirrors T1.13500 / T2125.",
+        "formula_resolved": "line('T2125', 9946)"
+      }
+    },
+    "123": {
+      "title": "Pension income transferred to spouse",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Reduces this filer's income; appears as line 111 on spouse's TP-1."
+      }
+    },
+    "128": {
+      "title": "Taxable capital gains",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "line('TP1_SCH_G', 'taxable_capital_gains')",
+        "comment": "From Schedule G. Inclusion rate matches federal (50% in 2025).",
+        "formula_resolved": "line('TP1_SCH_G', 'taxable_capital_gains')"
+      }
+    },
+    "130": {
+      "title": "Interest and other investment income",
+      "type": "money",
+      "section": "income",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('RL-3', 'C') + slip_sum('T5', 13)",
+        "formula_resolved": "slip_sum('RL-3', 'C') + slip_sum('T5', 13)"
+      }
+    },
+    "139": {
+      "title": "Total income",
+      "type": "money",
+      "section": "income_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line(101) + line(105) + line(107) + line(108) + line(110) + line(111) + line(114) + line(119) + line(120) + line(122) - line(123) + line(128) + line(130)",
+        "comment": "Sum of all income lines minus split-out. Mirrors T1 line 15000. Tagged income_total (not income) so it's not double-counted by sum_section.",
+        "formula_resolved": "line(101) + line(105) + line(107) + line(108) + line(110) + line(111) + line(114) + line(119) + line(120) + line(122) - line(123) + line(128) + line(130)"
+      }
+    },
+    "201": {
+      "title": "RRSP / VRSP / PRPP contributions deducted",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1', 20800)",
+        "comment": "QC mirrors federal RRSP deduction. Filer's room is the same.",
+        "formula_resolved": "line('T1', 20800)"
+      }
+    },
+    "205": {
+      "title": "Deductible support payments",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "description": {
+        "summary": "A pooled registered pension plan (PRPP) is a retirement savings option for individuals, including self-employed individuals who do not have access to a workplace pension plan or where a workplace pension plan does not exist. Enter on line 20810 the total of all amounts shown in the designated “employer contribution amount” box of your PRPP receipts. Do not report this amount as income, and do not deduct it on your income tax and benefit return. We will use it to calculate your registered retirement savings plan/PRPP deduction limit and to determine the excess-contribution tax (if applicable). ...",
+        "full_description_path": "docs/extracted/lines/205.json",
+        "source_url": null
+      }
+    },
+    "207": {
+      "title": "Employee QPP contributions (enhanced portion only)",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(slip_sum('RL-1', 'B') > 0, slip_sum('RL-1', 'B'), slip_sum('T4', 17)) * (rates.provinces.QC.indexed_amounts.qpp_enhanced_rate / (rates.provinces.QC.indexed_amounts.qpp_base_rate + rates.provinces.QC.indexed_amounts.qpp_enhanced_rate))",
+        "comment": "Enhanced 1% portion is deductible per ITA s.20(1)(s) parallel; base 5.4% gets credit on line 397.",
+        "formula_resolved": "if_else(slip_sum('RL-1', 'B') > 0, slip_sum('RL-1', 'B'), slip_sum('T4', 17)) * (rates.provinces.QC.indexed_amounts.qpp_enhanced_rate / (rates.provinces.QC.indexed_amounts.qpp_base_rate + rates.provinces.QC.indexed_amounts.qpp_enhanced_rate))"
+      }
+    },
+    "214": {
+      "title": "Child care expenses",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "QC child care credit is on Schedule C (refundable), NOT deduction. Use line 455 instead."
+      }
+    },
+    "248": {
+      "title": "Union and professional dues",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('RL-1', 'F')",
+        "formula_resolved": "slip_sum('RL-1', 'F')"
+      }
+    },
+    "250": {
+      "title": "Other deductions",
+      "type": "money",
+      "section": "deductions",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "275": {
+      "title": "Total deductions",
+      "type": "money",
+      "section": "deductions_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line(201) + line(205) + line(207) + line(248) + line(250)",
+        "comment": "Tagged deductions_total (not deductions) so it's not double-counted by sum_section.",
+        "formula_resolved": "line(201) + line(205) + line(207) + line(248) + line(250)"
+      }
+    },
+    "276": {
+      "title": "Net income",
+      "type": "money",
+      "section": "net_income",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(139) - line(275))",
+        "formula_resolved": "non_neg(line(139) - line(275))"
+      }
+    },
+    "289": {
+      "title": "Net capital losses of other years (carryforward)",
+      "type": "money",
+      "section": "taxable_income",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1_CARRYOVER', 'capital_loss_applied_current_year')",
+        "comment": "QC accepts the same federal capital loss carryforward.",
+        "formula_resolved": "line('T1_CARRYOVER', 'capital_loss_applied_current_year')"
+      }
+    },
+    "290": {
+      "title": "Non-capital losses of other years",
+      "type": "money",
+      "section": "taxable_income",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1_CARRYOVER', 'noncap_loss_applied_current_year')",
+        "formula_resolved": "line('T1_CARRYOVER', 'noncap_loss_applied_current_year')"
+      }
+    },
+    "299": {
+      "title": "Taxable income",
+      "type": "money",
+      "section": "taxable_income",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(276) - line(289) - line(290))",
+        "formula_resolved": "non_neg(line(276) - line(289) - line(290))"
+      }
+    },
+    "401": {
+      "title": "Income tax on taxable income (QC brackets)",
+      "type": "money",
+      "section": "tax",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line(299), rates.provinces.QC.tax_brackets)",
+        "comment": "QC 4-bracket schedule: 14% / 19% / 24% / 25.75%.",
+        "formula_resolved": "apply_brackets(line(299), rates.provinces.QC.tax_brackets)"
+      }
+    },
+    "350": {
+      "title": "Basic personal amount",
+      "type": "money",
+      "section": "non_refundable_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "rates.provinces.QC.indexed_amounts.basic_personal_amount",
+        "comment": "QC BPA per Loi sur les impôts art. 752.0.0.1. Filer's age/marital don't reduce.",
+        "formula_resolved": "rates.provinces.QC.indexed_amounts.basic_personal_amount"
+      }
+    },
+    "361": {
+      "title": "Age amount, amount for a person living alone, retirement income",
+      "type": "money",
+      "section": "non_refundable_credits",
+      "eligibility": {
+        "age_at_least": 65
+      },
+      "source": {
+        "kind": "computed",
+        "formula": "rates.provinces.QC.indexed_amounts.age_amount",
+        "comment": "Age 65+. Reduced when net income > $40,065 (indexed).",
+        "formula_resolved": "rates.provinces.QC.indexed_amounts.age_amount"
+      }
+    },
+    "367": {
+      "title": "Amount for dependants and amounts transferred from spouse (Schedule A)",
+      "type": "money",
+      "section": "non_refundable_credits",
+      "source": {
+        "kind": "from_form",
+        "form": "TP1_SCH_A",
+        "comment": "Schedule A computes spouse + dependant credits.",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "381": {
+      "title": "Tuition and examination fees",
+      "type": "money",
+      "section": "non_refundable_credits",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "QC has 8% tuition credit (different from federal 14%). Form TP-1029.8.33.13."
+      }
+    },
+    "385": {
+      "title": "Medical expenses (3% of net income floor)",
+      "type": "money",
+      "section": "non_refundable_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(filing('medical_expenses_total') - line(276) * 0.03)",
+        "comment": "Per Loi sur les impôts art. 752.0.11. Same 3%-of-net-income floor as federal.",
+        "formula_resolved": "non_neg(filing('medical_expenses_total') - line(276) * 0.03)"
+      }
+    },
+    "395": {
+      "title": "Donations and gifts",
+      "type": "money",
+      "section": "non_refundable_credits",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "QC donation credit: 20% on first $200, 24% (or 25.75% top-bracket) above. Computed at credit-rate stage, not amount stage."
+      }
+    },
+    "397": {
+      "title": "Base QPP contributions credit (5.4% of pensionable earnings)",
+      "type": "money",
+      "section": "non_refundable_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(slip_sum('RL-1', 'B') > 0, slip_sum('RL-1', 'B'), slip_sum('T4', 17)) * (rates.provinces.QC.indexed_amounts.qpp_base_rate / (rates.provinces.QC.indexed_amounts.qpp_base_rate + rates.provinces.QC.indexed_amounts.qpp_enhanced_rate))",
+        "comment": "Base 5.4% portion of QPP gets credit; enhanced 1% portion is deducted on line 207.",
+        "formula_resolved": "if_else(slip_sum('RL-1', 'B') > 0, slip_sum('RL-1', 'B'), slip_sum('T4', 17)) * (rates.provinces.QC.indexed_amounts.qpp_base_rate / (rates.provinces.QC.indexed_amounts.qpp_base_rate + rates.provinces.QC.indexed_amounts.qpp_enhanced_rate))"
+      }
+    },
+    "398": {
+      "title": "Non-refundable credits subtotal (before rate)",
+      "type": "money",
+      "section": "non_refundable_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "line(350) + line(361) + line(367) + line(381) + line(385) + line(397)",
+        "formula_resolved": "line(350) + line(361) + line(367) + line(381) + line(385) + line(397)"
+      }
+    },
+    "399": {
+      "title": "Non-refundable credits × 14%",
+      "type": "money",
+      "section": "non_refundable_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "line(398) * rates.provinces.QC.non_refundable_credit_rate",
+        "formula_resolved": "line(398) * rates.provinces.QC.non_refundable_credit_rate"
+      }
+    },
+    "446": {
+      "title": "Contribution to the health services fund",
+      "type": "money",
+      "section": "tax",
+      "source": {
+        "kind": "computed",
+        "formula": "line('TP1_SCH_F', 'contribution')",
+        "comment": "Schedule F. Computed on income above $16,780 threshold (2025), capped at $1,000 (2025).",
+        "formula_resolved": "line('TP1_SCH_F', 'contribution')"
+      }
+    },
+    "447": {
+      "title": "Premium payable under the prescription drug insurance plan",
+      "type": "money",
+      "section": "tax",
+      "source": {
+        "kind": "computed",
+        "formula": "line('TP1_SCH_K', 'premium')",
+        "comment": "Schedule K. Required for QC residents not covered by private/public RAMQ exemption.",
+        "formula_resolved": "line('TP1_SCH_K', 'premium')"
+      }
+    },
+    "450": {
+      "title": "Income tax payable",
+      "type": "money",
+      "section": "tax",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(401) - line(399)) + line(446) + line(447)",
+        "comment": "Basic tax minus credits, plus health-services-fund + drug-insurance premium.",
+        "formula_resolved": "non_neg(line(401) - line(399)) + line(446) + line(447)"
+      }
+    },
+    "451": {
+      "title": "QPIP premium overpayment refund",
+      "type": "money",
+      "section": "refundable_credits",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "If QPIP withheld exceeds the maximum, refund the excess."
+      }
+    },
+    "452": {
+      "title": "Tax credit for childcare expenses (refundable, Schedule C)",
+      "type": "money",
+      "section": "refundable_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "line('TP1_SCH_C', 'credit')",
+        "comment": "Refundable. Rate ranges 26%-78% based on family income.",
+        "formula_resolved": "line('TP1_SCH_C', 'credit')"
+      }
+    },
+    "454": {
+      "title": "Solidarity tax credit (Schedule D)",
+      "type": "money",
+      "section": "refundable_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "line('TP1_SCH_D', 'credit')",
+        "comment": "Refundable. Components: housing, QST, individuals living in Northern Village.",
+        "formula_resolved": "line('TP1_SCH_D', 'credit')"
+      }
+    },
+    "456": {
+      "title": "Work premium (refundable, Schedule P)",
+      "type": "money",
+      "section": "refundable_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "line('TP1_SCH_P', 'work_premium')",
+        "comment": "QC equivalent of federal CWB. Different formula though.",
+        "formula_resolved": "line('TP1_SCH_P', 'work_premium')"
+      }
+    },
+    "459": {
+      "title": "QC tax withheld at source (RL-1 box E + RL-2 box J + ...)",
+      "type": "money",
+      "section": "refundable_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "slip_sum('RL-1', 'E') + slip_sum('RL-2', 'J') + slip_sum('RL-3', 'F')",
+        "comment": "QC income tax withheld (separate from federal T4 box 22).",
+        "formula_resolved": "slip_sum('RL-1', 'E') + slip_sum('RL-2', 'J') + slip_sum('RL-3', 'F')"
+      }
+    },
+    "462": {
+      "title": "Total refundable credits + tax withheld",
+      "type": "money",
+      "section": "refundable_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "line(451) + line(452) + line(454) + line(456) + line(459)",
+        "formula_resolved": "line(451) + line(452) + line(454) + line(456) + line(459)"
+      }
+    },
+    "475": {
+      "title": "Total payable (line 450)",
+      "type": "money",
+      "section": "refund_or_balance",
+      "source": {
+        "kind": "computed",
+        "formula": "line(450)",
+        "formula_resolved": "line(450)"
+      }
+    },
+    "476": {
+      "title": "Total credits + withholding (line 462)",
+      "type": "money",
+      "section": "refund_or_balance",
+      "source": {
+        "kind": "computed",
+        "formula": "line(462)",
+        "formula_resolved": "line(462)"
+      }
+    },
+    "477": {
+      "title": "Refund (if 476 > 475)",
+      "type": "money",
+      "section": "refund_or_balance",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(476) - line(475))",
+        "formula_resolved": "non_neg(line(476) - line(475))"
+      }
+    },
+    "478": {
+      "title": "Balance owing (if 475 > 476)",
+      "type": "money",
+      "section": "refund_or_balance",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(475) - line(476))",
+        "formula_resolved": "non_neg(line(475) - line(476))"
+      }
+    }
+  }
+}

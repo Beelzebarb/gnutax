@@ -1,0 +1,47 @@
+{
+  "name": "T2 Corporation Income Tax Return (basic CCPC)",
+  "description": "Small Canadian-controlled private corporation, ON, $200,000 net income for tax purposes. Tests T2 dist file: SBD eligible (under $500K), provincial portion via Form 428 corp.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T2": {
+      "300": 200000,
+      "320": 0,
+      "331": 0,
+      "332": 0,
+      "335": 0,
+      "340": 0,
+      "350": 0,
+      "352": 0,
+      "311": 0,
+      "313": 0,
+      "325": 0,
+      "400": 200000,
+      "405": 200000,
+      "410": 500000,
+      "415": 500000
+    }
+  },
+  "expected": {
+    "T2": {
+      "300": 200000,
+      "360": 200000,
+      "400": 200000,
+      "405": 200000,
+      "410": 500000,
+      "415": 500000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "T2 net income (line 300) = $200,000 (Schedule 1 result).",
+    "Taxable income (line 360) = 300 - deductions = $200,000 (no losses/deductions claimed).",
+    "Active business income $200,000 < SBD limit $500,000 → fully eligible for SBD.",
+    "Federal SBD: $200,000 × 19% = $38,000 → effective rate 9% on SBD-eligible income.",
+    "Federal Part I before reductions: $200,000 × 38% = $76,000 - 10% abatement - SBD - general reduction.",
+    "Tests T2 dist file loads + manual overrides work.",
+    "Many T2 lines remain manual_entry/scaffold; this tests the spine without the full SBD calculation."
+  ]
+}

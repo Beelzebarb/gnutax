@@ -1,0 +1,44 @@
+{
+  "name": "Work-from-home employment expenses (T2200 / T777)",
+  "description": "ON, age 35, single, $75,000 T4. Has T2200 from employer attesting WFH 80% of year. Claims work-space-in-home expenses: portion of utilities, internet, supplies = $1,800.",
+  "year": 2025,
+  "province": "ON",
+  "filing": {
+    "marital_status": "single",
+    "age": 35
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 75000,
+        "16": 4034,
+        "18": 1077,
+        "22": 11000
+      }
+    }
+  ],
+  "manual": {
+    "T1": {},
+    "T777": {
+      "home_office": 1800
+    }
+  },
+  "expected": {
+    "T1": {
+      "10100": 75000,
+      "22900": 1800,
+      "23400": 72522,
+      "23600": 72522,
+      "26000": 72522,
+      "43700": 11000
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "Detailed method (post-2022 — temporary flat-rate method discontinued).",
+    "Form T777 calculation: home office area / total home area × eligible utilities, internet, rent (if employee, NOT mortgage interest).",
+    "Capped at employment income earned working from home.",
+    "Tests employment expenses path with WFH context."
+  ]
+}

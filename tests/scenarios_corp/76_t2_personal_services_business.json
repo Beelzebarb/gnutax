@@ -1,0 +1,32 @@
+{
+  "name": "T2 Personal Services Business (PSB) — punitive tax rate",
+  "description": "Incorporated consultant deemed a Personal Services Business per ITA s.125(7) definition. PSB income is INELIGIBLE for SBD AND general rate reduction → effective federal rate of 28% (33% prior to 2018, 28% since).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {},
+  "slips": [],
+  "manual": {
+    "T2": {
+      "300": 150000,
+      "360": 150000,
+      "400": 0,
+      "405": 0
+    }
+  },
+  "expected": {
+    "T2": {
+      "300": 150000,
+      "360": 150000,
+      "400": 0,
+      "405": 0
+    }
+  },
+  "tolerance_cents": 500,
+  "notes": [
+    "PSB definition: incorporated employee — corp's only business is providing services performed by an individual ('incorporated employee') who would reasonably be regarded as an employee of the payer.",
+    "PSB rules (ITA s.125(7)) deny: SBD, general rate reduction, most non-salary deductions.",
+    "Tax rate: 28% federal (33% nominal - 5% for not getting GRR; was 38% pre-2018 with no abatement either).",
+    "Active business income line 400 = 0 because PSB income is excluded from active business income definition.",
+    "Tests punitive tax treatment for incorporated employees."
+  ]
+}

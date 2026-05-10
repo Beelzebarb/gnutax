@@ -1,0 +1,38 @@
+{
+  "name": "Common-law couple, both earning income",
+  "description": "BC, age 40, common-law (treated same as married), filer earns $75,000 T4. Spouse earns $40,000 (filer's net 75k > spouse's 40k, so no spouse credit but both file individually). Tests common-law eligibility predicate.",
+  "year": 2025,
+  "province": "BC",
+  "filing": {
+    "marital_status": "common_law",
+    "age": 40,
+    "spouse_net_income": 40000
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 75000,
+        "16": 4034,
+        "18": 1077,
+        "22": 11000
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 75000,
+      "26000": 74322,
+      "30300": 0,
+      "30000": 16129,
+      "43700": 11000
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Common-law marital status triggers eligibility for spouse amount (line 30300).",
+    "Spouse net income $40,000 EXCEEDS the spouse_amount of $16,129, so non_neg(16129 - 40000) = 0.",
+    "Schedule_5 auto-compute returns $0 → T1 line 30300 = $0 (correctly no credit when spouse earns more than threshold)."
+  ]
+}

@@ -1,0 +1,1016 @@
+{
+  "form_code": "FORM_428_ON",
+  "title": "Ontario Tax — Form ON428",
+  "form_type": "provincial_tax_form",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 58700.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 55200.0,
+      "rate_employee_employer": 0.0525,
+      "max_contribution_employee": 2898.0
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 54200.0,
+        "rate": 0.0158,
+        "max_premium_employee": 856.36,
+        "max_premium_employer": 1198.9
+      },
+      "quebec": {
+        "max_insurable": 54200.0,
+        "rate": 0.012,
+        "max_premium_employee": 650.4,
+        "max_premium_employer": 910.56
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "50990": {
+      "title": "Ontario tax on taxable income",
+      "type": "money",
+      "section": "prov_tax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "apply_brackets(line('T1', 26000), @rates.provinces.ON.tax_brackets)",
+        "formula_resolved": "apply_brackets(line('T1', 26000), @rates.provinces.ON.tax_brackets(=[{'lower': 0, 'upper': 44740.0, 'rate': 0.050499999999999996}, {'lower': 44740.0, 'upper': 89482.0, 'rate': 0.0915}, {'lower': 89482.0, 'upper': 150000.0, 'rate': 0.1116}, {'lower': 150000.0, 'upper': 220000.0, 'rate': 0.1216}, {'lower': 220000.0, 'upper': None, 'rate': 0.1316}]))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.5 — Tax Calculation Personal income tax calculation",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "5",
+        "provincial_heading": "Tax Calculation Personal income tax calculation",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58040": {
+      "title": "Provincial basic personal amount",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.ON.basic_personal_amount",
+        "resolved": null
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.6 — Basic personal income tax",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "6",
+        "provincial_heading": "Basic personal income tax",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58080": {
+      "title": "Provincial age amount",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.ON.age_amount",
+        "resolved": null
+      },
+      "eligibility": {
+        "age_at_least": 65
+      },
+      "section": "prov_credits"
+    },
+    "58120": {
+      "title": "Provincial spouse or common-law partner amount",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.ON.indexed_amounts.spouse_or_partner_amount - filing('spouse_net_income'))",
+        "formula_resolved": "non_neg(rates.provinces.ON.indexed_amounts.spouse_or_partner_amount - filing('spouse_net_income'))"
+      },
+      "eligibility": {
+        "marital_status_in": [
+          "married",
+          "common_law"
+        ]
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.40 — Partnerships Allocation of partnership’s tax credit to corporate partner",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "40",
+        "provincial_heading": "Partnerships Allocation of partnership’s tax credit to corporate partner",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58160": {
+      "title": "Provincial amount for an eligible dependant",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(rates.provinces.ON.indexed_amounts.eligible_dependant_amount - filing('eligible_dependant_net_income'))",
+        "formula_resolved": "non_neg(rates.provinces.ON.indexed_amounts.eligible_dependant_amount - filing('eligible_dependant_net_income'))"
+      },
+      "eligibility": {
+        "has_eligible_dependant": true
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.41 — Reduction of eligible expenditures, receipt of assistance",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "41",
+        "provincial_heading": "Reduction of eligible expenditures, receipt of assistance",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58185": {
+      "title": "Provincial caregiver amount",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58280": {
+      "title": "Provincial CPP/QPP contributions through employment",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)",
+        "formula_resolved": "(slip_sum('T4', 16) + slip_sum('T4', 17)) * (4.95 / 5.95)"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.53.1 — Political Contributions Tax Credit Definitions",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "53.1",
+        "provincial_heading": "Political Contributions Tax Credit Definitions",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58300": {
+      "title": "Provincial CPP/QPP contributions on self-employment",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.53.1 — Political Contributions Tax Credit Definitions",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "53.1",
+        "provincial_heading": "Political Contributions Tax Credit Definitions",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58305": {
+      "title": "Provincial EI premiums through employment",
+      "type": "money",
+      "source": {
+        "kind": "slip_sum",
+        "slip": "T4",
+        "box": "18",
+        "box_info": {
+          "slip_code": "T4",
+          "box": "18",
+          "title": "Employee’s EI premiums",
+          "description_excerpt": "Report the amount of EI premiums you deducted from your employee’s earnings. If you report an amount in box 18, you have to report insurable earnings in box 24. For information about EI rates and maximums, go to EI premium rates and maximums . Do not report any amount in box 18 if you did not deduct..."
+        }
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.103 — Ontario focused flow-through share tax credit",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "103",
+        "provincial_heading": "Ontario focused flow-through share tax credit",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58315": {
+      "title": "Provincial PPIP premiums (Quebec only)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58330": {
+      "title": "Provincial volunteer firefighter / search & rescue amount",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits"
+    },
+    "58360": {
+      "title": "Provincial Canada employment amount (some provinces)",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.68 — Financial institution resident in Canada Paid-up capital",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "68",
+        "provincial_heading": "Financial institution resident in Canada Paid-up capital",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58440": {
+      "title": "Provincial disability amount (self)",
+      "type": "money",
+      "source": {
+        "kind": "rate_lookup",
+        "ref": "@rates.provinces.ON.disability_amount",
+        "resolved": null
+      },
+      "eligibility": {
+        "has_dtc_certificate": true
+      },
+      "section": "prov_credits"
+    },
+    "58480": {
+      "title": "Provincial disability transferred from dependant",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.103.5 — Qualified dependant For Ontario sales tax credit",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "103.5",
+        "provincial_heading": "Qualified dependant For Ontario sales tax credit",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58520": {
+      "title": "Provincial interest paid on student loans",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.68 — Financial institution resident in Canada Paid-up capital",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "68",
+        "provincial_heading": "Financial institution resident in Canada Paid-up capital",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58560": {
+      "title": "Provincial tuition + education amounts",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.88 — Co-operative education tax credit",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "88",
+        "provincial_heading": "Co-operative education tax credit",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58600": {
+      "title": "Provincial tuition transferred from a child",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.104 — PART V ONTARIO CHILD BENEFIT Ontario child benefit Definitions",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "104",
+        "provincial_heading": "PART V ONTARIO CHILD BENEFIT Ontario child benefit Definitions",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58640": {
+      "title": "Provincial spouse amounts transferred",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.103.15 — Repayment of amounts",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "103.15",
+        "provincial_heading": "Repayment of amounts",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58729": {
+      "title": "Provincial allowable medical expenses",
+      "type": "money",
+      "source": {
+        "kind": "scaffold"
+      },
+      "section": "prov_credits",
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.103.0.2 — Ontario childcare access and relief from expenses tax credit Definitions",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "103.0.2",
+        "provincial_heading": "Ontario childcare access and relief from expenses tax credit Definitions",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58800": {
+      "title": "Total provincial non-refundable tax credit amounts",
+      "type": "money",
+      "section": "prov_credits_subtotal",
+      "source": {
+        "kind": "computed",
+        "formula": "sum_section('prov_credits')",
+        "formula_resolved": "sum_section('prov_credits')"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.103.1.2 — NON-REFUNDABLE TAX CREDITS Community food program donation tax credit for farmers",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "103.1.2",
+        "provincial_heading": "NON-REFUNDABLE TAX CREDITS Community food program donation tax credit for farmers",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "58840": {
+      "title": "Provincial donations and gifts",
+      "type": "money",
+      "section": "prov_credits_subtotal",
+      "source": {
+        "kind": "from_form",
+        "form": "Schedule_9",
+        "note": "value comes from a separate form/schedule worksheet (modeled separately)"
+      }
+    },
+    "58969": {
+      "title": "Total provincial non-refundable tax credit (value, after rate)",
+      "type": "money",
+      "section": "prov_credits_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line(58800) * rates.provinces.ON.non_refundable_credit_rate",
+        "formula_resolved": "line(58800) * rates.provinces.ON.non_refundable_credit_rate"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.103.1.2 — NON-REFUNDABLE TAX CREDITS Community food program donation tax credit for farmers",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "103.1.2",
+        "provincial_heading": "NON-REFUNDABLE TAX CREDITS Community food program donation tax credit for farmers",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "52000": {
+      "title": "Ontario tax after non-refundable credits",
+      "type": "money",
+      "section": "prov_tax_after_credits",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(50990) - line(58969) - line(58840))",
+        "formula_resolved": "non_neg(line(50990) - line(58969) - line(58840))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.20 — Additional Tax Credits after Surtax Ontario tax reduction",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "20",
+        "provincial_heading": "Additional Tax Credits after Surtax Ontario tax reduction",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "on_ben_oeptc": {
+      "title": "Ontario Energy and Property Tax Credit (OEPTC)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('on_oeptc_subtotal') - line('on_oeptc_phaseout'))",
+        "comment": "ON-BEN OEPTC. Energy + property/rent components, less 2% income phase-out.",
+        "formula_resolved": "non_neg(line('on_oeptc_subtotal') - line('on_oeptc_phaseout'))"
+      },
+      "legal_basis": {
+        "primary": "Taxation Act, 2007 (ON) s.101.1",
+        "provincial": "Taxation Act, 2007 s.101.0.1 — Ontario Energy and Property Tax Credit for 2010 Definitions",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "101.0.1",
+        "provincial_heading": "Ontario Energy and Property Tax Credit for 2010 Definitions",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)",
+        "concept": "Ontario Energy and Property Tax Credit",
+        "ita_heading": "Provincial refundable credit administered by CRA via the Ontario Trillium Benefit",
+        "additional": [
+          "O. Reg. 415/12 (OEPTC)"
+        ],
+        "ita_text_excerpt": "An eligible individual for a base taxation year is entitled to a payment for the year in respect of the energy and property tax credit, calculated as the sum of the energy component and the property tax component, reduced by 2% of adjusted family net income above the threshold."
+      }
+    },
+    "on_ben_noec": {
+      "title": "Northern Ontario Energy Credit (NOEC)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('lived_in_northern_ontario'), non_neg(line('on_noec_max') - line('on_noec_phaseout')), 0)",
+        "comment": "Northern Ontario Energy Credit. Only if filer lived in Northern ON.",
+        "formula_resolved": "if_else(filing('lived_in_northern_ontario'), non_neg(line('on_noec_max') - line('on_noec_phaseout')), 0)"
+      },
+      "legal_basis": {
+        "primary": "Taxation Act, 2007 (ON) s.103.0.6",
+        "provincial": "Taxation Act, 2007 s.103.12 — Calculation of Northern Ontario energy credit",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "103.12",
+        "provincial_heading": "Calculation of Northern Ontario energy credit",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)",
+        "concept": "Northern Ontario Energy Credit",
+        "ita_heading": "Refundable credit for residents of Northern Ontario"
+      }
+    },
+    "on_ben_ostc": {
+      "title": "Ontario Sales Tax Credit (OSTC)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('on_ostc_max') - line('on_ostc_phaseout'))",
+        "comment": "ON Sales Tax Credit. $371/adult + $371/dep under 19, 4% phase-out.",
+        "formula_resolved": "non_neg(line('on_ostc_max') - line('on_ostc_phaseout'))"
+      },
+      "legal_basis": {
+        "primary": "Taxation Act, 2007 (ON) s.103.5",
+        "provincial": "Taxation Act, 2007 s.103.5 — Qualified dependant For Ontario sales tax credit",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "103.5",
+        "provincial_heading": "Qualified dependant For Ontario sales tax credit",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)",
+        "concept": "Ontario Sales Tax Credit",
+        "ita_heading": "Refundable HST offset for low-to-mid income residents",
+        "ita_text_excerpt": "$371 per qualifying adult plus $371 per qualifying dependant under 19, reduced by 4% of family net income above the threshold."
+      }
+    },
+    "on_care_credit": {
+      "title": "Ontario CARE childcare access tax credit",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "line('on_care_credit_v2')",
+        "comment": "ITA prov: Ontario Taxation Act 2007 s.103.0.5. Refundable; up to 75% of eligible child care expenses, family-income tested.",
+        "formula_resolved": "line('on_care_credit_v2')"
+      },
+      "legal_basis": {
+        "primary": "Taxation Act, 2007 (ON) s.103.0.5",
+        "provincial": "Taxation Act, 2007 s.103.0.2 — Ontario childcare access and relief from expenses tax credit Definitions",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "103.0.2",
+        "provincial_heading": "Ontario childcare access and relief from expenses tax credit Definitions",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)",
+        "concept": "Ontario Childcare Access and Relief from Expenses (CARE)",
+        "ita_heading": "Refundable child-care credit, rate based on family income"
+      }
+    },
+    "on_senior_homeowners_grant": {
+      "title": "Ontario Senior Homeowners' Property Tax Grant",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('on_senior_grant_eligible'), non_neg(min(500, line('on_property_tax_paid')) - line('on_senior_grant_phaseout')), 0)",
+        "comment": "ON Senior Homeowners' Property Tax Grant. Up to $500.",
+        "formula_resolved": "if_else(line('on_senior_grant_eligible'), non_neg(min(500, line('on_property_tax_paid')) - line('on_senior_grant_phaseout')), 0)"
+      },
+      "legal_basis": {
+        "primary": "Taxation Act, 2007 (ON) s.104.1",
+        "provincial": "Taxation Act, 2007 s.104.1 — HOMEOWNERS’ PROPERTY TAX GRANT Senior homeowners’ property tax grant Definitions",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "104.1",
+        "provincial_heading": "HOMEOWNERS’ PROPERTY TAX GRANT Senior homeowners’ property tax grant Definitions",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)",
+        "concept": "Ontario Senior Homeowners' Property Tax Grant",
+        "ita_heading": "Up to $500 grant for seniors who own and occupy a principal residence"
+      }
+    },
+    "prov_surtax": {
+      "title": "Ontario surtax (2 tiers)",
+      "type": "money",
+      "section": "prov_surtax_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(52000) - 5710) * 0.20 + non_neg(line(52000) - 7307) * 0.16",
+        "comment": "ON surtax 2025: 20% on tax over $5,710, plus extra 16% on tax over $7,307 (so total 36% on second tier).",
+        "formula_resolved": "non_neg(line(52000) - 5710) * 0.20 + non_neg(line(52000) - 7307) * 0.16"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.16 — Ontario Surtax Ontario surtax",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "16",
+        "provincial_heading": "Ontario Surtax Ontario surtax",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "prov_reduction": {
+      "title": "Ontario low-income tax reduction",
+      "type": "money",
+      "section": "prov_reduction_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line(52000) + line('prov_surtax'), max(0, 2 * (290 + 533 * filing('num_dependants_under_18')) - line(52000) - line('prov_surtax')))",
+        "comment": "Form ON428 Step 4: 2 × ($290 + $533 per dependant) reduces ON tax. If reduction exceeds tax, capped at tax.",
+        "formula_resolved": "min(line(52000) + line('prov_surtax'), max(0, 2 * (290 + 533 * filing('num_dependants_under_18')) - line(52000) - line('prov_surtax')))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.20 — Additional Tax Credits after Surtax Ontario tax reduction",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "20",
+        "provincial_heading": "Additional Tax Credits after Surtax Ontario tax reduction",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "61460": {
+      "title": "Ontario foreign tax credit",
+      "type": "money",
+      "section": "prov_special_credits_calc",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.21 — Foreign tax credit",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "21",
+        "provincial_heading": "Foreign tax credit",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "on_fertility_treatment_expenses": {
+      "title": "ON Fertility — eligible expenses (ON479 line 161268 input)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Total eligible fertility-treatment medical expenses for the year. User enters; engine multiplies by 25% capped at $5,000."
+      }
+    },
+    "on_fertility_credit": {
+      "title": "ON Fertility Treatment Tax Credit (refundable, ON479)",
+      "type": "money",
+      "section": "prov_refundable",
+      "source": {
+        "kind": "computed",
+        "formula": "min(5000, line('on_fertility_treatment_expenses') * 0.25)",
+        "comment": "ITA prov: ON Taxation Act 2007 s.103.0.7. Refundable; 25% of expenses, max $5,000.",
+        "formula_resolved": "min(5000, line('on_fertility_treatment_expenses') * 0.25)"
+      },
+      "legal_basis": {
+        "primary": "Taxation Act, 2007 (ON) s.103.1.1",
+        "concept": "Ontario Fertility Treatment Tax Credit",
+        "ita_heading": "25% of eligible fertility expenses, max $5,000"
+      }
+    },
+    "62120": {
+      "title": "Ontario dividend tax credit",
+      "type": "money",
+      "source": {
+        "kind": "computed",
+        "formula": "(slip_sum('T5', 25) + slip_sum('T3', 50)) * 0.10 + (slip_sum('T5', 11) + slip_sum('T3', 32)) * 0.029863",
+        "formula_resolved": "(slip_sum('T5', 25) + slip_sum('T3', 50)) * 0.10 + (slip_sum('T5', 11) + slip_sum('T3', 32)) * 0.029863"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.13 — Additional Tax Credits before Surtax Dividend tax credit before 2014",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "13",
+        "provincial_heading": "Additional Tax Credits before Surtax Dividend tax credit before 2014",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "on_health_premium": {
+      "title": "Ontario Health Premium (Form ON428 line 89)",
+      "type": "money",
+      "section": "prov_special_credits_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('T1', 26000) <= 20000, 0, if_else(line('T1', 26000) <= 25000, (line('T1', 26000) - 20000) * 0.06, if_else(line('T1', 26000) <= 36000, 300, if_else(line('T1', 26000) <= 38500, 300 + (line('T1', 26000) - 36000) * 0.06, if_else(line('T1', 26000) <= 48000, 450, if_else(line('T1', 26000) <= 48600, 450 + (line('T1', 26000) - 48000) * 0.25, if_else(line('T1', 26000) <= 72000, 600, if_else(line('T1', 26000) <= 72600, 600 + (line('T1', 26000) - 72000) * 0.25, if_else(line('T1', 26000) <= 200000, 750, if_else(line('T1', 26000) <= 200600, 750 + (line('T1', 26000) - 200000) * 0.25, 900))))))))))",
+        "formula_resolved": "if_else(line('T1', 26000) <= 20000, 0, if_else(line('T1', 26000) <= 25000, (line('T1', 26000) - 20000) * 0.06, if_else(line('T1', 26000) <= 36000, 300, if_else(line('T1', 26000) <= 38500, 300 + (line('T1', 26000) - 36000) * 0.06, if_else(line('T1', 26000) <= 48000, 450, if_else(line('T1', 26000) <= 48600, 450 + (line('T1', 26000) - 48000) * 0.25, if_else(line('T1', 26000) <= 72000, 600, if_else(line('T1', 26000) <= 72600, 600 + (line('T1', 26000) - 72000) * 0.25, if_else(line('T1', 26000) <= 200000, 750, if_else(line('T1', 26000) <= 200600, 750 + (line('T1', 26000) - 200000) * 0.25, 900))))))))))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.16 — Ontario Surtax Ontario surtax",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "16",
+        "provincial_heading": "Ontario Surtax Ontario surtax",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "lift_max_credit": {
+      "title": "LIFT — max credit (line 5 of Sch ON428-A)",
+      "type": "money",
+      "section": "prov_special_credits_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "min(875, (line('T1', 10100) + line('T1', 10400)) * 0.0505)",
+        "comment": "5.05% × employment income, capped at $875 single / $1,750 family for 2024.",
+        "formula_resolved": "min(875, (line('T1', 10100) + line('T1', 10400)) * 0.0505)"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.13 — Additional Tax Credits before Surtax Dividend tax credit before 2014",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "13",
+        "provincial_heading": "Additional Tax Credits before Surtax Dividend tax credit before 2014",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "lift_adj_net_income": {
+      "title": "LIFT — adjusted net income (line 13 of Sch ON428-A)",
+      "type": "money",
+      "section": "prov_special_credits_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('T1', 23600) + line('T1', 21300) - line('T1', 11700))",
+        "formula_resolved": "non_neg(line('T1', 23600) + line('T1', 21300) - line('T1', 11700))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.57 — Adjusted net income",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "57",
+        "provincial_heading": "Adjusted net income",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "lift_individual_excess": {
+      "title": "LIFT — individual excess over $32,500 (line 17)",
+      "type": "money",
+      "section": "prov_special_credits_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('lift_adj_net_income') - 32500)",
+        "formula_resolved": "non_neg(line('lift_adj_net_income') - 32500)"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.99 — Property and sales tax credits, individual other than a senior",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "99",
+        "provincial_heading": "Property and sales tax credits, individual other than a senior",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "lift_family_excess": {
+      "title": "LIFT — family excess over $65,000 (line 37)",
+      "type": "money",
+      "section": "prov_special_credits_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('lift_adj_net_income') + filing('spouse_net_income') - 65000)",
+        "formula_resolved": "non_neg(line('lift_adj_net_income') + filing('spouse_net_income') - 65000)"
+      }
+    },
+    "lift_excess_used": {
+      "title": "LIFT — phase-out excess used (greater of indiv vs family if married)",
+      "type": "money",
+      "section": "prov_special_credits_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', max(line('lift_individual_excess'), line('lift_family_excess')), line('lift_individual_excess'))",
+        "formula_resolved": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', max(line('lift_individual_excess'), line('lift_family_excess')), line('lift_individual_excess'))"
+      }
+    },
+    "lift_credit": {
+      "title": "LIFT — Low-Income Individuals & Families Tax credit (line 62140)",
+      "type": "money",
+      "section": "prov_special_credits_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('lift_max_credit') - line('lift_excess_used') * 0.05)",
+        "formula_resolved": "non_neg(line('lift_max_credit') - line('lift_excess_used') * 0.05)"
+      },
+      "legal_basis": {
+        "primary": "Taxation Act, 2007 (ON) s.20.1",
+        "provincial": "Taxation Act, 2007 s.21.1 — Low-income individuals and families tax credit, eligibility",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "21.1",
+        "provincial_heading": "Low-income individuals and families tax credit, eligibility",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)",
+        "concept": "Ontario Low-income Individuals and Families Tax Credit (LIFT)",
+        "ita_heading": "Up to $875 reduction in Ontario tax for low-income workers"
+      }
+    },
+    "prov_special_credits": {
+      "title": "Ontario tax adjustments (Health Premium minus LIFT)",
+      "type": "money",
+      "section": "prov_special_credits_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('on_health_premium') - line('lift_credit')",
+        "formula_resolved": "line('on_health_premium') - line('lift_credit')"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.16 — Ontario Surtax Ontario surtax",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "16",
+        "provincial_heading": "Ontario Surtax Ontario surtax",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "on_care_family_adjusted_income": {
+      "title": "CARE — family adjusted income (Sch ON479-A line 5)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('T1', 23600)) + non_neg(filing('spouse_net_income')) + line('T1', 21400) + filing('spouse_child_care_expenses') + line('T1', 23500) + filing('spouse_social_benefits_repayment')",
+        "formula_resolved": "non_neg(line('T1', 23600)) + non_neg(filing('spouse_net_income')) + line('T1', 21400) + filing('spouse_child_care_expenses') + line('T1', 23500) + filing('spouse_social_benefits_repayment')"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.57 — Adjusted net income",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "57",
+        "provincial_heading": "Adjusted net income",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "on_care_rate": {
+      "title": "CARE — tax credit rate (Sch ON479-A line 7)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('on_care_family_adjusted_income') <= 20000, 0.75, if_else(line('on_care_family_adjusted_income') <= 22500, 0.73, if_else(line('on_care_family_adjusted_income') <= 25000, 0.71, if_else(line('on_care_family_adjusted_income') <= 27500, 0.69, if_else(line('on_care_family_adjusted_income') <= 30000, 0.67, if_else(line('on_care_family_adjusted_income') <= 32500, 0.65, if_else(line('on_care_family_adjusted_income') <= 35000, 0.63, if_else(line('on_care_family_adjusted_income') <= 37500, 0.61, if_else(line('on_care_family_adjusted_income') <= 40000, 0.59, if_else(line('on_care_family_adjusted_income') <= 45000, 0.57, if_else(line('on_care_family_adjusted_income') <= 50000, 0.55, if_else(line('on_care_family_adjusted_income') <= 55000, 0.53, if_else(line('on_care_family_adjusted_income') <= 60000, 0.51, if_else(line('on_care_family_adjusted_income') <= 63600, 0.49, if_else(line('on_care_family_adjusted_income') <= 67200, 0.47, if_else(line('on_care_family_adjusted_income') <= 70800, 0.45, if_else(line('on_care_family_adjusted_income') <= 74400, 0.43, if_else(line('on_care_family_adjusted_income') <= 78000, 0.41, if_else(line('on_care_family_adjusted_income') <= 81600, 0.39, if_else(line('on_care_family_adjusted_income') <= 85200, 0.37, if_else(line('on_care_family_adjusted_income') <= 88800, 0.35, if_else(line('on_care_family_adjusted_income') <= 92400, 0.33, if_else(line('on_care_family_adjusted_income') <= 96000, 0.31, if_else(line('on_care_family_adjusted_income') <= 99600, 0.29, if_else(line('on_care_family_adjusted_income') <= 103200, 0.27, if_else(line('on_care_family_adjusted_income') <= 106800, 0.25, if_else(line('on_care_family_adjusted_income') <= 110400, 0.23, if_else(line('on_care_family_adjusted_income') <= 114000, 0.21, if_else(line('on_care_family_adjusted_income') <= 117600, 0.19, if_else(line('on_care_family_adjusted_income') <= 121200, 0.17, if_else(line('on_care_family_adjusted_income') <= 124800, 0.15, if_else(line('on_care_family_adjusted_income') <= 128400, 0.13, if_else(line('on_care_family_adjusted_income') <= 132000, 0.11, if_else(line('on_care_family_adjusted_income') <= 135600, 0.09, if_else(line('on_care_family_adjusted_income') <= 139200, 0.07, if_else(line('on_care_family_adjusted_income') <= 142800, 0.05, if_else(line('on_care_family_adjusted_income') <= 146400, 0.03, if_else(line('on_care_family_adjusted_income') <= 150000, 0.01, 0.0))))))))))))))))))))))))))))))))))))))",
+        "formula_resolved": "if_else(line('on_care_family_adjusted_income') <= 20000, 0.75, if_else(line('on_care_family_adjusted_income') <= 22500, 0.73, if_else(line('on_care_family_adjusted_income') <= 25000, 0.71, if_else(line('on_care_family_adjusted_income') <= 27500, 0.69, if_else(line('on_care_family_adjusted_income') <= 30000, 0.67, if_else(line('on_care_family_adjusted_income') <= 32500, 0.65, if_else(line('on_care_family_adjusted_income') <= 35000, 0.63, if_else(line('on_care_family_adjusted_income') <= 37500, 0.61, if_else(line('on_care_family_adjusted_income') <= 40000, 0.59, if_else(line('on_care_family_adjusted_income') <= 45000, 0.57, if_else(line('on_care_family_adjusted_income') <= 50000, 0.55, if_else(line('on_care_family_adjusted_income') <= 55000, 0.53, if_else(line('on_care_family_adjusted_income') <= 60000, 0.51, if_else(line('on_care_family_adjusted_income') <= 63600, 0.49, if_else(line('on_care_family_adjusted_income') <= 67200, 0.47, if_else(line('on_care_family_adjusted_income') <= 70800, 0.45, if_else(line('on_care_family_adjusted_income') <= 74400, 0.43, if_else(line('on_care_family_adjusted_income') <= 78000, 0.41, if_else(line('on_care_family_adjusted_income') <= 81600, 0.39, if_else(line('on_care_family_adjusted_income') <= 85200, 0.37, if_else(line('on_care_family_adjusted_income') <= 88800, 0.35, if_else(line('on_care_family_adjusted_income') <= 92400, 0.33, if_else(line('on_care_family_adjusted_income') <= 96000, 0.31, if_else(line('on_care_family_adjusted_income') <= 99600, 0.29, if_else(line('on_care_family_adjusted_income') <= 103200, 0.27, if_else(line('on_care_family_adjusted_income') <= 106800, 0.25, if_else(line('on_care_family_adjusted_income') <= 110400, 0.23, if_else(line('on_care_family_adjusted_income') <= 114000, 0.21, if_else(line('on_care_family_adjusted_income') <= 117600, 0.19, if_else(line('on_care_family_adjusted_income') <= 121200, 0.17, if_else(line('on_care_family_adjusted_income') <= 124800, 0.15, if_else(line('on_care_family_adjusted_income') <= 128400, 0.13, if_else(line('on_care_family_adjusted_income') <= 132000, 0.11, if_else(line('on_care_family_adjusted_income') <= 135600, 0.09, if_else(line('on_care_family_adjusted_income') <= 139200, 0.07, if_else(line('on_care_family_adjusted_income') <= 142800, 0.05, if_else(line('on_care_family_adjusted_income') <= 146400, 0.03, if_else(line('on_care_family_adjusted_income') <= 150000, 0.01, 0.0))))))))))))))))))))))))))))))))))))))"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.103.0.6 — Ontario seniors care at home tax credit Entitlement to tax credit",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "103.0.6",
+        "provincial_heading": "Ontario seniors care at home tax credit Entitlement to tax credit",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "on_care_credit_v2": {
+      "title": "CARE credit value (Sch ON479-A line 8 → ON479 63050)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('T1', 21400) * line('on_care_rate')",
+        "formula_resolved": "line('T1', 21400) * line('on_care_rate')"
+      },
+      "legal_basis": {
+        "primary": null,
+        "provincial": "Taxation Act, 2007 s.103.0.6 — Ontario seniors care at home tax credit Entitlement to tax credit",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "103.0.6",
+        "provincial_heading": "Ontario seniors care at home tax credit Entitlement to tax credit",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "42800": {
+      "title": "Ontario tax (feeds T1 line 42800)",
+      "type": "money",
+      "section": "prov_tax_total",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line(52000) + line('prov_surtax') - line('prov_reduction') + line('prov_special_credits'))",
+        "feeds_t1_line": "42800",
+        "formula_resolved": "non_neg(line(52000) + line('prov_surtax') - line('prov_reduction') + line('prov_special_credits'))"
+      },
+      "description": {
+        "summary": "Complete Form 428 for your province or territory of residence to calculate your provincial or territorial tax . Completing your tax return If you were not a resident of Quebec on December 31, 2025 Use Form 428 to calculate your provincial or territorial tax if one of the following applies: You were a resident of a province or territory in Canada (other than Quebec) at the end of the year You were a non-resident of Canada in 2025 and any of the following applies: You earned income from employment only in a province or territory in Canada (other than Quebec ) You received income from a business ...",
+        "full_description_path": "docs/extracted/lines/42800.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "Provincial Tax Acts",
+        "additional": [
+          "ITA s.120(1)"
+        ],
+        "concept": "Provincial / territorial tax (per province's own act)",
+        "provincial": "Taxation Act, 2007 s.16 — Ontario Surtax Ontario surtax",
+        "provincial_source": "Taxation Act, 2007",
+        "provincial_section": "16",
+        "provincial_heading": "Ontario Surtax Ontario surtax",
+        "provincial_match_method": "auto-suggested keyword overlap (verify)"
+      }
+    },
+    "on_rent_paid": {
+      "title": "Rent paid in Ontario for principal residence (input)",
+      "type": "money",
+      "section": "prov_refundable_inputs",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_rent_paid')",
+        "comment": "User enters rent paid; drives OEPTC calc.",
+        "formula_resolved": "filing('on_rent_paid')"
+      }
+    },
+    "on_property_tax_paid": {
+      "title": "Property tax paid in Ontario (input)",
+      "type": "money",
+      "section": "prov_refundable_inputs",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_property_tax_paid')",
+        "formula_resolved": "filing('on_property_tax_paid')"
+      }
+    },
+    "on_long_term_care_costs": {
+      "title": "Long-term care home costs paid in Ontario (input)",
+      "type": "money",
+      "section": "prov_refundable_inputs",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_long_term_care_costs')",
+        "formula_resolved": "filing('on_long_term_care_costs')"
+      }
+    },
+    "on_num_dep_under_19": {
+      "title": "Number of dependants under 19 (input)",
+      "type": "int",
+      "section": "prov_refundable_inputs",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_num_dep_under_19')",
+        "formula_resolved": "filing('on_num_dep_under_19')"
+      }
+    },
+    "on_lived_on_reserve": {
+      "title": "Lived on a reserve in Ontario (flag)",
+      "type": "boolean",
+      "section": "prov_refundable_inputs",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('on_lived_on_reserve')",
+        "formula_resolved": "filing('on_lived_on_reserve')"
+      }
+    },
+    "on_oeptc_eligible": {
+      "title": "OEPTC eligible (paid rent OR property tax OR LTC OR reserve)",
+      "type": "boolean",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('on_rent_paid') > 0, 1, if_else(line('on_property_tax_paid') > 0, 1, if_else(line('on_long_term_care_costs') > 0, 1, if_else(line('on_lived_on_reserve'), 1, 0))))",
+        "formula_resolved": "if_else(line('on_rent_paid') > 0, 1, if_else(line('on_property_tax_paid') > 0, 1, if_else(line('on_long_term_care_costs') > 0, 1, if_else(line('on_lived_on_reserve'), 1, 0))))"
+      }
+    },
+    "on_oeptc_energy_component": {
+      "title": "OEPTC energy component ($292 / $313 reserve)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('on_oeptc_eligible'), if_else(line('on_lived_on_reserve'), 313, 292), 0)",
+        "formula_resolved": "if_else(line('on_oeptc_eligible'), if_else(line('on_lived_on_reserve'), 313, 292), 0)"
+      }
+    },
+    "on_oeptc_property_max": {
+      "title": "OEPTC property/rent component cap (senior $1,277 / non $1,121)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('age') >= 65, 1277, 1121)",
+        "formula_resolved": "if_else(filing('age') >= 65, 1277, 1121)"
+      }
+    },
+    "on_oeptc_property_component": {
+      "title": "OEPTC property/rent component (capped)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('on_oeptc_property_max'), max(line('on_property_tax_paid'), line('on_rent_paid') * 0.20) + line('on_long_term_care_costs'))",
+        "formula_resolved": "min(line('on_oeptc_property_max'), max(line('on_property_tax_paid'), line('on_rent_paid') * 0.20) + line('on_long_term_care_costs'))"
+      }
+    },
+    "on_oeptc_subtotal": {
+      "title": "OEPTC subtotal (energy + property/rent)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "line('on_oeptc_energy_component') + line('on_oeptc_property_component')",
+        "formula_resolved": "line('on_oeptc_energy_component') + line('on_oeptc_property_component')"
+      }
+    },
+    "on_oeptc_phaseout": {
+      "title": "OEPTC income phase-out (2% above $26,535 single / $33,169 family)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', non_neg(line('T1', 23600) + filing('spouse_net_income') - 33169) * 0.02, non_neg(line('T1', 23600) - 26535) * 0.02)",
+        "formula_resolved": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', non_neg(line('T1', 23600) + filing('spouse_net_income') - 33169) * 0.02, non_neg(line('T1', 23600) - 26535) * 0.02)"
+      }
+    },
+    "on_noec_max": {
+      "title": "NOEC max ($180 single / $277 family)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', 277, if_else(line('on_num_dep_under_19') > 0, 277, 180))",
+        "formula_resolved": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', 277, if_else(line('on_num_dep_under_19') > 0, 277, 180))"
+      }
+    },
+    "on_noec_phaseout": {
+      "title": "NOEC phase-out (1% above $46,005 single / $59,148 family)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', non_neg(line('T1', 23600) + filing('spouse_net_income') - 59148) * 0.01, non_neg(line('T1', 23600) - 46005) * 0.01)",
+        "formula_resolved": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', non_neg(line('T1', 23600) + filing('spouse_net_income') - 59148) * 0.01, non_neg(line('T1', 23600) - 46005) * 0.01)"
+      }
+    },
+    "on_ostc_max": {
+      "title": "OSTC max ($371 × adults + dep under 19)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "371 + line('on_num_dep_under_19') * 371 + if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', 371, 0)",
+        "formula_resolved": "371 + line('on_num_dep_under_19') * 371 + if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', 371, 0)"
+      }
+    },
+    "on_ostc_phaseout": {
+      "title": "OSTC phase-out (4% above $26,535 single / $33,169 family)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', non_neg(line('T1', 23600) + filing('spouse_net_income') - 33169) * 0.04, non_neg(line('T1', 23600) - 26535) * 0.04)",
+        "formula_resolved": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', non_neg(line('T1', 23600) + filing('spouse_net_income') - 33169) * 0.04, non_neg(line('T1', 23600) - 26535) * 0.04)"
+      }
+    },
+    "on_senior_grant_eligible": {
+      "title": "Senior Homeowners' Grant eligible (65+, owns, paid property tax)",
+      "type": "boolean",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('age') >= 64, if_else(line('on_property_tax_paid') > 0, 1, 0), 0)",
+        "formula_resolved": "if_else(filing('age') >= 64, if_else(line('on_property_tax_paid') > 0, 1, 0), 0)"
+      }
+    },
+    "on_senior_grant_phaseout": {
+      "title": "Senior Grant phase-out (3.33% above $35K/$45K)",
+      "type": "money",
+      "section": "prov_refundable_calc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', non_neg(line('T1', 23600) + filing('spouse_net_income') - 45000) * 0.0333, non_neg(line('T1', 23600) - 35000) * 0.0333)",
+        "formula_resolved": "if_else(filing('marital_status') == 'married' or filing('marital_status') == 'common_law', non_neg(line('T1', 23600) + filing('spouse_net_income') - 45000) * 0.0333, non_neg(line('T1', 23600) - 35000) * 0.0333)"
+      }
+    }
+  }
+}

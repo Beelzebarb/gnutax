@@ -1,0 +1,27 @@
+{
+  "form_code": "T2_SCHEDULE_50",
+  "title": "Schedule 50 — Shareholder Information",
+  "form_type": "corp_schedule",
+  "feeds_form": "T2",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "shareholder_disclosure": {
+      "title": "Top-10 shareholder disclosure (info-only)",
+      "type": "string",
+      "section": "info",
+      "source": {
+        "kind": "info_only"
+      }
+    }
+  }
+}

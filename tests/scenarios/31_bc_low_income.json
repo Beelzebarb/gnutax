@@ -1,0 +1,40 @@
+{
+  "name": "BC low-income filer with BC tax reduction",
+  "description": "BC, age 35, single, $26,000 T4 income. Tests BC tax reduction ($522 base, phased out at 3.56% above $24,338 net income).",
+  "year": 2025,
+  "province": "BC",
+  "filing": {
+    "marital_status": "single",
+    "age": 35
+  },
+  "slips": [
+    {
+      "type": "T4",
+      "boxes": {
+        "14": 26000,
+        "16": 1290,
+        "18": 432,
+        "22": 1500
+      }
+    }
+  ],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "10100": 26000,
+      "26000": 25783,
+      "30000": 16129,
+      "43700": 1500
+    },
+    "FORM_428_BC": {
+      "58040": 12932
+    }
+  },
+  "tolerance_cents": 200,
+  "notes": [
+    "Net income $26,000 - $24,338 threshold = $1,662 over.",
+    "BC reduction = max(0, 522 - 0.0356 * 1662) = 522 - 59.17 = 462.83.",
+    "Capped at BC tax (which on $26,000 at 5.05% = $1,313, less BC credits ~$655 = ~$658).",
+    "BC tax after reduction ~$200. Tests BC reduction phase-out formula."
+  ]
+}

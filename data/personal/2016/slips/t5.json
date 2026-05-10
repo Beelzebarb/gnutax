@@ -1,0 +1,174 @@
+{
+  "slip_code": "T5",
+  "title": "Statement of Investment Income",
+  "tax_year": 2016,
+  "source": "html-guide",
+  "source_guides": [
+    "T4015"
+  ],
+  "boxes": {
+    "30": {
+      "title": "Equity linked notes interest)",
+      "description": "Equity linked notes interest Identify a box in the \"Other information\" area as box 30. In the \"Amount box\", enter the total interest that is deemed to accrue pursuant to subsection 20(14.2) of the Act from the assignment or transfer of linked notes. A linked note is a debt obligation, most often issued by a financial institution, the return on which is linked in some manner to the performance of one or more underlying assets or indexes over the term of the obligation. For assignments or other transfers of debt obligations (that are at any time described in paragraph 7000(1)(d) of the Income Tax Regulations) that occur after 2016, any gain realized at the time of the transfer is deemed to be interest that accrued on the debt obligation for a period commencing before the time of the transfer and ending at the time of the transfer. For information on calculating the amount of this deemed interest, see subsection 20(14.2) of the Income Tax Act.",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "10": {
+      "title": "Actual amount of dividends other than eligible dividends",
+      "description": "Enter the actual amount of dividends other than eligible dividends, or the amount we deem to be dividends other than eligible dividends, paid by a Canadian corporation. For recipients who are individuals resident in Canada (other than a trust that is a registered charity), the dividends must be paid by a taxable Canadian corporation. Do not include: dividends paid or payable by a credit union to a member who has a share in the credit union, if the share is not listed on a stock exchange (we treat these amounts as interest, Box 13 – Interest from Canadian sources ) dividends paid to individuals who are not eligible for the federal dividend tax credit (see Box 14 – Other income from Canadian sources ) eligible dividends (see Box 24 – Actual amount of eligible dividends ) taxable dividends, paid by a mortgage investment corporation that are included in Box 13 – Interest from Canadian sources ) capital gains dividends (see Box 18 - Capital gains dividends)",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "11": {
+      "title": "Dividends from Canadian corporations",
+      "description": "Dividends include all payments in cash or kind (including stock dividends) and all amounts deemed to be dividends. For more information, see Deemed dividends . For more information on unclaimed dividends, see Chapter 10 – Unclaimed amounts: Dividends or interest . Dividends from taxable Canadian corporations paid to an individual (other than a trust that is a registered charity) are eligible for a federal dividend tax credit. If the dividends paid are dividends other than eligible dividends, read the following instructions for boxes 10 , 11 and 12 . If the dividends paid are eligible dividends, read the instructions for boxes 24 , 25 , and 26 . For more information about eligible dividends, see Guide T4012 , T2 Corporation – Income Tax Guide . Note Dividends that pass through a corporation retain the character they had, as eligible dividends or dividends other than eligible dividends, when they were initially paid.",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "12": {
+      "title": "Dividends from Canadian corporations",
+      "description": "Dividends include all payments in cash or kind (including stock dividends) and all amounts deemed to be dividends. For more information, see Deemed dividends . For more information on unclaimed dividends, see Chapter 10 – Unclaimed amounts: Dividends or interest . Dividends from taxable Canadian corporations paid to an individual (other than a trust that is a registered charity) are eligible for a federal dividend tax credit. If the dividends paid are dividends other than eligible dividends, read the following instructions for boxes 10 , 11 and 12 . If the dividends paid are eligible dividends, read the instructions for boxes 24 , 25 , and 26 . For more information about eligible dividends, see Guide T4012 , T2 Corporation – Income Tax Guide . Note Dividends that pass through a corporation retain the character they had, as eligible dividends or dividends other than eligible dividends, when they were initially paid.",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "24": {
+      "title": "Actual amount of eligible dividends",
+      "description": "Enter the actual amount of eligible dividends, or the amount we deem to be eligible dividends. Eligible dividends are paid after 2005 by corporations resident in Canada to shareholders resident in Canada. Among other requirements, to be eligible dividends, taxable dividends must have been designated as such by the corporation paying the taxable dividend. For more information about eligible dividends, see Guide T4012 , T2 Corporation – Income Tax Guide . Do not include: dividends paid or payable by a credit union to a member who has a share in the credit union, if the share is not listed on a designated stock exchange (we treat these amounts as interest, see Box 13 – Interest from Canadian sources ) capital gains dividends (see Box 18 – Capital gains dividends ) dividends paid to individuals who are not eligible for the federal dividend tax credit (see Box 14 – Other income from Canadian sources ) dividends other than eligible dividends (see Box 10 – Actual amount of dividends other than eligible dividends ) taxable dividends, paid by a mortgage investment corporation that are included in Box 13 – Interest from Canadian sources )",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "25": {
+      "title": "Dividends from Canadian corporations",
+      "description": "Dividends include all payments in cash or kind (including stock dividends) and all amounts deemed to be dividends. For more information, see Deemed dividends . For more information on unclaimed dividends, see Chapter 10 – Unclaimed amounts: Dividends or interest . Dividends from taxable Canadian corporations paid to an individual (other than a trust that is a registered charity) are eligible for a federal dividend tax credit. If the dividends paid are dividends other than eligible dividends, read the following instructions for boxes 10 , 11 and 12 . If the dividends paid are eligible dividends, read the instructions for boxes 24 , 25 , and 26 . For more information about eligible dividends, see Guide T4012 , T2 Corporation – Income Tax Guide . Note Dividends that pass through a corporation retain the character they had, as eligible dividends or dividends other than eligible dividends, when they were initially paid.",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "26": {
+      "title": "Dividends from Canadian corporations",
+      "description": "Dividends include all payments in cash or kind (including stock dividends) and all amounts deemed to be dividends. For more information, see Deemed dividends . For more information on unclaimed dividends, see Chapter 10 – Unclaimed amounts: Dividends or interest . Dividends from taxable Canadian corporations paid to an individual (other than a trust that is a registered charity) are eligible for a federal dividend tax credit. If the dividends paid are dividends other than eligible dividends, read the following instructions for boxes 10 , 11 and 12 . If the dividends paid are eligible dividends, read the instructions for boxes 24 , 25 , and 26 . For more information about eligible dividends, see Guide T4012 , T2 Corporation – Income Tax Guide . Note Dividends that pass through a corporation retain the character they had, as eligible dividends or dividends other than eligible dividends, when they were initially paid.",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "13": {
+      "title": "Interest from Canadian sources",
+      "description": "Enter the following amounts, as long as you did not previously report them: interest on a fully registered bond or debenture interest on money loaned to or on deposit with, or interest on any kind of property placed with, a corporation, association, organization, institution, partnership, or trust interest on an account with an investment dealer or broker interest an insurer paid in connection with an insurance policy or annuity contract interest on an amount owing as compensation for property that has been expropriated the interest part of blended payments unless paid by an individual or if paid by a corporation, association, organization, institution, partnership, or trust (see Chapter 9 - Blended payments ) dividends paid or payable by a credit union to a member who has a share in the credit union, if the share is not listed on a designated stock exchange taxable dividends other than capital gains dividends that a mortgage investment corporation paid to any of its shareholders Do not include: interest from a source outside Canada (see Box 15 – Foreign income ) the interest part of a blended payment made by an individual interest one individual pays to another, such as interest paid on a private mortgage (this does not include investment dealers or brokers making payments for client program accounts) interest paid on loans from banks, financial institutions, or other institutions whose usual business includes lending money the accrued income from an annuity described under former paragraph 56(1)(d.1), or accrued income of certain life insurance policies (see Box 19 – Accrued income: Annuities ) For more information on accrued interest on investment contracts, see Chapter 8 – Accrued interest . For information on unclaimed interest, see Chapter 10 - Unclaimed amounts: Dividends or interest .",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "14": {
+      "title": "Other income from Canadian sources",
+      "description": "Identify a box in the \"Other information\" area as box 14 . In the \"Amount box\", enter other income from Canadian sources. Other income includes: taxable dividends and deemed dividends (see Deemed dividends ) paid to an individual by a corporation resident in Canada that is not a taxable Canadian corporation amounts reported by life insurers, to be included in a policyholder's income under paragraph 56(1)(j) amounts distributed from an eligible funeral arrangement ( EFA ) after 1995 to a taxpayer as a return of funds An EFA is an arrangement a qualifying person establishes and maintains solely to fund funeral or cemetery services for one or more individuals. The custodian then reports the amounts distributed from the arrangement after 1995 that are not payments for providing funeral or cemetery services and that do not reflect contributions previously made. The custodian can be the trustee of any trust governed by an EFA . If a trust is not involved, the custodian can be any person who receives a deposit under the EFA for providing funeral services. This person has to be licensed or authorized under the laws of a province or territory to provide funeral or cemetery services for individuals. The EFA 's custodian has to enter the code \"14\" in a generic box in the \"Other information\" area. The amount you have to report in the \"Amount box\" next to box 14 is the lesser of: the amount distributed from the EFA to a taxpayer (other than as payment for providing funeral or cemetery services for the individual from whose account the amount was distributed) the amount on line 7 of the following chart: 1. Enter the individual's balance under the EFA before the refund (excluding the value of property in a cemetery care trust). 1 2. Enter the total of all payments made from the EFA to provide funeral or cemetery services for the individual (other than cemetery services funded by property in a cemetery care trust). 2 3. Line 1 plus line 2 3 4. Enter the total of all relevant contributions Footnote 1 made to the individual's EFA before the amount was distributed (other than contributions that were in a cemetery care trust). 4 5. Enter the total of all deemed distribution amounts transferred, credited or added to the individual's balance which are in excess of the portion added in computing the taxpayer's income. Footnote 2 5 6. Line 4 minus line 5 6 7. Line 3 minus line 6 7 Footnote 1 Relevant contributions are contributions made to the EFA and the contributions to another EFA later transferred to the EFA for the purpose of funding funeral or cemetery services for the individual. Return to footnote 1 referrer Footnote 2 Applicable to amounts transferred, credited or added after December 20, 2002. Return to footnote 2 referrer Example Mr. Gilbert contributed $8,000 to a prepaid funeral arrangement. The balance in the arrangement grew to $10,000 before Mr. Gilbert died. The total payments made from the arrangement for funeral services amounted to $9,500. The $500 balance was refunded to the estate. In this case, the custodian of the EFA would show $500 in box 14 of the T5 slip issued in the name of Mr. Gilbert's estate. This amount is the lesser of: $500 (the refund amount) $2,000 ($500 + $9,500 – $8,000)",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "15": {
+      "title": "Foreign income",
+      "description": "Identify a box in the \"Other information\" area as box 15 . In the \"Amount box\", enter in Canadian currency the gross foreign income received from sources outside Canada. Do not reduce the amount by any foreign income tax that was withheld. Enter any amounts for foreign spin-off shares received from sources outside Canada. If you cannot report the amount in Canadian currency, see Box 27 – Foreign currency .",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "16": {
+      "title": "Foreign tax paid",
+      "description": "Identify a box in the \"Other information\" area as box 16 . In the \"Amount box\", enter in Canadian currency the foreign income tax, if any, which was withheld from the gross foreign income you reported in box 15 . The recipient of the T5 slip will need to know this amount to calculate their federal, provincial, or territorial foreign tax credits. If you cannot report the amount in Canadian currency, see Box 27 – Foreign currency .",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "17": {
+      "title": "Royalties from Canadian sources",
+      "description": "Identify a box in the \"Other information\" area as box 17 . In the \"Amount box\", enter the royalties paid during the year. Royalties include payments for the use of a work, an invention, or a right for production from natural resources.",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "18": {
+      "title": "Capital gains dividends",
+      "description": "Enter the amount of capital gains dividends that were paid by: an investment corporation a mortgage investment corporation a mutual fund corporation",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "19": {
+      "title": "Accrued income: Annuities",
+      "description": "Identify a box in the \"Other information\" area as box 19 , and in the \"Amount box\", enter: the accrued earnings on a life insurance policy to be included in a policyholder's income under section 12.2 the annuity payments to be included in income under former paragraph 56(1)(d.1) for annuity contracts issued before 1990",
+      "destination_t1_lines": [
+        "11500"
+      ],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "21": {
+      "title": "Report code",
+      "description": "Enter on each slip one of the following codes to indicate whether the slip is: \"O\" original \"A\" amended (changing the financial data or identification information) \"C\" cancelled When using code \"A\" or \"C\", enter a description at the top of the T5 slip (for example, \"AMENDED\" or \"CANCELLED\") and include a letter of explanation when you file a copy of the slip with us. For more information, see Chapter 6 – After you file .",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "22": {
+      "title": "Recipient identification number",
+      "description": "If the recipient is an individual (other than a trust), enter the individual's social insurance number ( SIN ). For interest credited to a joint account, enter the SIN of only one of the individuals. You have to make a reasonable effort to get the recipient's SIN . If you do not, you may be liable to a $100 penalty for each time you do not provide the SIN on a slip. However, when a person tells you that he or she does not have a SIN but is applying for one, make sure you complete and file the return before the due date. If you have not received the recipient's SIN by the time you prepare the T5 slip, leave box 22 blank. For more information on your obligation to provide a valid SIN , see Failure to provide a social insurance number ( SIN ) on an information return . Note If you are reporting a payment made in trust to an institution for an individual (for example, a payment of interest made to the trustee of a self-directed RRSP ), do not enter the individual's SIN in box 22 . If the recipient is a trust , enter the trust account number. If the recipient is a business (sole proprietor, partnership, or corporation) , enter the recipient's 15 character program account number in this area. The program account number consists of three parts: the nine‑digit business number (BN) identifies the business the two‑letter program identifier identifies the type of program account the four‑digit reference number identifies each account in a program that a business may have",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "23": {
+      "title": "Recipient type",
+      "description": "Enter one of the following codes to identify the recipient to whom the investment income was paid: \" 1 \" for an individual \" 2 \" for a joint account (two or more individuals) \" 3 \" for a corporation \" 4 \" for an association, trust ( RRSP trustee, fiduciary-trustee, nominee, or estate), club, or partnership \" 5 \" for a government, government enterprise, or international organization",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "27": {
+      "title": "Foreign currency",
+      "description": "Leave this area blank if you are reporting amounts in Canadian dollars. If you cannot report amounts in Canadian dollars, identify the foreign currency according to the International Standard Organization (ISO) standard 4217 called Codes for the Representation of Currencies and Funds. Enter the appropriate three-character alphabetic or numeric codes if you are filing on paper. If possible, use the alphabetic codes. For example: USD – United States, dollar JPY – Japan, yen HKD – Hong Kong, dollar AUD – Australia, dollar NZD – New Zealand, dollar DKK – Denmark, krone GBP – United Kingdom, pound EUR – European Union, euro OTH – Other Note If you are filing electronically, you must use the alphabetic code. When you report amounts in foreign currency, keep the following rules in mind: do not combine different foreign currency types on a T5 slip. Report only one type of foreign currency on each slip print the name of the foreign currency on the slip (for example, U.S. DOLLARS) under boxes 15 and 16 , for the recipient's benefit if you file a T5 information return and leave box 27 blank, we will process the amounts on the T5 slips as Canadian dollars when completing your T5 Summary, you only have to enter one total income amount, whether or not the T5 slips are made up of different currency types",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "28": {
+      "title": "Transit",
+      "description": "If you are reporting for a financial institution or any similar business, enter the recipient's transit code or branch identification code (up to eight characters) in this area.",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    },
+    "29": {
+      "title": "Recipient account",
+      "description": "If you can identify the recipient by an account number or policy number, enter the appropriate characters (up to 12) in this area.",
+      "destination_t1_lines": [],
+      "from_guide": "T4015",
+      "description_ref": "docs/extracted/slips/t5.json"
+    }
+  },
+  "codes": {},
+  "summary_lines": [
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "24",
+    "25",
+    "26",
+    "31",
+    "32",
+    "33",
+    "41",
+    "42"
+  ]
+}

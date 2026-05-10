@@ -1,0 +1,53 @@
+{
+  "form_code": "T2_SCHEDULE_11",
+  "title": "Schedule 11 — Transactions with Shareholders, Officers, Employees",
+  "form_type": "corp_schedule",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "lines": {
+    "loans_to_shareholders": {
+      "title": "Loans to shareholders (s.15(2))",
+      "type": "money",
+      "section": "loans",
+      "source": {
+        "kind": "manual_entry",
+        "comment": "Outstanding shareholder loans not repaid within 1 year — taxable to shareholder under s.15(2)."
+      }
+    },
+    "loans_to_officers": {
+      "title": "Loans to officers/employees",
+      "type": "money",
+      "section": "loans",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "interest_imputed_low_rate": {
+      "title": "Imputed interest on low/zero-rate loans (s.80.4)",
+      "type": "money",
+      "section": "loans",
+      "source": {
+        "kind": "computed",
+        "formula": "(line('loans_to_shareholders') + line('loans_to_officers')) * filing('imputed_interest_rate')",
+        "comment": "If loan rate < prescribed rate, the difference is taxable benefit under s.80.4."
+      }
+    },
+    "shareholder_appropriations": {
+      "title": "Other shareholder appropriations",
+      "type": "money",
+      "section": "appropriations",
+      "source": {
+        "kind": "manual_entry"
+      }
+    }
+  }
+}

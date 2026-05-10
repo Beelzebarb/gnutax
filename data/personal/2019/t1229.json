@@ -1,0 +1,114 @@
+{
+  "form_code": "T1229",
+  "title": "Resource Expenses and Depletion Allowance (T1229)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2019,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 47630.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 47630.0,
+        "upper": 95259.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 95259.0,
+        "upper": 147667.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 147667.0,
+        "upper": 210371.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 210371.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 57400.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 53900.0,
+      "rate_employee_employer": 0.051,
+      "max_contribution_employee": 2748.9
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 53100.0,
+        "rate": 0.016200000000000003,
+        "max_premium_employee": 860.22,
+        "max_premium_employer": 1204.31
+      },
+      "quebec": {
+        "max_insurable": 53100.0,
+        "rate": 0.0125,
+        "max_premium_employee": 663.75,
+        "max_premium_employer": 929.25
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "cdn_exploration_expense": {
+      "title": "Canadian Exploration Expense (CCEE)",
+      "type": "money",
+      "section": "t1229",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "cdn_development_expense": {
+      "title": "Canadian Development Expense (CDE) — 30%",
+      "type": "money",
+      "section": "t1229",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "depletion": {
+      "title": "Depletion allowance",
+      "type": "money",
+      "section": "t1229",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "22400": {
+      "title": "Total resource expenses (T1 line 22400)",
+      "type": "money",
+      "section": "t1229_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('cdn_exploration_expense') + line('cdn_development_expense') * 0.30 + line('depletion')",
+        "feeds_t1_line": "22400",
+        "comment": "CCEE 100%, CDE 30% per s.66.2(2), plus depletion.",
+        "formula_resolved": "line('cdn_exploration_expense') + line('cdn_development_expense') * 0.30 + line('depletion')"
+      },
+      "description": {
+        "summary": "Claim this amount if you invested in petroleum, natural gas, mining or certain clean energy generation and energy conservation ventures in 2025. If you have any questions about these expenses, contact the CRA's business enquiries line . If you have a tax shelter, see Tax shelters . How to claim this deduction Complete Form T1229, Statement of Resource Expenses and Depletion Allowance , using the information that the principals of the venture gave you, such as a T5 slip , T101 slip or T5013 slip . Read the instructions on the back of these slips. Completing your tax return Claim on line 22400 o...",
+        "full_description_path": "docs/extracted/lines/22400.json",
+        "source_url": null
+      },
+      "legal_basis": {
+        "primary": "ITA s.66",
+        "additional": [],
+        "concept": "Exploration and development expenses",
+        "ita_heading": "Exploration and development expenses of principal-business corporations",
+        "ita_part_path": [
+          "Income Tax",
+          "Computation of Income",
+          "Deductions in Computing Income"
+        ],
+        "ita_text_excerpt": "Exploration and development expenses of principal-business corporations 66 (1) A principal-business corporation may deduct, in computing its income for a taxation year, the lesser of (a) the total of such of its Canadian exploration and development expenses as were incurred by it before the end of the taxation year, to the extent that they were not deductible in computing income for a previous tax"
+      }
+    }
+  }
+}

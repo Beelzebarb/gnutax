@@ -1,0 +1,16 @@
+{
+  "name": "Single-source: T4RSP only — line 12900 = box 22",
+  "description": "Pure T4RSP withdrawal of $10,000 (box 22).",
+  "year": 2025,
+  "province": "ON",
+  "filing": {"marital_status": "single", "age": 50},
+  "slips": [{"type": "T4RSP", "boxes": {"22": 10000}}],
+  "manual": {},
+  "expected": {
+    "T1": {
+      "12900": 10000,
+      "15000": 10000
+    }
+  },
+  "tolerance_cents": 100
+}

@@ -1,0 +1,96 @@
+{
+  "form_code": "YT432",
+  "title": "Yukon First Nations Tax (Form YT432)",
+  "form_type": "supplementary_t1",
+  "tax_year": 2020,
+  "rates_snapshot": {
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 48535.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 48535.0,
+        "upper": 97069.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 97069.0,
+        "upper": 150473.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 150473.0,
+        "upper": 214368.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 214368.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "federal_credit_rate": 0.15,
+    "cpp": {
+      "max_pensionable": 58700.0,
+      "basic_exemption": 3500.0,
+      "max_contributory": 55200.0,
+      "rate_employee_employer": 0.0525,
+      "max_contribution_employee": 2898.0
+    },
+    "ei": {
+      "federal": {
+        "max_insurable": 54200.0,
+        "rate": 0.0158,
+        "max_premium_employee": 856.36,
+        "max_premium_employer": 1198.9
+      },
+      "quebec": {
+        "max_insurable": 54200.0,
+        "rate": 0.012,
+        "max_premium_employee": 650.4,
+        "max_premium_employer": 910.56
+      }
+    },
+    "indexed_amounts_keys": []
+  },
+  "structure": null,
+  "lines": {
+    "fn_abatement": {
+      "title": "Federal refundable First Nations abatement (line 3 → T1.44100)",
+      "type": "money",
+      "section": "yt432_step1",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('is_yt_first_nations'), line('T1', 42900) * filing('yt_fn_abatement_rate'), 0)",
+        "feeds_t1_line": "44100",
+        "comment": "ITA s.120(2.1) and Yukon FN tax administration agreements. Default rate ~0.75; varies per Nation.",
+        "formula_resolved": "if_else(filing('is_yt_first_nations'), line('T1', 42900) * filing('yt_fn_abatement_rate'), 0)"
+      }
+    },
+    "yt_fn_credit": {
+      "title": "Yukon First Nations income tax credit (line 6 → reduces YT428)",
+      "type": "money",
+      "section": "yt432_step2",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(filing('is_yt_first_nations'), line('FORM_428_YT', 42800) * filing('yt_fn_credit_rate'), 0)",
+        "comment": "Yukon Income Tax Act and FN tax administration agreements. Default rate ~0.95; varies per Nation.",
+        "formula_resolved": "if_else(filing('is_yt_first_nations'), line('FORM_428_YT', 42800) * filing('yt_fn_credit_rate'), 0)"
+      }
+    },
+    "yt432_total": {
+      "title": "Yukon First Nations tax (T1 line 43200)",
+      "type": "money",
+      "section": "yt432_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('fn_abatement') + line('yt_fn_credit')",
+        "feeds_t1_line": "43200",
+        "comment": "Sum of federal abatement + YT credit, feeds T1 line 43200.",
+        "formula_resolved": "line('fn_abatement') + line('yt_fn_credit')"
+      }
+    }
+  }
+}

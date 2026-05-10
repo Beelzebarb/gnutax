@@ -1,0 +1,85 @@
+{
+  "form_code": "T1A",
+  "title": "Request for Loss Carryback (Form T1A)",
+  "form_type": "supplementary_request",
+  "applicable_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "notes": "Per ITA s.111(1): non-capital losses carry back 3 years (forward 20). Capital losses carry back 3 years (forward indefinitely). Restricted farm losses carry back 3 years (forward 20). Filing T1A requests CRA reassess prior years and refund the difference.",
+  "lines": {
+    "capital_loss_carryback_year_minus_1": {
+      "title": "Capital loss to carry back to prior year (line 67100)",
+      "type": "money",
+      "section": "t1a_capital",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_loss_carryback_year_minus_2": {
+      "title": "Capital loss to carry back to year minus 2 (line 67110)",
+      "type": "money",
+      "section": "t1a_capital",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "capital_loss_carryback_year_minus_3": {
+      "title": "Capital loss to carry back to year minus 3 (line 67120)",
+      "type": "money",
+      "section": "t1a_capital",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "noncap_loss_carryback_year_minus_1": {
+      "title": "Non-capital loss to carry back to prior year (line 67200)",
+      "type": "money",
+      "section": "t1a_noncap",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "noncap_loss_carryback_year_minus_2": {
+      "title": "Non-capital loss to carry back to year minus 2 (line 67210)",
+      "type": "money",
+      "section": "t1a_noncap",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "noncap_loss_carryback_year_minus_3": {
+      "title": "Non-capital loss to carry back to year minus 3 (line 67220)",
+      "type": "money",
+      "section": "t1a_noncap",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "farm_loss_carryback_year_minus_1": {
+      "title": "Restricted farm loss to carry back to prior year (line 67300)",
+      "type": "money",
+      "section": "t1a_farm",
+      "source": {
+        "kind": "manual_entry"
+      }
+    },
+    "t1a_total_carryback": {
+      "title": "Total loss carryback requested",
+      "type": "money",
+      "section": "t1a_total",
+      "source": {
+        "kind": "computed",
+        "formula": "line('capital_loss_carryback_year_minus_1') + line('capital_loss_carryback_year_minus_2') + line('capital_loss_carryback_year_minus_3') + line('noncap_loss_carryback_year_minus_1') + line('noncap_loss_carryback_year_minus_2') + line('noncap_loss_carryback_year_minus_3') + line('farm_loss_carryback_year_minus_1')",
+        "comment": "Total losses requested for carryback. Engine doesn't apply these to current year — they trigger CRA reassessment of prior years."
+      }
+    }
+  }
+}

@@ -1,0 +1,2066 @@
+{
+  "form_code": "T2_SCHEDULE_8",
+  "title": "Schedule 8 — Capital Cost Allowance (11 classes + recapture/terminal loss)",
+  "form_type": "corp_schedule",
+  "tax_year": 2023,
+  "rates_snapshot": {
+    "t2_corporate": {
+      "federal": {
+        "general_nominal": 0.38,
+        "abatement": 0.1,
+        "general_reduction": 0.13,
+        "general_net": 0.15,
+        "sbd_rate": 0.19,
+        "sbd_net_after_general": 0.09,
+        "sbd_limit": 500000,
+        "capital_gains_inclusion": 0.5,
+        "part_iv_tax": 0.3833,
+        "rdtoh_refund_rate": 0.3833
+      },
+      "provinces": {
+        "NL": {
+          "general": 0.15,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "PE": {
+          "general": 0.16,
+          "sbd": 0.01,
+          "sbd_limit": 500000
+        },
+        "NS": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "NB": {
+          "general": 0.14,
+          "sbd": 0.025,
+          "sbd_limit": 500000
+        },
+        "QC": {
+          "general": 0.115,
+          "sbd": 0.0325,
+          "sbd_limit": 500000
+        },
+        "ON": {
+          "general": 0.115,
+          "sbd": 0.032,
+          "sbd_limit": 500000
+        },
+        "MB": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "SK": {
+          "general": 0.12,
+          "sbd": 0.01,
+          "sbd_limit": 600000
+        },
+        "AB": {
+          "general": 0.08,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "BC": {
+          "general": 0.12,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "YT": {
+          "general": 0.12,
+          "sbd": 0.0,
+          "sbd_limit": 500000
+        },
+        "NT": {
+          "general": 0.115,
+          "sbd": 0.02,
+          "sbd_limit": 500000
+        },
+        "NU": {
+          "general": 0.12,
+          "sbd": 0.03,
+          "sbd_limit": 500000
+        }
+      },
+      "notes": [
+        "general_nominal - abatement - general_reduction = general_net",
+        "general_net + provincial_general = total general corporate rate",
+        "SBD rate replaces general_reduction for active business income up to sbd_limit"
+      ]
+    },
+    "federal_brackets": [
+      {
+        "lower": 0,
+        "upper": 53359.0,
+        "rate": 0.15
+      },
+      {
+        "lower": 53359.0,
+        "upper": 106717.0,
+        "rate": 0.205
+      },
+      {
+        "lower": 106717.0,
+        "upper": 165430.0,
+        "rate": 0.26
+      },
+      {
+        "lower": 165430.0,
+        "upper": 235675.0,
+        "rate": 0.29
+      },
+      {
+        "lower": 235675.0,
+        "upper": null,
+        "rate": 0.33
+      }
+    ],
+    "provinces_t2": {
+      "NL": {
+        "general": 0.15,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "PE": {
+        "general": 0.16,
+        "sbd": 0.01,
+        "sbd_limit": 500000
+      },
+      "NS": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "NB": {
+        "general": 0.14,
+        "sbd": 0.025,
+        "sbd_limit": 500000
+      },
+      "QC": {
+        "general": 0.115,
+        "sbd": 0.0325,
+        "sbd_limit": 500000
+      },
+      "ON": {
+        "general": 0.115,
+        "sbd": 0.032,
+        "sbd_limit": 500000
+      },
+      "MB": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "SK": {
+        "general": 0.12,
+        "sbd": 0.01,
+        "sbd_limit": 600000
+      },
+      "AB": {
+        "general": 0.08,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "BC": {
+        "general": 0.12,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "YT": {
+        "general": 0.12,
+        "sbd": 0.0,
+        "sbd_limit": 500000
+      },
+      "NT": {
+        "general": 0.115,
+        "sbd": 0.02,
+        "sbd_limit": 500000
+      },
+      "NU": {
+        "general": 0.12,
+        "sbd": 0.03,
+        "sbd_limit": 500000
+      }
+    }
+  },
+  "structure": null,
+  "lines": {
+    "uccc_class_1_open": {
+      "title": "Class 1 UCC opening",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_class_1_ucc')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC opening balance, Class 1",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 1",
+        "additional": [
+          "Reg 1100(1) — class 1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "additions_class_1": {
+      "title": "Class 1 additions",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Additions during the year, Class 1",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 1",
+        "additional": [
+          "Reg 1100(1) — class 1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "dispositions_class_1_proceeds": {
+      "title": "Class 1 disposition proceeds",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Disposition proceeds, Class 1 — capped at original cost (ITA s.13(21) 'proceeds of disposition')",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 1",
+        "additional": [
+          "Reg 1100(1) — class 1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "class_1_is_closed": {
+      "title": "Class 1 closed?",
+      "type": "boolean",
+      "section": "class_1",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('class_1_closed')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Class 1 closed-out flag (no remaining property)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 1",
+        "additional": [
+          "Reg 1100(1) — class 1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_1_pre_cca": {
+      "title": "Class 1 UCC after add/dispose (pre-CCA)",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "computed",
+        "formula": "line('uccc_class_1_open') + line('additions_class_1') - line('dispositions_class_1_proceeds')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC pre-CCA, Class 1 — opening + additions − dispositions",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 1",
+        "additional": [
+          "Reg 1100(1) — class 1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "recapture_class_1": {
+      "title": "Class 1 recapture",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(-line('uccc_class_1_pre_cca'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.13(1)",
+        "concept": "Recapture of CCA, Class 1",
+        "ita_heading": "Income inclusion when proceeds exceed UCC"
+      }
+    },
+    "terminal_loss_class_1": {
+      "title": "Class 1 terminal loss",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_1_is_closed') and line('uccc_class_1_pre_cca') > 0, line('uccc_class_1_pre_cca'), 0)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(16)",
+        "concept": "Terminal loss, Class 1",
+        "ita_heading": "Deduction of remaining UCC when class is fully disposed"
+      }
+    },
+    "uccc_class_1_for_cca": {
+      "title": "Class 1 UCC base for CCA",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_1_open') + line('additions_class_1') * 1.5 - line('dispositions_class_1_proceeds'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC base for CCA computation, Class 1",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 1",
+        "additional": [
+          "Reg 1100(1) — class 1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "cca_class_1": {
+      "title": "Class 1 CCA (4%)",
+      "type": "money",
+      "section": "class_1",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_1_is_closed'), 0, line('uccc_class_1_for_cca') * 0.04)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "CCA claimed for the year, Class 1 (rate 4%)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 1",
+        "additional": [
+          "Reg 1100(1) — class 1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_1_close": {
+      "title": "Class 1 UCC closing",
+      "type": "money",
+      "section": "class_1",
+      "state_out_key": "corp_class_1_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_1_is_closed'), 0, non_neg(line('uccc_class_1_pre_cca') - line('cca_class_1')))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC closing balance, Class 1",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 1",
+        "additional": [
+          "Reg 1100(1) — class 1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_8_open": {
+      "title": "Class 8 UCC opening",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_class_8_ucc')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC opening balance, Class 8",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 8",
+        "additional": [
+          "Reg 1100(1) — class 8 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "additions_class_8": {
+      "title": "Class 8 additions",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Additions during the year, Class 8",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 8",
+        "additional": [
+          "Reg 1100(1) — class 8 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "dispositions_class_8_proceeds": {
+      "title": "Class 8 disposition proceeds",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Disposition proceeds, Class 8 — capped at original cost (ITA s.13(21) 'proceeds of disposition')",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 8",
+        "additional": [
+          "Reg 1100(1) — class 8 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "class_8_is_closed": {
+      "title": "Class 8 closed?",
+      "type": "boolean",
+      "section": "class_8",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('class_8_closed')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Class 8 closed-out flag (no remaining property)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 8",
+        "additional": [
+          "Reg 1100(1) — class 8 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_8_pre_cca": {
+      "title": "Class 8 UCC after add/dispose (pre-CCA)",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "computed",
+        "formula": "line('uccc_class_8_open') + line('additions_class_8') - line('dispositions_class_8_proceeds')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC pre-CCA, Class 8 — opening + additions − dispositions",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 8",
+        "additional": [
+          "Reg 1100(1) — class 8 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "recapture_class_8": {
+      "title": "Class 8 recapture",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(-line('uccc_class_8_pre_cca'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.13(1)",
+        "concept": "Recapture of CCA, Class 8",
+        "ita_heading": "Income inclusion when proceeds exceed UCC"
+      }
+    },
+    "terminal_loss_class_8": {
+      "title": "Class 8 terminal loss",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_8_is_closed') and line('uccc_class_8_pre_cca') > 0, line('uccc_class_8_pre_cca'), 0)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(16)",
+        "concept": "Terminal loss, Class 8",
+        "ita_heading": "Deduction of remaining UCC when class is fully disposed"
+      }
+    },
+    "uccc_class_8_for_cca": {
+      "title": "Class 8 UCC base for CCA",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_8_open') + line('additions_class_8') * 1.5 - line('dispositions_class_8_proceeds'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC base for CCA computation, Class 8",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 8",
+        "additional": [
+          "Reg 1100(1) — class 8 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "cca_class_8": {
+      "title": "Class 8 CCA (20%)",
+      "type": "money",
+      "section": "class_8",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_8_is_closed'), 0, line('uccc_class_8_for_cca') * 0.2)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "CCA claimed for the year, Class 8 (rate 20%)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 8",
+        "additional": [
+          "Reg 1100(1) — class 8 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_8_close": {
+      "title": "Class 8 UCC closing",
+      "type": "money",
+      "section": "class_8",
+      "state_out_key": "corp_class_8_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_8_is_closed'), 0, non_neg(line('uccc_class_8_pre_cca') - line('cca_class_8')))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC closing balance, Class 8",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 8",
+        "additional": [
+          "Reg 1100(1) — class 8 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_10_open": {
+      "title": "Class 10 UCC opening",
+      "type": "money",
+      "section": "class_10",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_class_10_ucc')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC opening balance, Class 10",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 10",
+        "additional": [
+          "Reg 1100(1) — class 10 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "additions_class_10": {
+      "title": "Class 10 additions",
+      "type": "money",
+      "section": "class_10",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Additions during the year, Class 10",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 10",
+        "additional": [
+          "Reg 1100(1) — class 10 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "dispositions_class_10_proceeds": {
+      "title": "Class 10 disposition proceeds",
+      "type": "money",
+      "section": "class_10",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Disposition proceeds, Class 10 — capped at original cost (ITA s.13(21) 'proceeds of disposition')",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 10",
+        "additional": [
+          "Reg 1100(1) — class 10 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "class_10_is_closed": {
+      "title": "Class 10 closed?",
+      "type": "boolean",
+      "section": "class_10",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('class_10_closed')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Class 10 closed-out flag (no remaining property)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 10",
+        "additional": [
+          "Reg 1100(1) — class 10 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_10_pre_cca": {
+      "title": "Class 10 UCC after add/dispose (pre-CCA)",
+      "type": "money",
+      "section": "class_10",
+      "source": {
+        "kind": "computed",
+        "formula": "line('uccc_class_10_open') + line('additions_class_10') - line('dispositions_class_10_proceeds')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC pre-CCA, Class 10 — opening + additions − dispositions",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 10",
+        "additional": [
+          "Reg 1100(1) — class 10 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "recapture_class_10": {
+      "title": "Class 10 recapture",
+      "type": "money",
+      "section": "class_10",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(-line('uccc_class_10_pre_cca'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.13(1)",
+        "concept": "Recapture of CCA, Class 10",
+        "ita_heading": "Income inclusion when proceeds exceed UCC"
+      }
+    },
+    "terminal_loss_class_10": {
+      "title": "Class 10 terminal loss",
+      "type": "money",
+      "section": "class_10",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_10_is_closed') and line('uccc_class_10_pre_cca') > 0, line('uccc_class_10_pre_cca'), 0)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(16)",
+        "concept": "Terminal loss, Class 10",
+        "ita_heading": "Deduction of remaining UCC when class is fully disposed"
+      }
+    },
+    "uccc_class_10_for_cca": {
+      "title": "Class 10 UCC base for CCA",
+      "type": "money",
+      "section": "class_10",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_10_open') + line('additions_class_10') * 1.5 - line('dispositions_class_10_proceeds'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC base for CCA computation, Class 10",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 10",
+        "additional": [
+          "Reg 1100(1) — class 10 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "cca_class_10": {
+      "title": "Class 10 CCA (30%)",
+      "type": "money",
+      "section": "class_10",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_10_is_closed'), 0, line('uccc_class_10_for_cca') * 0.3)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "CCA claimed for the year, Class 10 (rate 30%)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 10",
+        "additional": [
+          "Reg 1100(1) — class 10 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_10_close": {
+      "title": "Class 10 UCC closing",
+      "type": "money",
+      "section": "class_10",
+      "state_out_key": "corp_class_10_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_10_is_closed'), 0, non_neg(line('uccc_class_10_pre_cca') - line('cca_class_10')))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC closing balance, Class 10",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 10",
+        "additional": [
+          "Reg 1100(1) — class 10 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_12_open": {
+      "title": "Class 12 UCC opening",
+      "type": "money",
+      "section": "class_12",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_class_12_ucc')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC opening balance, Class 12",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 12",
+        "additional": [
+          "Reg 1100(1) — class 12 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "additions_class_12": {
+      "title": "Class 12 additions",
+      "type": "money",
+      "section": "class_12",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Additions during the year, Class 12",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 12",
+        "additional": [
+          "Reg 1100(1) — class 12 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "dispositions_class_12_proceeds": {
+      "title": "Class 12 disposition proceeds",
+      "type": "money",
+      "section": "class_12",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Disposition proceeds, Class 12 — capped at original cost (ITA s.13(21) 'proceeds of disposition')",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 12",
+        "additional": [
+          "Reg 1100(1) — class 12 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "class_12_is_closed": {
+      "title": "Class 12 closed?",
+      "type": "boolean",
+      "section": "class_12",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('class_12_closed')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Class 12 closed-out flag (no remaining property)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 12",
+        "additional": [
+          "Reg 1100(1) — class 12 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_12_pre_cca": {
+      "title": "Class 12 UCC after add/dispose (pre-CCA)",
+      "type": "money",
+      "section": "class_12",
+      "source": {
+        "kind": "computed",
+        "formula": "line('uccc_class_12_open') + line('additions_class_12') - line('dispositions_class_12_proceeds')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC pre-CCA, Class 12 — opening + additions − dispositions",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 12",
+        "additional": [
+          "Reg 1100(1) — class 12 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "recapture_class_12": {
+      "title": "Class 12 recapture",
+      "type": "money",
+      "section": "class_12",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(-line('uccc_class_12_pre_cca'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.13(1)",
+        "concept": "Recapture of CCA, Class 12",
+        "ita_heading": "Income inclusion when proceeds exceed UCC"
+      }
+    },
+    "terminal_loss_class_12": {
+      "title": "Class 12 terminal loss",
+      "type": "money",
+      "section": "class_12",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_12_is_closed') and line('uccc_class_12_pre_cca') > 0, line('uccc_class_12_pre_cca'), 0)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(16)",
+        "concept": "Terminal loss, Class 12",
+        "ita_heading": "Deduction of remaining UCC when class is fully disposed"
+      }
+    },
+    "uccc_class_12_for_cca": {
+      "title": "Class 12 UCC base for CCA",
+      "type": "money",
+      "section": "class_12",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_12_open') + line('additions_class_12') * 1.0 - line('dispositions_class_12_proceeds'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC base for CCA computation, Class 12",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 12",
+        "additional": [
+          "Reg 1100(1) — class 12 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "cca_class_12": {
+      "title": "Class 12 CCA (100%)",
+      "type": "money",
+      "section": "class_12",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_12_is_closed'), 0, line('uccc_class_12_for_cca') * 1.0)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "CCA claimed for the year, Class 12 (rate 100%)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 12",
+        "additional": [
+          "Reg 1100(1) — class 12 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_12_close": {
+      "title": "Class 12 UCC closing",
+      "type": "money",
+      "section": "class_12",
+      "state_out_key": "corp_class_12_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_12_is_closed'), 0, non_neg(line('uccc_class_12_pre_cca') - line('cca_class_12')))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC closing balance, Class 12",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 12",
+        "additional": [
+          "Reg 1100(1) — class 12 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_14_1_open": {
+      "title": "Class 14_1 UCC opening",
+      "type": "money",
+      "section": "class_14_1",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_class_14_1_ucc')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC opening balance, Class 14_1",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 14_1",
+        "additional": [
+          "Reg 1100(1) — class 14_1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "additions_class_14_1": {
+      "title": "Class 14_1 additions",
+      "type": "money",
+      "section": "class_14_1",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Additions during the year, Class 14_1",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 14_1",
+        "additional": [
+          "Reg 1100(1) — class 14_1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "dispositions_class_14_1_proceeds": {
+      "title": "Class 14_1 disposition proceeds",
+      "type": "money",
+      "section": "class_14_1",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Disposition proceeds, Class 14_1 — capped at original cost (ITA s.13(21) 'proceeds of disposition')",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 14_1",
+        "additional": [
+          "Reg 1100(1) — class 14_1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "class_14_1_is_closed": {
+      "title": "Class 14_1 closed?",
+      "type": "boolean",
+      "section": "class_14_1",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('class_14_1_closed')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Class 14_1 closed-out flag (no remaining property)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 14_1",
+        "additional": [
+          "Reg 1100(1) — class 14_1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_14_1_pre_cca": {
+      "title": "Class 14_1 UCC after add/dispose (pre-CCA)",
+      "type": "money",
+      "section": "class_14_1",
+      "source": {
+        "kind": "computed",
+        "formula": "line('uccc_class_14_1_open') + line('additions_class_14_1') - line('dispositions_class_14_1_proceeds')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC pre-CCA, Class 14_1 — opening + additions − dispositions",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 14_1",
+        "additional": [
+          "Reg 1100(1) — class 14_1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "recapture_class_14_1": {
+      "title": "Class 14_1 recapture",
+      "type": "money",
+      "section": "class_14_1",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(-line('uccc_class_14_1_pre_cca'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.13(1)",
+        "concept": "Recapture of CCA, Class 14_1",
+        "ita_heading": "Income inclusion when proceeds exceed UCC"
+      }
+    },
+    "terminal_loss_class_14_1": {
+      "title": "Class 14_1 terminal loss",
+      "type": "money",
+      "section": "class_14_1",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_14_1_is_closed') and line('uccc_class_14_1_pre_cca') > 0, line('uccc_class_14_1_pre_cca'), 0)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(16)",
+        "concept": "Terminal loss, Class 14_1",
+        "ita_heading": "Deduction of remaining UCC when class is fully disposed"
+      }
+    },
+    "uccc_class_14_1_for_cca": {
+      "title": "Class 14_1 UCC base for CCA",
+      "type": "money",
+      "section": "class_14_1",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_14_1_open') + line('additions_class_14_1') * 1.5 - line('dispositions_class_14_1_proceeds'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC base for CCA computation, Class 14_1",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 14_1",
+        "additional": [
+          "Reg 1100(1) — class 14_1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "cca_class_14_1": {
+      "title": "Class 14_1 CCA (5%)",
+      "type": "money",
+      "section": "class_14_1",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_14_1_is_closed'), 0, line('uccc_class_14_1_for_cca') * 0.05)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "CCA claimed for the year, Class 14_1 (rate 5% (goodwill / former eligible capital property))",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 14_1",
+        "additional": [
+          "Reg 1100(1) — class 14_1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_14_1_close": {
+      "title": "Class 14_1 UCC closing",
+      "type": "money",
+      "section": "class_14_1",
+      "state_out_key": "corp_class_14_1_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_14_1_is_closed'), 0, non_neg(line('uccc_class_14_1_pre_cca') - line('cca_class_14_1')))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC closing balance, Class 14_1",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 14_1",
+        "additional": [
+          "Reg 1100(1) — class 14_1 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_39_open": {
+      "title": "Class 39 UCC opening",
+      "type": "money",
+      "section": "class_39",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_class_39_ucc')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC opening balance, Class 39",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 39",
+        "additional": [
+          "Reg 1100(1) — class 39 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "additions_class_39": {
+      "title": "Class 39 additions",
+      "type": "money",
+      "section": "class_39",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Additions during the year, Class 39",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 39",
+        "additional": [
+          "Reg 1100(1) — class 39 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "dispositions_class_39_proceeds": {
+      "title": "Class 39 disposition proceeds",
+      "type": "money",
+      "section": "class_39",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Disposition proceeds, Class 39 — capped at original cost (ITA s.13(21) 'proceeds of disposition')",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 39",
+        "additional": [
+          "Reg 1100(1) — class 39 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "class_39_is_closed": {
+      "title": "Class 39 closed?",
+      "type": "boolean",
+      "section": "class_39",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('class_39_closed')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Class 39 closed-out flag (no remaining property)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 39",
+        "additional": [
+          "Reg 1100(1) — class 39 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_39_pre_cca": {
+      "title": "Class 39 UCC after add/dispose (pre-CCA)",
+      "type": "money",
+      "section": "class_39",
+      "source": {
+        "kind": "computed",
+        "formula": "line('uccc_class_39_open') + line('additions_class_39') - line('dispositions_class_39_proceeds')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC pre-CCA, Class 39 — opening + additions − dispositions",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 39",
+        "additional": [
+          "Reg 1100(1) — class 39 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "recapture_class_39": {
+      "title": "Class 39 recapture",
+      "type": "money",
+      "section": "class_39",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(-line('uccc_class_39_pre_cca'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.13(1)",
+        "concept": "Recapture of CCA, Class 39",
+        "ita_heading": "Income inclusion when proceeds exceed UCC"
+      }
+    },
+    "terminal_loss_class_39": {
+      "title": "Class 39 terminal loss",
+      "type": "money",
+      "section": "class_39",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_39_is_closed') and line('uccc_class_39_pre_cca') > 0, line('uccc_class_39_pre_cca'), 0)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(16)",
+        "concept": "Terminal loss, Class 39",
+        "ita_heading": "Deduction of remaining UCC when class is fully disposed"
+      }
+    },
+    "uccc_class_39_for_cca": {
+      "title": "Class 39 UCC base for CCA",
+      "type": "money",
+      "section": "class_39",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_39_open') + line('additions_class_39') * 1.5 - line('dispositions_class_39_proceeds'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC base for CCA computation, Class 39",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 39",
+        "additional": [
+          "Reg 1100(1) — class 39 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "cca_class_39": {
+      "title": "Class 39 CCA (25%)",
+      "type": "money",
+      "section": "class_39",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_39_is_closed'), 0, line('uccc_class_39_for_cca') * 0.25)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "CCA claimed for the year, Class 39 (rate 25%)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 39",
+        "additional": [
+          "Reg 1100(1) — class 39 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_39_close": {
+      "title": "Class 39 UCC closing",
+      "type": "money",
+      "section": "class_39",
+      "state_out_key": "corp_class_39_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_39_is_closed'), 0, non_neg(line('uccc_class_39_pre_cca') - line('cca_class_39')))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC closing balance, Class 39",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 39",
+        "additional": [
+          "Reg 1100(1) — class 39 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_50_open": {
+      "title": "Class 50 UCC opening",
+      "type": "money",
+      "section": "class_50",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_class_50_ucc')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC opening balance, Class 50",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 50",
+        "additional": [
+          "Reg 1100(1) — class 50 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "additions_class_50": {
+      "title": "Class 50 additions",
+      "type": "money",
+      "section": "class_50",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Additions during the year, Class 50",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 50",
+        "additional": [
+          "Reg 1100(1) — class 50 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "dispositions_class_50_proceeds": {
+      "title": "Class 50 disposition proceeds",
+      "type": "money",
+      "section": "class_50",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Disposition proceeds, Class 50 — capped at original cost (ITA s.13(21) 'proceeds of disposition')",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 50",
+        "additional": [
+          "Reg 1100(1) — class 50 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "class_50_is_closed": {
+      "title": "Class 50 closed?",
+      "type": "boolean",
+      "section": "class_50",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('class_50_closed')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Class 50 closed-out flag (no remaining property)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 50",
+        "additional": [
+          "Reg 1100(1) — class 50 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_50_pre_cca": {
+      "title": "Class 50 UCC after add/dispose (pre-CCA)",
+      "type": "money",
+      "section": "class_50",
+      "source": {
+        "kind": "computed",
+        "formula": "line('uccc_class_50_open') + line('additions_class_50') - line('dispositions_class_50_proceeds')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC pre-CCA, Class 50 — opening + additions − dispositions",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 50",
+        "additional": [
+          "Reg 1100(1) — class 50 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "recapture_class_50": {
+      "title": "Class 50 recapture",
+      "type": "money",
+      "section": "class_50",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(-line('uccc_class_50_pre_cca'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.13(1)",
+        "concept": "Recapture of CCA, Class 50",
+        "ita_heading": "Income inclusion when proceeds exceed UCC"
+      }
+    },
+    "terminal_loss_class_50": {
+      "title": "Class 50 terminal loss",
+      "type": "money",
+      "section": "class_50",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_50_is_closed') and line('uccc_class_50_pre_cca') > 0, line('uccc_class_50_pre_cca'), 0)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(16)",
+        "concept": "Terminal loss, Class 50",
+        "ita_heading": "Deduction of remaining UCC when class is fully disposed"
+      }
+    },
+    "uccc_class_50_for_cca": {
+      "title": "Class 50 UCC base for CCA",
+      "type": "money",
+      "section": "class_50",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_50_open') + line('additions_class_50') * 1.5 - line('dispositions_class_50_proceeds'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC base for CCA computation, Class 50",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 50",
+        "additional": [
+          "Reg 1100(1) — class 50 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "cca_class_50": {
+      "title": "Class 50 CCA (55%)",
+      "type": "money",
+      "section": "class_50",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_50_is_closed'), 0, line('uccc_class_50_for_cca') * 0.55)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "CCA claimed for the year, Class 50 (rate 55%)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 50",
+        "additional": [
+          "Reg 1100(1) — class 50 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_50_close": {
+      "title": "Class 50 UCC closing",
+      "type": "money",
+      "section": "class_50",
+      "state_out_key": "corp_class_50_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_50_is_closed'), 0, non_neg(line('uccc_class_50_pre_cca') - line('cca_class_50')))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC closing balance, Class 50",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 50",
+        "additional": [
+          "Reg 1100(1) — class 50 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_52_open": {
+      "title": "Class 52 UCC opening",
+      "type": "money",
+      "section": "class_52",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_class_52_ucc')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC opening balance, Class 52",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 52",
+        "additional": [
+          "Reg 1100(1) — class 52 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "additions_class_52": {
+      "title": "Class 52 additions",
+      "type": "money",
+      "section": "class_52",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Additions during the year, Class 52",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 52",
+        "additional": [
+          "Reg 1100(1) — class 52 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "dispositions_class_52_proceeds": {
+      "title": "Class 52 disposition proceeds",
+      "type": "money",
+      "section": "class_52",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Disposition proceeds, Class 52 — capped at original cost (ITA s.13(21) 'proceeds of disposition')",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 52",
+        "additional": [
+          "Reg 1100(1) — class 52 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "class_52_is_closed": {
+      "title": "Class 52 closed?",
+      "type": "boolean",
+      "section": "class_52",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('class_52_closed')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Class 52 closed-out flag (no remaining property)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 52",
+        "additional": [
+          "Reg 1100(1) — class 52 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_52_pre_cca": {
+      "title": "Class 52 UCC after add/dispose (pre-CCA)",
+      "type": "money",
+      "section": "class_52",
+      "source": {
+        "kind": "computed",
+        "formula": "line('uccc_class_52_open') + line('additions_class_52') - line('dispositions_class_52_proceeds')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC pre-CCA, Class 52 — opening + additions − dispositions",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 52",
+        "additional": [
+          "Reg 1100(1) — class 52 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "recapture_class_52": {
+      "title": "Class 52 recapture",
+      "type": "money",
+      "section": "class_52",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(-line('uccc_class_52_pre_cca'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.13(1)",
+        "concept": "Recapture of CCA, Class 52",
+        "ita_heading": "Income inclusion when proceeds exceed UCC"
+      }
+    },
+    "terminal_loss_class_52": {
+      "title": "Class 52 terminal loss",
+      "type": "money",
+      "section": "class_52",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_52_is_closed') and line('uccc_class_52_pre_cca') > 0, line('uccc_class_52_pre_cca'), 0)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(16)",
+        "concept": "Terminal loss, Class 52",
+        "ita_heading": "Deduction of remaining UCC when class is fully disposed"
+      }
+    },
+    "uccc_class_52_for_cca": {
+      "title": "Class 52 UCC base for CCA",
+      "type": "money",
+      "section": "class_52",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_52_open') + line('additions_class_52') * 1.0 - line('dispositions_class_52_proceeds'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC base for CCA computation, Class 52",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 52",
+        "additional": [
+          "Reg 1100(1) — class 52 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "cca_class_52": {
+      "title": "Class 52 CCA (100%)",
+      "type": "money",
+      "section": "class_52",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_52_is_closed'), 0, line('uccc_class_52_for_cca') * 1.0)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "CCA claimed for the year, Class 52 (rate 100% (computer equipment 2009-2011 / accelerated))",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 52",
+        "additional": [
+          "Reg 1100(1) — class 52 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_52_close": {
+      "title": "Class 52 UCC closing",
+      "type": "money",
+      "section": "class_52",
+      "state_out_key": "corp_class_52_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_52_is_closed'), 0, non_neg(line('uccc_class_52_pre_cca') - line('cca_class_52')))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC closing balance, Class 52",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 52",
+        "additional": [
+          "Reg 1100(1) — class 52 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_53_open": {
+      "title": "Class 53 UCC opening",
+      "type": "money",
+      "section": "class_53",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_class_53_ucc')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC opening balance, Class 53",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 53",
+        "additional": [
+          "Reg 1100(1) — class 53 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "additions_class_53": {
+      "title": "Class 53 additions",
+      "type": "money",
+      "section": "class_53",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Additions during the year, Class 53",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 53",
+        "additional": [
+          "Reg 1100(1) — class 53 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "dispositions_class_53_proceeds": {
+      "title": "Class 53 disposition proceeds",
+      "type": "money",
+      "section": "class_53",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Disposition proceeds, Class 53 — capped at original cost (ITA s.13(21) 'proceeds of disposition')",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 53",
+        "additional": [
+          "Reg 1100(1) — class 53 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "class_53_is_closed": {
+      "title": "Class 53 closed?",
+      "type": "boolean",
+      "section": "class_53",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('class_53_closed')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Class 53 closed-out flag (no remaining property)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 53",
+        "additional": [
+          "Reg 1100(1) — class 53 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_53_pre_cca": {
+      "title": "Class 53 UCC after add/dispose (pre-CCA)",
+      "type": "money",
+      "section": "class_53",
+      "source": {
+        "kind": "computed",
+        "formula": "line('uccc_class_53_open') + line('additions_class_53') - line('dispositions_class_53_proceeds')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC pre-CCA, Class 53 — opening + additions − dispositions",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 53",
+        "additional": [
+          "Reg 1100(1) — class 53 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "recapture_class_53": {
+      "title": "Class 53 recapture",
+      "type": "money",
+      "section": "class_53",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(-line('uccc_class_53_pre_cca'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.13(1)",
+        "concept": "Recapture of CCA, Class 53",
+        "ita_heading": "Income inclusion when proceeds exceed UCC"
+      }
+    },
+    "terminal_loss_class_53": {
+      "title": "Class 53 terminal loss",
+      "type": "money",
+      "section": "class_53",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_53_is_closed') and line('uccc_class_53_pre_cca') > 0, line('uccc_class_53_pre_cca'), 0)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(16)",
+        "concept": "Terminal loss, Class 53",
+        "ita_heading": "Deduction of remaining UCC when class is fully disposed"
+      }
+    },
+    "uccc_class_53_for_cca": {
+      "title": "Class 53 UCC base for CCA",
+      "type": "money",
+      "section": "class_53",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_53_open') + line('additions_class_53') * 1.5 - line('dispositions_class_53_proceeds'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC base for CCA computation, Class 53",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 53",
+        "additional": [
+          "Reg 1100(1) — class 53 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "cca_class_53": {
+      "title": "Class 53 CCA (50%)",
+      "type": "money",
+      "section": "class_53",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_53_is_closed'), 0, line('uccc_class_53_for_cca') * 0.5)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "CCA claimed for the year, Class 53 (rate 50% (M&P AII 39/53/55))",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 53",
+        "additional": [
+          "Reg 1100(1) — class 53 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_53_close": {
+      "title": "Class 53 UCC closing",
+      "type": "money",
+      "section": "class_53",
+      "state_out_key": "corp_class_53_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_53_is_closed'), 0, non_neg(line('uccc_class_53_pre_cca') - line('cca_class_53')))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC closing balance, Class 53",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 53",
+        "additional": [
+          "Reg 1100(1) — class 53 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_55_open": {
+      "title": "Class 55 UCC opening",
+      "type": "money",
+      "section": "class_55",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_class_55_ucc')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC opening balance, Class 55",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 55",
+        "additional": [
+          "Reg 1100(1) — class 55 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "additions_class_55": {
+      "title": "Class 55 additions",
+      "type": "money",
+      "section": "class_55",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Additions during the year, Class 55",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 55",
+        "additional": [
+          "Reg 1100(1) — class 55 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "dispositions_class_55_proceeds": {
+      "title": "Class 55 disposition proceeds",
+      "type": "money",
+      "section": "class_55",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Disposition proceeds, Class 55 — capped at original cost (ITA s.13(21) 'proceeds of disposition')",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 55",
+        "additional": [
+          "Reg 1100(1) — class 55 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "class_55_is_closed": {
+      "title": "Class 55 closed?",
+      "type": "boolean",
+      "section": "class_55",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('class_55_closed')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Class 55 closed-out flag (no remaining property)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 55",
+        "additional": [
+          "Reg 1100(1) — class 55 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_55_pre_cca": {
+      "title": "Class 55 UCC after add/dispose (pre-CCA)",
+      "type": "money",
+      "section": "class_55",
+      "source": {
+        "kind": "computed",
+        "formula": "line('uccc_class_55_open') + line('additions_class_55') - line('dispositions_class_55_proceeds')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC pre-CCA, Class 55 — opening + additions − dispositions",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 55",
+        "additional": [
+          "Reg 1100(1) — class 55 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "recapture_class_55": {
+      "title": "Class 55 recapture",
+      "type": "money",
+      "section": "class_55",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(-line('uccc_class_55_pre_cca'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.13(1)",
+        "concept": "Recapture of CCA, Class 55",
+        "ita_heading": "Income inclusion when proceeds exceed UCC"
+      }
+    },
+    "terminal_loss_class_55": {
+      "title": "Class 55 terminal loss",
+      "type": "money",
+      "section": "class_55",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_55_is_closed') and line('uccc_class_55_pre_cca') > 0, line('uccc_class_55_pre_cca'), 0)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(16)",
+        "concept": "Terminal loss, Class 55",
+        "ita_heading": "Deduction of remaining UCC when class is fully disposed"
+      }
+    },
+    "uccc_class_55_for_cca": {
+      "title": "Class 55 UCC base for CCA",
+      "type": "money",
+      "section": "class_55",
+      "source": {
+        "kind": "computed",
+        "formula": "non_neg(line('uccc_class_55_open') + line('additions_class_55') * 1.5 - line('dispositions_class_55_proceeds'))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC base for CCA computation, Class 55",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 55",
+        "additional": [
+          "Reg 1100(1) — class 55 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "cca_class_55": {
+      "title": "Class 55 CCA (40%)",
+      "type": "money",
+      "section": "class_55",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_55_is_closed'), 0, line('uccc_class_55_for_cca') * 0.4)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "CCA claimed for the year, Class 55 (rate 40% EV other)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 55",
+        "additional": [
+          "Reg 1100(1) — class 55 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_55_close": {
+      "title": "Class 55 UCC closing",
+      "type": "money",
+      "section": "class_55",
+      "state_out_key": "corp_class_55_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_55_is_closed'), 0, non_neg(line('uccc_class_55_pre_cca') - line('cca_class_55')))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC closing balance, Class 55",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 55",
+        "additional": [
+          "Reg 1100(1) — class 55 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_54_open": {
+      "title": "Class 54 UCC opening",
+      "type": "money",
+      "section": "class_54",
+      "source": {
+        "kind": "computed",
+        "formula": "state('corp_class_54_ucc')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC opening balance, Class 54",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 54",
+        "additional": [
+          "Reg 1100(1) — class 54 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "additions_class_54": {
+      "title": "Class 54 additions (zero-emission passenger vehicles)",
+      "type": "money",
+      "section": "class_54",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Additions during the year, Class 54",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 54",
+        "additional": [
+          "Reg 1100(1) — class 54 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "additions_class_54_bonus_eligible": {
+      "title": "Class 54 — first-year 100% bonus (capped per-vehicle at $61K)",
+      "type": "money",
+      "section": "class_54",
+      "source": {
+        "kind": "computed",
+        "formula": "min(line('additions_class_54'), filing('class_54_eligible_bonus'))",
+        "comment": "100% first-year writeoff of the first $61K per qualifying vehicle (declining post-2024)."
+      },
+      "legal_basis": {
+        "primary": "Reg 1100(2) AII / Reg Sch II Class 54",
+        "concept": "Class 54 zero-emission vehicle — first-year 100% bonus (per-vehicle $61K cap)",
+        "ita_heading": "Accelerated Investment Incentive for zero-emission vehicles"
+      }
+    },
+    "dispositions_class_54_proceeds": {
+      "title": "Class 54 disposition proceeds",
+      "type": "money",
+      "section": "class_54",
+      "source": {
+        "kind": "manual_entry"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Disposition proceeds, Class 54 — capped at original cost (ITA s.13(21) 'proceeds of disposition')",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 54",
+        "additional": [
+          "Reg 1100(1) — class 54 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "class_54_is_closed": {
+      "title": "Class 54 closed?",
+      "type": "boolean",
+      "section": "class_54",
+      "source": {
+        "kind": "computed",
+        "formula": "filing('class_54_closed')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Class 54 closed-out flag (no remaining property)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 54",
+        "additional": [
+          "Reg 1100(1) — class 54 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "cca_class_54": {
+      "title": "Class 54 CCA (100% bonus + 30% on residual)",
+      "type": "money",
+      "section": "class_54",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_54_is_closed'), 0, line('additions_class_54_bonus_eligible') + non_neg(line('uccc_class_54_open') + (line('additions_class_54') - line('additions_class_54_bonus_eligible')) * 1.5 - line('dispositions_class_54_proceeds')) * 0.30)"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "CCA claimed for the year, Class 54 (rate 30% EV)",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 54",
+        "additional": [
+          "Reg 1100(1) — class 54 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "uccc_class_54_close": {
+      "title": "Class 54 UCC closing",
+      "type": "money",
+      "section": "class_54",
+      "state_out_key": "corp_class_54_ucc",
+      "source": {
+        "kind": "computed",
+        "formula": "if_else(line('class_54_is_closed'), 0, non_neg(line('uccc_class_54_open') + line('additions_class_54') - line('dispositions_class_54_proceeds') - line('cca_class_54')))"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "UCC closing balance, Class 54",
+        "ita_heading": "Income Tax Regulations Schedule II — Class 54",
+        "additional": [
+          "Reg 1100(1) — class 54 rate",
+          "Reg Sch II — class definitions"
+        ]
+      }
+    },
+    "total_cca_claimed": {
+      "title": "Total CCA claimed (T2 line 8050)",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('cca_class_1') + line('cca_class_8') + line('cca_class_10') + line('cca_class_12') + line('cca_class_14_1') + line('cca_class_39') + line('cca_class_50') + line('cca_class_52') + line('cca_class_53') + line('cca_class_55') + line('cca_class_54')",
+        "feeds_t2_line": "8050"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(1)(a)",
+        "concept": "Total CCA claimed (sum across all classes)",
+        "ita_heading": "Aggregated CCA deduction reported on T2 line 8050"
+      }
+    },
+    "total_recapture": {
+      "title": "Total CCA recapture",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('recapture_class_1') + line('recapture_class_8') + line('recapture_class_10') + line('recapture_class_12') + line('recapture_class_14_1') + line('recapture_class_39') + line('recapture_class_50') + line('recapture_class_52') + line('recapture_class_53') + line('recapture_class_55')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.13(1)",
+        "concept": "Total recapture of CCA across all classes",
+        "ita_heading": "Income inclusion when proceeds of disposition exceed UCC"
+      }
+    },
+    "total_terminal_loss": {
+      "title": "Total CCA terminal loss",
+      "type": "money",
+      "section": "totals",
+      "source": {
+        "kind": "computed",
+        "formula": "line('terminal_loss_class_1') + line('terminal_loss_class_8') + line('terminal_loss_class_10') + line('terminal_loss_class_12') + line('terminal_loss_class_14_1') + line('terminal_loss_class_39') + line('terminal_loss_class_50') + line('terminal_loss_class_52') + line('terminal_loss_class_53') + line('terminal_loss_class_55')"
+      },
+      "legal_basis": {
+        "primary": "ITA s.20(16)",
+        "concept": "Total terminal loss across all classes",
+        "ita_heading": "Deduction of remaining UCC when a class is fully disposed of"
+      }
+    }
+  }
+}
