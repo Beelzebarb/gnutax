@@ -523,13 +523,15 @@ class GNUTaxWizardCorporate(_BaseWizard):
         from .wizard_pages_corp.identification_corp import IdentificationCorpPage
         from .wizard_pages_corp.financials_corp import FinancialsCorpPage
         from .wizard_pages_corp.review_corp import ReviewCorpPage
+        from .wizard_pages_corp.autofill_corp import AutofillCorpPage
         from .wizard_pages_corp.done_corp import DoneCorpPage
 
         self.setPage(0, WelcomeCorpPage(doc))
         self.setPage(1, IdentificationCorpPage(doc))
         self.setPage(2, FinancialsCorpPage(doc))
         self.setPage(3, ReviewCorpPage(doc))
-        self.setPage(4, DoneCorpPage(doc))
+        self.setPage(4, AutofillCorpPage(doc))
+        self.setPage(5, DoneCorpPage(doc))
         self.setStartId(0)
 
 
@@ -548,13 +550,15 @@ class GNUTaxWizardTrust(_BaseWizard):
         from .wizard_pages_trust.identification_trust import IdentificationTrustPage
         from .wizard_pages_trust.income_trust import IncomeTrustPage
         from .wizard_pages_trust.review_trust import ReviewTrustPage
+        from .wizard_pages_trust.autofill_trust import AutofillTrustPage
         from .wizard_pages_trust.done_trust import DoneTrustPage
 
         self.setPage(0, WelcomeTrustPage(doc))
         self.setPage(1, IdentificationTrustPage(doc))
         self.setPage(2, IncomeTrustPage(doc))
         self.setPage(3, ReviewTrustPage(doc))
-        self.setPage(4, DoneTrustPage(doc))
+        self.setPage(4, AutofillTrustPage(doc))
+        self.setPage(5, DoneTrustPage(doc))
         self.setStartId(0)
 
 

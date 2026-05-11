@@ -40,12 +40,14 @@ desktop.ini
 # -- Build outputs (regeneratable from source) --
 build/
 dist-bin/
+installer/
 *.spec
 *.dist/
 *.build/
 *.onefile-build/
 # auto-generated entry shim by build.py write_entry_shim()
 gnutax_main.py
+GNUTax.py
 
 # -- Local agent / tooling state --
 # Claude Code local config (hardcoded paths to the dev's home dir, not portable)
@@ -57,6 +59,7 @@ gnutax_main.py
 # docs/ holds CRA PDFs, crawled HTML guides, and the JSON extraction
 # corpus that built lib/. Runtime reads data/ only.
 docs/
+
 
 # -- User data (never commit a real saved return) --
 *.gnutax

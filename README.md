@@ -327,13 +327,6 @@ GNUTax/
 │   ├── audit_*.py             ← independent hand-calc / adversarial audit passes
 │   ├── audit_corp_*.py        ← 8 corporate audit suites
 │   └── audit_trust_*.py       ← 5 trust audit suites
-│
-└── docs/
-    ├── forms/                 ← extracted CRA form HTML/PDF
-    ├── extracted/             ← per-line CRA metadata corpus (lines/, slips/)
-    ├── guides/                ← user + implementation guides
-    ├── law/                   ← ITA + provincial statute references
-    └── provincial/            ← provincial form guides
 ```
 
 ---

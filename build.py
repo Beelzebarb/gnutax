@@ -1,10 +1,11 @@
-"""GNUTax binary build driver — PyInstaller, Nuitka onefile, Nuitka standalone.
+"""GNUTax binary build driver — PyInstaller, Nuitka, Inno Setup installer.
 
 Usage:
     python build.py pyinstaller             # PyInstaller onefile (windowed)
     python build.py pyinstaller --debug     # PyInstaller with console attached
     python build.py nuitka                  # Nuitka onefile (smaller, faster)
     python build.py nuitka-standalone       # Nuitka standalone folder (fastest startup)
+    python build.py installer               # Windows installer (.exe via Inno Setup)
     python build.py clean                   # remove build artifacts
 
 Outputs land in dist-bin/ (kept separate from engine's data/personal/).
@@ -28,8 +29,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-ENTRY = ROOT / "gnutax_main.py"          # tiny launcher (avoids -m gotcha for PyInstaller)
 APP_NAME = "GNUTax"
+# Nuitka names the output folder after the entry script (--output-filename
+# only renames the .exe inside). So the entry shim is named GNUTax.py to
+# get a clean GNUTax.dist/ output folder.
+ENTRY = ROOT / f"{APP_NAME}.py"
 DIST_BIN = ROOT / "dist-bin"
 BUILD_DIR = ROOT / "build"
 
@@ -62,6 +66,7 @@ PYINSTALLER_HIDDEN_IMPORTS = [
     # heavy third-party with C extensions / data files
     "curl_cffi", "curl_cffi.requests",
     "pypdf", "pypdf.generic",
+    "pikepdf", "pikepdf._core",
     "PySide6.QtWebEngineWidgets", "PySide6.QtWebEngineCore",
     # GUI top-level
     "gnutax.wizard", "gnutax.cra_browser",
@@ -90,11 +95,13 @@ PYINSTALLER_HIDDEN_IMPORTS = [
     "gnutax.wizard_pages_corp.identification_corp",
     "gnutax.wizard_pages_corp.financials_corp",
     "gnutax.wizard_pages_corp.review_corp",
+    "gnutax.wizard_pages_corp.autofill_corp",
     "gnutax.wizard_pages_corp.done_corp",
     "gnutax.wizard_pages_trust.welcome_trust",
     "gnutax.wizard_pages_trust.identification_trust",
     "gnutax.wizard_pages_trust.income_trust",
     "gnutax.wizard_pages_trust.review_trust",
+    "gnutax.wizard_pages_trust.autofill_trust",
     "gnutax.wizard_pages_trust.done_trust",
     # explainer + reusable widgets that get imported lazily
     "gnutax.widgets.line_explainer",
@@ -186,8 +193,7 @@ def _nuitka_common_args(onefile: bool) -> list[str]:
     cmd = [
         sys.executable, "-m", "nuitka",
         "--standalone",                              # always standalone; --onefile adds packing
-        "--enable-plugin=pyside6",                   # core PySide6 + Qt plugins
-        "--enable-plugin=pyside6-webengine",         # cra_browser embeds QtWebEngine
+        "--enable-plugin=pyside6",                   # core PySide6 + QtWebEngine
         # Whole-package inclusion — Nuitka walks the tree so we don't have to
         # enumerate every wizard sub-page like PyInstaller does.
         "--include-package=gnutax",
@@ -196,8 +202,10 @@ def _nuitka_common_args(onefile: bool) -> list[str]:
         "--include-package=curl_cffi",
         "--include-package-data=curl_cffi",          # CA bundle, .pyd shims
         "--include-package=pypdf",
+        "--include-package=pikepdf",
+        "--include-package-data=pikepdf",            # bundled qpdf binaries
         # Output
-        "--output-dir", str(DIST_BIN),
+        f"--output-dir={DIST_BIN}",
         f"--output-filename={APP_NAME}",
         # Smaller binary
         "--remove-output",                           # delete the build/ tree on success
@@ -235,6 +243,94 @@ def build_nuitka_standalone() -> int:
 
 
 # -----------------------------------------------------------------------
+# Windows installer (Inno Setup)
+# -----------------------------------------------------------------------
+
+def _find_iscc() -> Path | None:
+    """Locate the Inno Setup compiler (ISCC.exe). Returns None if not found.
+
+    Lookup order:
+      1. ISCC.exe on PATH
+      2. %LOCALAPPDATA%\\Programs\\Inno Setup 6\\ — winget per-user install (default)
+      3. C:\\Program Files (x86)\\Inno Setup 6\\ — manual installer (32-bit)
+      4. C:\\Program Files\\Inno Setup 6\\ — manual installer (64-bit)
+    """
+    import os
+    on_path = shutil.which("iscc") or shutil.which("ISCC")
+    if on_path:
+        return Path(on_path)
+    candidates = []
+    local_app_data = os.environ.get("LOCALAPPDATA")
+    if local_app_data:
+        candidates.append(Path(local_app_data) / "Programs" / "Inno Setup 6" / "ISCC.exe")
+        candidates.append(Path(local_app_data) / "Programs" / "Inno Setup 5" / "ISCC.exe")
+    candidates.extend([
+        Path("C:/Program Files (x86)/Inno Setup 6/ISCC.exe"),
+        Path("C:/Program Files/Inno Setup 6/ISCC.exe"),
+        Path("C:/Program Files (x86)/Inno Setup 5/ISCC.exe"),
+    ])
+    for c in candidates:
+        if c.exists():
+            return c
+    return None
+
+
+def build_installer() -> int:
+    """Build a Windows installer using Inno Setup.
+
+    Pipeline:
+      1. Build nuitka-standalone if dist-bin/GNUTax.dist/ doesn't exist.
+      2. Locate ISCC.exe (Inno Setup compiler).
+      3. Run iscc on installer/installer.iss.
+      4. The installer lands at dist-bin/GNUTaxSetup-<version>-win64.exe.
+    """
+    if not sys.platform.startswith("win"):
+        print("ERROR: Windows installer can only be built on Windows.")
+        return 1
+
+    iss_path = ROOT / "installer" / "installer.iss"
+    if not iss_path.exists():
+        print(f"ERROR: missing installer script at {iss_path}")
+        return 1
+
+    # Step 1: ensure the standalone build exists
+    standalone = DIST_BIN / "GNUTax.dist"
+    if not standalone.exists():
+        print(f"Standalone build not found at {standalone}.")
+        print("Running nuitka-standalone first...")
+        rc = build_nuitka_standalone()
+        if rc != 0:
+            print("ERROR: nuitka-standalone build failed.")
+            return rc
+
+    # Step 2: find Inno Setup
+    iscc = _find_iscc()
+    if iscc is None:
+        print("ERROR: Inno Setup not found.")
+        print("       Install via:  winget install JRSoftware.InnoSetup")
+        print("       Or download:  https://jrsoftware.org/isdl.php")
+        return 1
+
+    # Step 3: run iscc
+    cmd = [str(iscc), "/Q", str(iss_path)]
+    print(">", " ".join(cmd))
+    rc = subprocess.call(cmd)
+    if rc != 0:
+        print(f"ERROR: ISCC returned {rc}")
+        return rc
+
+    # Step 4: report the output
+    setups = sorted(DIST_BIN.glob("GNUTaxSetup-*-win64.exe"),
+                    key=lambda p: p.stat().st_mtime, reverse=True)
+    if setups:
+        installer_path = setups[0]
+        size_mb = installer_path.stat().st_size / 1024 / 1024
+        print()
+        print(f"  Installer built: {installer_path} ({size_mb:.1f} MB)")
+    return 0
+
+
+# -----------------------------------------------------------------------
 # Clean
 # -----------------------------------------------------------------------
 
@@ -265,9 +361,9 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="GNUTax binary build driver")
     ap.add_argument(
         "backend",
-        choices=["pyinstaller", "nuitka", "nuitka-standalone", "clean"],
+        choices=["pyinstaller", "nuitka", "nuitka-standalone", "installer", "clean"],
         nargs="?", default="pyinstaller",
-        help="build backend or 'clean'",
+        help="build backend, 'installer' (Windows-only), or 'clean'",
     )
     ap.add_argument("--debug", action="store_true",
                     help="(pyinstaller only) build with console attached")
@@ -291,6 +387,8 @@ def main() -> int:
         return build_nuitka_onefile()
     if args.backend == "nuitka-standalone":
         return build_nuitka_standalone()
+    if args.backend == "installer":
+        return build_installer()
     return 1
 
 

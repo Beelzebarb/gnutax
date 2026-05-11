@@ -71,7 +71,12 @@ class AutofillPage(QWizardPage):
         ok_count = 0
         for r in results:
             if r.warnings:
-                self.list.addItem(f"⚠  {r.dest_path.name}  —  {len(r.warnings)} warning(s)")
+                self.list.addItem(
+                    f"⚠  {r.dest_path.name}  —  {r.filled_count}/{r.line_field_count} fields filled, {len(r.warnings)} warning(s)"
+                )
+                # Show each warning message as a child line for diagnosis
+                for w in r.warnings:
+                    self.list.addItem(f"      └─ {w}")
             else:
                 ok_count += 1
                 self.list.addItem(
